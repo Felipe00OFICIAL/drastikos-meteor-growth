@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 
 const Header = () => {
   return (
@@ -11,18 +12,18 @@ const Header = () => {
 
         {/* Navigation */}
         <nav className="hidden md:flex items-center space-x-8">
-          <a href="/" className="text-foreground hover:text-primary transition-colors">
+          <Link to="/" className="text-foreground hover:text-primary transition-colors">
             Início
-          </a>
-          <a href="/sobre" className="text-foreground hover:text-primary transition-colors">
+          </Link>
+          <Link to="/sobre" className="text-foreground hover:text-primary transition-colors">
             Sobre Nós
-          </a>
-          <a href="/servicos" className="text-foreground hover:text-primary transition-colors">
+          </Link>
+          <Link to="/servicos" className="text-foreground hover:text-primary transition-colors">
             Serviços
-          </a>
-          <a href="#precos" className="text-foreground hover:text-primary transition-colors">
+          </Link>
+          <Link to="/precos" className="text-foreground hover:text-primary transition-colors">
             Preços
-          </a>
+          </Link>
           <a href="#contato" className="text-foreground hover:text-primary transition-colors">
             Contato
           </a>
