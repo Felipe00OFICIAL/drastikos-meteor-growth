@@ -1,51 +1,40 @@
-
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-
 const Services = () => {
-  const services = [
-    {
-      title: "SEO",
-      subtitle: "Otimização para mecanismos de busca",
-      description: "Posicionamento orgânico no Google para aumentar sua visibilidade",
-      icon: "🔍"
-    },
-    {
-      title: "Tráfego Pago",
-      subtitle: "Google Ads e Facebook Ads",
-      description: "Campanhas direcionadas para gerar leads qualificados",
-      icon: "🎯"
-    },
-    {
-      title: "BRANDING COMPLETO",
-      subtitle: "Identidade visual completa, posicionamento e propósito da marca, arquitetura de marca, gestão de reputação e percepção, comunicação da marca, branding digital, experiência do cliente, branding serviços e produtos.",
-      description: "Identidade visual, posicionamento, arquitetura, gestão de reputação, comunicação, branding digital, experiência do cliente",
-      icon: "🎨"
-    },
-    {
-      title: "CONSULTORIA ESTRATÉGICA",
-      subtitle: "Planejamento de campanhas, script de campanhas para Facebook e Google, indicação de softwares, indicação de prospecção, material em PDF.",
-      description: "Planejamento de campanhas, scripts para Facebook e Google, indicação de softwares",
-      icon: "💡"
-    },
-    {
-      title: "E-mail Marketing",
-      subtitle: "Automação e campanhas",
-      description: "Nutrição de leads e relacionamento com clientes",
-      icon: "📧"
-    },
-    {
-      title: "REDES SOCIAIS",
-      subtitle: "Otimização das redes sociais, orientação estratégica de posts, estratégia individualizada para cada rede social, 20 artes para posts e campanhas.",
-      description: "Otimização, orientação estratégica, estratégia individualizada, 20 artes para posts",
-      icon: "📱"
-    }
-  ];
-
-  return (
-    <div className="min-h-screen">
+  const services = [{
+    title: "SEO",
+    subtitle: "Otimização para mecanismos de busca",
+    description: "Posicionamento orgânico no Google para aumentar sua visibilidade",
+    icon: "🔍"
+  }, {
+    title: "Tráfego Pago",
+    subtitle: "Google Ads e Facebook Ads",
+    description: "Campanhas direcionadas para gerar leads qualificados",
+    icon: "🎯"
+  }, {
+    title: "BRANDING COMPLETO",
+    subtitle: "Identidade visual completa, posicionamento e propósito da marca, arquitetura de marca, gestão de reputação e percepção, comunicação da marca, branding digital, experiência do cliente, branding serviços e produtos.",
+    description: "Identidade visual, posicionamento, arquitetura, gestão de reputação, comunicação, branding digital, experiência do cliente",
+    icon: "🎨"
+  }, {
+    title: "CONSULTORIA ESTRATÉGICA",
+    subtitle: "Planejamento de campanhas, script de campanhas para Facebook e Google, indicação de softwares, indicação de prospecção, material em PDF.",
+    description: "Planejamento de campanhas, scripts para Facebook e Google, indicação de softwares",
+    icon: "💡"
+  }, {
+    title: "E-mail Marketing",
+    subtitle: "Automação e campanhas",
+    description: "Nutrição de leads e relacionamento com clientes",
+    icon: "📧"
+  }, {
+    title: "REDES SOCIAIS",
+    subtitle: "Otimização das redes sociais, orientação estratégica de posts, estratégia individualizada para cada rede social, 20 artes para posts e campanhas.",
+    description: "Otimização, orientação estratégica, estratégia individualizada, 20 artes para posts",
+    icon: "📱"
+  }];
+  return <div className="min-h-screen">
       <Header />
       
       {/* Hero Section */}
@@ -65,11 +54,9 @@ const Services = () => {
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {services.map((service, index) => (
-              <div 
-                key={index}
-                className="gradient-card p-8 rounded-2xl shadow-elegant hover:shadow-[0_0_30px_hsl(220_100%_50%/0.3)] transition-all duration-300 group"
-              >
+            {services.map((service, index) => <div key={index} className="gradient-card p-8 rounded-2xl shadow-elegant hover:shadow-glow transition-all duration-300 animate-float" style={{
+            animationDelay: `${index * 0.1}s`
+          }}>
                 <div className="text-4xl mb-6">{service.icon}</div>
                 <h3 className="text-2xl font-bold gradient-hero bg-clip-text text-transparent mb-4">
                   {service.title}
@@ -80,14 +67,13 @@ const Services = () => {
                 <p className="text-muted-foreground leading-relaxed">
                   {service.description}
                 </p>
-              </div>
-            ))}
+              </div>)}
           </div>
         </div>
       </section>
 
       {/* Profile Section */}
-      <section className="py-16 bg-primary text-primary-foreground">
+      <section className="py-16 text-primary-foreground bg-zinc-50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold mb-6 text-accent">
@@ -175,8 +161,6 @@ const Services = () => {
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default Services;
