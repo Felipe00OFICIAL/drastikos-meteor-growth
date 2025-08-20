@@ -86,10 +86,10 @@ export default {
 					}
 				},
 				'meteor': {
-					'0%': { transform: 'rotate(215deg) translateX(0)', opacity: '1' },
+					'0%': { transform: 'rotate(225deg) translateX(0) translateY(-100px)', opacity: '1' },
 					'70%': { opacity: '1' },
 					'100%': {
-						transform: 'rotate(215deg) translateX(-500px)',
+						transform: 'rotate(225deg) translateX(500px) translateY(400px)',
 						opacity: '0'
 					}
 				}
