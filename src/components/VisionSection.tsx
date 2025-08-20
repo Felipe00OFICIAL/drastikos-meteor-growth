@@ -45,6 +45,15 @@ const VisionSection = () => {
               </p>
             </div>
           </div>
+
+          {/* Imagem adicionada após o grid */}
+          <div className="mt-16">
+            <img 
+              src="/lovable-uploads/f18a3bf3-d16c-4edd-97b2-b5abc00c9299.png" 
+              alt="Aumente seu faturamento - Pacote completo de marketing digital" 
+              className="mx-auto max-w-full h-auto rounded-lg shadow-lg"
+            />
+          </div>
         </div>
       </div>
     </section>
