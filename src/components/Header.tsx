@@ -24,9 +24,9 @@ const Header = () => {
           <Link to="/precos" className="text-foreground hover:text-primary transition-colors">
             Preços
           </Link>
-          <a href="#contato" className="text-foreground hover:text-primary transition-colors">
+          <Link to="/contato" className="text-foreground hover:text-primary transition-colors">
             Contato
-          </a>
+          </Link>
         </nav>
 
         {/* CTA Button */}
