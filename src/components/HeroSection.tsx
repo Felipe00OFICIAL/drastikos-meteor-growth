@@ -1,10 +1,11 @@
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { Meteors } from "@/components/ui/meteors";
 import meteorImage from "@/assets/meteor-hero.png";
 
 const HeroSection = () => {
   return (
-    <section className="py-16 md:py-24 bg-gradient-to-br from-background to-secondary">
+    <section className="relative py-16 md:py-24 bg-gradient-to-br from-background to-secondary overflow-hidden">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
@@ -62,6 +63,8 @@ const HeroSection = () => {
             </div>
           </div>
         </div>
+        {/* Meteors Animation */}
+        <Meteors number={15} />
       </div>
     </section>
   );
