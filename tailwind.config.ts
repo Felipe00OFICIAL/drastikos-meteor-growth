@@ -84,24 +84,11 @@ export default {
 					to: {
 						height: '0'
 					}
-				},
-				'meteor': {
-					'0%': { 
-						transform: 'translateX(-100px) translateY(-100px) rotate(45deg)', 
-						opacity: '0' 
-					},
-					'10%': { opacity: '1' },
-					'90%': { opacity: '1' },
-					'100%': {
-						transform: 'translateX(800px) translateY(800px) rotate(45deg)',
-						opacity: '0'
-					}
 				}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out',
-				'meteor-effect': 'meteor 5s linear infinite'
+				'accordion-up': 'accordion-up 0.2s ease-out'
 			}
 		}
 	},
