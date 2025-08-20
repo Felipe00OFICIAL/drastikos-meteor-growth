@@ -1,3 +1,4 @@
+
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -67,8 +68,7 @@ const Services = () => {
             {services.map((service, index) => (
               <div 
                 key={index}
-                className="gradient-card p-8 rounded-2xl shadow-elegant hover:shadow-glow transition-all duration-300 animate-float"
-                style={{ animationDelay: `${index * 0.1}s` }}
+                className="gradient-card p-8 rounded-2xl shadow-elegant hover:shadow-[0_0_30px_hsl(220_100%_50%/0.3)] transition-all duration-300 group"
               >
                 <div className="text-4xl mb-6">{service.icon}</div>
                 <h3 className="text-2xl font-bold gradient-hero bg-clip-text text-transparent mb-4">
