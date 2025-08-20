@@ -6,10 +6,8 @@ import { Label } from "@/components/ui/label";
 import { MessageCircle, Mail, Clock } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-
 const Contact = () => {
-  return (
-    <div className="min-h-screen bg-background">
+  return <div className="min-h-screen bg-background">
       <Header />
       
       <main className="container mx-auto px-4 py-16">
@@ -90,64 +88,11 @@ const Contact = () => {
           </div>
 
           {/* Formulário de contato */}
-          <Card className="shadow-elegant">
-            <CardHeader>
-              <CardTitle className="text-2xl">Envie sua Mensagem</CardTitle>
-              <CardDescription>
-                Preencha o formulário e entraremos em contato em até 2 horas
-              </CardDescription>
-            </CardHeader>
-            <CardContent className="space-y-6">
-              <div className="grid grid-cols-2 gap-4">
-                <div className="space-y-2">
-                  <Label htmlFor="firstName">Nome*</Label>
-                  <Input id="firstName" placeholder="Seu nome" />
-                </div>
-                <div className="space-y-2">
-                  <Label htmlFor="lastName">Sobrenome*</Label>
-                  <Input id="lastName" placeholder="Seu sobrenome" />
-                </div>
-              </div>
-              
-              <div className="space-y-2">
-                <Label htmlFor="email">E-mail*</Label>
-                <Input id="email" type="email" placeholder="seu@email.com" />
-              </div>
-              
-              <div className="space-y-2">
-                <Label htmlFor="phone">Telefone*</Label>
-                <Input id="phone" placeholder="(11) 9.9999-9999" />
-              </div>
-              
-              <div className="space-y-2">
-                <Label htmlFor="company">Empresa</Label>
-                <Input id="company" placeholder="Nome da sua empresa" />
-              </div>
-              
-              <div className="space-y-2">
-                <Label htmlFor="message">Mensagem*</Label>
-                <Textarea 
-                  id="message" 
-                  placeholder="Conte-nos sobre seu projeto e objetivos..."
-                  className="min-h-[120px]"
-                />
-              </div>
-              
-              <Button className="w-full bg-gradient-primary text-white hover:opacity-90" size="lg">
-                Enviar Mensagem
-              </Button>
-              
-              <p className="text-sm text-muted-foreground text-center">
-                Seus dados estão protegidos e não serão compartilhados com terceiros.
-              </p>
-            </CardContent>
-          </Card>
+          
         </div>
       </main>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default Contact;
