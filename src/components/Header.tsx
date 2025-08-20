@@ -17,7 +17,7 @@ const Header = () => {
           <a href="/sobre" className="text-foreground hover:text-primary transition-colors">
             Sobre Nós
           </a>
-          <a href="#servicos" className="text-foreground hover:text-primary transition-colors">
+          <a href="/servicos" className="text-foreground hover:text-primary transition-colors">
             Serviços
           </a>
           <a href="#precos" className="text-foreground hover:text-primary transition-colors">
