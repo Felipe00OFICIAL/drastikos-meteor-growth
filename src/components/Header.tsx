@@ -6,9 +6,13 @@ const Header = () => {
     <header className="w-full bg-background border-b border-border">
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
         {/* Logo */}
-        <div className="text-2xl font-bold gradient-hero bg-clip-text text-transparent">
-          DRASTIKOS
-        </div>
+        <Link to="/" className="flex items-center">
+          <img 
+            src="/lovable-uploads/754a94df-b521-4e15-8050-03c5c3091785.png" 
+            alt="DRASTIKOS Logo" 
+            className="h-8 md:h-10 object-contain hover:opacity-90 transition-opacity"
+          />
+        </Link>
 
         {/* Navigation */}
         <nav className="hidden md:flex items-center space-x-8">
