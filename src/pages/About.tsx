@@ -1,50 +1,46 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Badge } from "@/components/ui/badge";
-
 const About = () => {
-  const timeline = [
-    {
-      year: "2019",
-      title: "Fundação",
-      description: "Drastikos nasce com a missão de democratizar o marketing digital"
-    },
-    {
-      year: "2020", 
-      title: "Primeiro Marco",
-      description: "100 Projetos realizados e mais de R$ 85 Mil de orçamentos economizados"
-    },
-    {
-      year: "2021",
-      title: "Expansão", 
-      description: "Chegamos a 250 Projetos realizados e crescimento acelerado"
-    },
-    {
-      year: "2022",
-      title: "Reconhecimento",
-      description: "91% de Feedback Positivos"
-    },
-    {
-      year: "2023",
-      title: "Investimento",
-      description: "Ampliação e contratações para solidificação de resultados"
-    },
-    {
-      year: "2024",
-      title: "Futuro",
-      description: "Aquisição de novas tecnologias e + 300 Projetos realizados"
-    }
-  ];
-
-  const authorityStats = [
-    { value: "50+", label: "Especialistas" },
-    { value: "15+", label: "Certificações" },
-    { value: "5", label: "Anos de Mercado" },
-    { value: "98%", label: "Satisfação" }
-  ];
-
-  return (
-    <div className="min-h-screen">
+  const timeline = [{
+    year: "2019",
+    title: "Fundação",
+    description: "Drastikos nasce com a missão de democratizar o marketing digital"
+  }, {
+    year: "2020",
+    title: "Primeiro Marco",
+    description: "100 Projetos realizados e mais de R$ 85 Mil de orçamentos economizados"
+  }, {
+    year: "2021",
+    title: "Expansão",
+    description: "Chegamos a 250 Projetos realizados e crescimento acelerado"
+  }, {
+    year: "2022",
+    title: "Reconhecimento",
+    description: "91% de Feedback Positivos"
+  }, {
+    year: "2023",
+    title: "Investimento",
+    description: "Ampliação e contratações para solidificação de resultados"
+  }, {
+    year: "2024",
+    title: "Futuro",
+    description: "Aquisição de novas tecnologias e + 300 Projetos realizados"
+  }];
+  const authorityStats = [{
+    value: "50+",
+    label: "Especialistas"
+  }, {
+    value: "15+",
+    label: "Certificações"
+  }, {
+    value: "5",
+    label: "Anos de Mercado"
+  }, {
+    value: "98%",
+    label: "Satisfação"
+  }];
+  return <div className="min-h-screen">
       <Header />
       
       {/* Hero Section */}
@@ -76,8 +72,7 @@ const About = () => {
             <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-primary to-accent hidden md:block"></div>
             
             <div className="space-y-12">
-              {timeline.map((item, index) => (
-                <div key={index} className={`flex items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} flex-col md:gap-12`}>
+              {timeline.map((item, index) => <div key={index} className={`flex items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} flex-col md:gap-12`}>
                   <div className="md:w-1/2 mb-8 md:mb-0">
                     <div className={`gradient-card p-8 rounded-2xl shadow-elegant hover:shadow-glow transition-all duration-300 ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'} text-center`}>
                       <div className="text-4xl font-bold gradient-hero bg-clip-text text-transparent mb-4">
@@ -96,34 +91,33 @@ const About = () => {
                   <div className="hidden md:block w-6 h-6 bg-primary rounded-full border-4 border-background shadow-elegant"></div>
                   
                   <div className="md:w-1/2"></div>
-                </div>
-              ))}
+                </div>)}
             </div>
           </div>
         </div>
       </section>
 
       {/* Missão, Visão, Compromissos */}
-      <section className="py-16 bg-primary text-primary-foreground">
+      <section className="py-16 text-primary-foreground bg-slate-50">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-3 gap-8">
             <div className="text-center space-y-6">
               <h3 className="text-2xl font-bold text-accent">Missão</h3>
-              <p className="text-lg leading-relaxed">
+              <p className="text-lg leading-relaxed text-zinc-950">
                 Democratizar o marketing digital de alta qualidade para empresas de todos os tamanhos
               </p>
             </div>
             
             <div className="text-center space-y-6">
               <h3 className="text-2xl font-bold text-accent">Visão</h3>
-              <p className="text-lg leading-relaxed">
+              <p className="text-lg leading-relaxed text-zinc-950">
                 Ser a maior e mais respeitada startup de marketing da América Latina até 2025
               </p>
             </div>
             
             <div className="text-center space-y-6">
               <h3 className="text-2xl font-bold text-accent">Compromissos</h3>
-              <p className="text-lg leading-relaxed">
+              <p className="text-lg leading-relaxed text-zinc-950">
                 Resultados mensuráveis, transparência total e relacionamento duradouro com nossos clientes
               </p>
             </div>
@@ -139,27 +133,21 @@ const About = () => {
           </h2>
           
           <div className="grid md:grid-cols-4 gap-8">
-            {authorityStats.map((stat, index) => (
-              <div 
-                key={index}
-                className="text-center p-8 gradient-card rounded-2xl shadow-elegant hover:shadow-glow transition-all duration-300 animate-float"
-                style={{ animationDelay: `${index * 0.2}s` }}
-              >
+            {authorityStats.map((stat, index) => <div key={index} className="text-center p-8 gradient-card rounded-2xl shadow-elegant hover:shadow-glow transition-all duration-300 animate-float" style={{
+            animationDelay: `${index * 0.2}s`
+          }}>
                 <div className="text-4xl md:text-5xl font-bold gradient-hero bg-clip-text text-transparent mb-4">
                   {stat.value}
                 </div>
                 <p className="text-lg text-muted-foreground font-medium">
                   {stat.label}
                 </p>
-              </div>
-            ))}
+              </div>)}
           </div>
         </div>
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default About;
