@@ -1,5 +1,3 @@
-
-
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
@@ -12,7 +10,7 @@ const Header = () => {
           <img 
             src="/lovable-uploads/754a94df-b521-4e15-8050-03c5c3091785.png" 
             alt="DRASTIKOS Logo" 
-            className="h-12 md:h-16 object-contain hover:opacity-90 transition-opacity"
+            className="h-14 md:h-18 object-contain hover:opacity-90 transition-opacity"
           />
         </Link>
 
@@ -50,4 +48,3 @@ const Header = () => {
 };
 
 export default Header;
-
