@@ -1,7 +1,9 @@
+import { Meteors } from "@/components/ui/meteors";
+
 const VisionSection = () => {
   return (
-    <section className="py-16 bg-primary text-primary-foreground">
-      <div className="container mx-auto px-4 text-center">
+    <section className="py-16 bg-primary text-primary-foreground relative overflow-hidden">
+      <div className="container mx-auto px-4 text-center relative z-10">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-5xl font-bold leading-tight mb-8">
             <span className="text-accent">Viva</span> do seu Negócio.{" "}
@@ -38,6 +40,7 @@ const VisionSection = () => {
           </div>
         </div>
       </div>
+      <Meteors number={30} />
     </section>
   );
 };
