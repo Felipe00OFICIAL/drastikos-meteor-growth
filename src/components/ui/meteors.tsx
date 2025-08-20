@@ -15,15 +15,15 @@ export const Meteors = ({
         <span
           key={"meteor" + idx}
           className={cn(
-            "animate-meteor-effect absolute h-0.5 w-0.5 rounded-[9999px] bg-black shadow-[0_0_0_1px_#00000020] rotate-[225deg] z-10",
-            "before:content-[''] before:absolute before:top-1/2 before:transform before:-translate-y-[50%] before:w-[50px] before:h-[1px] before:bg-gradient-to-r before:from-black before:to-transparent",
+            "animate-meteor-effect absolute h-1 w-1 rounded-[9999px] bg-slate-600 shadow-[0_0_0_1px_#475569] rotate-[225deg] z-50",
+            "before:content-[''] before:absolute before:top-1/2 before:transform before:-translate-y-[50%] before:w-[50px] before:h-[1px] before:bg-gradient-to-r before:from-slate-600 before:to-transparent",
             className
           )}
           style={{
-            top: Math.floor(Math.random() * -100) + "px",
-            left: Math.floor(Math.random() * 100) + "%",
+            top: Math.floor(Math.random() * 200) - 100 + "px",
+            left: Math.floor(Math.random() * 80) + 10 + "%",
             animationDelay: Math.random() * (0.8 - 0.2) + 0.2 + "s",
-            animationDuration: Math.floor(Math.random() * (10 - 2) + 2) + "s",
+            animationDuration: Math.floor(Math.random() * (8 - 3) + 3) + "s",
           }}
         ></span>
       ))}
