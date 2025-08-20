@@ -1,9 +1,7 @@
-
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-
 const Services = () => {
   const services = [{
     title: "SEO",
@@ -36,9 +34,7 @@ const Services = () => {
     description: "Otimização, orientação estratégica, estratégia individualizada, 20 artes para posts",
     icon: "📱"
   }];
-
-  return (
-    <div className="min-h-screen">
+  return <div className="min-h-screen">
       <Header />
       
       {/* Hero Section */}
@@ -58,11 +54,7 @@ const Services = () => {
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {services.map((service, index) => (
-              <div
-                key={index}
-                className="gradient-card p-8 rounded-2xl shadow-elegant hover:shadow-[0_0_40px_hsl(220_100%_50%/0.3)] transition-all duration-300"
-              >
+            {services.map((service, index) => <div key={index} className="gradient-card p-8 rounded-2xl shadow-elegant hover:shadow-[0_0_40px_hsl(220_100%_50%/0.3)] transition-all duration-300">
                 <div className="text-4xl mb-6">{service.icon}</div>
                 <h3 className="text-2xl font-bold gradient-hero bg-clip-text text-transparent mb-4">
                   {service.title}
@@ -73,8 +65,7 @@ const Services = () => {
                 <p className="text-muted-foreground leading-relaxed">
                   {service.description}
                 </p>
-              </div>
-            ))}
+              </div>)}
           </div>
         </div>
       </section>
@@ -86,7 +77,7 @@ const Services = () => {
             <h2 className="text-3xl md:text-4xl font-bold mb-6 text-accent">
               Qual é o seu perfil?
             </h2>
-            <p className="text-xl leading-relaxed max-w-3xl mx-auto">
+            <p className="text-xl leading-relaxed max-w-3xl mx-auto text-zinc-950">
               Oferecemos soluções personalizadas para cada momento da sua jornada empresarial
             </p>
           </div>
@@ -168,8 +159,6 @@ const Services = () => {
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default Services;
