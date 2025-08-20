@@ -1,10 +1,7 @@
-
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-
 const HeroSection = () => {
-  return (
-    <section className="py-16 md:py-24 bg-gradient-to-br from-background to-secondary">
+  return <section className="py-16 md:py-24 bg-gradient-to-br from-background to-secondary">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
@@ -32,17 +29,10 @@ const HeroSection = () => {
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button 
-                size="lg" 
-                className="gradient-hero text-primary-foreground border-0 shadow-elegant hover:shadow-glow transition-all duration-300 animate-glow px-8 py-4 text-lg font-semibold"
-              >
+              <Button size="lg" className="gradient-hero text-primary-foreground border-0 shadow-elegant hover:shadow-glow transition-all duration-300 animate-glow px-8 py-4 text-lg font-semibold">
                 Quero Meu Time de Marketing
               </Button>
-              <Button 
-                variant="outline" 
-                size="lg" 
-                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 px-8 py-4 text-lg"
-              >
+              <Button variant="outline" size="lg" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 px-8 py-4 text-lg">
                 Saiba Mais
               </Button>
             </div>
@@ -51,20 +41,12 @@ const HeroSection = () => {
           {/* Right Content - Meteor Illustration */}
           <div className="relative flex justify-center lg:justify-end">
             <div className="relative">
-              <img 
-                src="/lovable-uploads/2bdf9dce-4f49-4b3f-ae30-77acbbd1b0d3.png" 
-                alt="Meteoro Impactante - ilustração representando o crescimento meteórico do seu negócio"
-                className="w-full max-w-md lg:max-w-lg animate-float shadow-meteor rounded-2xl"
-              />
-              <div className="absolute -bottom-4 left-1/2 transform -translate-x-1/2 bg-primary text-primary-foreground px-4 py-2 rounded-full text-sm font-medium shadow-elegant">
-                Meteoro Impactante
-              </div>
+              <img src="/lovable-uploads/2bdf9dce-4f49-4b3f-ae30-77acbbd1b0d3.png" alt="Meteoro Impactante - ilustração representando o crescimento meteórico do seu negócio" className="w-full max-w-md lg:max-w-lg animate-float shadow-meteor rounded-2xl" />
+              
             </div>
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default HeroSection;
