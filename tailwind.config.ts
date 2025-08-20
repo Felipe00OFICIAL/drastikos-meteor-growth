@@ -92,12 +92,18 @@ export default {
 						transform: "rotate(215deg) translateX(-500px)",
 						opacity: "0"
 					}
+				},
+				gradient: {
+					"0%": { backgroundPosition: "0% 50%" },
+					"50%": { backgroundPosition: "100% 50%" },
+					"100%": { backgroundPosition: "0% 50%" }
 				}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
 				'accordion-up': 'accordion-up 0.2s ease-out',
-				"meteor-effect": "meteor 5s linear infinite"
+				"meteor-effect": "meteor 5s linear infinite",
+				gradient: "gradient var(--animation-duration, 8s) linear infinite"
 			}
 		}
 	},
