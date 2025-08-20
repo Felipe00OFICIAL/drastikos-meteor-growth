@@ -1,9 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-
 const Footer = () => {
-  return (
-    <footer className="bg-primary text-primary-foreground">
+  return <footer className="text-primary-foreground bg-gray-950">
       <div className="container mx-auto px-4 py-16">
         <div className="grid md:grid-cols-4 gap-8 mb-12">
           {/* Links Úteis */}
@@ -33,10 +31,7 @@ const Footer = () => {
             <h3 className="text-xl font-bold text-accent">Newsletter</h3>
             <p className="text-sm opacity-90">Receba dicas de marketing direto no seu e-mail</p>
             <div className="flex gap-2">
-              <Input 
-                placeholder="Seu e-mail" 
-                className="bg-primary-foreground text-primary"
-              />
+              <Input placeholder="Seu e-mail" className="bg-primary-foreground text-primary" />
               <Button variant="secondary" className="bg-accent text-accent-foreground hover:bg-accent/90">
                 Inscrever-se
               </Button>
@@ -80,8 +75,6 @@ const Footer = () => {
           </div>
         </div>
       </div>
-    </footer>
-  );
+    </footer>;
 };
-
 export default Footer;
