@@ -5,9 +5,9 @@ import meteorImage from "@/assets/meteor-hero.png";
 
 const HeroSection = () => {
   return (
-    <section className="py-16 md:py-24 bg-gradient-to-br from-background to-secondary relative overflow-hidden">
-      <Meteors number={15} />
-      <div className="container mx-auto px-4 relative z-10">
+    <section className="py-16 md:py-24 bg-gradient-to-br from-background to-secondary relative min-h-screen overflow-hidden">
+      <Meteors number={20} />
+      <div className="container mx-auto px-4 relative z-20">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
           <div className="space-y-8">
