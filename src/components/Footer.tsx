@@ -1,5 +1,8 @@
+
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Link } from "react-router-dom";
+
 const Footer = () => {
   return <footer className="text-primary-foreground bg-gray-950">
       <div className="container mx-auto px-4 py-16">
@@ -8,11 +11,11 @@ const Footer = () => {
           <div className="space-y-4">
             <h3 className="text-xl font-bold text-accent">Links Úteis</h3>
             <ul className="space-y-2">
-              <li><a href="#inicio" className="hover:text-accent transition-colors">Início</a></li>
-              <li><a href="#sobre" className="hover:text-accent transition-colors">Sobre Nós</a></li>
-              <li><a href="#servicos" className="hover:text-accent transition-colors">Serviços</a></li>
-              <li><a href="#precos" className="hover:text-accent transition-colors">Preços</a></li>
-              <li><a href="#contato" className="hover:text-accent transition-colors">Contato</a></li>
+              <li><Link to="/" className="hover:text-accent transition-colors">Início</Link></li>
+              <li><Link to="/sobre" className="hover:text-accent transition-colors">Sobre Nós</Link></li>
+              <li><Link to="/servicos" className="hover:text-accent transition-colors">Serviços</Link></li>
+              <li><Link to="/precos" className="hover:text-accent transition-colors">Preços</Link></li>
+              <li><Link to="/contato" className="hover:text-accent transition-colors">Contato</Link></li>
             </ul>
           </div>
 
@@ -77,4 +80,5 @@ const Footer = () => {
       </div>
     </footer>;
 };
+
 export default Footer;
