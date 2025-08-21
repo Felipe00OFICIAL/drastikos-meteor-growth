@@ -1,7 +1,15 @@
+
 import { Button } from "@/components/ui/button";
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Link } from "react-router-dom";
+import { useState } from "react";
+import { Menu } from "lucide-react";
 
 const Header = () => {
+  const [isOpen, setIsOpen] = useState(false);
+
+  const closeMenu = () => setIsOpen(false);
+
   return (
     <header className="w-full bg-background border-b border-border">
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
@@ -38,10 +46,60 @@ const Header = () => {
           Começar Agora
         </Button>
 
-        {/* Mobile menu button */}
-        <Button variant="ghost" className="md:hidden" size="sm">
-          ☰
-        </Button>
+        {/* Mobile menu */}
+        <Sheet open={isOpen} onOpenChange={setIsOpen}>
+          <SheetTrigger asChild>
+            <Button variant="ghost" className="md:hidden" size="sm">
+              <Menu className="h-5 w-5" />
+            </Button>
+          </SheetTrigger>
+          <SheetContent side="right" className="w-[300px] sm:w-[400px]">
+            <nav className="flex flex-col space-y-4 mt-8">
+              <Link 
+                to="/" 
+                className="text-foreground hover:text-primary transition-colors text-lg py-2"
+                onClick={closeMenu}
+              >
+                Início
+              </Link>
+              <Link 
+                to="/sobre" 
+                className="text-foreground hover:text-primary transition-colors text-lg py-2"
+                onClick={closeMenu}
+              >
+                Sobre Nós
+              </Link>
+              <Link 
+                to="/servicos" 
+                className="text-foreground hover:text-primary transition-colors text-lg py-2"
+                onClick={closeMenu}
+              >
+                Serviços
+              </Link>
+              <Link 
+                to="/precos" 
+                className="text-foreground hover:text-primary transition-colors text-lg py-2"
+                onClick={closeMenu}
+              >
+                Preços
+              </Link>
+              <Link 
+                to="/contato" 
+                className="text-foreground hover:text-primary transition-colors text-lg py-2"
+                onClick={closeMenu}
+              >
+                Contato
+              </Link>
+              <Button 
+                variant="default" 
+                className="gradient-hero text-primary-foreground border-0 shadow-elegant hover:shadow-glow transition-all duration-300 mt-6"
+                onClick={closeMenu}
+              >
+                Começar Agora
+              </Button>
+            </nav>
+          </SheetContent>
+        </Sheet>
       </div>
     </header>
   );
