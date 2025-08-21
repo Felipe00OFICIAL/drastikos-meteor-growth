@@ -4,6 +4,10 @@ import { Input } from "@/components/ui/input";
 import { Link } from "react-router-dom";
 
 const Footer = () => {
+  const handleLinkClick = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return <footer className="text-primary-foreground bg-gray-950">
       <div className="container mx-auto px-4 py-16">
         <div className="grid md:grid-cols-4 gap-8 mb-12">
@@ -11,11 +15,11 @@ const Footer = () => {
           <div className="space-y-4">
             <h3 className="text-xl font-bold text-accent">Links Úteis</h3>
             <ul className="space-y-2">
-              <li><Link to="/" className="hover:text-accent transition-colors">Início</Link></li>
-              <li><Link to="/sobre" className="hover:text-accent transition-colors">Sobre Nós</Link></li>
-              <li><Link to="/servicos" className="hover:text-accent transition-colors">Serviços</Link></li>
-              <li><Link to="/precos" className="hover:text-accent transition-colors">Preços</Link></li>
-              <li><Link to="/contato" className="hover:text-accent transition-colors">Contato</Link></li>
+              <li><Link to="/" onClick={handleLinkClick} className="hover:text-accent transition-colors">Início</Link></li>
+              <li><Link to="/sobre" onClick={handleLinkClick} className="hover:text-accent transition-colors">Sobre Nós</Link></li>
+              <li><Link to="/servicos" onClick={handleLinkClick} className="hover:text-accent transition-colors">Serviços</Link></li>
+              <li><Link to="/precos" onClick={handleLinkClick} className="hover:text-accent transition-colors">Preços</Link></li>
+              <li><Link to="/contato" onClick={handleLinkClick} className="hover:text-accent transition-colors">Contato</Link></li>
             </ul>
           </div>
 
