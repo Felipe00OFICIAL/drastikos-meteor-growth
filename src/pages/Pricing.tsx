@@ -1,3 +1,4 @@
+
 import { useState, useEffect } from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -34,11 +35,11 @@ const Pricing = () => {
   }, []);
 
   const goldFeatures = [
-    "BRANDING COMPLETO",
-    "SITE PROFISSIONAL", 
-    "REDES SOCIAIS",
-    "CONSULTORIA ESTRATÉGICA",
-    "NOVIDADE"
+    "BRANDING COMPLETO: Identidade visual, posicionamento, arquitetura, gestão de reputação, comunicação, branding digital, experiência do cliente e branding de serviços",
+    "SITE PROFISSIONAL: Responsivo, conectado ao Google, links diretos para WhatsApp e redes sociais, layout personalizado, sem manutenção", 
+    "REDES SOCIAIS: Otimização, orientação estratégica de posts, estratégia individualizada e 20 artes para posts e campanhas",
+    "CONSULTORIA ESTRATÉGICA: Planejamento de campanhas, scripts para Facebook e Google, indicação de softwares e prospecção, material em PDF",
+    "NOVIDADE: Orientação para Registro de Marca"
   ];
 
   const diamondFeatures = [
@@ -126,9 +127,9 @@ const Pricing = () => {
             <CardContent className="space-y-6">
               <div className="space-y-4">
                 {goldFeatures.map((feature, index) => (
-                  <div key={index} className="flex items-center gap-3">
-                    <Check className="w-5 h-5 text-green-500 flex-shrink-0" />
-                    <span className="text-foreground font-medium">{feature}</span>
+                  <div key={index} className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                    <span className="text-foreground font-medium text-sm leading-relaxed">{feature}</span>
                   </div>
                 ))}
               </div>
