@@ -1,5 +1,4 @@
 
-
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "react-router-dom";
@@ -49,7 +48,7 @@ const HeroSection = () => {
           {/* Right Content - Meteor Illustration */}
           <div className="relative flex justify-center lg:justify-end">
             <div className="relative">
-              <img src="/lovable-uploads/2bdf9dce-4f49-4b3f-ae30-77acbbd1b0d3.png" alt="Meteoro Impactante - ilustração representando o crescimento meteórico do seu negócio" className="w-full max-w-md lg:max-w-lg shadow-meteor rounded-2xl" />
+              <img src="/lovable-uploads/772fc793-9688-43ef-b5a9-2ec26dbb2214.png" alt="Meteoro Impactante - ilustração representando o crescimento meteórico do seu negócio" className="w-full max-w-md lg:max-w-lg shadow-meteor rounded-2xl" />
               
             </div>
           </div>
@@ -59,4 +58,3 @@ const HeroSection = () => {
 };
 
 export default HeroSection;
-
