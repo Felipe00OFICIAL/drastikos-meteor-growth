@@ -1,13 +1,10 @@
-
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { MessageCircle, Mail, Clock } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-
 const Contact = () => {
-  return (
-    <div className="min-h-screen bg-background">
+  return <div className="min-h-screen bg-background">
       <Header />
       
       <main className="container mx-auto px-4 py-16">
@@ -16,9 +13,7 @@ const Contact = () => {
           <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Entre em Contato
           </h1>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Pronto para revolucionar seu marketing? Fale conosco agora!
-          </p>
+          
         </div>
 
         <div className="max-w-2xl mx-auto">
@@ -76,22 +71,12 @@ const Contact = () => {
             </div>
 
             {/* CTA centralizado */}
-            <div className="bg-gradient-primary rounded-lg p-8 text-white text-center">
-              <h3 className="text-2xl font-bold mb-4">Consultoria Gratuita</h3>
-              <p className="mb-6 opacity-90 text-lg">
-                Agende uma conversa sem compromisso e descubra como podemos impulsionar seu negócio.
-              </p>
-              <Button variant="secondary" size="lg" className="bg-white text-primary hover:bg-white/90">
-                Agendar Agora
-              </Button>
-            </div>
+            
           </div>
         </div>
       </main>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default Contact;
