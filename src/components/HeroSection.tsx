@@ -37,8 +37,10 @@ const HeroSection = () => {
                   Quero Meu Time de Marketing
                 </Link>
               </Button>
-              <Button variant="outline" size="lg" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 px-8 py-4 text-lg">
-                Saiba Mais
+              <Button variant="outline" size="lg" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 px-8 py-4 text-lg" asChild>
+                <Link to="/servicos">
+                  Saiba Mais
+                </Link>
               </Button>
             </div>
           </div>
