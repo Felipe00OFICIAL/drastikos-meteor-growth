@@ -2,13 +2,15 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Link } from "react-router-dom";
+import { Instagram, Facebook, Linkedin } from "lucide-react";
 
 const Footer = () => {
   const handleLinkClick = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  return <footer className="text-primary-foreground bg-gray-950">
+  return (
+    <footer className="text-primary-foreground bg-gray-950">
       <div className="container mx-auto px-4 py-16">
         <div className="grid md:grid-cols-4 gap-8 mb-12">
           {/* Links Úteis */}
@@ -49,9 +51,33 @@ const Footer = () => {
           <div className="space-y-4">
             <h3 className="text-xl font-bold text-accent">Redes Sociais</h3>
             <div className="flex gap-4 mb-4">
-              <a href="#" className="hover:text-accent transition-colors">📷 Instagram</a>
-              <a href="#" className="hover:text-accent transition-colors">📘 Facebook</a>
-              <a href="#" className="hover:text-accent transition-colors">💼 LinkedIn</a>
+              <a 
+                href="https://instagram.com/drastikos" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-accent transition-colors"
+              >
+                <Instagram className="w-5 h-5" />
+                Instagram
+              </a>
+              <a 
+                href="https://facebook.com/drastikos" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-accent transition-colors"
+              >
+                <Facebook className="w-5 h-5" />
+                Facebook
+              </a>
+              <a 
+                href="https://linkedin.com/company/drastikos" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-accent transition-colors"
+              >
+                <Linkedin className="w-5 h-5" />
+                LinkedIn
+              </a>
             </div>
             <div className="space-y-2 text-sm">
               <div className="flex items-center gap-2">
@@ -82,7 +108,8 @@ const Footer = () => {
           </div>
         </div>
       </div>
-    </footer>;
+    </footer>
+  );
 };
 
 export default Footer;
