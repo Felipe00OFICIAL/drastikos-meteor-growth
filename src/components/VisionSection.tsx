@@ -1,3 +1,4 @@
+
 import { GradientText } from "@/components/ui/gradient-text";
 const VisionSection = () => {
   return <section className="text-primary-foreground relative overflow-hidden bg-slate-50 mx-0 px-0 my-0 py-0">
@@ -43,9 +44,20 @@ const VisionSection = () => {
             </div>
           </div>
 
-          {/* Imagem adicionada após o grid */}
+          {/* Imagem responsiva - Desktop e Mobile */}
           <div className="mt-16">
-            <img src="/lovable-uploads/f18a3bf3-d16c-4edd-97b2-b5abc00c9299.png" alt="Aumente seu faturamento - Pacote completo de marketing digital" className="mx-auto max-w-full h-auto rounded-lg shadow-lg" />
+            {/* Imagem para Desktop */}
+            <img 
+              src="/lovable-uploads/f18a3bf3-d16c-4edd-97b2-b5abc00c9299.png" 
+              alt="Aumente seu faturamento - Pacote completo de marketing digital" 
+              className="mx-auto max-w-full h-auto rounded-lg shadow-lg hidden md:block" 
+            />
+            {/* Imagem para Mobile */}
+            <img 
+              src="/lovable-uploads/8aa46380-49e9-4972-b383-7ae94dcb1f13.png" 
+              alt="Aumente seu faturamento - Pacote completo de marketing digital para mobile" 
+              className="mx-auto max-w-full h-auto rounded-lg shadow-lg block md:hidden" 
+            />
           </div>
         </div>
       </div>
