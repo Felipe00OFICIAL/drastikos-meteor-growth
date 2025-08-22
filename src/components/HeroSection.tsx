@@ -1,8 +1,6 @@
-
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "react-router-dom";
-
 const HeroSection = () => {
   return <section className="py-16 bg-gradient-to-br from-background to-secondary md:py-[32px]">
       <div className="container mx-auto px-4">
@@ -46,9 +44,9 @@ const HeroSection = () => {
           </div>
 
           {/* Right Content - Meteor Illustration */}
-          <div className="relative flex justify-center lg:justify-end">
+          <div className="relative flex justify-center lg:justify-end bg-transparent">
             <div className="relative">
-              <img src="/lovable-uploads/772fc793-9688-43ef-b5a9-2ec26dbb2214.png" alt="Meteoro Impactante - ilustração representando o crescimento meteórico do seu negócio" className="w-full max-w-md lg:max-w-lg shadow-meteor rounded-2xl" />
+              <img src="/lovable-uploads/2bdf9dce-4f49-4b3f-ae30-77acbbd1b0d3.png" alt="Meteoro Impactante - ilustração representando o crescimento meteórico do seu negócio" className="w-full max-w-md lg:max-w-lg shadow-meteor rounded-2xl" />
               
             </div>
           </div>
@@ -56,5 +54,4 @@ const HeroSection = () => {
       </div>
     </section>;
 };
-
 export default HeroSection;
