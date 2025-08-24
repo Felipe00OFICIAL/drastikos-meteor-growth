@@ -1,6 +1,5 @@
 
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { Link } from "react-router-dom";
 import { Instagram, Facebook, Linkedin } from "lucide-react";
 
@@ -12,7 +11,7 @@ const Footer = () => {
   return (
     <footer className="text-primary-foreground bg-gray-950">
       <div className="container mx-auto px-4 py-16">
-        <div className="grid md:grid-cols-4 gap-8 mb-12">
+        <div className="grid md:grid-cols-3 gap-8 mb-12">
           {/* Links Úteis */}
           <div className="space-y-4">
             <h3 className="text-xl font-bold text-accent">Links Úteis</h3>
@@ -32,18 +31,6 @@ const Footer = () => {
               <p>📧 contato@drastikos.com.br</p>
               <p>📱 +55 (11) 9.8543-9284</p>
               <p>📍 São Paulo, SP - Brasil</p>
-            </div>
-          </div>
-
-          {/* Newsletter */}
-          <div className="space-y-4">
-            <h3 className="text-xl font-bold text-accent">Newsletter</h3>
-            <p className="text-sm opacity-90">Receba dicas de marketing direto no seu e-mail</p>
-            <div className="flex gap-2">
-              <Input placeholder="Seu e-mail" className="bg-primary-foreground text-primary" />
-              <Button variant="secondary" className="bg-accent text-accent-foreground hover:bg-accent/90">
-                Inscrever-se
-              </Button>
             </div>
           </div>
 
