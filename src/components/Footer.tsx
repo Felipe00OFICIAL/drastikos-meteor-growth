@@ -34,6 +34,7 @@ const Footer = () => {
               <p className="text-sm sm:text-base break-all">📧 contato@drastikos.com.br</p>
               <p className="text-sm sm:text-base">📱 +55 (11) 9.8543-9284</p>
               <p className="text-sm sm:text-base">📍 São Paulo, SP - Brasil</p>
+              <p className="text-sm sm:text-base">🏢 CNPJ: 62.322.124/0001-40</p>
             </div>
           </div>
 
@@ -64,7 +65,7 @@ const Footer = () => {
           </div>
           <div className="text-center lg:text-right">
             <p className="text-xs sm:text-sm opacity-90 mb-2">
-              © 2024 Drastikos. Todos os direitos reservados.
+              © 2024 Drastikos - CNPJ: 62.322.124/0001-40. Todos os direitos reservados.
             </p>
             <div className="flex flex-col sm:flex-row gap-2 sm:gap-4 text-xs sm:text-sm justify-center lg:justify-end">
               <a href="#" className="hover:text-accent transition-colors">Política de Privacidade</a>

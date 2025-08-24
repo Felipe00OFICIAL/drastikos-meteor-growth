@@ -1,8 +1,9 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { MessageCircle, Mail, Clock } from "lucide-react";
+import { MessageCircle, Mail, Clock, Building2 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+
 const Contact = () => {
   return <div className="min-h-screen bg-background">
       <Header />
@@ -68,6 +69,19 @@ const Contact = () => {
                   </div>
                 </CardContent>
               </Card>
+
+              {/* CNPJ */}
+              <Card className="border-l-4 border-l-accent hover:shadow-elegant transition-all duration-300">
+                <CardContent className="flex items-center gap-4 p-6">
+                  <div className="bg-accent/10 p-3 rounded-full">
+                    <Building2 className="w-6 h-6 text-accent" />
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-foreground">CNPJ</h3>
+                    <p className="text-muted-foreground">62.322.124/0001-40</p>
+                  </div>
+                </CardContent>
+              </Card>
             </div>
 
             {/* CTA centralizado */}
@@ -79,4 +93,5 @@ const Contact = () => {
       <Footer />
     </div>;
 };
+
 export default Contact;
