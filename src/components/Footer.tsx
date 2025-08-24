@@ -1,5 +1,3 @@
-
-
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { Instagram, Facebook, Linkedin } from "lucide-react";
@@ -50,7 +48,7 @@ const Footer = () => {
                 <Facebook className="w-5 h-5" />
                 Facebook
               </a>
-              <a href="https://linkedin.com/company/drastikos" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-accent transition-colors">
+              <a href="https://www.linkedin.com/company/drastikos/?viewAsMember=true" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-accent transition-colors">
                 <Linkedin className="w-5 h-5" />
                 LinkedIn
               </a>
@@ -79,4 +77,3 @@ const Footer = () => {
 };
 
 export default Footer;
-
