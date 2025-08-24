@@ -1,18 +1,17 @@
-
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Link } from "react-router-dom";
 import { Instagram, Facebook, Linkedin } from "lucide-react";
-
 const Footer = () => {
   const handleLinkClick = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
   };
-
-  return (
-    <footer className="text-primary-foreground bg-gray-950">
+  return <footer className="text-primary-foreground bg-gray-950">
       <div className="container mx-auto px-4 py-16">
-        <div className="grid md:grid-cols-4 gap-8 mb-12">
+        <div className="grid md:grid-cols-4 gap-8 mb-12 py-0 px-0 mx-0 my-0">
           {/* Links Úteis */}
           <div className="space-y-4">
             <h3 className="text-xl font-bold text-accent">Links Úteis</h3>
@@ -36,45 +35,21 @@ const Footer = () => {
           </div>
 
           {/* Newsletter */}
-          <div className="space-y-4">
-            <h3 className="text-xl font-bold text-accent">Newsletter</h3>
-            <p className="text-sm opacity-90">Receba dicas de marketing direto no seu e-mail</p>
-            <div className="flex gap-2">
-              <Input placeholder="Seu e-mail" className="bg-primary-foreground text-primary" />
-              <Button variant="secondary" className="bg-accent text-accent-foreground hover:bg-accent/90">
-                Inscrever-se
-              </Button>
-            </div>
-          </div>
+          
 
           {/* Redes Sociais */}
           <div className="space-y-4">
             <h3 className="text-xl font-bold text-accent">Redes Sociais</h3>
             <div className="flex gap-4 mb-4">
-              <a 
-                href="https://instagram.com/drastikos" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-accent transition-colors"
-              >
+              <a href="https://instagram.com/drastikos" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-accent transition-colors">
                 <Instagram className="w-5 h-5" />
                 Instagram
               </a>
-              <a 
-                href="https://facebook.com/drastikos" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-accent transition-colors"
-              >
+              <a href="https://facebook.com/drastikos" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-accent transition-colors">
                 <Facebook className="w-5 h-5" />
                 Facebook
               </a>
-              <a 
-                href="https://linkedin.com/company/drastikos" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-accent transition-colors"
-              >
+              <a href="https://linkedin.com/company/drastikos" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-accent transition-colors">
                 <Linkedin className="w-5 h-5" />
                 LinkedIn
               </a>
@@ -108,8 +83,6 @@ const Footer = () => {
           </div>
         </div>
       </div>
-    </footer>
-  );
+    </footer>;
 };
-
 export default Footer;
