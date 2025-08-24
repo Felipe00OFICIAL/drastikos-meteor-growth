@@ -1,8 +1,18 @@
+
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "react-router-dom";
+
 const HeroSection = () => {
-  return <section className="py-16 bg-gradient-to-br from-background to-secondary md:py-[32px]">
+  const handleWhatsAppClick = () => {
+    const phoneNumber = "5511965439284"; // Número sem formatação
+    const message = encodeURIComponent("Olá! Gostaria de contratar meu time de marketing completo!");
+    const whatsappUrl = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${message}`;
+    window.open(whatsappUrl, '_blank');
+  };
+
+  return (
+    <section className="py-16 bg-gradient-to-br from-background to-secondary md:py-[32px]">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
@@ -30,10 +40,12 @@ const HeroSection = () => {
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="gradient-hero text-primary-foreground border-0 shadow-elegant hover:shadow-glow transition-all duration-300 animate-glow px-8 py-4 text-lg font-semibold" asChild>
-                <Link to="/contato">
-                  Quero Meu Time de Marketing
-                </Link>
+              <Button 
+                size="lg" 
+                className="gradient-hero text-primary-foreground border-0 shadow-elegant hover:shadow-glow transition-all duration-300 animate-glow px-8 py-4 text-lg font-semibold"
+                onClick={handleWhatsAppClick}
+              >
+                Quero Meu Time de Marketing
               </Button>
               <Button variant="outline" size="lg" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 px-8 py-4 text-lg" asChild>
                 <Link to="/servicos">
@@ -52,6 +64,8 @@ const HeroSection = () => {
           </div>
         </div>
       </div>
-    </section>;
+    </section>
+  );
 };
+
 export default HeroSection;

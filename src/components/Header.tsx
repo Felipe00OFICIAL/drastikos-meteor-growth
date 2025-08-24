@@ -10,6 +10,13 @@ const Header = () => {
 
   const closeMenu = () => setIsOpen(false);
 
+  const handleWhatsAppClick = () => {
+    const phoneNumber = "5511965439284"; // Número sem formatação
+    const message = encodeURIComponent("Olá! Gostaria de saber mais sobre os serviços da Drastikos.");
+    const whatsappUrl = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${message}`;
+    window.open(whatsappUrl, '_blank');
+  };
+
   return (
     <header className="w-full bg-background border-b border-border">
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
@@ -42,7 +49,11 @@ const Header = () => {
         </nav>
 
         {/* CTA Button */}
-        <Button variant="default" className="hidden md:block gradient-hero text-primary-foreground border-0 shadow-elegant hover:shadow-glow transition-all duration-300">
+        <Button 
+          variant="default" 
+          className="hidden md:block gradient-hero text-primary-foreground border-0 shadow-elegant hover:shadow-glow transition-all duration-300"
+          onClick={handleWhatsAppClick}
+        >
           Começar Agora
         </Button>
 
@@ -93,7 +104,10 @@ const Header = () => {
               <Button 
                 variant="default" 
                 className="gradient-hero text-primary-foreground border-0 shadow-elegant hover:shadow-glow transition-all duration-300 mt-6"
-                onClick={closeMenu}
+                onClick={() => {
+                  handleWhatsAppClick();
+                  closeMenu();
+                }}
               >
                 Começar Agora
               </Button>
