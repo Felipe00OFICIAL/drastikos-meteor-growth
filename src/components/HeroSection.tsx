@@ -30,7 +30,7 @@ const HeroSection = () => {
               
               <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto lg:mx-0 lg:text-xl font-light">
                 Tenha um time completo de Marketing por apenas{" "}
-                <span className="text-accent font-bold text-xl sm:text-2xl lg:text-3xl">R$ 199,99 mensais</span>
+                <span className="text-accent font-bold text-xl sm:text-2xl lg:text-2xl">R$ 199,99 mensais</span>
               </p>
             </div>
 
