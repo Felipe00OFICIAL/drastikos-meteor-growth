@@ -123,6 +123,7 @@ const Pricing = () => {
                 <span className="text-4xl font-bold text-foreground">R$ 199,99</span>
                 <span className="text-muted-foreground"> por mês</span>
               </div>
+              <p className="text-sm text-muted-foreground mt-2">(Conteúdo Digital)</p>
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="space-y-4">
