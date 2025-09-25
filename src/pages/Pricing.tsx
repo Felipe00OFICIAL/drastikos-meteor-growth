@@ -55,6 +55,16 @@ const Pricing = () => {
     "Material de Venda Impresso (Consultar quantidade)"
   ];
 
+  const sapphireFeatures = [
+    "Soluções 100% personalizadas",
+    "Consultoria exclusiva",
+    "Desenvolvimento customizado", 
+    "Suporte dedicado",
+    "Integração completa",
+    "Análise detalhada do negócio",
+    "Estratégia sob medida"
+  ];
+
   return (
     <div className="min-h-screen bg-background">
       <Header />
@@ -112,7 +122,7 @@ const Pricing = () => {
         </div>
 
         {/* Planos */}
-        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div className="grid md:grid-cols-3 gap-6 max-w-7xl mx-auto">
           {/* Pacote Gold */}
           <Card className="relative border-2 hover:border-primary/50 transition-all duration-300 animate-fade-in">
             <Badge className="absolute -top-3 left-6 bg-red-600 hover:bg-red-700">
@@ -172,6 +182,35 @@ const Pricing = () => {
                 size="lg"
               >
                 Quero o Melhor
+              </Button>
+            </CardContent>
+          </Card>
+
+          {/* Pacote Safira */}
+          <Card className="relative border-2 border-blue-500/30 hover:border-blue-500/50 transition-all duration-300 animate-fade-in [animation-delay:400ms]">
+            <CardHeader className="text-center pb-8">
+              <CardTitle className="text-2xl font-bold text-blue-600">
+                Pacote Safira
+              </CardTitle>
+              <div className="mt-4">
+                <span className="text-4xl font-bold text-foreground">Sob Medida</span>
+              </div>
+              <p className="text-sm text-muted-foreground mt-2">(Consulte-nos)</p>
+            </CardHeader>
+            <CardContent className="space-y-6">
+              <div className="space-y-4">
+                {sapphireFeatures.map((feature, index) => (
+                  <div key={index} className="flex items-center gap-3">
+                    <Check className="w-5 h-5 text-green-500 flex-shrink-0" />
+                    <span className="text-foreground font-medium">{feature}</span>
+                  </div>
+                ))}
+              </div>
+              <Button 
+                className="w-full bg-blue-600 hover:bg-blue-700 text-white"
+                size="lg"
+              >
+                Solicitar Orçamento
               </Button>
             </CardContent>
           </Card>
