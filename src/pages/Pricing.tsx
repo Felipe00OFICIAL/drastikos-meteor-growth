@@ -149,9 +149,10 @@ const Pricing = () => {
               <CardTitle className="text-2xl font-bold text-primary">
                 Pacote Diamante
               </CardTitle>
-              <CardDescription className="text-lg mt-2">
-                Fale com um Consultor por mês
-              </CardDescription>
+              <div className="mt-4">
+                <span className="text-4xl font-bold text-foreground">R$ 259,99</span>
+                <span className="text-muted-foreground"> por mês</span>
+              </div>
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="space-y-4">
