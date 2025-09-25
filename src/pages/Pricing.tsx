@@ -49,7 +49,10 @@ const Pricing = () => {
     "SEO avançado",
     "E-mail marketing",
     "Analytics avançado",
-    "Consultoria estratégica semanal"
+    "Consultoria estratégica semanal",
+    "Mockup impresso (Consultar quantidade)",
+    "Material Estrategico impresso (Consultar quantidade)",
+    "Material de Venda Impresso (Consultar quantidade)"
   ];
 
   return (
