@@ -150,6 +150,12 @@ const Pricing = () => {
               <Button 
                 className="w-full bg-primary hover:bg-primary/90 text-primary-foreground"
                 size="lg"
+                onClick={() => {
+                  const phoneNumber = "5511965439284";
+                  const message = encodeURIComponent("Olá! Gostaria de contratar o Pacote Gold!");
+                  const whatsappUrl = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${message}`;
+                  window.open(whatsappUrl, '_blank');
+                }}
               >
                 Começar Agora
               </Button>
@@ -180,6 +186,12 @@ const Pricing = () => {
               <Button 
                 className="w-full bg-gradient-primary text-white hover:opacity-90"
                 size="lg"
+                onClick={() => {
+                  const phoneNumber = "5511965439284";
+                  const message = encodeURIComponent("Olá! Gostaria de contratar o Pacote Diamante!");
+                  const whatsappUrl = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${message}`;
+                  window.open(whatsappUrl, '_blank');
+                }}
               >
                 Quero o Melhor
               </Button>
@@ -209,6 +221,12 @@ const Pricing = () => {
               <Button 
                 className="w-full bg-blue-600 hover:bg-blue-700 text-white"
                 size="lg"
+                onClick={() => {
+                  const phoneNumber = "5511965439284";
+                  const message = encodeURIComponent("Olá! Gostaria de solicitar um orçamento para o Pacote Safira sob medida!");
+                  const whatsappUrl = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${message}`;
+                  window.open(whatsappUrl, '_blank');
+                }}
               >
                 Solicitar Orçamento
               </Button>
