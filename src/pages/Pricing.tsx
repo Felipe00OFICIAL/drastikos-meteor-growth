@@ -72,7 +72,7 @@ const Pricing = () => {
       {/* Banner promocional */}
       <div className="bg-red-600 text-white py-2 text-center">
         <p className="text-sm font-medium">
-          Bônus exclusivo para assinantes do mês 09/08
+          Bônus exclusivo para assinantes do mês 11/2025
         </p>
       </div>
       
