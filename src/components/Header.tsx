@@ -1,12 +1,15 @@
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 import { Menu } from "lucide-react";
+import logoWhite from "@/assets/logo-white.png";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const location = useLocation();
+  const isHomePage = location.pathname === "/";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -45,7 +48,7 @@ const Header = () => {
         {/* Logo */}
         <Link to="/" className="flex items-center">
           <img 
-            src="/lovable-uploads/754a94df-b521-4e15-8050-03c5c3091785.png" 
+            src={isHomePage ? logoWhite : "/lovable-uploads/754a94df-b521-4e15-8050-03c5c3091785.png"} 
             alt="DRASTIKOS Logo" 
             className="h-10 sm:h-12 lg:h-14 object-contain hover:opacity-90 transition-opacity"
           />
