@@ -1,17 +1,15 @@
 import { useEffect, useState, useRef } from "react";
-import { TrendingUp, Users, Award, Target } from "lucide-react";
 
 interface StatProps {
-  value: string;
+  value: number;
+  suffix: string;
   label: string;
-  icon: React.ReactNode;
-  suffix?: string;
 }
 
 const AnimatedCounter = ({ end, duration = 2000 }: { end: number; duration?: number }) => {
   const [count, setCount] = useState(0);
   const [isVisible, setIsVisible] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
+  const ref = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -45,76 +43,54 @@ const AnimatedCounter = ({ end, duration = 2000 }: { end: number; duration?: num
     requestAnimationFrame(step);
   }, [isVisible, end, duration]);
 
-  return <div ref={ref}>{count}</div>;
+  return <span ref={ref}>{count}</span>;
 };
 
-const StatCard = ({ value, label, icon, suffix = "" }: StatProps) => (
-  <div className="relative group">
-    <div className="absolute inset-0 bg-accent/10 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-    <div className="relative p-8 rounded-2xl bg-card shadow-card hover:shadow-glass transition-all duration-300 border border-border/50 text-center">
-      <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl gradient-cta text-white mb-4">
-        {icon}
-      </div>
-      <div className="text-4xl sm:text-5xl font-bold text-foreground mb-2 flex items-center justify-center gap-1">
-        <AnimatedCounter end={parseInt(value.replace(/\D/g, ''))} />
-        <span>{suffix}</span>
-      </div>
-      <p className="text-muted-foreground font-medium">{label}</p>
+const StatItem = ({ value, suffix, label }: StatProps) => (
+  <div className="text-center group">
+    <div className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-2 font-display tracking-tight">
+      <AnimatedCounter end={value} />
+      <span className="gradient-text-gold">{suffix}</span>
     </div>
+    <p className="text-white/50 font-medium text-sm sm:text-base tracking-wide uppercase">{label}</p>
   </div>
 );
 
 const SocialProofSection = () => {
   const stats = [
-    {
-      value: "9000",
-      suffix: "+",
-      label: "Projetos Realizados",
-      icon: <Target className="w-6 h-6" />
-    },
-    {
-      value: "400",
-      suffix: "K+",
-      label: "Orçamento Economizado",
-      icon: <TrendingUp className="w-6 h-6" />
-    },
-    {
-      value: "98",
-      suffix: "%",
-      label: "Clientes Satisfeitos",
-      icon: <Award className="w-6 h-6" />
-    },
-    {
-      value: "150",
-      suffix: "+",
-      label: "Clientes Ativos",
-      icon: <Users className="w-6 h-6" />
-    }
+    { value: 10, suffix: "+", label: "Estados Atendidos" },
+    { value: 80, suffix: "+", label: "Projetos Entregues" },
+    { value: 150, suffix: "+", label: "Clientes Satisfeitos" },
   ];
 
   return (
-    <section className="py-20 sm:py-28 bg-secondary relative overflow-hidden">
-      {/* Background Pattern */}
-      <div className="absolute inset-0 bg-grid opacity-30" />
+    <section className="relative py-20 sm:py-28 overflow-hidden gradient-space">
+      {/* Subtle grid */}
+      <div className="absolute inset-0 bg-grid-dark opacity-30" />
+      
+      {/* Vertical light separators */}
+      <div className="absolute inset-0 flex justify-around pointer-events-none">
+        <div className="w-px h-full bg-gradient-to-b from-transparent via-white/10 to-transparent" />
+        <div className="w-px h-full bg-gradient-to-b from-transparent via-white/10 to-transparent" />
+      </div>
       
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
-            Resultados que <span className="gradient-text">Impressionam</span>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-display">
+            Resultados que <span className="gradient-text-gold">Impressionam</span>
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-white/50 max-w-2xl mx-auto">
             Números que comprovam nossa excelência em transformar marcas e impulsionar negócios.
           </p>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+        <div className="grid sm:grid-cols-3 gap-8 lg:gap-16 max-w-4xl mx-auto">
           {stats.map((stat, index) => (
-            <StatCard 
-              key={index} 
-              value={stat.value} 
-              label={stat.label} 
-              icon={stat.icon}
+            <StatItem 
+              key={index}
+              value={stat.value}
               suffix={stat.suffix}
+              label={stat.label}
             />
           ))}
         </div>

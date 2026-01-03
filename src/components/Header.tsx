@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Link } from "react-router-dom";
 import { useState, useEffect } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu } from "lucide-react";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -35,9 +35,9 @@ const Header = () => {
 
   return (
     <header 
-      className={`w-full fixed top-0 z-50 transition-all duration-300 ${
+      className={`w-full fixed top-0 z-50 transition-all duration-500 ${
         isScrolled 
-          ? "bg-background/95 backdrop-blur-md shadow-elegant border-b border-border" 
+          ? "bg-void-900/95 backdrop-blur-xl border-b border-white/5 shadow-elegant" 
           : "bg-transparent"
       }`}
     >
@@ -57,7 +57,7 @@ const Header = () => {
             <Link 
               key={link.to}
               to={link.to} 
-              className="text-foreground/80 hover:text-accent transition-colors text-sm font-medium relative group"
+              className="text-white/70 hover:text-accent transition-colors text-sm font-medium relative group"
             >
               {link.label}
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full" />
@@ -67,7 +67,7 @@ const Header = () => {
 
         {/* CTA Button */}
         <Button 
-          className="hidden lg:flex gradient-cta text-white border-0 shadow-glow hover:shadow-lg transition-all duration-300 font-semibold px-6"
+          className="hidden lg:flex gradient-cta text-white border-0 shadow-glow hover:shadow-ignition transition-all duration-300 font-semibold px-6"
           onClick={handleWhatsAppClick}
         >
           Começar Agora
@@ -76,18 +76,18 @@ const Header = () => {
         {/* Mobile menu */}
         <Sheet open={isOpen} onOpenChange={setIsOpen}>
           <SheetTrigger asChild>
-            <Button variant="ghost" className="lg:hidden p-2" size="sm">
+            <Button variant="ghost" className="lg:hidden p-2 text-white hover:bg-white/10" size="sm">
               <Menu className="h-6 w-6" />
             </Button>
           </SheetTrigger>
-          <SheetContent side="right" className="w-full sm:w-[400px] gradient-dark border-l border-white/10">
+          <SheetContent side="right" className="w-full sm:w-[400px] gradient-hero border-l border-white/10">
             <div className="flex flex-col h-full py-8">
               <nav className="flex flex-col gap-2 mt-8">
                 {navLinks.map((link, index) => (
                   <Link 
                     key={link.to}
                     to={link.to} 
-                    className="text-white/90 hover:text-accent transition-colors text-xl font-medium py-4 px-4 rounded-lg hover:bg-white/5"
+                    className="text-white/80 hover:text-accent transition-colors text-xl font-medium py-4 px-4 rounded-lg hover:bg-white/5"
                     onClick={closeMenu}
                     style={{ animationDelay: `${index * 0.1}s` }}
                   >
@@ -98,7 +98,7 @@ const Header = () => {
               
               <div className="mt-auto">
                 <Button 
-                  className="w-full gradient-cta text-white border-0 shadow-glow hover:shadow-lg transition-all duration-300 py-6 text-lg font-semibold"
+                  className="w-full gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 py-6 text-lg font-semibold"
                   onClick={() => {
                     handleWhatsAppClick();
                     closeMenu();

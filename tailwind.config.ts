@@ -19,7 +19,8 @@ export default {
 		},
 		extend: {
 			fontFamily: {
-				sans: ['Inter', 'system-ui', 'sans-serif'],
+				sans: ['Montserrat', 'Inter', 'system-ui', 'sans-serif'],
+				display: ['Montserrat', 'Inter', 'sans-serif'],
 			},
 			colors: {
 				border: 'hsl(var(--border))',
@@ -65,32 +66,41 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				// Custom colors for the new design
-				navy: {
-					50: '#f0f4f8',
-					100: '#d9e2ec',
-					200: '#bcccdc',
-					300: '#9fb3c8',
-					400: '#829ab1',
-					500: '#627d98',
-					600: '#486581',
-					700: '#334e68',
-					800: '#243b53',
-					900: '#102a43',
-					950: '#0a1628',
+				// Paleta Conceito "Decolar"
+				void: {
+					DEFAULT: '#050810',
+					950: '#030508',
+					900: '#050810',
+					800: '#0a1020',
+					700: '#101830',
 				},
-				cyan: {
-					DEFAULT: '#0ea5e9',
-					50: '#f0f9ff',
-					100: '#e0f2fe',
-					200: '#bae6fd',
-					300: '#7dd3fc',
-					400: '#38bdf8',
-					500: '#0ea5e9',
-					600: '#0284c7',
-					700: '#0369a1',
-					800: '#075985',
-					900: '#0c4a6e',
+				space: {
+					DEFAULT: '#0c1829',
+					950: '#060c14',
+					900: '#0c1829',
+					800: '#142438',
+					700: '#1c3048',
+				},
+				ignition: {
+					DEFAULT: '#f97316',
+					50: '#fff7ed',
+					100: '#ffedd5',
+					200: '#fed7aa',
+					300: '#fdba74',
+					400: '#fb923c',
+					500: '#f97316',
+					600: '#ea580c',
+					700: '#c2410c',
+				},
+				silver: {
+					DEFAULT: '#94a3b8',
+					50: '#f8fafc',
+					100: '#f1f5f9',
+					200: '#e2e8f0',
+					300: '#cbd5e1',
+					400: '#94a3b8',
+					500: '#64748b',
+					600: '#475569',
 				}
 			},
 			borderRadius: {
@@ -108,7 +118,7 @@ export default {
 					to: { height: '0' }
 				},
 				'fade-up': {
-					'0%': { opacity: '0', transform: 'translateY(20px)' },
+					'0%': { opacity: '0', transform: 'translateY(30px)' },
 					'100%': { opacity: '1', transform: 'translateY(0)' }
 				},
 				'fade-in': {
@@ -116,37 +126,42 @@ export default {
 					'100%': { opacity: '1' }
 				},
 				'scale-in': {
-					'0%': { opacity: '0', transform: 'scale(0.9)' },
+					'0%': { opacity: '0', transform: 'scale(0.95)' },
 					'100%': { opacity: '1', transform: 'scale(1)' }
 				},
 				'slide-up': {
 					'0%': { opacity: '0', transform: 'translateY(100%)' },
 					'100%': { opacity: '1', transform: 'translateY(0)' }
 				},
-				gradient: {
-					'0%': { backgroundPosition: '0% 50%' },
-					'50%': { backgroundPosition: '100% 50%' },
-					'100%': { backgroundPosition: '0% 50%' }
-				},
-				float: {
+				'float': {
 					'0%, 100%': { transform: 'translateY(0)' },
-					'50%': { transform: 'translateY(-10px)' }
+					'50%': { transform: 'translateY(-15px)' }
 				},
-				'pulse-glow': {
-					'0%, 100%': { boxShadow: '0 0 20px hsl(199 89% 48% / 0.3)' },
-					'50%': { boxShadow: '0 0 40px hsl(199 89% 48% / 0.6)' }
+				'glow-pulse': {
+					'0%, 100%': { boxShadow: '0 0 20px hsl(28 100% 54% / 0.3)' },
+					'50%': { boxShadow: '0 0 50px hsl(28 100% 54% / 0.5)' }
+				},
+				'ignition': {
+					'0%, 100%': { 
+						boxShadow: '0 0 30px hsl(28 100% 54% / 0.4), 0 0 60px hsl(28 100% 54% / 0.2)',
+						transform: 'scale(1)'
+					},
+					'50%': { 
+						boxShadow: '0 0 50px hsl(28 100% 54% / 0.6), 0 0 100px hsl(28 100% 54% / 0.3)',
+						transform: 'scale(1.02)'
+					}
 				}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
 				'accordion-up': 'accordion-up 0.2s ease-out',
-				'fade-up': 'fade-up 0.5s ease-out forwards',
-				'fade-in': 'fade-in 0.3s ease-out forwards',
+				'fade-up': 'fade-up 0.6s ease-out forwards',
+				'fade-in': 'fade-in 0.4s ease-out forwards',
 				'scale-in': 'scale-in 0.3s ease-out forwards',
-				'slide-up': 'slide-up 0.4s ease-out forwards',
-				gradient: 'gradient 8s linear infinite',
-				float: 'float 3s ease-in-out infinite',
-				'pulse-glow': 'pulse-glow 2s ease-in-out infinite'
+				'slide-up': 'slide-up 0.5s ease-out forwards',
+				'float': 'float 6s ease-in-out infinite',
+				'glow-pulse': 'glow-pulse 3s ease-in-out infinite',
+				'ignition': 'ignition 2s ease-in-out infinite'
 			}
 		}
 	},
