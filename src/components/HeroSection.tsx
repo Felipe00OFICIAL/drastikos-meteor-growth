@@ -1,60 +1,91 @@
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
 import { Link } from "react-router-dom";
+import { ArrowRight, Sparkles } from "lucide-react";
+
 const HeroSection = () => {
   const handleWhatsAppClick = () => {
-    const phoneNumber = "5511965439284"; // Número sem formatação
+    const phoneNumber = "5511965439284";
     const message = encodeURIComponent("Olá! Gostaria de contratar meu time de marketing completo!");
     const whatsappUrl = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${message}`;
     window.open(whatsappUrl, '_blank');
   };
-  return <section className="py-8 sm:py-12 lg:py-16 bg-gradient-to-br from-background to-secondary">
-      <div className="container mx-auto px-4 sm:px-6">
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-          {/* Left Content */}
-          <div className="space-y-6 lg:space-y-8 text-center lg:text-left">
-            {/* Badge */}
-            <Badge variant="secondary" className="gradient-hero text-primary-foreground border-0 shadow-elegant px-3 py-2 text-xs sm:text-sm font-semibold inline-flex">
-              🏆 Maior STARTUP de Marketing do Brasil
-            </Badge>
 
-            {/* Main Heading */}
-            <div className="space-y-4">
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight">
-                <span className="gradient-hero bg-clip-text text-transparent">
-                  Impactante
-                </span>
-                <br />
-                como Meteoro
-              </h1>
-              
-              <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto lg:mx-0 lg:text-xl font-light">
-                Tenha um time completo de Marketing por apenas{" "}
-                <span className="text-accent font-bold text-xl sm:text-2xl lg:text-2xl">R$ 199,99 mensais</span>
-              </p>
-            </div>
-
-            {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-              <Button size="lg" className="gradient-hero text-primary-foreground border-0 shadow-elegant hover:shadow-glow transition-all duration-300 animate-glow px-6 py-4 text-base sm:text-lg font-semibold w-full sm:w-auto" onClick={handleWhatsAppClick}>
-                Quero Meu Time de Marketing
-              </Button>
-              <Button variant="outline" size="lg" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 px-6 py-4 text-base sm:text-lg w-full sm:w-auto" asChild>
-                <Link to="/servicos">
-                  Saiba Mais
-                </Link>
-              </Button>
-            </div>
+  return (
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden gradient-dark">
+      {/* Background Grid Pattern */}
+      <div className="absolute inset-0 bg-grid opacity-50" />
+      
+      {/* Gradient Orbs */}
+      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-accent/20 rounded-full blur-3xl animate-pulse-slow" />
+      <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-cyan-400/10 rounded-full blur-3xl animate-pulse-slow" style={{ animationDelay: '1s' }} />
+      
+      <div className="container mx-auto px-4 sm:px-6 relative z-10 pt-24 pb-16">
+        <div className="max-w-5xl mx-auto text-center">
+          {/* Badge */}
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/90 text-sm font-medium mb-8 animate-fade-up">
+            <Sparkles className="w-4 h-4 text-accent" />
+            <span>Maior STARTUP de Marketing do Brasil</span>
           </div>
 
-          {/* Right Content - Meteor Illustration */}
-          <div className="relative flex justify-center lg:justify-end order-first lg:order-last">
-            <div className="relative w-full max-w-sm sm:max-w-md lg:max-w-lg">
-              <img src="/lovable-uploads/2bdf9dce-4f49-4b3f-ae30-77acbbd1b0d3.png" alt="Meteoro Impactante - ilustração representando o crescimento meteórico do seu negócio" className="w-full h-auto shadow-meteor rounded-2xl" />
+          {/* Main Heading */}
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6 animate-fade-up" style={{ animationDelay: '0.1s' }}>
+            Decole Sua Marca com{" "}
+            <span className="gradient-text">
+              Transformação Digital
+            </span>
+          </h1>
+          
+          {/* Subheading */}
+          <p className="text-lg sm:text-xl text-white/70 max-w-2xl mx-auto mb-8 leading-relaxed animate-fade-up" style={{ animationDelay: '0.2s' }}>
+            Tenha um time completo de Marketing por apenas{" "}
+            <span className="text-accent font-bold text-2xl sm:text-3xl">R$ 199,99</span>
+            <span className="text-white/50"> /mês</span>
+          </p>
+
+          {/* CTA Buttons */}
+          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-up" style={{ animationDelay: '0.3s' }}>
+            <Button 
+              size="lg" 
+              className="gradient-cta text-white border-0 shadow-glow hover:shadow-lg transition-all duration-300 px-8 py-6 text-lg font-semibold group animate-pulse-glow"
+              onClick={handleWhatsAppClick}
+            >
+              Quero Decolar Minha Marca
+              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            </Button>
+            <Button 
+              variant="outline" 
+              size="lg" 
+              className="border-white/30 text-white hover:bg-white/10 hover:border-white/50 transition-all duration-300 px-8 py-6 text-lg backdrop-blur-sm"
+              asChild
+            >
+              <Link to="/servicos">
+                Conheça Nossos Serviços
+              </Link>
+            </Button>
+          </div>
+
+          {/* Trust Indicators */}
+          <div className="mt-16 flex flex-wrap justify-center gap-8 sm:gap-12 animate-fade-up" style={{ animationDelay: '0.4s' }}>
+            <div className="text-center">
+              <div className="text-3xl sm:text-4xl font-bold text-white mb-1">+10</div>
+              <div className="text-sm text-white/50">Estados Atendidos</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl sm:text-4xl font-bold text-white mb-1">+80</div>
+              <div className="text-sm text-white/50">Projetos Entregues</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl sm:text-4xl font-bold text-white mb-1">+150</div>
+              <div className="text-sm text-white/50">Clientes Satisfeitos</div>
             </div>
           </div>
         </div>
       </div>
-    </section>;
+
+      {/* Bottom Gradient Fade */}
+      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent" />
+    </section>
+  );
 };
+
 export default HeroSection;
