@@ -59,7 +59,7 @@ const StatItem = ({ value, suffix, label }: StatProps) => (
 const SocialProofSection = () => {
   const stats = [
     { value: 10, suffix: "+", label: "Estados Atendidos" },
-    { value: 80, suffix: "+", label: "Projetos Entregues" },
+    { value: 300, suffix: "+", label: "Projetos Entregues" },
     { value: 150, suffix: "+", label: "Clientes Satisfeitos" },
   ];
 
