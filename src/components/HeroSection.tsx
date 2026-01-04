@@ -88,7 +88,7 @@ const HeroSection = () => {
                   Quero Acelerar Meus Resultados
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </Button>
-                <Button variant="outline" size="lg" className="border-white/20 text-white hover:bg-white/5 hover:border-white/40 transition-all duration-300 px-8 py-6 text-lg backdrop-blur-sm" asChild>
+                <Button variant="outline" size="lg" className="border-white/20 text-white hover:bg-white/5 hover:border-white/40 transition-all duration-300 px-8 py-6 text-lg" asChild>
                   <Link to="/servicos">
                     Conheça Nossos Serviços
                   </Link>
