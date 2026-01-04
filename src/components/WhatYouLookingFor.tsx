@@ -42,9 +42,9 @@ const GoalCard = ({ icon, title, description }: GoalCardProps) => (
 const WhatYouLookingFor = () => {
   const goals = [
     {
-      icon: <Megaphone className="w-6 h-6" />,
-      title: "Gerenciamento de Conteúdo",
-      description: "Conteúdo estratégico para redes sociais que engaja e converte sua audiência."
+      icon: <ShoppingCart className="w-6 h-6" />,
+      title: "Aumento de Vendas",
+      description: "Funis de conversão otimizados para transformar visitantes em clientes."
     },
     {
       icon: <TrendingUp className="w-6 h-6" />,
@@ -57,9 +57,9 @@ const WhatYouLookingFor = () => {
       description: "Construa uma marca forte e reconhecida em todos os canais digitais."
     },
     {
-      icon: <ShoppingCart className="w-6 h-6" />,
-      title: "Aumento de Vendas",
-      description: "Funis de conversão otimizados para transformar visitantes em clientes."
+      icon: <Megaphone className="w-6 h-6" />,
+      title: "Gerenciamento de Conteúdo",
+      description: "Conteúdo estratégico para redes sociais que engaja e converte sua audiência."
     }
   ];
 
