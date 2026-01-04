@@ -37,11 +37,7 @@ const Header = () => {
 
   return (
     <header 
-      className={`w-full fixed top-0 z-50 transition-all duration-500 ${
-        isScrolled 
-          ? "bg-void-900/95 backdrop-blur-xl border-b border-white/5 shadow-elegant" 
-          : "bg-transparent"
-      }`}
+      className="w-full fixed top-0 z-50 transition-all duration-500 bg-void-900 border-b border-white/5 shadow-elegant"
     >
       <div className="container mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
         {/* Logo */}
