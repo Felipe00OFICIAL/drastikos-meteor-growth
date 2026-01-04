@@ -44,7 +44,7 @@ const About = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="py-16 md:py-24 bg-gradient-to-br from-background to-secondary">
+      <section className="pt-32 pb-16 md:pt-36 md:pb-24 bg-gradient-to-br from-background to-secondary">
         <div className="container mx-auto px-4 text-center">
           <Badge variant="secondary" className="gradient-hero text-primary-foreground border-0 shadow-elegant px-4 py-2 text-sm font-semibold mb-8">
             🏆 Maior STARTUP de Marketing do Brasil
