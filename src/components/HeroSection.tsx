@@ -65,9 +65,9 @@ const HeroSection = () => {
               <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] mb-6 animate-fade-up font-display tracking-tight" style={{
               animationDelay: '0.1s'
             }}>
-                Decole com a{" "}
+                Agência de Marketing Digital Drastikos:{" "}
                 <span className="gradient-text-gold">
-                  sua Marca!
+                  Impactante como um Meteoro
                 </span>
               </h1>
               
