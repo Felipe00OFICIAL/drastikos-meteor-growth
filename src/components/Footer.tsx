@@ -82,9 +82,9 @@ const Footer = () => {
                 <Phone className="w-5 h-5 text-accent flex-shrink-0" />
                 <span>+55 (11) 9.8543-9284</span>
               </li>
-              <li className="flex items-center gap-3 text-white/50 text-sm">
-                <MapPin className="w-5 h-5 text-accent flex-shrink-0" />
-                <span>São Paulo, SP - Brasil</span>
+              <li className="flex items-start gap-3 text-white/50 text-sm">
+                <MapPin className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+                <span>Av. Brig. Luís Antônio, 2367 - São Paulo, SP</span>
               </li>
               <li className="flex items-center gap-3 text-white/50 text-sm">
                 <Building2 className="w-5 h-5 text-accent flex-shrink-0" />
