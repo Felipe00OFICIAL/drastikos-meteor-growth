@@ -57,11 +57,6 @@ const WhatYouLookingFor = () => {
       description: "Aumente o tráfego qualificado do seu site com estratégias de SEO e mídia paga."
     },
     {
-      icon: <Globe className="w-6 h-6" />,
-      title: "Presença Digital",
-      description: "Construa uma marca forte e reconhecida em todos os canais digitais."
-    },
-    {
       icon: <Megaphone className="w-6 h-6" />,
       title: "Gerenciamento de Conteúdo",
       description: "Conteúdo estratégico para redes sociais que engaja e converte sua audiência."
