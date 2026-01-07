@@ -1,4 +1,4 @@
-import { TrendingUp, Megaphone, Globe, ShoppingCart } from "lucide-react";
+import { TrendingUp, Megaphone, Globe, ShoppingCart, Target } from "lucide-react";
 import { Link } from "react-router-dom";
 
 interface GoalCardProps {
@@ -45,6 +45,11 @@ const WhatYouLookingFor = () => {
       icon: <ShoppingCart className="w-6 h-6" />,
       title: "Aumento de Vendas",
       description: "Funis de conversão otimizados para transformar visitantes em clientes."
+    },
+    {
+      icon: <Target className="w-6 h-6" />,
+      title: "Marketing e Divulgação",
+      description: "Gestão de Tráfego Pago, Identidade Visual, Copywriting e Estratégias de Vendas."
     },
     {
       icon: <TrendingUp className="w-6 h-6" />,
