@@ -12,7 +12,7 @@ const Index = () => {
       <SocialProofSection />
       <WhatYouLookingFor />
       <SolutionsGrid />
-      <CTASection className="my-0 mx-0 px-0 py-0" />
+      <CTASection className="my-0 mx-0 px-0 py-[12px]" />
       <Footer />
     </div>;
 };
