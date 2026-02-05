@@ -59,6 +59,8 @@ const Services = () => {
                 <img
                   src={service.image}
                   alt={service.alt}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-auto rounded-2xl shadow-elegant hover:shadow-ignition transition-shadow duration-300"
                 />
               </div>

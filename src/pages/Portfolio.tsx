@@ -154,6 +154,8 @@ const Portfolio = () => {
                 <img 
                   src={item.image} 
                   alt={item.title}
+                  loading="lazy"
+                  decoding="async"
                   className={`w-full h-auto transition-all duration-500 ${
                     hoveredItem === item.id 
                       ? 'grayscale-0 scale-105' 
