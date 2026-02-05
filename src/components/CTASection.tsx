@@ -12,6 +12,8 @@ const CTASection = ({ className }: CTASectionProps) => {
           <img 
             src={parceirosCertificacoes} 
             alt="Parceiros - Certificações e parcerias: Google Partner e Meta Business Partner" 
+            loading="lazy"
+            decoding="async"
             className="w-full max-w-5xl h-auto rounded-xl shadow-none border-0" 
           />
         </div>

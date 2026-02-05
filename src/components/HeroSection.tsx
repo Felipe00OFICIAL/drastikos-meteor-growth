@@ -16,35 +16,23 @@ const HeroSection = () => {
       {/* Subtle Grid Pattern */}
       <div className="absolute inset-0 bg-grid-dark opacity-40" />
       
-      {/* Light Trails - Ascending Energy */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+      {/* Light Trails - Simplificado para performance mobile */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none hidden sm:block">
         {/* Trail 1 */}
-        <div className="light-trail h-[200px]" style={{
-        left: '15%',
+        <div className="light-trail h-[150px]" style={{
+        left: '20%',
         bottom: '-50px',
         animationDelay: '0s'
       }} />
         {/* Trail 2 */}
-        <div className="light-trail h-[150px]" style={{
-        left: '25%',
-        bottom: '-50px',
-        animationDelay: '1.5s'
-      }} />
-        {/* Trail 3 */}
-        <div className="light-trail h-[180px]" style={{
-        left: '70%',
-        bottom: '-50px',
-        animationDelay: '3s'
-      }} />
-        {/* Trail 4 */}
         <div className="light-trail h-[120px]" style={{
-        left: '85%',
+        left: '75%',
         bottom: '-50px',
-        animationDelay: '4.5s'
+        animationDelay: '2s'
       }} />
         
-        {/* Ambient Glow */}
-        <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-gradient-to-t from-accent/20 via-accent/5 to-transparent blur-3xl" />
+        {/* Ambient Glow - Reduzido */}
+        <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[400px] h-[200px] bg-gradient-to-t from-accent/15 via-accent/5 to-transparent blur-2xl" />
       </div>
       
       <div className="container mx-auto px-4 sm:px-6 relative z-10 pt-28 pb-20">
