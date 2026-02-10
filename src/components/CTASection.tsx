@@ -14,7 +14,7 @@ const CTASection = ({ className }: CTASectionProps) => {
             alt="Parceiros - Certificações e parcerias: Google Partner e Meta Business Partner" 
             loading="lazy"
             decoding="async"
-            className="w-full max-w-5xl h-auto rounded-xl shadow-none border-0" 
+            className="w-full max-w-2xl h-auto rounded-xl shadow-none border-0" 
           />
         </div>
       </div>
