@@ -106,28 +106,28 @@ const Portfolio = () => {
             Expertise especializada para cada segmento do mercado
           </p>
           
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-3">
             {sectors.map((sector, index) => (
               <div 
                 key={index}
-                className="group glass-dark p-6 rounded-2xl border border-white/10 hover:border-accent/50 transition-all duration-300 hover:shadow-ignition"
+                className="group bg-[hsl(210,20%,96%)] p-4 rounded-xl border border-white/60 hover:border-accent/50 transition-all duration-300 hover:shadow-ignition"
               >
-                <div className="w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
-                  <sector.icon className="w-7 h-7 text-accent" strokeWidth={1.5} />
+                <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center mb-3 group-hover:bg-accent/20 transition-colors">
+                  <sector.icon className="w-5 h-5 text-accent" strokeWidth={1.5} />
                 </div>
-                <h3 className="text-lg font-bold text-foreground mb-1 font-display">
+                <h3 className="text-sm font-bold text-foreground mb-0.5 font-display leading-tight">
                   {sector.title}
                 </h3>
-                <p className="text-sm text-accent mb-3">{sector.subtitle}</p>
-                <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
+                <p className="text-xs text-accent mb-2">{sector.subtitle}</p>
+                <p className="text-xs text-muted-foreground mb-3 leading-relaxed">
                   {sector.description}
                 </p>
-                <div className="space-y-2">
-                  <div className="flex justify-between text-xs">
+                <div className="space-y-1">
+                  <div className="flex justify-between text-[10px]">
                     <span className="text-muted-foreground">Potencial</span>
                     <span className="text-accent font-medium">{sector.potential}%</span>
                   </div>
-                  <Progress value={sector.potential} className="h-2 bg-white/10" />
+                  <Progress value={sector.potential} className="h-1.5 bg-white/60" />
                 </div>
               </div>
             ))}
