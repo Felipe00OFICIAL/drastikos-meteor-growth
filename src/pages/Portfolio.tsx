@@ -69,11 +69,11 @@ const portfolioItems = [
   { id: 1, title: "Clínica Dermatológica", category: "Médico", image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=400&fit=crop" },
   { id: 2, title: "Escritório de Advocacia", category: "Direito", image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=400&fit=crop" },
   { id: 3, title: "Consultório Odontológico", category: "Dentista", image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&h=400&fit=crop" },
-  { id: 4, title: "Studio de Arquitetura", category: "Arquitetura", image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600&h=600&fit=crop" },
+  { id: 4, title: "Studio de Arquitetura", category: "Arquitetura", image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600&h=400&fit=crop" },
   { id: 5, title: "Imobiliária de Alto Padrão", category: "Imóveis", image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop" },
   { id: 6, title: "Clínica de Nutrição", category: "Nutrição", image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&h=400&fit=crop" },
   { id: 7, title: "Centro Estético Premium", category: "Estética", image: "https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=600&h=400&fit=crop" },
-  { id: 8, title: "Clínica Cardiológica", category: "Médico", image: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=600&h=600&fit=crop" },
+  { id: 8, title: "Clínica Cardiológica", category: "Médico", image: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=600&h=400&fit=crop" },
 ];
 
 const Portfolio = () => {
@@ -143,11 +143,11 @@ const Portfolio = () => {
             Trabalhos que transformam marcas e geram resultados
           </p>
 
-          <div className="columns-1 md:columns-2 lg:columns-3 xl:columns-4 gap-4 space-y-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
             {portfolioItems.map((item) => (
               <div 
                 key={item.id}
-                className="break-inside-avoid relative overflow-hidden rounded-2xl cursor-pointer group"
+                className="relative overflow-hidden rounded-2xl cursor-pointer group aspect-[3/2]"
                 onMouseEnter={() => setHoveredItem(item.id)}
                 onMouseLeave={() => setHoveredItem(null)}
               >
@@ -156,7 +156,7 @@ const Portfolio = () => {
                   alt={item.title}
                   loading="lazy"
                   decoding="async"
-                  className={`w-full h-auto transition-all duration-500 ${
+                  className={`w-full h-full object-cover transition-all duration-500 ${
                     hoveredItem === item.id 
                       ? 'grayscale-0 scale-105' 
                       : 'grayscale'
