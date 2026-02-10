@@ -2,12 +2,11 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import meteorHero from "@/assets/meteor-hero.png";
+import { openWhatsApp } from "@/lib/tracking";
+
 const HeroSection = () => {
   const handleWhatsAppClick = () => {
-    const phoneNumber = "5511965439284";
-    const message = encodeURIComponent("Olá! Quero acelerar meus resultados com a Drastikos!");
-    const whatsappUrl = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${message}`;
-    window.open(whatsappUrl, '_blank');
+    openWhatsApp("Olá! Quero acelerar meus resultados com a Drastikos!", "hero_cta");
   };
   return <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background - Deep Space Gradient */}
