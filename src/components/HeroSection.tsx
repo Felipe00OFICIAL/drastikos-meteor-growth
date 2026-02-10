@@ -99,7 +99,7 @@ const HeroSection = () => {
                 <div className="absolute inset-0 -inset-x-8 -inset-y-8 bg-gradient-to-b from-accent/30 via-accent/10 to-transparent rounded-full blur-3xl animate-pulse-slow" />
                 
                 {/* Meteor Image */}
-                <img src={meteorHero} alt="Drastikos - Impacto como meteoro" className="relative w-48 sm:w-56 md:w-64 lg:w-80 h-auto animate-float animate-meteor drop-shadow-2xl" />
+                <img src={meteorHero} alt="Drastikos - Impacto como meteoro" className="relative w-48 sm:w-56 md:w-64 lg:w-80 h-auto drop-shadow-2xl" />
                 
                 {/* Light trail under meteor */}
                 <div className="absolute top-full left-1/2 -translate-x-1/2 w-1 h-32 bg-gradient-to-b from-accent/60 via-accent/20 to-transparent blur-sm" />
