@@ -175,14 +175,14 @@ const Portfolio = () => {
 
         {/* LGPD Section */}
         <section className="container mx-auto px-4">
-          <div className="glass-dark rounded-3xl p-8 md:p-12 border border-white/10 max-w-4xl mx-auto text-center">
-            <div className="w-16 h-16 rounded-2xl bg-accent/10 flex items-center justify-center mx-auto mb-6">
-              <span className="text-3xl">🔒</span>
+          <div className="bg-[hsl(210,20%,96%)] rounded-2xl p-5 md:p-6 border border-white/60 max-w-xl mx-auto text-center">
+            <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center mx-auto mb-3">
+              <span className="text-xl">🔒</span>
             </div>
-            <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4 font-display">
+            <h2 className="text-lg md:text-xl font-bold text-foreground mb-2 font-display">
               Compromisso com a Privacidade e Ética
             </h2>
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto">
+            <p className="text-xs text-muted-foreground leading-relaxed max-w-md mx-auto">
               Na Drastikos, todos os dados coletados em nossas campanhas e sites são tratados 
               sob os mais rigorosos padrões da <span className="text-accent font-medium">LGPD (Lei 13.709/2018)</span>. 
               Garantimos a segurança das informações de seus clientes e a conformidade ética 
