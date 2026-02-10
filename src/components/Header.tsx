@@ -4,6 +4,7 @@ import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 import { Menu } from "lucide-react";
 import logoWhite from "@/assets/logo-white.png";
+import { openWhatsApp } from "@/lib/tracking";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -21,10 +22,7 @@ const Header = () => {
   const closeMenu = () => setIsOpen(false);
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = "5511965439284";
-    const message = encodeURIComponent("Olá! Gostaria de saber mais sobre os serviços da Drastikos.");
-    const whatsappUrl = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${message}`;
-    window.open(whatsappUrl, '_blank');
+    openWhatsApp("Olá! Gostaria de saber mais sobre os serviços da Drastikos.", "header_cta");
   };
 
   const navLinks = [

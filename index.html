@@ -11,14 +11,28 @@
       <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     </noscript>
     
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17536725681"></script>
+    <!-- Google tag (gtag.js) - GA4 + Google Ads -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VW0TD1TTTK"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
 
-      gtag('config', 'AW-17536725681');
+      gtag('config', 'G-VW0TD1TTTK');
+      gtag('config', 'AW-1753672568');
+
+      // Função global de conversão para cliques de contato
+      window.trackWhatsAppConversion = function() {
+        gtag('event', 'conversion', {
+          'send_to': 'AW-1753672568/whatsapp_click',
+          'event_category': 'contato',
+          'event_label': 'whatsapp_click'
+        });
+        gtag('event', 'generate_lead', {
+          'event_category': 'contato',
+          'event_label': 'whatsapp'
+        });
+      };
     </script>
     
     <meta charset="UTF-8" />

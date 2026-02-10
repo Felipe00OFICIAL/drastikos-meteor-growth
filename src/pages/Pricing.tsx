@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Check } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { openWhatsApp } from "@/lib/tracking";
 const Pricing = () => {
   const [timeLeft, setTimeLeft] = useState({
     days: 15,
@@ -98,10 +99,7 @@ const Pricing = () => {
                   </div>)}
               </div>
               <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground" size="lg" onClick={() => {
-              const phoneNumber = "5511965439284";
-              const message = encodeURIComponent("Olá! Gostaria de contratar o Pacote Gold!");
-              const whatsappUrl = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${message}`;
-              window.open(whatsappUrl, '_blank');
+              openWhatsApp("Olá! Gostaria de contratar o Pacote Gold!", "pacote_gold");
             }}>
                 Começar Agora
               </Button>
@@ -128,10 +126,7 @@ const Pricing = () => {
                   </div>)}
               </div>
               <Button className="w-full bg-gradient-primary text-white hover:opacity-90" size="lg" onClick={() => {
-              const phoneNumber = "5511965439284";
-              const message = encodeURIComponent("Olá! Gostaria de contratar o Pacote Diamante!");
-              const whatsappUrl = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${message}`;
-              window.open(whatsappUrl, '_blank');
+              openWhatsApp("Olá! Gostaria de contratar o Pacote Diamante!", "pacote_diamante");
             }}>
                 Quero o Melhor
               </Button>
@@ -157,10 +152,7 @@ const Pricing = () => {
                   </div>)}
               </div>
               <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white" size="lg" onClick={() => {
-              const phoneNumber = "5511965439284";
-              const message = encodeURIComponent("Olá! Gostaria de solicitar um orçamento para o Pacote Safira sob medida!");
-              const whatsappUrl = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${message}`;
-              window.open(whatsappUrl, '_blank');
+              openWhatsApp("Olá! Gostaria de solicitar um orçamento para o Pacote Safira sob medida!", "pacote_safira");
             }}>
                 Solicitar Orçamento
               </Button>
