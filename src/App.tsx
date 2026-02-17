@@ -10,7 +10,6 @@ import Services from "./pages/Services";
 import Portfolio from "./pages/Portfolio";
 import Pricing from "./pages/Pricing";
 import Contact from "./pages/Contact";
-import Medicos from "./pages/Medicos";
 import NotFound from "./pages/NotFound";
 import WhatsAppButton from "./components/WhatsAppButton";
 import ScrollToTop from "./components/ScrollToTop";
@@ -31,7 +30,6 @@ const App = () => (
           <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/precos" element={<Pricing />} />
           <Route path="/contato" element={<Contact />} />
-          <Route path="/medicos" element={<Medicos />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
