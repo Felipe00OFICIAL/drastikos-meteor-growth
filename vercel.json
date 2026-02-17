@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/medicos",
+      "destination": "https://drastikos-meteor-growth.lovable.app/medicos"
+    }
+  ]
+}
