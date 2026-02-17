@@ -14,6 +14,7 @@ import NotFound from "./pages/NotFound";
 import Medicos from "./pages/Medicos";
 import Advogados from "./pages/Advogados";
 import Dentistas from "./pages/Dentistas";
+import Nutricionistas from "./pages/Nutricionistas";
 import WhatsAppButton from "./components/WhatsAppButton";
 import ScrollToTop from "./components/ScrollToTop";
 
@@ -32,6 +33,7 @@ const App = () => (
           <Route path="/medicos" element={<Medicos />} />
           <Route path="/advogados" element={<Advogados />} />
           <Route path="/dentistas" element={<Dentistas />} />
+          <Route path="/nutricionistas" element={<Nutricionistas />} />
           <Route path="/servicos" element={<Services />} />
           <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/precos" element={<Pricing />} />
