@@ -9,4 +9,9 @@
       "destination": "https://drastikos-meteor-growth.lovable.app/advogados"
     }
   ]
+},
+{
+  "source": "/dentistas",
+  "destination": "https://drastikos-meteor-growth.lovable.app/dentistas"
 }
+
