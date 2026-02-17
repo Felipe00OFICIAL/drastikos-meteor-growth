@@ -3,6 +3,10 @@
     {
       "source": "/medicos",
       "destination": "https://drastikos-meteor-growth.lovable.app/medicos"
+    },
+    {
+      "source": "/advogados",
+      "destination": "https://drastikos-meteor-growth.lovable.app/advogados"
     }
   ]
 }
