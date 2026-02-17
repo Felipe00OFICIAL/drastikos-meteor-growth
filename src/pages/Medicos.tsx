@@ -17,9 +17,11 @@ const Medicos = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Minimal top bar with logo only */}
+      {/* Logo top bar */}
       <div className="absolute top-0 left-0 right-0 z-20 py-6 px-6 sm:px-12">
-        <img src={logoWhite} alt="Drastikos" className="h-8 opacity-0" />
+        <a href="https://www.drastikos.com.br" target="_blank" rel="noopener noreferrer">
+          <img src={logoWhite} alt="Drastikos" className="h-8 hover:opacity-80 transition-opacity" />
+        </a>
       </div>
 
       {/* ===== HERO ===== */}
