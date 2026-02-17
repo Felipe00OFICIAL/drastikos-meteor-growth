@@ -32,21 +32,10 @@ const Medicos = () => {
         <div className="absolute inset-0 bg-grid-dark opacity-20" />
 
         <div className="container mx-auto px-4 sm:px-6 relative z-10 py-24">
-          <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20 max-w-6xl mx-auto">
-            {/* Image - jaleco quadrado à esquerda */}
-            <div className="flex-shrink-0 hidden lg:block order-first">
-              <div className="relative w-72 h-72 rounded-2xl overflow-hidden shadow-2xl">
-                <img
-                  src={imgJaleco}
-                  alt="Medicina - Marketing para médicos"
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent" />
-              </div>
-            </div>
+          <div className="max-w-3xl mx-auto">
 
             {/* Text */}
-            <div className="flex-1 text-center lg:text-left">
+            <div className="flex-1 text-center">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/80 text-xs font-medium mb-6 uppercase tracking-widest">
                 <ShieldCheck className="w-4 h-4 text-accent" />
                 Marketing Médico Ético
