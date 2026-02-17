@@ -33,7 +33,7 @@ const Medicos = () => {
         </div>
         <div className="absolute inset-0 bg-grid-dark opacity-20" />
 
-        <div className="container mx-auto px-4 sm:px-6 relative z-10 py-24">
+        <div className="container mx-auto px-6 sm:px-8 relative z-10 py-24">
           <div className="max-w-3xl mx-auto">
 
             {/* Text */}
@@ -43,19 +43,19 @@ const Medicos = () => {
                 Marketing Médico Ético
               </div>
 
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.1] mb-6 font-display tracking-tight">
+              <h1 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 font-display tracking-tight">
                 Sua autoridade médica convertida em{" "}
                 <span className="gradient-text-gold">pacientes particulares.</span>
               </h1>
 
-              <p className="text-base sm:text-lg text-white/50 max-w-lg mx-auto lg:mx-0 mb-10 leading-relaxed">
+              <p className="text-sm sm:text-lg text-white/50 max-w-lg mx-auto mb-8 leading-relaxed">
                 Estratégias de tráfego e posicionamento 100% alinhadas ao novo código de ética do CFM.
               </p>
 
               <Button
                 size="lg"
                 onClick={handleCTA}
-                className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-8 py-6 text-base font-semibold group rounded-full"
+                className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 sm:px-8 py-5 sm:py-6 text-sm sm:text-base font-semibold group rounded-full w-full sm:w-auto"
               >
                 Solicitar Diagnóstico de Presença Digital
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -69,7 +69,7 @@ const Medicos = () => {
 
       {/* ===== DORES ===== */}
       <section className="py-20 sm:py-28 bg-background">
-        <div className="container mx-auto px-4 sm:px-6">
+        <div className="container mx-auto px-6 sm:px-8">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground text-center mb-4 font-display">
             O que sua clínica <span className="gradient-text">merece</span>
           </h2>
@@ -122,7 +122,7 @@ const Medicos = () => {
 
       {/* ===== MÉTODO DRASTIKOS ===== */}
       <section className="py-20 sm:py-28 bg-background">
-        <div className="container mx-auto px-4 sm:px-6">
+        <div className="container mx-auto px-6 sm:px-8">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground text-center mb-4 font-display">
             Método <span className="gradient-text">Drastikos</span>
           </h2>
@@ -172,7 +172,7 @@ const Medicos = () => {
       {/* ===== LEGAL & ÉTICA ===== */}
       <section className="relative py-20 sm:py-28 overflow-hidden gradient-space">
         <div className="absolute inset-0 bg-grid-dark opacity-20" />
-        <div className="container mx-auto px-4 sm:px-6 relative z-10">
+        <div className="container mx-auto px-6 sm:px-8 relative z-10">
           <div className="flex flex-col lg:flex-row items-center gap-12 max-w-5xl mx-auto">
             <div className="hidden lg:block flex-shrink-0">
               <div className="w-64 h-64 rounded-2xl overflow-hidden shadow-2xl">
@@ -194,7 +194,7 @@ const Medicos = () => {
               <Button
                 size="lg"
                 onClick={handleCTA}
-                className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-8 py-6 text-base font-semibold group rounded-full"
+                className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 sm:px-8 py-5 sm:py-6 text-sm sm:text-base font-semibold group rounded-full w-full sm:w-auto"
               >
                 Solicitar Diagnóstico Gratuito
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -205,8 +205,8 @@ const Medicos = () => {
       </section>
 
       {/* ===== CTA FINAL ===== */}
-      <section className="py-20 sm:py-28 bg-background">
-        <div className="container mx-auto px-4 sm:px-6 text-center max-w-2xl">
+      <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
+        <div className="container mx-auto px-6 sm:px-8 text-center max-w-2xl">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
             Pronto para lotar sua agenda com{" "}
             <span className="gradient-text">pacientes particulares?</span>
@@ -217,7 +217,7 @@ const Medicos = () => {
           <Button
             size="lg"
             onClick={handleCTA}
-            className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-10 py-7 text-lg font-semibold group rounded-full"
+            className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 sm:px-10 py-5 sm:py-7 text-base sm:text-lg font-semibold group rounded-full w-full sm:w-auto"
           >
             Falar com Especialista via WhatsApp
             <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
