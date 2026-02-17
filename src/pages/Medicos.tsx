@@ -24,11 +24,27 @@ const Medicos = () => {
 
       {/* ===== HERO ===== */}
       <section className="relative min-h-[90vh] flex items-center overflow-hidden">
-        <div className="absolute inset-0 gradient-hero" />
+        {/* Background image - consultório */}
+        <div className="absolute inset-0">
+          <img src={imgConsultorio} alt="" className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-primary/80" />
+        </div>
         <div className="absolute inset-0 bg-grid-dark opacity-20" />
 
         <div className="container mx-auto px-4 sm:px-6 relative z-10 py-24">
           <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20 max-w-6xl mx-auto">
+            {/* Image - jaleco quadrado à esquerda */}
+            <div className="flex-shrink-0 hidden lg:block order-first">
+              <div className="relative w-72 h-72 rounded-2xl overflow-hidden shadow-2xl">
+                <img
+                  src={imgJaleco}
+                  alt="Medicina - Marketing para médicos"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent" />
+              </div>
+            </div>
+
             {/* Text */}
             <div className="flex-1 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/80 text-xs font-medium mb-6 uppercase tracking-widest">
@@ -53,18 +69,6 @@ const Medicos = () => {
                 Solicitar Diagnóstico de Presença Digital
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
-            </div>
-
-            {/* Image */}
-            <div className="flex-shrink-0 hidden lg:block">
-              <div className="relative w-80 h-80 rounded-2xl overflow-hidden shadow-2xl">
-                <img
-                  src={imgJaleco}
-                  alt="Medicina - Marketing para médicos"
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent" />
-              </div>
             </div>
           </div>
         </div>
@@ -118,8 +122,8 @@ const Medicos = () => {
       {/* ===== IMAGE BREAK ===== */}
       <section className="relative h-64 sm:h-80 overflow-hidden">
         <img
-          src={imgConsultorio}
-          alt="Consultório médico sofisticado"
+          src={imgJaleco}
+          alt="Jaleco médico - símbolo da medicina"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-primary/60 via-primary/30 to-transparent" />
