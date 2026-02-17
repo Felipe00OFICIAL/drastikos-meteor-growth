@@ -11,6 +11,7 @@ import Portfolio from "./pages/Portfolio";
 import Pricing from "./pages/Pricing";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
+import Medicos from "./pages/Medicos";
 import WhatsAppButton from "./components/WhatsAppButton";
 import ScrollToTop from "./components/ScrollToTop";
 
@@ -26,6 +27,7 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/sobre" element={<About />} />
+          <Route path="/medicos" element={<Medicos />} />
           <Route path="/servicos" element={<Services />} />
           <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/precos" element={<Pricing />} />
