@@ -38,13 +38,16 @@ const Estetica = () => {
               Estética Avançada & Harmonização
             </div>
 
-            <h1
+            <h1 className="text-base sm:text-lg font-semibold text-white/70 mb-3 tracking-wide uppercase">
+              Marketing Digital para Clínicas de Estética
+            </h1>
+            <h2
               className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 tracking-tight"
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
             >
               Sua clínica de estética com a agenda lotada dos procedimentos que você{" "}
               <span className="text-[hsl(10,40%,75%)]">mais gosta de fazer.</span>
-            </h1>
+            </h2>
 
             <p className="text-sm sm:text-lg text-white/50 max-w-lg mx-auto mb-8 leading-relaxed">
               Estratégias de tráfego pago focadas em público de alto padrão. Pare de atrair curiosos e comece a atrair pacientes reais.

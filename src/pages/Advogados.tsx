@@ -39,13 +39,16 @@ const Advogados = () => {
                 Marketing Jurídico Ético
               </div>
 
-              <h1
+              <h1 className="text-base sm:text-lg font-semibold text-white/70 mb-3 tracking-wide uppercase">
+                Marketing Digital para Advogados
+              </h1>
+              <h2
                 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 tracking-tight"
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
               >
                 Transforme seu escritório em uma máquina de{" "}
                 <span className="text-[hsl(40,50%,65%)]">prospecção ética.</span>
-              </h1>
+              </h2>
 
               <p className="text-sm sm:text-lg text-white/50 max-w-lg mx-auto mb-8 leading-relaxed">
                 Estratégias de tráfego pago validadas pelo provimento 205/21 da OAB. Atraia causas de alto valor todos os dias.
