@@ -1,6 +1,7 @@
 import { MessageCircle, Palette, Globe, Megaphone, Video, Compass, ArrowRight, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
+import { Link } from "react-router-dom";
 
 import barbeiro from "@/assets/mei/barbeiro.png";
 import confeiteira from "@/assets/mei/confeiteira.png";
@@ -63,7 +64,7 @@ const Mei = () => {
       {/* Header */}
       <header className="absolute top-0 left-0 right-0 z-50 py-6">
         <div className="container mx-auto px-4 flex justify-center">
-          <img src={logoWhite} alt="Drastikos" className="h-8" />
+          <Link to="/"><img src={logoWhite} alt="Drastikos" className="h-8" /></Link>
         </div>
       </header>
 
