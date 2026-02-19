@@ -3,9 +3,9 @@ import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import logoWhite from "@/assets/logo-white.png";
-import imgConsultorio from "@/assets/nutricionistas/consultorio.png";
-import imgIngredientes from "@/assets/nutricionistas/ingredientes.png";
-import imgConsulta from "@/assets/nutricionistas/consulta.png";
+import imgConsultorio from "@/assets/nutricionistas/consultorio.webp";
+import imgIngredientes from "@/assets/nutricionistas/ingredientes.webp";
+import imgConsulta from "@/assets/nutricionistas/consulta.webp";
 
 const Nutricionistas = () => {
   const handleCTA = () => {

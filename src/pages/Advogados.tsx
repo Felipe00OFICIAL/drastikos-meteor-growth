@@ -3,9 +3,9 @@ import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import logoWhite from "@/assets/logo-white.png";
-import imgEscritorio from "@/assets/advogados/escritorio.png";
-import imgBiblioteca from "@/assets/advogados/biblioteca.png";
-import imgReuniao from "@/assets/advogados/reuniao.png";
+import imgEscritorio from "@/assets/advogados/escritorio.webp";
+import imgBiblioteca from "@/assets/advogados/biblioteca.webp";
+import imgReuniao from "@/assets/advogados/reuniao.webp";
 
 const Advogados = () => {
   const handleCTA = () => {
