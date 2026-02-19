@@ -38,13 +38,16 @@ const Nutricionistas = () => {
               Marketing para Nutricionistas
             </div>
 
-            <h1
+            <h1 className="text-base sm:text-lg font-semibold text-white/70 mb-3 tracking-wide uppercase">
+              Marketing Digital para Nutricionistas
+            </h1>
+            <h2
               className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 tracking-tight"
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
             >
               Transforme seu conhecimento em uma agenda de{" "}
               <span className="text-[hsl(155,45%,65%)]">pacientes particulares.</span>
-            </h1>
+            </h2>
 
             <p className="text-sm sm:text-lg text-white/50 max-w-lg mx-auto mb-8 leading-relaxed">
               Estratégias de tráfego pago para nutricionistas que querem parar de vender consultas avulsas e começar a vender transformação.

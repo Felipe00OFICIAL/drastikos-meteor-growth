@@ -38,13 +38,16 @@ const Dentistas = () => {
               Marketing Odontológico Premium
             </div>
 
-            <h1
+            <h1 className="text-base sm:text-lg font-semibold text-white/70 mb-3 tracking-wide uppercase">
+              Marketing Digital para Dentistas
+            </h1>
+            <h2
               className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 tracking-tight"
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
             >
               Transforme cliques em consultas de{" "}
               <span className="text-[hsl(185,50%,65%)]">alto valor.</span>
-            </h1>
+            </h2>
 
             <p className="text-sm sm:text-lg text-white/50 max-w-lg mx-auto mb-8 leading-relaxed">
               Estratégias de tráfego pago para dentistas que desejam atrair pacientes de implantes, lentes e estética. Agenda cheia com previsibilidade.

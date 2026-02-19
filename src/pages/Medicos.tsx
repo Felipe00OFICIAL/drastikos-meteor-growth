@@ -43,10 +43,13 @@ const Medicos = () => {
                 Marketing Médico Ético
               </div>
 
-              <h1 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 font-display tracking-tight">
+              <h1 className="text-base sm:text-lg font-semibold text-white/70 mb-3 font-display tracking-wide uppercase">
+                Marketing Digital para Médicos
+              </h1>
+              <h2 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 font-display tracking-tight">
                 Sua autoridade médica convertida em{" "}
                 <span className="gradient-text-gold">pacientes particulares.</span>
-              </h1>
+              </h2>
 
               <p className="text-sm sm:text-lg text-white/50 max-w-lg mx-auto mb-8 leading-relaxed">
                 Estratégias de tráfego e posicionamento 100% alinhadas ao novo código de ética do CFM.

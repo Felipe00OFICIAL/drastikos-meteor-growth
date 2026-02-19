@@ -82,12 +82,15 @@ const Mei = () => {
               Para Microempreendedores & Prestadores de Serviço
             </div>
 
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-[1.1] mb-6 tracking-tight">
+            <h1 className="text-base sm:text-lg font-semibold text-white/70 mb-3 tracking-wide uppercase">
+              Marketing Digital para Microempreendedores
+            </h1>
+            <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-[1.1] mb-6 tracking-tight">
               Sua empresa não precisa ser grande para ter um{" "}
               <span className="bg-gradient-to-r from-orange-400 via-amber-400 to-yellow-400 bg-clip-text text-transparent">
                 marketing de gigante.
               </span>
-            </h1>
+            </h2>
 
             <p className="text-lg sm:text-xl text-zinc-400 max-w-2xl mx-auto mb-10 leading-relaxed">
               Da criação da sua Logo ao Tráfego Pago que traz clientes.{" "}
