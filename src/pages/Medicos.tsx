@@ -3,9 +3,9 @@ import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import logoWhite from "@/assets/logo-white.png";
-import imgConsultorio from "@/assets/medicos/consultorio.png";
-import imgJaleco from "@/assets/medicos/jaleco.png";
-import imgCirurgia from "@/assets/medicos/cirurgia.png";
+import imgConsultorio from "@/assets/medicos/consultorio.webp";
+import imgJaleco from "@/assets/medicos/jaleco.webp";
+import imgCirurgia from "@/assets/medicos/cirurgia.webp";
 
 const Medicos = () => {
   const handleCTA = () => {

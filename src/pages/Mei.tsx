@@ -3,10 +3,10 @@ import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import { Link } from "react-router-dom";
 
-import barbeiro from "@/assets/mei/barbeiro.png";
-import confeiteira from "@/assets/mei/confeiteira.png";
-import fotografo from "@/assets/mei/fotografo.png";
-import eletricista from "@/assets/mei/eletricista.png";
+import barbeiro from "@/assets/mei/barbeiro.webp";
+import confeiteira from "@/assets/mei/confeiteira.webp";
+import fotografo from "@/assets/mei/fotografo.webp";
+import eletricista from "@/assets/mei/eletricista.webp";
 import logoWhite from "@/assets/logo-white.png";
 
 const Mei = () => {
