@@ -19,6 +19,10 @@
     {
       "source": "/estetica",
       "destination": "https://drastikos-meteor-growth.lovable.app/estetica"
+    },
+    {
+      "source": "/mei",
+      "destination": "https://drastikos-meteor-growth.lovable.app/mei"
     }
   ]
 }
