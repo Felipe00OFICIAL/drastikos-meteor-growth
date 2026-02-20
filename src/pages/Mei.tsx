@@ -8,6 +8,7 @@ import confeiteira from "@/assets/mei/confeiteira.webp";
 import fotografo from "@/assets/mei/fotografo.webp";
 import eletricista from "@/assets/mei/eletricista.webp";
 import logoWhite from "@/assets/logo-white.png";
+import heroBg from "@/assets/mei/hero-bg.png";
 
 const Mei = () => {
   const handleCTA = () => {
@@ -70,8 +71,11 @@ const Mei = () => {
 
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center pt-20 pb-16">
-        {/* Background gradient */}
-        <div className="absolute inset-0 bg-gradient-to-br from-zinc-950 via-zinc-900 to-zinc-950" />
+        {/* Background image */}
+        <div className="absolute inset-0">
+          <img src={heroBg} alt="" className="w-full h-full object-cover opacity-30" />
+          <div className="absolute inset-0 bg-gradient-to-b from-zinc-950/60 via-zinc-950/40 to-zinc-950" />
+        </div>
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-orange-500/10 rounded-full blur-3xl" />
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl" />
 
