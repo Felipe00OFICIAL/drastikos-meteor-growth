@@ -1,28 +1,10 @@
 {
-  "rewrites": [
-    {
-      "source": "/medicos",
-      "destination": "https://drastikos-meteor-growth.lovable.app/medicos"
-    },
-    {
-      "source": "/advogados",
-      "destination": "https://drastikos-meteor-growth.lovable.app/advogados"
-    },
-    {
-      "source": "/dentistas",
-      "destination": "https://drastikos-meteor-growth.lovable.app/dentistas"
-    },
-    {
-      "source": "/nutricionistas",
-      "destination": "https://drastikos-meteor-growth.lovable.app/nutricionistas"
-    },
-    {
-      "source": "/estetica",
-      "destination": "https://drastikos-meteor-growth.lovable.app/estetica"
-    },
-    {
-      "source": "/mei",
-      "destination": "https://drastikos-meteor-growth.lovable.app/mei"
-    }
+  "redirects": [
+    { "source": "/medicos", "destination": "https://lp.drastikos.com.br/medicos", "permanent": false },
+    { "source": "/advogados", "destination": "https://lp.drastikos.com.br/advogados", "permanent": false },
+    { "source": "/dentistas", "destination": "https://lp.drastikos.com.br/dentistas", "permanent": false },
+    { "source": "/nutricionistas", "destination": "https://lp.drastikos.com.br/nutricionistas", "permanent": false },
+    { "source": "/estetica", "destination": "https://lp.drastikos.com.br/estetica", "permanent": false },
+    { "source": "/mei", "destination": "https://lp.drastikos.com.br/mei", "permanent": false }
   ]
 }
