@@ -19,6 +19,7 @@ const sectors = [
     subtitle: "Oportunidade de Mercado: Alta",
     description: "Design focado em agendamento e autoridade técnica, respeitando as normas do CFM.",
     potential: 85,
+    image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=400&fit=crop",
   },
   {
     icon: Scale,
@@ -26,6 +27,7 @@ const sectors = [
     subtitle: "Foco: Credibilidade Jurídica",
     description: "Sites institucionais sóbrios e identidades visuais que transmitem segurança e ética.",
     potential: 80,
+    image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=400&fit=crop",
   },
   {
     icon: Smile,
@@ -33,6 +35,7 @@ const sectors = [
     subtitle: "Demanda Crescente: Muito Alta",
     description: "Estudos mostram um tráfego visual em redes sociais para aumentar sua demanda.",
     potential: 92,
+    image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&h=400&fit=crop",
   },
   {
     icon: Compass,
@@ -40,6 +43,7 @@ const sectors = [
     subtitle: "Portfólio Visual: Essencial",
     description: "Comunicação visual que eleve seu design e o diferencie no mercado.",
     potential: 78,
+    image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600&h=400&fit=crop",
   },
   {
     icon: Gem,
@@ -47,6 +51,7 @@ const sectors = [
     subtitle: "Conversão: Exclusiva",
     description: "Estratégias digitais para um público de alto poder aquisitivo.",
     potential: 88,
+    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop",
   },
   {
     icon: Leaf,
@@ -54,6 +59,7 @@ const sectors = [
     subtitle: "Saúde e Bem-Estar",
     description: "Plataforma que promove saúde, com agendamentos fáceis e clientes fiéis.",
     potential: 75,
+    image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&h=400&fit=crop",
   },
   {
     icon: User,
@@ -61,6 +67,7 @@ const sectors = [
     subtitle: "Saúde e Bem-Estar: Em Alta",
     description: "Aumento do marketing digital para procedimentos e fidelização de clientes.",
     potential: 90,
+    image: "https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=600&h=400&fit=crop",
   },
 ];
 
@@ -110,24 +117,36 @@ const Portfolio = () => {
             {sectors.map((sector, index) => (
               <div 
                 key={index}
-                className="group bg-[hsl(210,20%,96%)] p-4 rounded-xl border border-white/60 hover:border-accent/50 transition-all duration-300 hover:shadow-ignition"
+                className="group bg-[hsl(210,20%,96%)] rounded-xl border border-white/60 hover:border-accent/50 transition-all duration-300 hover:shadow-ignition overflow-hidden"
               >
-                <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center mb-3 group-hover:bg-accent/20 transition-colors">
-                  <sector.icon className="w-5 h-5 text-accent" strokeWidth={1.5} />
+                <div className="aspect-[3/2] overflow-hidden">
+                  <img 
+                    src={sector.image} 
+                    alt={sector.title}
+                    loading="lazy"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
                 </div>
-                <h3 className="text-sm font-bold text-foreground mb-0.5 font-display leading-tight">
-                  {sector.title}
-                </h3>
-                <p className="text-xs text-accent mb-2">{sector.subtitle}</p>
-                <p className="text-xs text-muted-foreground mb-3 leading-relaxed">
-                  {sector.description}
-                </p>
-                <div className="space-y-1">
-                  <div className="flex justify-between text-[10px]">
-                    <span className="text-muted-foreground">Potencial</span>
-                    <span className="text-accent font-medium">{sector.potential}%</span>
+                <div className="p-4">
+                  <div className="flex items-center gap-2 mb-2">
+                    <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center group-hover:bg-accent/20 transition-colors">
+                      <sector.icon className="w-4 h-4 text-accent" strokeWidth={1.5} />
+                    </div>
+                    <h3 className="text-sm font-bold text-foreground font-display leading-tight">
+                      {sector.title}
+                    </h3>
                   </div>
-                  <Progress value={sector.potential} className="h-1.5 bg-white/60" />
+                  <p className="text-xs text-accent mb-2">{sector.subtitle}</p>
+                  <p className="text-xs text-muted-foreground mb-3 leading-relaxed">
+                    {sector.description}
+                  </p>
+                  <div className="space-y-1">
+                    <div className="flex justify-between text-[10px]">
+                      <span className="text-muted-foreground">Potencial</span>
+                      <span className="text-accent font-medium">{sector.potential}%</span>
+                    </div>
+                    <Progress value={sector.potential} className="h-1.5 bg-white/60" />
+                  </div>
                 </div>
               </div>
             ))}
