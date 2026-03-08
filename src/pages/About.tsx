@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Badge } from "@/components/ui/badge";
+import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
 const About = () => {
   const timeline = [{
     year: "2019",
@@ -61,10 +62,12 @@ const About = () => {
       </section>
 
       {/* Nossa Jornada */}
-      <section className="py-16 bg-background">
-        <div className="container mx-auto px-4">
+      <section className="py-16 relative overflow-hidden">
+        <img src={nossaJornadaBg} alt="" className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-black/60" />
+        <div className="container mx-auto px-4 relative z-10">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">
-            <span className="gradient-hero bg-clip-text text-transparent">Nossa Jornada</span>
+            <span className="text-white">Nossa Jornada</span>
           </h2>
           
           <div className="relative">
