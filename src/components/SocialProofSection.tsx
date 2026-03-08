@@ -1,4 +1,5 @@
 import { useEffect, useState, useRef } from "react";
+import resultadosBg from "@/assets/resultados-bg.jpg";
 
 interface StatProps {
   value: number;
@@ -48,11 +49,11 @@ const AnimatedCounter = ({ end, duration = 2000 }: {end: number;duration?: numbe
 
 const StatItem = ({ value, suffix, label }: StatProps) =>
 <div className="text-center group">
-    <div className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-2 font-display tracking-tight">
+    <div className="text-5xl sm:text-6xl lg:text-7xl font-bold text-black mb-2 font-display tracking-tight">
       <AnimatedCounter end={value} />
-      <span className="gradient-text-gold">{suffix}</span>
+      <span className="text-primary">{suffix}</span>
     </div>
-    <p className="text-white/50 font-medium text-sm sm:text-base tracking-wide uppercase">{label}</p>
+    <p className="text-black/70 font-medium text-sm sm:text-base tracking-wide uppercase">{label}</p>
   </div>;
 
 
@@ -64,22 +65,17 @@ const SocialProofSection = () => {
 
 
   return (
-    <section className="relative py-20 sm:py-28 overflow-hidden gradient-space">
-      {/* Subtle grid */}
-      <div className="absolute inset-0 bg-grid-dark opacity-30 mx-0 my-[101px]" />
-      
-      {/* Vertical light separators */}
-      <div className="absolute inset-0 flex justify-around pointer-events-none">
-        <div className="w-px h-full bg-gradient-to-b from-transparent via-white/10 to-transparent" />
-        <div className="w-px h-full bg-gradient-to-b from-transparent via-white/10 to-transparent" />
-      </div>
+    <section className="relative py-20 sm:py-28 overflow-hidden">
+      {/* Background Image */}
+      <img src={resultadosBg} alt="" className="absolute inset-0 w-full h-full object-cover" />
+      <div className="absolute inset-0 bg-white/60" />
       
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-display">
-            Resultados que <span className="gradient-text-gold">Impressionam</span>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-black mb-4 font-display">
+            Resultados que <span className="text-primary">Impressionam</span>
           </h2>
-          <p className="text-lg text-white/50 max-w-2xl mx-auto">
+          <p className="text-lg text-black/70 max-w-2xl mx-auto">
             Números que comprovam nossa excelência em transformar marcas e impulsionar negócios.
           </p>
         </div>
@@ -97,7 +93,7 @@ const SocialProofSection = () => {
 
         {/* Especialidades */}
         <div className="mt-16 text-center">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-8 font-display">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-black mb-8 font-display">
             Especialista em marketing digital para:
           </h2>
           <div className="flex flex-wrap justify-center gap-4 max-w-3xl mx-auto">
@@ -106,7 +102,7 @@ const SocialProofSection = () => {
               key={item}
               className="px-6 py-3 rounded-lg bg-white/90 backdrop-blur-sm shadow-sm">
               
-                <span className="font-semibold text-sm sm:text-base" style={{ color: 'hsl(28, 100%, 54%)' }}>
+                <span className="font-semibold text-sm sm:text-base text-primary">
                   {item}
                 </span>
               </div>
