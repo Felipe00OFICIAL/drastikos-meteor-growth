@@ -2,6 +2,7 @@ import { TrendingUp, Megaphone, ShoppingCart, Target, ArrowRight } from "lucide-
 import { Link } from "react-router-dom";
 import vendasOnline from "@/assets/vendas-online.png";
 import marketingImg from "@/assets/marketing-divulgacao.png";
+import visitasImg from "@/assets/ampliacao-visitas.png";
 
 interface GoalCardProps {
   icon: React.ReactNode;
@@ -79,11 +80,6 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
 const WhatYouLookingFor = () => {
   const smallGoals = [
     {
-      icon: <TrendingUp className="w-5 h-5" />,
-      title: "Ampliação de Visitas",
-      description: "Aumente o tráfego qualificado do seu site com estratégias de SEO e mídia paga."
-    },
-    {
       icon: <Megaphone className="w-5 h-5" />,
       title: "Gerenciamento de Conteúdo",
       description: "Conteúdo estratégico para redes sociais que engaja e converte sua audiência."
@@ -130,8 +126,19 @@ const WhatYouLookingFor = () => {
           imageLeft={true}
         />
 
+        {/* Banner 3 - Ampliação de Visitas (imagem direita, texto esquerda) */}
+        <Banner
+          icon={<TrendingUp className="w-6 h-6" />}
+          title="Ampliação de"
+          titleHighlight="Visitas"
+          description="Aumente o tráfego qualificado do seu site com estratégias de SEO e mídia paga. Mais visibilidade, mais oportunidades de negócio."
+          image={visitasImg}
+          imageAlt="Ampliação de Visitas - SEO e tráfego qualificado"
+          imageLeft={false}
+        />
+
         {/* Cards menores */}
-        <div className="grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        <div className="grid sm:grid-cols-1 gap-6 max-w-2xl mx-auto">
           {smallGoals.map((goal, index) => (
             <GoalCard
               key={index}
