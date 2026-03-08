@@ -10,11 +10,11 @@ const HeroSection = () => {
     openWhatsApp("Olá! Quero acelerar meus resultados com a Drastikos!", "hero_cta");
   };
   return <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background - Deep Space Gradient */}
-      <div className="absolute inset-0 gradient-hero" />
-      
-      {/* Subtle Grid Pattern */}
-      <div className="absolute inset-0 bg-grid-dark opacity-40" />
+      {/* Background Image */}
+      <div className="absolute inset-0">
+        <img src={heroBg} alt="" className="w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-primary/60" />
+      </div>
       
       {/* Light Trails - Simplificado para performance mobile */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none hidden sm:block">
