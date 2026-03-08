@@ -16,22 +16,8 @@ const HeroSection = () => {
         <div className="absolute inset-0 bg-black/30" />
       </div>
       
-      {/* Light Trails - Simplificado para performance mobile */}
+      {/* Ambient Glow */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none hidden sm:block">
-        {/* Trail 1 */}
-        <div className="light-trail h-[150px]" style={{
-        left: '20%',
-        bottom: '-50px',
-        animationDelay: '0s'
-      }} />
-        {/* Trail 2 */}
-        <div className="light-trail h-[120px]" style={{
-        left: '75%',
-        bottom: '-50px',
-        animationDelay: '2s'
-      }} />
-        
-        {/* Ambient Glow - Reduzido */}
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[400px] h-[200px] bg-gradient-to-t from-accent/15 via-accent/5 to-transparent blur-2xl" />
       </div>
       
