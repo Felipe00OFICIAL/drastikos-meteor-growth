@@ -52,13 +52,6 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
 );
 
 const WhatYouLookingFor = () => {
-  const smallGoals = [
-    {
-      icon: <Megaphone className="w-5 h-5" />,
-      title: "Gerenciamento de Conteúdo",
-      description: "Conteúdo estratégico para redes sociais que engaja e converte sua audiência."
-    }
-  ];
 
   return (
     <section className="relative py-20 sm:py-28 overflow-hidden gradient-space">
