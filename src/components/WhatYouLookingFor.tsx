@@ -3,34 +3,8 @@ import { Link } from "react-router-dom";
 import vendasOnline from "@/assets/vendas-online.png";
 import marketingImg from "@/assets/marketing-divulgacao.png";
 import visitasImg from "@/assets/ampliacao-visitas.png";
+import conteudoImg from "@/assets/gerenciamento-conteudo.png";
 
-interface GoalCardProps {
-  icon: React.ReactNode;
-  title: string;
-  description: string;
-}
-
-const GoalCard = ({ icon, title, description }: GoalCardProps) => (
-  <Link
-    to="/servicos"
-    className="group relative p-6 rounded-2xl glass-dark border border-white/10 hover:border-accent/40 transition-all duration-300 hover:-translate-y-1 cursor-pointer"
-  >
-    <div className="absolute inset-0 rounded-2xl bg-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-xl" />
-    <div className="relative">
-      <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-accent/20 to-accent/5 border border-accent/20 mb-4 group-hover:border-accent/40 transition-colors">
-        <div className="text-accent">{icon}</div>
-      </div>
-      <h3 className="text-lg font-bold text-white mb-2 group-hover:text-accent transition-colors font-display">
-        {title}
-      </h3>
-      <p className="text-white/50 leading-relaxed text-sm">{description}</p>
-      <div className="mt-3 text-accent font-medium text-sm opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
-        Saiba mais
-        <span className="group-hover:translate-x-1 transition-transform">→</span>
-      </div>
-    </div>
-  </Link>
-);
 
 interface BannerProps {
   icon: React.ReactNode;
@@ -78,13 +52,6 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
 );
 
 const WhatYouLookingFor = () => {
-  const smallGoals = [
-    {
-      icon: <Megaphone className="w-5 h-5" />,
-      title: "Gerenciamento de Conteúdo",
-      description: "Conteúdo estratégico para redes sociais que engaja e converte sua audiência."
-    }
-  ];
 
   return (
     <section className="relative py-20 sm:py-28 overflow-hidden gradient-space">
@@ -137,17 +104,17 @@ const WhatYouLookingFor = () => {
           imageLeft={false}
         />
 
-        {/* Cards menores */}
-        <div className="grid sm:grid-cols-1 gap-6 max-w-2xl mx-auto">
-          {smallGoals.map((goal, index) => (
-            <GoalCard
-              key={index}
-              icon={goal.icon}
-              title={goal.title}
-              description={goal.description}
-            />
-          ))}
-        </div>
+        {/* Banner 4 - Gerenciamento de Conteúdo (imagem esquerda, texto direita) */}
+        <Banner
+          icon={<Megaphone className="w-6 h-6" />}
+          title="Gerenciamento de"
+          titleHighlight="Conteúdo"
+          description="Conteúdo estratégico para redes sociais que engaja e converte sua audiência. Planejamento, criação e gestão completa das suas mídias."
+          image={conteudoImg}
+          imageAlt="Gerenciamento de Conteúdo - Redes sociais e mídia"
+          imageLeft={true}
+        />
+
       </div>
     </section>
   );
