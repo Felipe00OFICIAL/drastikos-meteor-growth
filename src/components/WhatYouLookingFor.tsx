@@ -80,11 +80,6 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
 const WhatYouLookingFor = () => {
   const smallGoals = [
     {
-      icon: <TrendingUp className="w-5 h-5" />,
-      title: "Ampliação de Visitas",
-      description: "Aumente o tráfego qualificado do seu site com estratégias de SEO e mídia paga."
-    },
-    {
       icon: <Megaphone className="w-5 h-5" />,
       title: "Gerenciamento de Conteúdo",
       description: "Conteúdo estratégico para redes sociais que engaja e converte sua audiência."
