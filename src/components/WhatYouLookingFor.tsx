@@ -138,17 +138,17 @@ const WhatYouLookingFor = () => {
           imageLeft={false}
         />
 
-        {/* Cards menores */}
-        <div className="grid sm:grid-cols-1 gap-6 max-w-2xl mx-auto">
-          {smallGoals.map((goal, index) => (
-            <GoalCard
-              key={index}
-              icon={goal.icon}
-              title={goal.title}
-              description={goal.description}
-            />
-          ))}
-        </div>
+        {/* Banner 4 - Gerenciamento de Conteúdo (imagem esquerda, texto direita) */}
+        <Banner
+          icon={<Megaphone className="w-6 h-6" />}
+          title="Gerenciamento de"
+          titleHighlight="Conteúdo"
+          description="Conteúdo estratégico para redes sociais que engaja e converte sua audiência. Planejamento, criação e gestão completa das suas mídias."
+          image={conteudoImg}
+          imageAlt="Gerenciamento de Conteúdo - Redes sociais e mídia"
+          imageLeft={true}
+        />
+
       </div>
     </section>
   );
