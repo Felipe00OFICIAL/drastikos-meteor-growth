@@ -2,8 +2,6 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Badge } from "@/components/ui/badge";
 import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
-import Footer from "@/components/Footer";
-import { Badge } from "@/components/ui/badge";
 const About = () => {
   const timeline = [{
     year: "2019",
