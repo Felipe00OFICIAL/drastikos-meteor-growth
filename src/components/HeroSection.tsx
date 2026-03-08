@@ -16,22 +16,8 @@ const HeroSection = () => {
         <div className="absolute inset-0 bg-black/30" />
       </div>
       
-      {/* Light Trails - Simplificado para performance mobile */}
+      {/* Ambient Glow */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none hidden sm:block">
-        {/* Trail 1 */}
-        <div className="light-trail h-[150px]" style={{
-        left: '20%',
-        bottom: '-50px',
-        animationDelay: '0s'
-      }} />
-        {/* Trail 2 */}
-        <div className="light-trail h-[120px]" style={{
-        left: '75%',
-        bottom: '-50px',
-        animationDelay: '2s'
-      }} />
-        
-        {/* Ambient Glow - Reduzido */}
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[400px] h-[200px] bg-gradient-to-t from-accent/15 via-accent/5 to-transparent blur-2xl" />
       </div>
       
@@ -42,17 +28,13 @@ const HeroSection = () => {
             {/* Content */}
             <div className="flex-1 text-center lg:text-left">
               {/* Badge */}
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/90 text-sm font-medium mb-8 animate-fade-up" style={{
-              animationDelay: '0s'
-            }}>
-                <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/90 text-sm font-medium mb-8">
+                <span className="w-2 h-2 rounded-full bg-accent" />
                 <span>Maior STARTUP de Marketing do Brasil</span>
               </div>
 
               {/* Main Heading */}
-              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-[1.1] mb-6 animate-fade-up font-display tracking-tight" style={{
-              animationDelay: '0.1s'
-            }}>
+              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-[1.1] mb-6 font-display tracking-tight">
                 Agência de Marketing Digital Drastikos:{" "}
                 <span className="gradient-text-gold">
                   Impactante como um Meteoro
@@ -60,18 +42,14 @@ const HeroSection = () => {
               </h1>
               
               {/* Subheading */}
-              <p style={{
-              animationDelay: '0.2s'
-            }} className="text-lg text-white/60 max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed animate-fade-up sm:text-sm">
+              <p className="text-lg text-white/60 max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed sm:text-sm">
                 Tenha um time completo de Marketing por apenas{" "}
                 <span className="text-accent font-bold text-2xl sm:text-3xl">R$ 199,99</span>
                 <span className="text-white/40"> /mês</span>
               </p>
 
               {/* CTA Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-up" style={{
-              animationDelay: '0.3s'
-            }}>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                 <Button size="lg" className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-8 py-6 text-lg font-semibold group animate-ignition" onClick={handleWhatsAppClick}>
                   Quero Acelerar Meus Resultados
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -84,20 +62,16 @@ const HeroSection = () => {
               </div>
 
               {/* Trust Badge */}
-              <p className="mt-8 text-white/30 text-sm animate-fade-up" style={{
-              animationDelay: '0.4s'
-            }}>
+              <p className="mt-8 text-white/30 text-sm">
                 ✓ Sem compromisso &nbsp;&nbsp; ✓ Resposta em 24h &nbsp;&nbsp; ✓ +150 clientes
               </p>
             </div>
 
             {/* Meteor Visual */}
-            <div className="flex-shrink-0 animate-fade-up" style={{
-            animationDelay: '0.3s'
-          }}>
+            <div className="flex-shrink-0">
               <div className="relative">
                 {/* Glow behind meteor */}
-                <div className="absolute inset-0 -inset-x-8 -inset-y-8 bg-gradient-to-b from-accent/30 via-accent/10 to-transparent rounded-full blur-3xl animate-pulse-slow" />
+                <div className="absolute inset-0 -inset-x-8 -inset-y-8 bg-gradient-to-b from-accent/30 via-accent/10 to-transparent rounded-full blur-3xl" />
                 
                 {/* Meteor Image */}
                 <img src={meteorHero} alt="Drastikos - Impacto como meteoro" className="relative w-48 sm:w-56 md:w-64 lg:w-80 h-auto drop-shadow-2xl" />
