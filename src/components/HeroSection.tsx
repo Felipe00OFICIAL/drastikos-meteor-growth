@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import meteorHero from "@/assets/meteor-hero.png";
+import heroBg from "@/assets/hero-bg.jpg";
 import { openWhatsApp } from "@/lib/tracking";
 
 const HeroSection = () => {
