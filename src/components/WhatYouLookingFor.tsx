@@ -1,6 +1,7 @@
-import { TrendingUp, Megaphone, Globe, ShoppingCart, Target, ArrowRight } from "lucide-react";
+import { TrendingUp, Megaphone, ShoppingCart, Target, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import vendasOnline from "@/assets/vendas-online.png";
+import marketingImg from "@/assets/marketing-divulgacao.png";
 
 interface GoalCardProps {
   icon: React.ReactNode;
@@ -30,13 +31,53 @@ const GoalCard = ({ icon, title, description }: GoalCardProps) => (
   </Link>
 );
 
+interface BannerProps {
+  icon: React.ReactNode;
+  title: string;
+  titleHighlight: string;
+  description: string;
+  image: string;
+  imageAlt: string;
+  imageLeft?: boolean;
+}
+
+const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, imageLeft = false }: BannerProps) => (
+  <div className="relative rounded-3xl overflow-hidden mb-8 max-w-6xl mx-auto border border-white/10">
+    <div className={`grid md:grid-cols-2 items-center ${imageLeft ? "" : "md:[direction:rtl]"}`}>
+      {/* Imagem */}
+      <div className={`relative h-full min-h-[300px] md:min-h-[400px] ${imageLeft ? "order-1" : "order-2 md:order-1"}`}>
+        <img
+          src={image}
+          alt={imageAlt}
+          className="w-full h-full object-cover"
+        />
+      </div>
+
+      {/* Texto */}
+      <div className={`p-8 sm:p-12 lg:p-16 relative z-10 ${imageLeft ? "order-2" : "order-1 md:order-2"} [direction:ltr]`}>
+        <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-accent/20 to-accent/5 border border-accent/20 mb-6">
+          <div className="text-accent">{icon}</div>
+        </div>
+        <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-4 font-display">
+          {title} <span className="gradient-text-gold">{titleHighlight}</span>
+        </h3>
+        <p className="text-white/60 text-base sm:text-lg leading-relaxed mb-6">
+          {description}
+        </p>
+        <Link
+          to="/servicos"
+          className="inline-flex items-center gap-2 px-6 py-3 rounded-xl gradient-cta text-white font-semibold text-sm hover:shadow-glow transition-all duration-300 group"
+        >
+          Saiba mais
+          <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+        </Link>
+      </div>
+    </div>
+  </div>
+);
+
 const WhatYouLookingFor = () => {
   const smallGoals = [
-    {
-      icon: <Target className="w-5 h-5" />,
-      title: "Marketing e Divulgação",
-      description: "Gestão de Tráfego Pago, Identidade Visual, Copywriting e Estratégias de Vendas."
-    },
     {
       icon: <TrendingUp className="w-5 h-5" />,
       title: "Ampliação de Visitas",
@@ -67,42 +108,30 @@ const WhatYouLookingFor = () => {
           </p>
         </div>
 
-        {/* Banner horizontal - Aumento de Vendas */}
-        <div className="relative rounded-3xl overflow-hidden mb-8 max-w-6xl mx-auto border border-white/10">
-          <div className="grid md:grid-cols-2 items-center">
-            {/* Lado esquerdo - Texto */}
-            <div className="p-8 sm:p-12 lg:p-16 relative z-10">
-              <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-accent/20 to-accent/5 border border-accent/20 mb-6">
-                <ShoppingCart className="w-6 h-6 text-accent" />
-              </div>
-              <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-4 font-display">
-                Aumento de <span className="gradient-text-gold">Vendas</span>
-              </h3>
-              <p className="text-white/60 text-base sm:text-lg leading-relaxed mb-6">
-                Funis de conversão otimizados para transformar visitantes em clientes. Estratégias comprovadas para maximizar seu faturamento online.
-              </p>
-              <Link
-                to="/servicos"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl gradient-cta text-white font-semibold text-sm hover:shadow-glow transition-all duration-300 group"
-              >
-                Saiba mais
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </Link>
-            </div>
+        {/* Banner 1 - Aumento de Vendas (imagem direita, texto esquerda) */}
+        <Banner
+          icon={<ShoppingCart className="w-6 h-6" />}
+          title="Aumento de"
+          titleHighlight="Vendas"
+          description="Funis de conversão otimizados para transformar visitantes em clientes. Estratégias comprovadas para maximizar seu faturamento online."
+          image={vendasOnline}
+          imageAlt="Vendas Online - E-commerce e produtos"
+          imageLeft={false}
+        />
 
-            {/* Lado direito - Imagem */}
-            <div className="relative h-full min-h-[300px] md:min-h-[400px]">
-              <img
-                src={vendasOnline}
-                alt="Vendas Online - E-commerce e produtos"
-                className="w-full h-full object-cover"
-              />
-            </div>
-          </div>
-        </div>
+        {/* Banner 2 - Marketing e Divulgação (imagem esquerda, texto direita) */}
+        <Banner
+          icon={<Target className="w-6 h-6" />}
+          title="Marketing e"
+          titleHighlight="Divulgação"
+          description="Gestão de Tráfego Pago, Identidade Visual, Copywriting e Estratégias de Vendas. Posicione sua marca onde seu público está."
+          image={marketingImg}
+          imageAlt="Marketing e Divulgação - Mídia e publicidade"
+          imageLeft={true}
+        />
 
         {/* Cards menores */}
-        <div className="grid sm:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div className="grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
           {smallGoals.map((goal, index) => (
             <GoalCard
               key={index}
