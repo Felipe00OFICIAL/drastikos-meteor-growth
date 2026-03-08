@@ -7,11 +7,11 @@ interface GoalCardProps {
   description: string;
 }
 
-const GoalCard = ({ icon, title, description }: GoalCardProps) => (
-  <Link 
-    to="/servicos"
-    className="group relative p-6 sm:p-8 rounded-2xl glass-dark border border-white/10 hover:border-accent/40 transition-all duration-300 hover:-translate-y-2 cursor-pointer"
-  >
+const GoalCard = ({ icon, title, description }: GoalCardProps) =>
+<Link
+  to="/servicos"
+  className="group relative p-6 sm:p-8 rounded-2xl glass-dark border border-white/10 hover:border-accent/40 transition-all duration-300 hover:-translate-y-2 cursor-pointer">
+  
     {/* Glow on hover */}
     <div className="absolute inset-0 rounded-2xl bg-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-xl" />
     
@@ -36,37 +36,37 @@ const GoalCard = ({ icon, title, description }: GoalCardProps) => (
         <span className="group-hover:translate-x-1 transition-transform">→</span>
       </div>
     </div>
-  </Link>
-);
+  </Link>;
+
 
 const WhatYouLookingFor = () => {
   const goals = [
-    {
-      icon: <ShoppingCart className="w-6 h-6" />,
-      title: "Aumento de Vendas",
-      description: "Funis de conversão otimizados para transformar visitantes em clientes."
-    },
-    {
-      icon: <Target className="w-6 h-6" />,
-      title: "Marketing e Divulgação",
-      description: "Gestão de Tráfego Pago, Identidade Visual, Copywriting e Estratégias de Vendas."
-    },
-    {
-      icon: <TrendingUp className="w-6 h-6" />,
-      title: "Ampliação de Visitas",
-      description: "Aumente o tráfego qualificado do seu site com estratégias de SEO e mídia paga."
-    },
-    {
-      icon: <Megaphone className="w-6 h-6" />,
-      title: "Gerenciamento de Conteúdo",
-      description: "Conteúdo estratégico para redes sociais que engaja e converte sua audiência."
-    }
-  ];
+  {
+    icon: <ShoppingCart className="w-6 h-6" />,
+    title: "Aumento de Vendas",
+    description: "Funis de conversão otimizados para transformar visitantes em clientes."
+  },
+  {
+    icon: <Target className="w-6 h-6" />,
+    title: "Marketing e Divulgação",
+    description: "Gestão de Tráfego Pago, Identidade Visual, Copywriting e Estratégias de Vendas."
+  },
+  {
+    icon: <TrendingUp className="w-6 h-6" />,
+    title: "Ampliação de Visitas",
+    description: "Aumente o tráfego qualificado do seu site com estratégias de SEO e mídia paga."
+  },
+  {
+    icon: <Megaphone className="w-6 h-6" />,
+    title: "Gerenciamento de Conteúdo",
+    description: "Conteúdo estratégico para redes sociais que engaja e converte sua audiência."
+  }];
+
 
   return (
     <section className="relative py-20 sm:py-28 overflow-hidden gradient-space">
       {/* Subtle texture */}
-      <div className="absolute inset-0 bg-grid-dark opacity-20" />
+      <div className="absolute inset-0 bg-grid-dark opacity-20 my-[110px]" />
       
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-16">
@@ -83,18 +83,18 @@ const WhatYouLookingFor = () => {
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
-          {goals.map((goal, index) => (
-            <GoalCard 
-              key={index}
-              icon={goal.icon}
-              title={goal.title}
-              description={goal.description}
-            />
-          ))}
+          {goals.map((goal, index) =>
+          <GoalCard
+            key={index}
+            icon={goal.icon}
+            title={goal.title}
+            description={goal.description} />
+
+          )}
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default WhatYouLookingFor;
