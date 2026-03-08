@@ -2,6 +2,7 @@ import { TrendingUp, Megaphone, ShoppingCart, Target, ArrowRight } from "lucide-
 import { Link } from "react-router-dom";
 import vendasOnline from "@/assets/vendas-online.png";
 import marketingImg from "@/assets/marketing-divulgacao.png";
+import visitasImg from "@/assets/ampliacao-visitas.png";
 
 interface GoalCardProps {
   icon: React.ReactNode;
