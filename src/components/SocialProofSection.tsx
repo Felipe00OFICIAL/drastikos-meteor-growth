@@ -6,7 +6,7 @@ interface StatProps {
   label: string;
 }
 
-const AnimatedCounter = ({ end, duration = 2000 }: { end: number; duration?: number }) => {
+const AnimatedCounter = ({ end, duration = 2000 }: {end: number;duration?: number;}) => {
   const [count, setCount] = useState(0);
   const [isVisible, setIsVisible] = useState(false);
   const ref = useRef<HTMLSpanElement>(null);
@@ -46,27 +46,27 @@ const AnimatedCounter = ({ end, duration = 2000 }: { end: number; duration?: num
   return <span ref={ref}>{count}</span>;
 };
 
-const StatItem = ({ value, suffix, label }: StatProps) => (
-  <div className="text-center group">
+const StatItem = ({ value, suffix, label }: StatProps) =>
+<div className="text-center group">
     <div className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-2 font-display tracking-tight">
       <AnimatedCounter end={value} />
       <span className="gradient-text-gold">{suffix}</span>
     </div>
     <p className="text-white/50 font-medium text-sm sm:text-base tracking-wide uppercase">{label}</p>
-  </div>
-);
+  </div>;
+
 
 const SocialProofSection = () => {
   const stats = [
-    { value: 10, suffix: "+", label: "Estados Atendidos" },
-    { value: 300, suffix: "+", label: "Projetos Entregues" },
-    { value: 150, suffix: "+", label: "Clientes Satisfeitos" },
-  ];
+  { value: 10, suffix: "+", label: "Estados Atendidos" },
+  { value: 300, suffix: "+", label: "Projetos Entregues" },
+  { value: 150, suffix: "+", label: "Clientes Satisfeitos" }];
+
 
   return (
     <section className="relative py-20 sm:py-28 overflow-hidden gradient-space">
       {/* Subtle grid */}
-      <div className="absolute inset-0 bg-grid-dark opacity-30" />
+      <div className="absolute inset-0 bg-grid-dark opacity-30 mx-0 my-[101px]" />
       
       {/* Vertical light separators */}
       <div className="absolute inset-0 flex justify-around pointer-events-none">
@@ -85,14 +85,14 @@ const SocialProofSection = () => {
         </div>
 
         <div className="grid sm:grid-cols-3 gap-8 lg:gap-16 max-w-4xl mx-auto">
-          {stats.map((stat, index) => (
-            <StatItem 
-              key={index}
-              value={stat.value}
-              suffix={stat.suffix}
-              label={stat.label}
-            />
-          ))}
+          {stats.map((stat, index) =>
+          <StatItem
+            key={index}
+            value={stat.value}
+            suffix={stat.suffix}
+            label={stat.label} />
+
+          )}
         </div>
 
         {/* Especialidades */}
@@ -101,21 +101,21 @@ const SocialProofSection = () => {
             Especialista em marketing digital para:
           </h2>
           <div className="flex flex-wrap justify-center gap-4 max-w-3xl mx-auto">
-            {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas"].map((item) => (
-              <div
-                key={item}
-                className="px-6 py-3 rounded-lg bg-white/90 backdrop-blur-sm shadow-sm"
-              >
+            {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas"].map((item) =>
+            <div
+              key={item}
+              className="px-6 py-3 rounded-lg bg-white/90 backdrop-blur-sm shadow-sm">
+              
                 <span className="font-semibold text-sm sm:text-base" style={{ color: 'hsl(28, 100%, 54%)' }}>
                   {item}
                 </span>
               </div>
-            ))}
+            )}
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default SocialProofSection;
