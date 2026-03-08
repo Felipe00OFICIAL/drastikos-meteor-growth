@@ -67,7 +67,7 @@ const About = () => {
         <div className="absolute inset-0 bg-black/60" />
         <div className="container mx-auto px-4 relative z-10">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">
-            <span className="gradient-hero bg-clip-text text-transparent">Nossa Jornada</span>
+            <span className="text-white">Nossa Jornada</span>
           </h2>
           
           <div className="relative">
