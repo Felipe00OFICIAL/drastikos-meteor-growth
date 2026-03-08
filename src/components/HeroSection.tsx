@@ -68,12 +68,10 @@ const HeroSection = () => {
             </div>
 
             {/* Meteor Visual */}
-            <div className="flex-shrink-0 animate-fade-up" style={{
-            animationDelay: '0.3s'
-          }}>
+            <div className="flex-shrink-0">
               <div className="relative">
                 {/* Glow behind meteor */}
-                <div className="absolute inset-0 -inset-x-8 -inset-y-8 bg-gradient-to-b from-accent/30 via-accent/10 to-transparent rounded-full blur-3xl animate-pulse-slow" />
+                <div className="absolute inset-0 -inset-x-8 -inset-y-8 bg-gradient-to-b from-accent/30 via-accent/10 to-transparent rounded-full blur-3xl" />
                 
                 {/* Meteor Image */}
                 <img src={meteorHero} alt="Drastikos - Impacto como meteoro" className="relative w-48 sm:w-56 md:w-64 lg:w-80 h-auto drop-shadow-2xl" />
