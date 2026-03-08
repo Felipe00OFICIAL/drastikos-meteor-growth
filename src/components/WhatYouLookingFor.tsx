@@ -5,33 +5,6 @@ import marketingImg from "@/assets/marketing-divulgacao.png";
 import visitasImg from "@/assets/ampliacao-visitas.png";
 import conteudoImg from "@/assets/gerenciamento-conteudo.png";
 
-interface GoalCardProps {
-  icon: React.ReactNode;
-  title: string;
-  description: string;
-}
-
-const GoalCard = ({ icon, title, description }: GoalCardProps) => (
-  <Link
-    to="/servicos"
-    className="group relative p-6 rounded-2xl glass-dark border border-white/10 hover:border-accent/40 transition-all duration-300 hover:-translate-y-1 cursor-pointer"
-  >
-    <div className="absolute inset-0 rounded-2xl bg-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-xl" />
-    <div className="relative">
-      <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-accent/20 to-accent/5 border border-accent/20 mb-4 group-hover:border-accent/40 transition-colors">
-        <div className="text-accent">{icon}</div>
-      </div>
-      <h3 className="text-lg font-bold text-white mb-2 group-hover:text-accent transition-colors font-display">
-        {title}
-      </h3>
-      <p className="text-white/50 leading-relaxed text-sm">{description}</p>
-      <div className="mt-3 text-accent font-medium text-sm opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
-        Saiba mais
-        <span className="group-hover:translate-x-1 transition-transform">→</span>
-      </div>
-    </div>
-  </Link>
-);
 
 interface BannerProps {
   icon: React.ReactNode;
