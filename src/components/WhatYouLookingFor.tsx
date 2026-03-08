@@ -126,8 +126,19 @@ const WhatYouLookingFor = () => {
           imageLeft={true}
         />
 
+        {/* Banner 3 - Ampliação de Visitas (imagem direita, texto esquerda) */}
+        <Banner
+          icon={<TrendingUp className="w-6 h-6" />}
+          title="Ampliação de"
+          titleHighlight="Visitas"
+          description="Aumente o tráfego qualificado do seu site com estratégias de SEO e mídia paga. Mais visibilidade, mais oportunidades de negócio."
+          image={visitasImg}
+          imageAlt="Ampliação de Visitas - SEO e tráfego qualificado"
+          imageLeft={false}
+        />
+
         {/* Cards menores */}
-        <div className="grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        <div className="grid sm:grid-cols-1 gap-6 max-w-2xl mx-auto">
           {smallGoals.map((goal, index) => (
             <GoalCard
               key={index}
