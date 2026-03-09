@@ -358,5 +358,20 @@
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: hsl(28 100% 54%);
+  background: hsl(16 100% 50%);
+}
+
+/* === TEXT OUTLINE for accent text legibility === */
+.text-outline {
+  text-shadow:
+    1px 1px 0 #000,
+    -1px -1px 0 #000,
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    0 1px 0 #000,
+    0 -1px 0 #000,
+    1px 0 0 #000,
+    -1px 0 0 #000;
+  -webkit-text-stroke: 0.5px #000;
+  paint-order: stroke fill;
 }
