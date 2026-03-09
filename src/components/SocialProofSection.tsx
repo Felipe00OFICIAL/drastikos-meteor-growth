@@ -65,13 +65,13 @@ const SocialProofSection = () => {
 
 
   return (
-    <section className="relative py-20 sm:py-28 overflow-hidden">
+    <section className="relative py-10 sm:py-14 overflow-hidden">
       {/* Background Image */}
       <img src={resultadosBg} alt="" className="absolute inset-0 w-full h-full object-cover" />
       <div className="absolute inset-0 bg-white/60" />
       
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
-        <div className="text-center mb-16">
+        <div className="text-center mb-8">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-black mb-4 font-display">
             Resultados que <span className="text-primary">Impressionam</span>
           </h2>
@@ -92,7 +92,7 @@ const SocialProofSection = () => {
         </div>
 
         {/* Especialidades */}
-        <div className="mt-16 text-center">
+        <div className="mt-8 text-center">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-black mb-8 font-display">
             Especialista em marketing digital para:
           </h2>
