@@ -112,7 +112,7 @@ const About = () => {
             </div>
             
             <div className="text-center space-y-6">
-              <h3 className="text-2xl font-bold text-accent">Visão</h3>
+              <h3 className="text-2xl font-bold text-accent text-outline">Visão</h3>
               <p className="text-lg leading-relaxed text-zinc-950">
                 Ser a maior e mais respeitada startup de marketing da América Latina até 2025
               </p>
