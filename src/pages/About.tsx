@@ -105,7 +105,7 @@ const About = () => {
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-3 gap-8">
             <div className="text-center space-y-6">
-              <h3 className="text-2xl font-bold text-accent">Missão</h3>
+              <h3 className="text-2xl font-bold text-accent text-outline">Missão</h3>
               <p className="text-lg leading-relaxed text-zinc-950">
                 Democratizar o marketing digital de alta qualidade para empresas de todos os tamanhos
               </p>
