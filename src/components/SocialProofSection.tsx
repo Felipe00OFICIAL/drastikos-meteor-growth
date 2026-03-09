@@ -92,7 +92,7 @@ const SocialProofSection = () => {
         </div>
 
         {/* Especialidades */}
-        <div className="mt-16 text-center">
+        <div className="mt-8 text-center">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-black mb-8 font-display">
             Especialista em marketing digital para:
           </h2>

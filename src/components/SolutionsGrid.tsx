@@ -89,7 +89,7 @@ const SolutionsGrid = () => {
       <div className="absolute inset-0 bg-grid opacity-50" />
       
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
-        <div className="text-center mb-16">
+        <div className="text-center mb-8">
           <span className="inline-block px-4 py-2 rounded-full bg-space-900/10 text-space-900 text-sm font-medium mb-4">
             Metodologia
           </span>

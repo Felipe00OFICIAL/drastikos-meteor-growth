@@ -58,7 +58,7 @@ const WhatYouLookingFor = () => {
       <div className="absolute inset-0 bg-grid-dark opacity-20 my-[110px]" />
 
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
-        <div className="text-center mb-16">
+        <div className="text-center mb-8">
           <span className="inline-block px-4 py-2 rounded-full glass-dark text-accent text-sm font-medium mb-4 border border-accent/20">
             Soluções Personalizadas
           </span>
