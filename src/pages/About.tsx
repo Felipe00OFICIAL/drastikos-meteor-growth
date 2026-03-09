@@ -62,8 +62,8 @@ const About = () => {
       </section>
 
       {/* Nossa Jornada */}
-      <section className="py-16 relative overflow-hidden">
-        <img src={nossaJornadaBg} alt="" className="absolute inset-0 w-full h-full object-cover" />
+       <section className="py-16 relative overflow-hidden">
+        <img src={nossaJornadaBg} alt="" className="absolute inset-0 w-full h-full object-contain bg-black" />
         <div className="absolute inset-0 bg-black/60" />
         <div className="container mx-auto px-4 relative z-10">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">
