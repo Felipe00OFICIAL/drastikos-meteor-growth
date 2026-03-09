@@ -74,24 +74,24 @@ const About = () => {
             {/* Timeline Line */}
             <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-primary to-accent hidden md:block"></div>
             
-            <div className="space-y-12">
-              {timeline.map((item, index) => <div key={index} className={`flex items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} flex-col md:gap-12`}>
-                  <div className="md:w-1/2 mb-8 md:mb-0">
-                    <div className={`p-8 rounded-2xl bg-black/70 backdrop-blur-sm shadow-elegant hover:shadow-glow transition-all duration-300 ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'} text-center`}>
-                      <div className="text-4xl font-bold text-primary mb-4">
+            <div className="space-y-6">
+              {timeline.map((item, index) => <div key={index} className={`flex items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} flex-col md:gap-8`}>
+                  <div className="md:w-1/2 mb-4 md:mb-0">
+                    <div className={`p-4 rounded-xl bg-black/70 backdrop-blur-sm shadow-elegant hover:shadow-glow transition-all duration-300 ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'} text-center`}>
+                      <div className="text-xl font-bold text-primary mb-2">
                         {item.year}
                       </div>
-                      <h3 className="text-2xl font-bold text-white mb-4">
+                      <h3 className="text-base font-bold text-white mb-2">
                         {item.title}
                       </h3>
-                      <p className="text-white/90 text-lg">
+                      <p className="text-white/90 text-xs">
                         {item.description}
                       </p>
                     </div>
                   </div>
                   
                   {/* Timeline Dot */}
-                  <div className="hidden md:block w-6 h-6 bg-primary rounded-full border-4 border-background shadow-elegant"></div>
+                  <div className="hidden md:block w-4 h-4 bg-primary rounded-full border-2 border-background shadow-elegant"></div>
                   
                   <div className="md:w-1/2"></div>
                 </div>)}
