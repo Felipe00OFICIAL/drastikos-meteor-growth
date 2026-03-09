@@ -84,7 +84,7 @@ const SolutionsGrid = () => {
   ];
 
   return (
-    <section className="py-20 sm:py-28 bg-secondary relative overflow-hidden">
+    <section className="py-10 sm:py-14 bg-secondary relative overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0 bg-grid opacity-50" />
       
