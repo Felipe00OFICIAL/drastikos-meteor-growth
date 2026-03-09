@@ -13,7 +13,6 @@ const HeroSection = () => {
       {/* Background Image */}
       <div className="absolute inset-0">
         <img src={heroBg} alt="" className="w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-black/30" />
       </div>
       
       {/* Ambient Glow */}
