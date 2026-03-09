@@ -119,7 +119,7 @@ const About = () => {
             </div>
             
             <div className="text-center space-y-6">
-              <h3 className="text-2xl font-bold text-accent">Compromissos</h3>
+              <h3 className="text-2xl font-bold text-accent text-outline">Compromissos</h3>
               <p className="text-lg leading-relaxed text-zinc-950">
                 Resultados mensuráveis, transparência total e relacionamento duradouro com nossos clientes
               </p>
