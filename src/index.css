@@ -349,11 +349,11 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: hsl(220 14% 96%);
+  background: hsl(0 0% 96%);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: hsl(220 10% 70%);
+  background: hsl(0 0% 60%);
   border-radius: 4px;
 }
 
