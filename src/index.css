@@ -206,8 +206,8 @@
   /* === GRID PATTERN === */
   .bg-grid {
     background-image: 
-      linear-gradient(hsl(220 40% 20% / 0.06) 1px, transparent 1px),
-      linear-gradient(90deg, hsl(220 40% 20% / 0.06) 1px, transparent 1px);
+      linear-gradient(hsl(0 0% 0% / 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(0 0% 0% / 0.06) 1px, transparent 1px);
     background-size: 80px 80px;
   }
 
