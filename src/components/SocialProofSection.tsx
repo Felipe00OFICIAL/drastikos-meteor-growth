@@ -65,7 +65,7 @@ const SocialProofSection = () => {
 
 
   return (
-    <section className="relative py-20 sm:py-28 overflow-hidden">
+    <section className="relative py-10 sm:py-14 overflow-hidden">
       {/* Background Image */}
       <img src={resultadosBg} alt="" className="absolute inset-0 w-full h-full object-cover" />
       <div className="absolute inset-0 bg-white/60" />
