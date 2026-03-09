@@ -81,16 +81,16 @@ export default {
 					800: '#0a0a0a',
 					700: '#111111',
 				},
-				ignition: {
-					DEFAULT: '#f97316',
-					50: '#fff7ed',
-					100: '#ffedd5',
-					200: '#fed7aa',
-					300: '#fdba74',
-					400: '#fb923c',
-					500: '#f97316',
-					600: '#ea580c',
-					700: '#c2410c',
+			ignition: {
+					DEFAULT: '#FF4500',
+					50: '#fff5f0',
+					100: '#ffe8dd',
+					200: '#ffccb3',
+					300: '#ffa07a',
+					400: '#ff6b3d',
+					500: '#FF4500',
+					600: '#e03d00',
+					700: '#b33100',
 				},
 				silver: {
 					DEFAULT: '#94a3b8',
@@ -137,20 +137,20 @@ export default {
 					'0%, 100%': { transform: 'translateY(0)' },
 					'50%': { transform: 'translateY(-15px)' }
 				},
-				'glow-pulse': {
-					'0%, 100%': { boxShadow: '0 0 20px hsl(28 100% 54% / 0.3)' },
-					'50%': { boxShadow: '0 0 50px hsl(28 100% 54% / 0.5)' }
+			'glow-pulse': {
+				'0%, 100%': { boxShadow: '0 0 20px hsl(16 100% 50% / 0.3)' },
+				'50%': { boxShadow: '0 0 50px hsl(16 100% 50% / 0.5)' }
+			},
+			'ignition': {
+				'0%, 100%': { 
+					boxShadow: '0 0 30px hsl(16 100% 50% / 0.4), 0 0 60px hsl(16 100% 50% / 0.2)',
+					transform: 'scale(1)'
 				},
-				'ignition': {
-					'0%, 100%': { 
-						boxShadow: '0 0 30px hsl(28 100% 54% / 0.4), 0 0 60px hsl(28 100% 54% / 0.2)',
-						transform: 'scale(1)'
-					},
-					'50%': { 
-						boxShadow: '0 0 50px hsl(28 100% 54% / 0.6), 0 0 100px hsl(28 100% 54% / 0.3)',
-						transform: 'scale(1.02)'
-					}
+				'50%': { 
+					boxShadow: '0 0 50px hsl(16 100% 50% / 0.6), 0 0 100px hsl(16 100% 50% / 0.3)',
+					transform: 'scale(1.02)'
 				}
+			}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',

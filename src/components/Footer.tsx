@@ -30,7 +30,7 @@ const Footer = () => {
           {/* Brand Column */}
           <div className="sm:col-span-2 lg:col-span-1">
             <Link to="/" onClick={handleLinkClick}>
-              <div className="text-3xl font-bold gradient-text-gold inline-block mb-4 font-display">
+              <div className="text-3xl font-bold gradient-text-gold text-outline inline-block mb-4 font-display">
                 Drastikos
               </div>
             </Link>

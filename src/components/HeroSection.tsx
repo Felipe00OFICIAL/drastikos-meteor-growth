@@ -35,7 +35,7 @@ const HeroSection = () => {
               {/* Main Heading */}
               <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-[1.1] mb-6 font-display tracking-tight">
                 Agência de Marketing Digital Drastikos:{" "}
-                <span className="gradient-text-gold">
+                <span className="gradient-text-gold text-outline">
                   Impactante como um Meteoro
                 </span>
               </h1>
@@ -43,7 +43,7 @@ const HeroSection = () => {
               {/* Subheading */}
               <p className="text-lg text-white/60 max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed sm:text-sm">
                 Tenha um time completo de Marketing por apenas{" "}
-                <span className="text-accent font-bold text-2xl sm:text-3xl">R$ 199,99</span>
+                <span className="text-accent font-bold text-2xl sm:text-3xl text-outline">R$ 199,99</span>
                 <span className="text-white/40"> /mês</span>
               </p>
 
