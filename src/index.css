@@ -31,8 +31,8 @@
     --muted: 0 0% 96%;
     --muted-foreground: 0 0% 40%;
 
-    /* Laranja Fogo (Ignition) - Accent */
-    --accent: 28 100% 54%;
+    /* Red-Orange (Ignition) - Accent */
+    --accent: 16 100% 50%;
     --accent-foreground: 0 0% 100%;
 
     /* Destructive */
@@ -42,21 +42,21 @@
     /* Borders & Inputs */
     --border: 0 0% 90%;
     --input: 0 0% 90%;
-    --ring: 28 100% 54%;
+    --ring: 16 100% 50%;
 
     /* Gradients */
     --gradient-hero: linear-gradient(165deg, hsl(0 0% 0%) 0%, hsl(0 0% 5%) 50%, hsl(0 0% 10%) 100%);
-    --gradient-cta: linear-gradient(135deg, hsl(28 100% 50%) 0%, hsl(18 100% 45%) 100%);
-    --gradient-ignition: linear-gradient(180deg, hsl(28 100% 54%) 0%, hsl(38 100% 60%) 50%, hsl(48 100% 70%) 100%);
+    --gradient-cta: linear-gradient(135deg, hsl(16 100% 50%) 0%, hsl(6 100% 45%) 100%);
+    --gradient-ignition: linear-gradient(180deg, hsl(16 100% 50%) 0%, hsl(26 100% 55%) 50%, hsl(36 100% 65%) 100%);
     --gradient-space: linear-gradient(180deg, hsl(0 0% 0%) 0%, hsl(0 0% 6%) 100%);
-    --gradient-light-trail: linear-gradient(180deg, hsl(28 100% 54% / 0.8) 0%, hsl(38 100% 60% / 0.4) 50%, transparent 100%);
+    --gradient-light-trail: linear-gradient(180deg, hsl(16 100% 50% / 0.8) 0%, hsl(26 100% 55% / 0.4) 50%, transparent 100%);
 
     /* Shadows */
     --shadow-elegant: 0 4px 24px -4px hsl(0 0% 0% / 0.12);
-    --shadow-glow: 0 0 40px hsl(28 100% 54% / 0.35);
+    --shadow-glow: 0 0 40px hsl(16 100% 50% / 0.35);
     --shadow-card: 0 8px 32px -12px hsl(0 0% 0% / 0.15);
     --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.08);
-    --shadow-ignition: 0 8px 40px hsl(28 100% 54% / 0.4);
+    --shadow-ignition: 0 8px 40px hsl(16 100% 50% / 0.4);
 
     --radius: 0.75rem;
 
