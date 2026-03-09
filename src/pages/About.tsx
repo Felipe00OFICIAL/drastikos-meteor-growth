@@ -74,7 +74,7 @@ const About = () => {
             {/* Timeline Line */}
             <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-primary to-accent hidden md:block"></div>
             
-            <div className="space-y-12">
+            <div className="space-y-6">
               {timeline.map((item, index) => <div key={index} className={`flex items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} flex-col md:gap-8`}>
                   <div className="md:w-1/2 mb-4 md:mb-0">
                     <div className={`p-4 rounded-xl bg-black/70 backdrop-blur-sm shadow-elegant hover:shadow-glow transition-all duration-300 ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'} text-center`}>
