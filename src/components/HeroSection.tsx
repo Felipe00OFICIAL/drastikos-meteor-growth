@@ -41,10 +41,10 @@ const HeroSection = () => {
               </h1>
               
               {/* Subheading */}
-              <p className="text-lg text-white/60 max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed sm:text-sm">
+              <p className="text-lg text-black max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed sm:text-sm">
                 Tenha um time completo de Marketing por apenas{" "}
                 <span className="text-accent font-bold text-2xl sm:text-3xl text-outline">R$ 199,99</span>
-                <span className="text-white/40"> /mês</span>
+                <span className="text-black"> /mês</span>
               </p>
 
               {/* CTA Buttons */}
