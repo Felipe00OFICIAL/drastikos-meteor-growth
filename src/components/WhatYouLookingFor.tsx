@@ -54,7 +54,7 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
 const WhatYouLookingFor = () => {
 
   return (
-    <section className="relative py-20 sm:py-28 overflow-hidden gradient-space">
+    <section className="relative py-10 sm:py-14 overflow-hidden gradient-space">
       <div className="absolute inset-0 bg-grid-dark opacity-20 my-[110px]" />
 
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
