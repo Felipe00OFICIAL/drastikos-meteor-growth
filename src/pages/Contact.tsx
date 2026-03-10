@@ -3,12 +3,21 @@ import { Card, CardContent } from "@/components/ui/card";
 import { MessageCircle, Mail, Clock, Building2 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import contatoBg from "@/assets/contato-bg.png";
 
 const Contact = () => {
   return <div className="min-h-screen bg-background">
       <Header />
       
-      <main className="container mx-auto px-4 pt-32 pb-16">
+      <main className="relative pt-32 pb-16 overflow-hidden">
+        {/* Background image */}
+        <div 
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style={{ backgroundImage: `url(${contatoBg})` }}
+        />
+        <div className="absolute inset-0 bg-background/60 backdrop-blur-[2px]" />
+        
+        <div className="container mx-auto px-4 relative z-10">
         {/* Header da seção */}
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
