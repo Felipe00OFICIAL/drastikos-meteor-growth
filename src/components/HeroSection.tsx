@@ -4,15 +4,23 @@ import { ArrowRight } from "lucide-react";
 import meteorHero from "@/assets/meteor-hero.png";
 import heroBg from "@/assets/hero-bg.jpg";
 import { openWhatsApp } from "@/lib/tracking";
+import OptimizedImage from "@/components/OptimizedImage";
 
 const HeroSection = () => {
   const handleWhatsAppClick = () => {
     openWhatsApp("Olá! Quero acelerar meus resultados com a Drastikos!", "hero_cta");
   };
   return <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background Image */}
+      {/* Background Image - LCP priority */}
       <div className="absolute inset-0">
-        <img src={heroBg} alt="" className="w-full h-full object-cover" />
+        <OptimizedImage
+          src={heroBg}
+          alt=""
+          priority
+          placeholderColor="hsl(0 0% 5%)"
+          className="w-full h-full object-cover"
+          containerClassName="w-full h-full"
+        />
       </div>
       
       {/* Ambient Glow */}
@@ -72,8 +80,15 @@ const HeroSection = () => {
                 {/* Glow behind meteor */}
                 <div className="absolute inset-0 -inset-x-8 -inset-y-8 bg-gradient-to-b from-accent/30 via-accent/10 to-transparent rounded-full blur-3xl" />
                 
-                {/* Meteor Image */}
-                <img src={meteorHero} alt="Drastikos - Impacto como meteoro" className="relative w-48 sm:w-56 md:w-64 lg:w-80 h-auto drop-shadow-2xl" />
+                {/* Meteor Image - also LCP */}
+                <OptimizedImage
+                  src={meteorHero}
+                  alt="Drastikos - Impacto como meteoro"
+                  priority
+                  placeholderColor="transparent"
+                  className="relative w-48 sm:w-56 md:w-64 lg:w-80 h-auto drop-shadow-2xl"
+                  containerClassName="relative"
+                />
                 
                 {/* Light trail under meteor */}
                 <div className="absolute top-full left-1/2 -translate-x-1/2 w-1 h-32 bg-gradient-to-b from-accent/60 via-accent/20 to-transparent blur-sm" />

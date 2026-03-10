@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import OptimizedImage from "@/components/OptimizedImage";
 
 import marketingConteudo from "@/assets/services/marketing-conteudo.jpg";
 import lojaVirtual from "@/assets/services/loja-virtual.jpg";
@@ -56,12 +57,13 @@ const Services = () => {
               className={`flex ${index % 2 === 0 ? 'justify-start' : 'justify-end'}`}
             >
               <div className="w-full md:w-4/5 lg:w-3/4">
-                <img
+                <OptimizedImage
                   src={service.image}
                   alt={service.alt}
-                  loading="lazy"
-                  decoding="async"
+                  aspectRatio="16/9"
+                  placeholderColor="hsl(var(--muted))"
                   className="w-full h-auto rounded-2xl shadow-elegant hover:shadow-ignition transition-shadow duration-300"
+                  containerClassName="rounded-2xl"
                 />
               </div>
             </div>

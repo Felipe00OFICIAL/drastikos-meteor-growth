@@ -4,6 +4,7 @@ import { MessageCircle, Mail, Clock, Building2 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import contatoBg from "@/assets/contato-bg.png";
+import OptimizedImage from "@/components/OptimizedImage";
 
 const Contact = () => {
   return <div className="min-h-screen bg-background">
@@ -11,10 +12,16 @@ const Contact = () => {
       
       <main className="relative pt-32 pb-16 overflow-hidden">
         {/* Background image */}
-        <div 
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: `url(${contatoBg})` }}
-        />
+        <div className="absolute inset-0">
+          <OptimizedImage
+            src={contatoBg}
+            alt=""
+            priority
+            placeholderColor="hsl(0 0% 5%)"
+            className="w-full h-full object-cover"
+            containerClassName="w-full h-full"
+          />
+        </div>
         <div className="absolute inset-0 bg-void-950/40" />
         
         <div className="container mx-auto px-4 relative z-10">
@@ -23,11 +30,9 @@ const Contact = () => {
           <h1 className="text-4xl md:text-5xl font-bold text-silver-50 mb-4">
             Entre em Contato
           </h1>
-          
         </div>
 
         <div className="max-w-2xl mx-auto">
-          {/* Informações de contato centralizadas */}
           <div className="space-y-8">
             <div className="text-center">
               <h2 className="text-3xl font-bold text-silver-50 mb-4">
@@ -38,9 +43,7 @@ const Contact = () => {
               </p>
             </div>
 
-            {/* Cards de contato */}
             <div className="space-y-6">
-              {/* WhatsApp */}
               <Card className="border-l-4 border-l-green-500 hover:shadow-elegant transition-all duration-300">
                 <CardContent className="flex items-center gap-4 p-6">
                   <div className="bg-green-100 dark:bg-green-900/20 p-3 rounded-full">
@@ -53,7 +56,6 @@ const Contact = () => {
                 </CardContent>
               </Card>
 
-              {/* E-mail */}
               <Card className="border-l-4 border-l-blue-500 hover:shadow-elegant transition-all duration-300">
                 <CardContent className="flex items-center gap-4 p-6">
                   <div className="bg-blue-100 dark:bg-blue-900/20 p-3 rounded-full">
@@ -66,7 +68,6 @@ const Contact = () => {
                 </CardContent>
               </Card>
 
-              {/* Horário */}
               <Card className="border-l-4 border-l-primary hover:shadow-elegant transition-all duration-300">
                 <CardContent className="flex items-center gap-4 p-6">
                   <div className="bg-primary/10 p-3 rounded-full">
@@ -79,7 +80,6 @@ const Contact = () => {
                 </CardContent>
               </Card>
 
-              {/* CNPJ */}
               <Card className="border-l-4 border-l-accent hover:shadow-elegant transition-all duration-300">
                 <CardContent className="flex items-center gap-4 p-6">
                   <div className="bg-accent/10 p-3 rounded-full">
@@ -92,9 +92,6 @@ const Contact = () => {
                 </CardContent>
               </Card>
             </div>
-
-            {/* CTA centralizado */}
-            
           </div>
         </div>
         </div>

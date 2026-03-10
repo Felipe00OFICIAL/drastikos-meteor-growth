@@ -6,6 +6,7 @@ import logoWhite from "@/assets/logo-white.png";
 import imgConsultorio from "@/assets/medicos/consultorio.webp";
 import imgJaleco from "@/assets/medicos/jaleco.webp";
 import imgCirurgia from "@/assets/medicos/cirurgia.webp";
+import OptimizedImage from "@/components/OptimizedImage";
 
 const Medicos = () => {
   const handleCTA = () => {
@@ -20,23 +21,27 @@ const Medicos = () => {
       {/* Logo top bar */}
       <div className="absolute top-0 left-0 right-0 z-20 py-6 px-6 sm:px-12">
         <a href="https://www.drastikos.com.br" target="_blank" rel="noopener noreferrer">
-          <img src={logoWhite} alt="Drastikos" className="h-8 hover:opacity-80 transition-opacity" />
+          <img src={logoWhite} alt="Drastikos" loading="eager" decoding="async" className="h-8 hover:opacity-80 transition-opacity" />
         </a>
       </div>
 
       {/* ===== HERO ===== */}
       <section className="relative min-h-[90vh] flex items-center overflow-hidden">
-        {/* Background image - consultório */}
         <div className="absolute inset-0">
-          <img src={imgConsultorio} alt="" className="w-full h-full object-cover" />
+          <OptimizedImage
+            src={imgConsultorio}
+            alt=""
+            priority
+            placeholderColor="hsl(var(--primary))"
+            className="w-full h-full object-cover"
+            containerClassName="w-full h-full"
+          />
           <div className="absolute inset-0 bg-primary/80" />
         </div>
         <div className="absolute inset-0 bg-grid-dark opacity-20" />
 
         <div className="container mx-auto px-6 sm:px-8 relative z-10 py-24">
           <div className="max-w-3xl mx-auto">
-
-            {/* Text */}
             <div className="flex-1 text-center">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/80 text-xs font-medium mb-6 uppercase tracking-widest">
                 <ShieldCheck className="w-4 h-4 text-accent" />
@@ -82,26 +87,11 @@ const Medicos = () => {
 
           <div className="grid sm:grid-cols-3 gap-8 max-w-4xl mx-auto">
             {[
-              {
-                icon: ShieldCheck,
-                title: "Fim da dependência de convênios",
-                desc: "Atraia pacientes particulares com posicionamento digital estratégico.",
-              },
-              {
-                icon: CalendarCheck,
-                title: "Agenda previsível",
-                desc: "Tenha controle total sobre seu fluxo de pacientes mês a mês.",
-              },
-              {
-                icon: Scale,
-                title: "Segurança jurídica",
-                desc: "Marketing 100% alinhado às normas do CFM. Sem riscos éticos.",
-              },
+              { icon: ShieldCheck, title: "Fim da dependência de convênios", desc: "Atraia pacientes particulares com posicionamento digital estratégico." },
+              { icon: CalendarCheck, title: "Agenda previsível", desc: "Tenha controle total sobre seu fluxo de pacientes mês a mês." },
+              { icon: Scale, title: "Segurança jurídica", desc: "Marketing 100% alinhado às normas do CFM. Sem riscos éticos." },
             ].map((item) => (
-              <div
-                key={item.title}
-                className="text-center p-8 rounded-2xl border border-border bg-card hover:shadow-card transition-shadow duration-300"
-              >
+              <div key={item.title} className="text-center p-8 rounded-2xl border border-border bg-card hover:shadow-card transition-shadow duration-300">
                 <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-accent/10 mb-6">
                   <item.icon className="w-7 h-7 text-accent" />
                 </div>
@@ -115,10 +105,13 @@ const Medicos = () => {
 
       {/* ===== IMAGE BREAK ===== */}
       <section className="relative h-64 sm:h-80 overflow-hidden">
-        <img
+        <OptimizedImage
           src={imgJaleco}
           alt="Jaleco médico - símbolo da medicina"
+          aspectRatio="21/9"
+          placeholderColor="hsl(var(--primary))"
           className="w-full h-full object-cover"
+          containerClassName="w-full h-full"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-primary/60 via-primary/30 to-transparent" />
       </section>
@@ -135,29 +128,12 @@ const Medicos = () => {
 
           <div className="grid sm:grid-cols-3 gap-6 lg:gap-10 max-w-5xl mx-auto">
             {[
-              {
-                step: "01",
-                icon: Search,
-                title: "Análise de Nicho",
-                desc: "Mapeamos sua especialidade, concorrência e oportunidades de posicionamento.",
-              },
-              {
-                step: "02",
-                icon: Target,
-                title: "Campanhas Segmentadas",
-                desc: "Criamos campanhas de tráfego pago direcionadas ao seu paciente ideal.",
-              },
-              {
-                step: "03",
-                icon: BarChart3,
-                title: "Dashboard de Resultados",
-                desc: "Acompanhe leads, agendamentos e ROI em tempo real no seu painel exclusivo.",
-              },
+              { step: "01", icon: Search, title: "Análise de Nicho", desc: "Mapeamos sua especialidade, concorrência e oportunidades de posicionamento." },
+              { step: "02", icon: Target, title: "Campanhas Segmentadas", desc: "Criamos campanhas de tráfego pago direcionadas ao seu paciente ideal." },
+              { step: "03", icon: BarChart3, title: "Dashboard de Resultados", desc: "Acompanhe leads, agendamentos e ROI em tempo real no seu painel exclusivo." },
             ].map((item, i) => (
               <div key={item.step} className="relative">
-                {i < 2 && (
-                  <div className="hidden sm:block absolute top-12 right-0 translate-x-1/2 w-10 h-px bg-border z-10" />
-                )}
+                {i < 2 && <div className="hidden sm:block absolute top-12 right-0 translate-x-1/2 w-10 h-px bg-border z-10" />}
                 <div className="text-center p-8 rounded-2xl border border-border bg-card">
                   <span className="text-5xl font-bold text-accent/15 font-display">{item.step}</span>
                   <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-accent/10 mt-2 mb-4">
@@ -179,7 +155,14 @@ const Medicos = () => {
           <div className="flex flex-col lg:flex-row items-center gap-12 max-w-5xl mx-auto">
             <div className="hidden lg:block flex-shrink-0">
               <div className="w-64 h-64 rounded-2xl overflow-hidden shadow-2xl">
-                <img src={imgCirurgia} alt="Profissionais médicos" className="w-full h-full object-cover" />
+                <OptimizedImage
+                  src={imgCirurgia}
+                  alt="Profissionais médicos"
+                  aspectRatio="1/1"
+                  placeholderColor="hsl(0 0% 15%)"
+                  className="w-full h-full object-cover"
+                  containerClassName="w-full h-full"
+                />
               </div>
             </div>
             <div className="flex-1 text-center lg:text-left">
@@ -228,7 +211,6 @@ const Medicos = () => {
         </div>
       </section>
 
-      {/* WhatsApp flutuante */}
       <WhatsAppButton />
     </div>
   );

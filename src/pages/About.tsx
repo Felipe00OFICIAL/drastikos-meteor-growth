@@ -2,6 +2,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Badge } from "@/components/ui/badge";
 import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
+import OptimizedImage from "@/components/OptimizedImage";
+
 const About = () => {
   const timeline = [{
     year: "2019",
@@ -63,7 +65,13 @@ const About = () => {
 
       {/* Nossa Jornada */}
        <section className="py-16 relative overflow-hidden">
-        <img src={nossaJornadaBg} alt="" className="absolute inset-0 w-full h-full object-contain bg-black" />
+        <OptimizedImage
+          src={nossaJornadaBg}
+          alt=""
+          placeholderColor="hsl(0 0% 0%)"
+          className="absolute inset-0 w-full h-full object-contain"
+          containerClassName="absolute inset-0 bg-black"
+        />
         <div className="absolute inset-0 bg-black/60" />
         <div className="container mx-auto px-4 relative z-10">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">
@@ -71,7 +79,6 @@ const About = () => {
           </h2>
           
           <div className="relative">
-            {/* Timeline Line */}
             <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-primary to-accent hidden md:block"></div>
             
             <div className="space-y-6">
@@ -90,7 +97,6 @@ const About = () => {
                     </div>
                   </div>
                   
-                  {/* Timeline Dot */}
                   <div className="hidden md:block w-4 h-4 bg-primary rounded-full border-2 border-background shadow-elegant"></div>
                   
                   <div className="md:w-1/2"></div>

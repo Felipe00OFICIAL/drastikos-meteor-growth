@@ -5,6 +5,7 @@ import geracaoLeadsBg from "@/assets/geracao-leads-bg.jpg";
 import aumentoReceitaBg from "@/assets/aumento-receita-bg.jpg";
 import estrategiaMarcaBg from "@/assets/estrategia-marca-bg.jpg";
 import tecnologiaWebBg from "@/assets/tecnologia-web-bg.jpg";
+import OptimizedImage from "@/components/OptimizedImage";
 
 interface SolutionCardProps {
   title: string;
@@ -18,7 +19,14 @@ const SolutionCard = ({ title, description, features, image }: SolutionCardProps
     <div className="relative rounded-2xl bg-white border border-border/50 hover:border-accent/30 transition-all duration-300 hover:-translate-y-1 shadow-card hover:shadow-elegant h-full overflow-hidden">
       {image && (
         <div className="w-full h-40 overflow-hidden">
-          <img src={image} alt={title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+          <OptimizedImage
+            src={image}
+            alt={title}
+            aspectRatio="16/7"
+            placeholderColor="hsl(var(--muted))"
+            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            containerClassName="w-full h-full"
+          />
         </div>
       )}
       <div className="p-8">

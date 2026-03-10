@@ -39,12 +39,18 @@ const Header = () => {
       className="w-full fixed top-0 z-50 transition-all duration-500 bg-void-900 border-b border-white/5 shadow-elegant"
     >
       <div className="container mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
-        {/* Logo */}
+        {/* Logo - always eager, small file */}
         <Link to="/" className="flex items-center">
           <img 
             src={logoWhite} 
             alt="DRASTIKOS Logo" 
+            loading="eager"
+            decoding="async"
+            fetchPriority="high"
+            width={140}
+            height={56}
             className="h-10 sm:h-12 lg:h-14 object-contain hover:opacity-90 transition-opacity"
+            style={{ aspectRatio: "2.5/1" }}
           />
         </Link>
 
