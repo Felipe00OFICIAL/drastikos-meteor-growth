@@ -26,7 +26,7 @@ const OptimizedImage = ({
   containerClassName = "",
   ...rest
 }: OptimizedImageProps) => {
-  const [isLoaded, setIsLoaded] = useState(false);
+  const [isLoaded, setIsLoaded] = useState(priority);
   const imgRef = useRef<HTMLImageElement>(null);
 
   useEffect(() => {
@@ -49,10 +49,10 @@ const OptimizedImage = ({
       width={width}
       height={height}
       loading={loadingAttr}
-      decoding="async"
+      decoding={priority ? "sync" : "async"}
       fetchPriority={fetchPriorityAttr}
       onLoad={() => setIsLoaded(true)}
-      className={`transition-opacity duration-500 ${isLoaded ? "opacity-100" : "opacity-0"} ${className}`}
+      className={`${priority ? "" : "transition-opacity duration-300"} ${isLoaded ? "opacity-100" : "opacity-0"} ${className}`}
       style={aspectStyle}
       {...rest}
     />
