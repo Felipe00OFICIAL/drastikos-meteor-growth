@@ -34,6 +34,7 @@ const SolutionsGrid = () => {
   const solutions = [
     {
       title: "Geração de Leads",
+      image: geracaoLeadsBg,
       description: "Capture leads qualificados com estratégias comprovadas de inbound marketing.",
       features: [
         "Landing pages otimizadas",
