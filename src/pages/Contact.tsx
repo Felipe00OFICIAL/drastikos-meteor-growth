@@ -15,7 +15,7 @@ const Contact = () => {
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{ backgroundImage: `url(${contatoBg})` }}
         />
-        <div className="absolute inset-0 bg-background/60 backdrop-blur-[2px]" />
+        <div className="absolute inset-0 bg-void-950/40" />
         
         <div className="container mx-auto px-4 relative z-10">
         {/* Header da seção */}
