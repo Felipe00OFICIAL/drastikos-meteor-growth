@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import geracaoLeadsBg from "@/assets/geracao-leads-bg.jpg";
 import aumentoReceitaBg from "@/assets/aumento-receita-bg.jpg";
 import estrategiaMarcaBg from "@/assets/estrategia-marca-bg.jpg";
+import tecnologiaWebBg from "@/assets/tecnologia-web-bg.jpg";
 
 interface SolutionCardProps {
   title: string;
@@ -73,6 +74,7 @@ const SolutionsGrid = () => {
     },
     {
       title: "Tecnologia & Web",
+      image: tecnologiaWebBg,
       description: "Soluções digitais modernas que impressionam e convertem visitantes.",
       features: [
         "Sites responsivos",
