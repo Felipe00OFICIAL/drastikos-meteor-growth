@@ -1,4 +1,5 @@
-import { Users, DollarSign, Lightbulb, Cpu, ArrowRight } from "lucide-react";
+import { DollarSign, Lightbulb, Cpu, ArrowRight } from "lucide-react";
+import geracaoLeadsImg from "@/assets/geracao-leads.jpg";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
@@ -38,7 +39,7 @@ const SolutionCard = ({ icon, title, description, features }: SolutionCardProps)
 const SolutionsGrid = () => {
   const solutions = [
     {
-      icon: <Users className="w-6 h-6" />,
+      icon: <img src={geracaoLeadsImg} alt="Geração de Leads" className="w-6 h-6 rounded object-cover" />,
       title: "Geração de Leads",
       description: "Capture leads qualificados com estratégias comprovadas de inbound marketing.",
       features: [
