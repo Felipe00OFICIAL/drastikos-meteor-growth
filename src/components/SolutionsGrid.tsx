@@ -1,23 +1,17 @@
-import { DollarSign, Lightbulb, Cpu, ArrowRight } from "lucide-react";
-import geracaoLeadsImg from "@/assets/geracao-leads.jpg";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
 interface SolutionCardProps {
-  icon: React.ReactNode;
   title: string;
   description: string;
   features: string[];
 }
 
-const SolutionCard = ({ icon, title, description, features }: SolutionCardProps) => (
+const SolutionCard = ({ title, description, features }: SolutionCardProps) => (
   <div className="group relative h-full">
     {/* Card */}
     <div className="relative p-8 rounded-2xl bg-white border border-border/50 hover:border-accent/30 transition-all duration-300 hover:-translate-y-1 shadow-card hover:shadow-elegant h-full">
-      {/* Icon */}
-      <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-space-900 text-white mb-6">
-        {icon}
-      </div>
       
       {/* Content */}
       <h3 className="text-xl font-bold text-foreground mb-3 font-display">{title}</h3>
@@ -39,7 +33,6 @@ const SolutionCard = ({ icon, title, description, features }: SolutionCardProps)
 const SolutionsGrid = () => {
   const solutions = [
     {
-      icon: <img src={geracaoLeadsImg} alt="Geração de Leads" className="w-6 h-6 rounded object-cover" />,
       title: "Geração de Leads",
       description: "Capture leads qualificados com estratégias comprovadas de inbound marketing.",
       features: [
@@ -50,7 +43,6 @@ const SolutionsGrid = () => {
       ]
     },
     {
-      icon: <DollarSign className="w-6 h-6" />,
       title: "Aumento de Receita",
       description: "Maximize seu ROI com campanhas de performance e otimização contínua.",
       features: [
@@ -61,7 +53,6 @@ const SolutionsGrid = () => {
       ]
     },
     {
-      icon: <Lightbulb className="w-6 h-6" />,
       title: "Estratégia de Marca",
       description: "Construa uma identidade visual que transmite autoridade e confiança.",
       features: [
@@ -72,7 +63,6 @@ const SolutionsGrid = () => {
       ]
     },
     {
-      icon: <Cpu className="w-6 h-6" />,
       title: "Tecnologia & Web",
       description: "Soluções digitais modernas que impressionam e convertem visitantes.",
       features: [
@@ -107,7 +97,6 @@ const SolutionsGrid = () => {
           {solutions.map((solution, index) => (
             <SolutionCard 
               key={index}
-              icon={solution.icon}
               title={solution.title}
               description={solution.description}
               features={solution.features}
