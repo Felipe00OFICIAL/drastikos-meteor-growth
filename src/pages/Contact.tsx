@@ -20,7 +20,7 @@ const Contact = () => {
         <div className="container mx-auto px-4 relative z-10">
         {/* Header da seção */}
         <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
+          <h1 className="text-4xl md:text-5xl font-bold text-silver-50 mb-4">
             Entre em Contato
           </h1>
           
