@@ -1,31 +1,35 @@
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import geracaoLeadsBg from "@/assets/geracao-leads-bg.jpg";
 
 interface SolutionCardProps {
   title: string;
   description: string;
   features: string[];
+  image?: string;
 }
 
-const SolutionCard = ({ title, description, features }: SolutionCardProps) => (
+const SolutionCard = ({ title, description, features, image }: SolutionCardProps) => (
   <div className="group relative h-full">
-    {/* Card */}
-    <div className="relative p-8 rounded-2xl bg-white border border-border/50 hover:border-accent/30 transition-all duration-300 hover:-translate-y-1 shadow-card hover:shadow-elegant h-full">
-      
-      {/* Content */}
-      <h3 className="text-xl font-bold text-foreground mb-3 font-display">{title}</h3>
-      <p className="text-muted-foreground mb-6 leading-relaxed text-sm">{description}</p>
-      
-      {/* Features */}
-      <ul className="space-y-3">
-        {features.map((feature, index) => (
-          <li key={index} className="flex items-center gap-3 text-sm text-foreground/70">
-            <div className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />
-            {feature}
-          </li>
-        ))}
-      </ul>
+    <div className="relative rounded-2xl bg-white border border-border/50 hover:border-accent/30 transition-all duration-300 hover:-translate-y-1 shadow-card hover:shadow-elegant h-full overflow-hidden">
+      {image && (
+        <div className="w-full h-40 overflow-hidden">
+          <img src={image} alt={title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+        </div>
+      )}
+      <div className="p-8">
+        <h3 className="text-xl font-bold text-foreground mb-3 font-display">{title}</h3>
+        <p className="text-muted-foreground mb-6 leading-relaxed text-sm">{description}</p>
+        <ul className="space-y-3">
+          {features.map((feature, index) => (
+            <li key={index} className="flex items-center gap-3 text-sm text-foreground/70">
+              <div className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />
+              {feature}
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   </div>
 );
@@ -34,6 +38,7 @@ const SolutionsGrid = () => {
   const solutions = [
     {
       title: "Geração de Leads",
+      image: geracaoLeadsBg,
       description: "Capture leads qualificados com estratégias comprovadas de inbound marketing.",
       features: [
         "Landing pages otimizadas",
@@ -76,7 +81,6 @@ const SolutionsGrid = () => {
 
   return (
     <section className="py-10 sm:py-14 bg-secondary relative overflow-hidden">
-      {/* Background */}
       <div className="absolute inset-0 bg-grid opacity-50" />
       
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
@@ -100,6 +104,7 @@ const SolutionsGrid = () => {
               title={solution.title}
               description={solution.description}
               features={solution.features}
+              image={solution.image}
             />
           ))}
         </div>
