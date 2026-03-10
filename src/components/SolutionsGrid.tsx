@@ -50,6 +50,7 @@ const SolutionsGrid = () => {
     },
     {
       title: "Aumento de Receita",
+      image: aumentoReceitaBg,
       description: "Maximize seu ROI com campanhas de performance e otimização contínua.",
       features: [
         "Google Ads & Meta Ads",
