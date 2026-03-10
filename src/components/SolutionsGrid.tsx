@@ -33,7 +33,6 @@ const SolutionCard = ({ title, description, features }: SolutionCardProps) => (
 const SolutionsGrid = () => {
   const solutions = [
     {
-      icon: <img src={geracaoLeadsImg} alt="Geração de Leads" className="w-6 h-6 rounded object-cover" />,
       title: "Geração de Leads",
       description: "Capture leads qualificados com estratégias comprovadas de inbound marketing.",
       features: [
@@ -44,7 +43,6 @@ const SolutionsGrid = () => {
       ]
     },
     {
-      icon: <DollarSign className="w-6 h-6" />,
       title: "Aumento de Receita",
       description: "Maximize seu ROI com campanhas de performance e otimização contínua.",
       features: [
@@ -55,7 +53,6 @@ const SolutionsGrid = () => {
       ]
     },
     {
-      icon: <Lightbulb className="w-6 h-6" />,
       title: "Estratégia de Marca",
       description: "Construa uma identidade visual que transmite autoridade e confiança.",
       features: [
@@ -66,7 +63,6 @@ const SolutionsGrid = () => {
       ]
     },
     {
-      icon: <Cpu className="w-6 h-6" />,
       title: "Tecnologia & Web",
       description: "Soluções digitais modernas que impressionam e convertem visitantes.",
       features: [
