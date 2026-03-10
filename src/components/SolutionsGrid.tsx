@@ -74,6 +74,7 @@ const SolutionsGrid = () => {
     },
     {
       title: "Tecnologia & Web",
+      image: tecnologiaWebBg,
       description: "Soluções digitais modernas que impressionam e convertem visitantes.",
       features: [
         "Sites responsivos",
