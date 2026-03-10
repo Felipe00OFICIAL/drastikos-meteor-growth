@@ -8,14 +8,10 @@ interface SolutionCardProps {
   features: string[];
 }
 
-const SolutionCard = ({ icon, title, description, features }: SolutionCardProps) => (
+const SolutionCard = ({ title, description, features }: SolutionCardProps) => (
   <div className="group relative h-full">
     {/* Card */}
     <div className="relative p-8 rounded-2xl bg-white border border-border/50 hover:border-accent/30 transition-all duration-300 hover:-translate-y-1 shadow-card hover:shadow-elegant h-full">
-      {/* Icon */}
-      <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-space-900 text-white mb-6">
-        {icon}
-      </div>
       
       {/* Content */}
       <h3 className="text-xl font-bold text-foreground mb-3 font-display">{title}</h3>
