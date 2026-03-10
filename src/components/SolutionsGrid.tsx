@@ -97,7 +97,6 @@ const SolutionsGrid = () => {
           {solutions.map((solution, index) => (
             <SolutionCard 
               key={index}
-              icon={solution.icon}
               title={solution.title}
               description={solution.description}
               features={solution.features}
