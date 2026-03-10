@@ -62,6 +62,7 @@ const SolutionsGrid = () => {
     },
     {
       title: "Estratégia de Marca",
+      image: estrategiaMarcaBg,
       description: "Construa uma identidade visual que transmite autoridade e confiança.",
       features: [
         "Identidade visual completa",
