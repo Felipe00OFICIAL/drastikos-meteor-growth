@@ -4,6 +4,7 @@ import vendasOnline from "@/assets/vendas-online.png";
 import marketingImg from "@/assets/marketing-divulgacao.png";
 import visitasImg from "@/assets/ampliacao-visitas.png";
 import conteudoImg from "@/assets/gerenciamento-conteudo.png";
+import OptimizedImage from "@/components/OptimizedImage";
 
 
 interface BannerProps {
@@ -21,10 +22,13 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
     <div className={`grid md:grid-cols-2 items-center ${imageLeft ? "" : "md:[direction:rtl]"}`}>
       {/* Imagem */}
       <div className={`relative h-full min-h-[300px] md:min-h-[400px] ${imageLeft ? "order-1" : "order-2 md:order-1"}`}>
-        <img
+        <OptimizedImage
           src={image}
           alt={imageAlt}
+          aspectRatio="4/3"
+          placeholderColor="hsl(0 0% 10%)"
           className="w-full h-full object-cover"
+          containerClassName="w-full h-full"
         />
       </div>
 
@@ -71,7 +75,6 @@ const WhatYouLookingFor = () => {
           </p>
         </div>
 
-        {/* Banner 1 - Aumento de Vendas (imagem direita, texto esquerda) */}
         <Banner
           icon={<ShoppingCart className="w-6 h-6" />}
           title="Aumento de"
@@ -82,7 +85,6 @@ const WhatYouLookingFor = () => {
           imageLeft={false}
         />
 
-        {/* Banner 2 - Marketing e Divulgação (imagem esquerda, texto direita) */}
         <Banner
           icon={<Target className="w-6 h-6" />}
           title="Marketing e"
@@ -93,7 +95,6 @@ const WhatYouLookingFor = () => {
           imageLeft={true}
         />
 
-        {/* Banner 3 - Ampliação de Visitas (imagem direita, texto esquerda) */}
         <Banner
           icon={<TrendingUp className="w-6 h-6" />}
           title="Ampliação de"
@@ -104,7 +105,6 @@ const WhatYouLookingFor = () => {
           imageLeft={false}
         />
 
-        {/* Banner 4 - Gerenciamento de Conteúdo (imagem esquerda, texto direita) */}
         <Banner
           icon={<Megaphone className="w-6 h-6" />}
           title="Gerenciamento de"

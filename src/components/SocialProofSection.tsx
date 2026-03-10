@@ -1,5 +1,6 @@
 import { useEffect, useState, useRef } from "react";
 import resultadosBg from "@/assets/resultados-bg.jpg";
+import OptimizedImage from "@/components/OptimizedImage";
 
 interface StatProps {
   value: number;
@@ -67,7 +68,13 @@ const SocialProofSection = () => {
   return (
     <section className="relative py-10 sm:py-14 overflow-hidden">
       {/* Background Image */}
-      <img src={resultadosBg} alt="" className="absolute inset-0 w-full h-full object-cover" />
+      <OptimizedImage
+        src={resultadosBg}
+        alt=""
+        placeholderColor="hsl(0 0% 95%)"
+        className="absolute inset-0 w-full h-full object-cover"
+        containerClassName="absolute inset-0"
+      />
       <div className="absolute inset-0 bg-white/60" />
       
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
