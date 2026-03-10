@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import geracaoLeadsBg from "@/assets/geracao-leads-bg.jpg";
+import aumentoReceitaBg from "@/assets/aumento-receita-bg.jpg";
 
 interface SolutionCardProps {
   title: string;
@@ -49,6 +50,7 @@ const SolutionsGrid = () => {
     },
     {
       title: "Aumento de Receita",
+      image: aumentoReceitaBg,
       description: "Maximize seu ROI com campanhas de performance e otimização contínua.",
       features: [
         "Google Ads & Meta Ads",
