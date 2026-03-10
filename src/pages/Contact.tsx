@@ -33,7 +33,7 @@ const Contact = () => {
               <h2 className="text-3xl font-bold text-silver-50 mb-4">
                 Vamos conversar sobre seu projeto
               </h2>
-              <p className="text-lg text-muted-foreground mb-8">
+              <p className="text-lg text-silver-200 mb-8">
                 Nossa equipe está pronta para entender suas necessidades e criar a estratégia perfeita para sua empresa.
               </p>
             </div>
