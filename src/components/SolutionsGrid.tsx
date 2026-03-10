@@ -1,5 +1,4 @@
-import { DollarSign, Lightbulb, Cpu, ArrowRight } from "lucide-react";
-import geracaoLeadsImg from "@/assets/geracao-leads.jpg";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
