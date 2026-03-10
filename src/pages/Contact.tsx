@@ -15,12 +15,12 @@ const Contact = () => {
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{ backgroundImage: `url(${contatoBg})` }}
         />
-        <div className="absolute inset-0 bg-background/60 backdrop-blur-[2px]" />
+        <div className="absolute inset-0 bg-void-950/40" />
         
         <div className="container mx-auto px-4 relative z-10">
         {/* Header da seção */}
         <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
+          <h1 className="text-4xl md:text-5xl font-bold text-silver-50 mb-4">
             Entre em Contato
           </h1>
           
@@ -30,10 +30,10 @@ const Contact = () => {
           {/* Informações de contato centralizadas */}
           <div className="space-y-8">
             <div className="text-center">
-              <h2 className="text-3xl font-bold text-foreground mb-4">
+              <h2 className="text-3xl font-bold text-silver-50 mb-4">
                 Vamos conversar sobre seu projeto
               </h2>
-              <p className="text-lg text-muted-foreground mb-8">
+              <p className="text-lg text-silver-200 mb-8">
                 Nossa equipe está pronta para entender suas necessidades e criar a estratégia perfeita para sua empresa.
               </p>
             </div>
