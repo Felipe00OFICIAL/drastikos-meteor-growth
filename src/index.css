@@ -361,6 +361,62 @@
   background: hsl(16 100% 50%);
 }
 
+/* === SHIMMER EFFECT for titles === */
+.shimmer-light {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+}
+.shimmer-light::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    hsl(0 0% 100% / 0.4) 40%,
+    hsl(0 0% 100% / 0.6) 50%,
+    hsl(0 0% 100% / 0.4) 60%,
+    transparent 100%
+  );
+  animation: shimmer-slide 4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.shimmer-dark {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+}
+.shimmer-dark::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    hsl(0 0% 60% / 0.3) 40%,
+    hsl(0 0% 80% / 0.5) 50%,
+    hsl(0 0% 60% / 0.3) 60%,
+    transparent 100%
+  );
+  animation: shimmer-slide 4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shimmer-light::after,
+  .shimmer-dark::after {
+    animation: none;
+  }
+}
+
 /* === TEXT OUTLINE for accent text legibility === */
 .text-outline {
   text-shadow:
