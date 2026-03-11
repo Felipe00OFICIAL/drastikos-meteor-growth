@@ -68,7 +68,7 @@ const WhatYouLookingFor = () => {
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-display">
             Você está à procura de algum{" "}
-            <span className="gradient-text-gold text-outline shimmer-light">desses objetivos...?</span>
+            <span className="text-white text-outline">desses objetivos...?</span>
           </h2>
           <p className="text-lg text-white/50 max-w-2xl mx-auto">
             Identifique seu objetivo e descubra como podemos ajudar sua empresa a crescer.
