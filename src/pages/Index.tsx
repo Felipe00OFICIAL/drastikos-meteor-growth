@@ -18,9 +18,9 @@ const Index = () => {
         className="relative bg-foreground"
         style={{
           clipPath: `polygon(0 0, 100% 0, 100% calc(100% - ${DIAGONAL}px), 0 100%)`,
-          zIndex: 40,
-        }}
-      >
+          zIndex: 40
+        }}>
+        
         <HeroSection />
         <div style={{ height: `${DIAGONAL}px` }} />
       </div>
@@ -31,10 +31,10 @@ const Index = () => {
         style={{
           clipPath: `polygon(0 0, 100% ${DIAGONAL}px, 100% 100%, 0 calc(100% - ${DIAGONAL}px))`,
           marginTop: `-${DIAGONAL + 10}px`,
-          zIndex: 30,
-        }}
-      >
-        <div style={{ paddingTop: `${DIAGONAL + 20}px`, paddingBottom: `${DIAGONAL + 40}px` }}>
+          zIndex: 30
+        }}>
+        
+        <div style={{ paddingTop: `${DIAGONAL + 20}px`, paddingBottom: `${DIAGONAL + 40}px` }} className="my-0 mx-0 mb-0 border-0 border-primary-foreground mt-0">
           <SocialProofSection />
         </div>
       </div>
@@ -45,9 +45,9 @@ const Index = () => {
         style={{
           clipPath: `polygon(0 ${DIAGONAL}px, 100% 0, 100% calc(100% - ${DIAGONAL}px), 0 100%)`,
           marginTop: `-${DIAGONAL + 20}px`,
-          zIndex: 20,
-        }}
-      >
+          zIndex: 20
+        }}>
+        
         <div style={{ paddingTop: `${DIAGONAL + 40}px`, paddingBottom: `${DIAGONAL + 40}px` }}>
           <WhatYouLookingFor />
         </div>
@@ -59,17 +59,17 @@ const Index = () => {
         style={{
           clipPath: `polygon(0 0, 100% ${DIAGONAL}px, 100% 100%, 0 100%)`,
           marginTop: `-${DIAGONAL + 20}px`,
-          zIndex: 10,
-        }}
-      >
+          zIndex: 10
+        }}>
+        
         <div style={{ paddingTop: `${DIAGONAL + 40}px` }}>
           <SolutionsGrid />
           <CTASection className="my-0 mx-0 px-0 py-[12px]" />
           <Footer />
         </div>
       </div>
-    </div>
-  );
+    </div>);
+
 };
 
 export default Index;

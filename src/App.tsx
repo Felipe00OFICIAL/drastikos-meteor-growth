@@ -22,15 +22,15 @@ import ScrollToTop from "./components/ScrollToTop";
 
 const queryClient = new QueryClient();
 
-const App = () => (
-  <QueryClientProvider client={queryClient}>
+const App = () =>
+<QueryClientProvider client={queryClient}>
     <TooltipProvider>
       <Toaster />
       <Sonner />
       <BrowserRouter>
         <ScrollToTop />
         <Routes>
-          <Route path="/" element={<Index />} />
+          <Route path="/" element={<Index />} className="px-0 py-[30px]" />
           <Route path="/sobre" element={<About />} />
           <Route path="/medicos" element={<Medicos />} />
           <Route path="/advogados" element={<Advogados />} />
@@ -48,7 +48,7 @@ const App = () => (
         <WhatsAppButton />
       </BrowserRouter>
     </TooltipProvider>
-  </QueryClientProvider>
-);
+  </QueryClientProvider>;
+
 
 export default App;

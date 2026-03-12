@@ -14,13 +14,13 @@ const HeroSection = () => {
       {/* Background Image - LCP priority */}
       <div className="absolute inset-0">
         <OptimizedImage
-          src={heroBg}
-          alt=""
-          priority
-          placeholderColor="hsl(0 0% 5%)"
-          className="w-full h-full object-cover"
-          containerClassName="w-full h-full"
-        />
+        src={heroBg}
+        alt=""
+        priority
+        placeholderColor="hsl(0 0% 5%)"
+        className="w-full h-full object-cover"
+        containerClassName="w-full h-full" />
+      
       </div>
       
       {/* Ambient Glow */}
@@ -28,7 +28,7 @@ const HeroSection = () => {
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[400px] h-[200px] bg-gradient-to-t from-accent/15 via-accent/5 to-transparent blur-2xl" />
       </div>
       
-      <div className="container mx-auto px-4 sm:px-6 relative z-10 pt-20 pb-10">
+      <div className="container px-4 sm:px-6 relative z-10 pt-20 pb-10 mx-0">
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-row items-center justify-between gap-6 sm:gap-8 md:gap-12">
             
@@ -75,13 +75,13 @@ const HeroSection = () => {
                 <div className="absolute inset-0 -inset-x-8 -inset-y-8 bg-gradient-to-b from-accent/30 via-accent/10 to-transparent rounded-full blur-3xl" />
                 
                 <OptimizedImage
-                  src={meteorHero}
-                  alt="Drastikos - Impacto como meteoro"
-                  priority
-                  placeholderColor="transparent"
-                  className="relative w-20 sm:w-32 md:w-48 lg:w-64 h-auto drop-shadow-2xl"
-                  containerClassName="relative"
-                />
+                src={meteorHero}
+                alt="Drastikos - Impacto como meteoro"
+                priority
+                placeholderColor="transparent"
+                className="relative w-20 sm:w-32 md:w-48 lg:w-64 h-auto drop-shadow-2xl"
+                containerClassName="relative" />
+              
                 
                 {/* Light trail under meteor */}
                 <div className="absolute top-full left-1/2 -translate-x-1/2 w-1 h-32 bg-gradient-to-b from-accent/60 via-accent/20 to-transparent blur-sm" />
