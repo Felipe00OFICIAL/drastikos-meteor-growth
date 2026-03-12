@@ -148,20 +148,20 @@ export default {
 					'0%, 100%': { transform: 'translateY(0)' },
 					'50%': { transform: 'translateY(-15px)' }
 				},
-			'glow-pulse': {
-				'0%, 100%': { boxShadow: '0 0 20px hsl(16 100% 50% / 0.3)' },
-				'50%': { boxShadow: '0 0 50px hsl(16 100% 50% / 0.5)' }
+		'glow-pulse': {
+			'0%, 100%': { boxShadow: '0 0 20px hsl(174 72% 40% / 0.3)' },
+			'50%': { boxShadow: '0 0 50px hsl(270 50% 45% / 0.5)' }
+		},
+		'ignition': {
+			'0%, 100%': { 
+				boxShadow: '0 0 30px hsl(174 72% 40% / 0.4), 0 0 60px hsl(270 50% 45% / 0.2)',
+				transform: 'scale(1)'
 			},
-			'ignition': {
-				'0%, 100%': { 
-					boxShadow: '0 0 30px hsl(16 100% 50% / 0.4), 0 0 60px hsl(16 100% 50% / 0.2)',
-					transform: 'scale(1)'
-				},
-				'50%': { 
-					boxShadow: '0 0 50px hsl(16 100% 50% / 0.6), 0 0 100px hsl(16 100% 50% / 0.3)',
-					transform: 'scale(1.02)'
-				}
+			'50%': { 
+				boxShadow: '0 0 50px hsl(174 72% 40% / 0.6), 0 0 100px hsl(270 50% 45% / 0.3)',
+				transform: 'scale(1.02)'
 			}
+		}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
