@@ -17,10 +17,10 @@ interface BannerProps {
 }
 
 const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, imageLeft = false }: BannerProps) => (
-  <div className="relative rounded-3xl overflow-hidden mb-8 max-w-6xl mx-auto border border-foreground/10">
+  <div className="relative rounded-2xl overflow-hidden mb-4 max-w-3xl mx-auto border border-foreground/10">
     <div className={`grid md:grid-cols-2 items-center ${imageLeft ? "" : "md:[direction:rtl]"}`}>
       {/* Imagem */}
-      <div className={`relative h-full min-h-[300px] md:min-h-[400px] ${imageLeft ? "order-1" : "order-2 md:order-1"}`}>
+      <div className={`relative h-full min-h-[150px] md:min-h-[200px] ${imageLeft ? "order-1" : "order-2 md:order-1"}`}>
         <OptimizedImage
           src={image}
           alt={imageAlt}
@@ -32,22 +32,22 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
       </div>
 
       {/* Texto */}
-      <div className={`p-8 sm:p-12 lg:p-16 relative z-10 ${imageLeft ? "order-2" : "order-1 md:order-2"} [direction:ltr]`}>
-        <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-accent/20 to-accent/5 border border-accent/20 mb-6">
+      <div className={`p-4 sm:p-6 lg:p-8 relative z-10 ${imageLeft ? "order-2" : "order-1 md:order-2"} [direction:ltr]`}>
+        <div className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-gradient-to-br from-accent/20 to-accent/5 border border-accent/20 mb-3">
           <div className="text-accent">{icon}</div>
         </div>
-        <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
+        <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-foreground mb-2 font-display">
           {title} {titleHighlight}
         </h3>
-        <p className="text-muted-foreground text-base sm:text-lg leading-relaxed mb-6">
+        <p className="text-muted-foreground text-xs sm:text-sm leading-relaxed mb-3">
           {description}
         </p>
         <Link
           to="/servicos"
-          className="inline-flex items-center gap-2 px-6 py-3 rounded-xl gradient-cta text-white font-semibold text-sm hover:shadow-glow transition-all duration-300 group"
+          className="inline-flex items-center gap-2 px-4 py-2 rounded-lg gradient-cta text-white font-semibold text-xs hover:shadow-glow transition-all duration-300 group"
         >
           Saiba mais
-          <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+          <ArrowRight className="w-3 h-3 group-hover:translate-x-1 transition-transform" />
         </Link>
       </div>
     </div>
