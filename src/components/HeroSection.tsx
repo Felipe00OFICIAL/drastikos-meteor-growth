@@ -10,7 +10,7 @@ const HeroSection = () => {
   const handleWhatsAppClick = () => {
     openWhatsApp("Olá! Quero acelerar meus resultados com a Drastikos!", "hero_cta");
   };
-  return <section className="relative min-h-[50vh] flex items-center justify-center overflow-hidden">
+  return <section className="relative min-h-[65vh] flex items-center justify-center overflow-hidden">
       {/* Background Image - LCP priority */}
       <div className="absolute inset-0">
         <OptimizedImage
