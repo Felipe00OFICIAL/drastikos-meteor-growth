@@ -280,10 +280,10 @@
 
 @keyframes glow-pulse {
   0%, 100% {
-    box-shadow: 0 0 20px hsl(16 100% 50% / 0.3);
+    box-shadow: 0 0 20px hsl(174 72% 40% / 0.3);
   }
   50% {
-    box-shadow: 0 0 50px hsl(16 100% 50% / 0.5);
+    box-shadow: 0 0 50px hsl(270 50% 45% / 0.5);
   }
 }
 
