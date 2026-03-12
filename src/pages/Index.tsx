@@ -34,8 +34,8 @@ const Index = () => {
           zIndex: 30
         }}>
         
-        <div style={{ paddingTop: `${DIAGONAL + 20}px`, paddingBottom: `${DIAGONAL + 40}px` }} className="my-0 mx-0 mb-0 border-0 border-primary-foreground mt-0">
-          <SocialProofSection />
+        <div style={{ paddingTop: `${DIAGONAL + 20}px`, paddingBottom: `${DIAGONAL + 40}px` }} className="mb-0 border-0 mt-0 mx-px my-px mr-0 px-0 py-0 pt-[2px] border-primary">
+          <SocialProofSection className="mx-[54px]" />
         </div>
       </div>
 
