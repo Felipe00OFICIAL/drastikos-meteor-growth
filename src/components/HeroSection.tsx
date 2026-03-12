@@ -10,7 +10,7 @@ const HeroSection = () => {
   const handleWhatsAppClick = () => {
     openWhatsApp("Olá! Quero acelerar meus resultados com a Drastikos!", "hero_cta");
   };
-  return <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+  return <section className="relative min-h-[50vh] flex items-center justify-center overflow-hidden">
       {/* Background Image - LCP priority */}
       <div className="absolute inset-0">
         <OptimizedImage
@@ -28,20 +28,20 @@ const HeroSection = () => {
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[400px] h-[200px] bg-gradient-to-t from-accent/15 via-accent/5 to-transparent blur-2xl" />
       </div>
       
-      <div className="container mx-auto px-4 sm:px-6 relative z-10 pt-28 pb-20">
-        <div className="max-w-5xl mx-auto">
-          <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+      <div className="container mx-auto px-4 sm:px-6 relative z-10 pt-20 pb-10">
+        <div className="max-w-4xl mx-auto">
+          <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-10">
             
             {/* Content */}
             <div className="flex-1 text-center lg:text-left">
               {/* Badge */}
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/90 text-sm font-medium mb-8">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-dark text-white/90 text-xs font-medium mb-4">
                 <span className="w-2 h-2 rounded-full bg-accent" />
                 <span>Maior STARTUP de Marketing do Brasil</span>
               </div>
 
               {/* Main Heading */}
-              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-[1.1] mb-6 font-display tracking-tight">
+              <h1 className="text-xl sm:text-2xl md:text-2xl lg:text-3xl font-bold text-white leading-[1.1] mb-3 font-display tracking-tight">
                 Agência de Marketing Digital Drastikos:{" "}
                 <span className="gradient-text-gold text-outline">
                   Impactante como um Meteoro
@@ -49,19 +49,19 @@ const HeroSection = () => {
               </h1>
               
               {/* Subheading */}
-              <p className="text-lg text-black max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed sm:text-sm">
+              <p className="text-sm text-black max-w-xl mx-auto lg:mx-0 mb-4 leading-relaxed">
                 Tenha um time completo de Marketing por apenas{" "}
-                <span className="text-accent font-bold text-2xl sm:text-3xl text-outline">R$ 199,99</span>
+                <span className="text-accent font-bold text-lg sm:text-xl text-outline">R$ 199,99</span>
                 <span className="text-black"> /mês</span>
               </p>
 
               {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                <Button size="lg" className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-8 py-6 text-lg font-semibold group animate-ignition" onClick={handleWhatsAppClick}>
+                <Button size="default" className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 py-3 text-sm font-semibold group animate-ignition" onClick={handleWhatsAppClick}>
                   Quero Acelerar Meus Resultados
-                  <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Button>
-                <Button variant="outline" size="lg" className="border-0 px-8 py-6 text-lg" asChild>
+                <Button variant="outline" size="default" className="border-0 px-6 py-3 text-sm" asChild>
                   <Link to="/servicos" className="text-black bg-[#f2f2f2] rounded-full no-underline hover:bg-[#f2f2f2]">
                     Conheça Nossos Serviços
                   </Link>
@@ -69,7 +69,7 @@ const HeroSection = () => {
               </div>
 
               {/* Trust Badge */}
-              <p className="mt-8 text-foreground text-sm">
+              <p className="mt-4 text-foreground text-xs">
                 ✓ Sem compromisso &nbsp;&nbsp; ✓ Resposta em 24h &nbsp;&nbsp; ✓ +150 clientes
               </p>
             </div>
@@ -86,7 +86,7 @@ const HeroSection = () => {
                   alt="Drastikos - Impacto como meteoro"
                   priority
                   placeholderColor="transparent"
-                  className="relative w-48 sm:w-56 md:w-64 lg:w-80 h-auto drop-shadow-2xl"
+                  className="relative w-28 sm:w-32 md:w-36 lg:w-44 h-auto drop-shadow-2xl"
                   containerClassName="relative"
                 />
                 
