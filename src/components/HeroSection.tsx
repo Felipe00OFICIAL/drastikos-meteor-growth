@@ -43,7 +43,7 @@ const HeroSection = () => {
               {/* Main Heading */}
               <h1 className="font-bold text-white leading-[1.15] mb-3 font-display tracking-tight">
                 <span className="block text-lg sm:text-xl md:text-2xl lg:text-3xl">Agência de Marketing Digital Drastikos:</span>
-                <span className="block gradient-text-gold text-outline text-sm sm:text-base md:text-lg lg:text-xl mt-1 font-normal" style={{ fontFamily: "'Montserrat', sans-serif" }}>
+                <span className="block text-white text-sm sm:text-base md:text-lg lg:text-xl mt-1 font-normal" style={{ fontFamily: "'Montserrat', sans-serif" }}>
                   Impactante como um Meteoro
                 </span>
               </h1>
