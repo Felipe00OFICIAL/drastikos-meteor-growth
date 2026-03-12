@@ -49,10 +49,10 @@ const HeroSection = () => {
               </h1>
               
               {/* Subheading */}
-              <p className="text-sm text-black max-w-xl mx-auto sm:mx-0 mb-4 leading-relaxed">
+              <p className="text-sm text-white/80 max-w-xl mx-auto sm:mx-0 mb-4 leading-relaxed">
                 Tenha um time completo de Marketing por apenas{" "}
                 <span className="text-accent font-bold text-lg sm:text-xl text-outline">R$ 199,99</span>
-                <span className="text-black"> /mês</span>
+                <span className="text-white/80"> /mês</span>
               </p>
 
               {/* CTA Buttons */}
@@ -62,14 +62,14 @@ const HeroSection = () => {
                   <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Button>
                 <Button variant="outline" size="default" className="border-0 px-6 py-3 text-sm" asChild>
-                  <Link to="/servicos" className="text-black bg-[#f2f2f2] rounded-full no-underline hover:bg-[#f2f2f2]">
+                  <Link to="/servicos" className="text-white bg-white/10 rounded-full no-underline hover:bg-white/20">
                     Conheça Nossos Serviços
                   </Link>
                 </Button>
               </div>
 
               {/* Trust Badge */}
-              <p className="mt-4 text-foreground text-xs">
+              <p className="mt-4 text-white/60 text-xs">
                 ✓ Sem compromisso &nbsp;&nbsp; ✓ Resposta em 24h &nbsp;&nbsp; ✓ +150 clientes
               </p>
             </div>
