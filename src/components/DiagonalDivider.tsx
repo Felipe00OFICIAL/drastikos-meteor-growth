@@ -54,9 +54,15 @@ const DiagonalDivider = ({
         preserveAspectRatio="none"
       >
         {direction === "left-to-right" ? (
-          <polygon points="0,100 100,0 100,100" fill={bottomColor} />
+          <>
+            <polygon points="0,100 100,0 100,100" fill={bottomColor} />
+            <line x1="0" y1="100" x2="100" y2="0" stroke="white" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />
+          </>
         ) : (
-          <polygon points="0,0 100,100 0,100" fill={bottomColor} />
+          <>
+            <polygon points="0,0 100,100 0,100" fill={bottomColor} />
+            <line x1="0" y1="0" x2="100" y2="100" stroke="white" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />
+          </>
         )}
       </svg>
     </div>
