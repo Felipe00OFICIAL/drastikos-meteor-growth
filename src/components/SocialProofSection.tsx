@@ -58,10 +58,10 @@ const SocialProofSection = () => {
     <section className="relative py-10 sm:py-14 overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-8">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-display">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display">
             Resultados que <span className="text-accent text-outline">Impressionam</span>
           </h2>
-          <p className="text-lg text-white/60 max-w-2xl mx-auto">
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Números que comprovam nossa excelência em transformar marcas e impulsionar negócios.
           </p>
         </div>
