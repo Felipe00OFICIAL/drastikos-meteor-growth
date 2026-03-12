@@ -58,6 +58,9 @@ const About = () => {
         </div>
       </section>
 
+      {/* Marcos de Impacto Timeline */}
+      <ImpactTimeline />
+
       {/* Missão, Visão, Compromissos */}
       <section className="py-16 text-primary-foreground bg-slate-50">
         <div className="container mx-auto px-4">
