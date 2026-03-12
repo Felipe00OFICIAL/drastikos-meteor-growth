@@ -23,7 +23,7 @@ interface GradientTextProps extends HTMLAttributes<HTMLDivElement> {
 export function GradientText({
   children,
   className,
-  colors = ["#ffaa40", "#9c40ff", "#ffaa40"],
+  colors = ["#1a9988", "#7c3aed", "#1a9988"],
   animationSpeed = 8,
   showBorder = false,
   ...props
