@@ -37,7 +37,7 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
           <div className="text-accent">{icon}</div>
         </div>
         <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
-          {title} <span className="text-foreground text-outline">{titleHighlight}</span>
+          {title} {titleHighlight}
         </h3>
         <p className="text-muted-foreground text-base sm:text-lg leading-relaxed mb-6">
           {description}
