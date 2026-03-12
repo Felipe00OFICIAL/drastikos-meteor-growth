@@ -12,28 +12,28 @@ const Index = () => {
     <div className="min-h-screen overflow-hidden">
       <Header />
 
-      {/* Hero: flat top, diagonal bottom descending L→R */}
-      <DiagonalSection variant="hero" parallaxSpeed={0.08}>
+      {/* Hero: flat top, diagonal bottom L→R */}
+      <DiagonalSection variant="hero" parallaxSpeed={0.06} zIndex={5}>
         <HeroSection />
       </DiagonalSection>
 
-      {/* Social Proof: diagonal top + bottom ascending R→L */}
-      <DiagonalSection variant="right-to-left" parallaxSpeed={0.12}>
+      {/* Social Proof: even pattern */}
+      <DiagonalSection variant="even" parallaxSpeed={0.1} zIndex={4}>
         <SocialProofSection />
       </DiagonalSection>
 
-      {/* What You Looking For: inverted diagonal */}
-      <DiagonalSection variant="left-to-right" parallaxSpeed={0.1}>
+      {/* What You Looking For: odd pattern (inverted) */}
+      <DiagonalSection variant="odd" parallaxSpeed={0.08} zIndex={3}>
         <WhatYouLookingFor />
       </DiagonalSection>
 
-      {/* Solutions Grid: zigzag continues */}
-      <DiagonalSection variant="right-to-left" parallaxSpeed={0.12}>
+      {/* Solutions Grid: even pattern */}
+      <DiagonalSection variant="even" parallaxSpeed={0.1} zIndex={2}>
         <SolutionsGrid />
       </DiagonalSection>
 
-      {/* CTA + Footer: flat, no diagonal */}
-      <div className="-mt-[40px] relative z-20">
+      {/* CTA + Footer */}
+      <div className="-mt-[80px] relative z-[1] pt-20">
         <CTASection className="my-0 mx-0 px-0 py-[12px]" />
         <Footer />
       </div>

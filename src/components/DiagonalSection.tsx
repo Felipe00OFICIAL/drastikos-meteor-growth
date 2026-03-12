@@ -1,57 +1,53 @@
 import { ReactNode } from "react";
 import { useParallax } from "@/hooks/use-parallax";
 
-type DiagonalVariant = "hero" | "left-to-right" | "right-to-left" | "flat";
+type DiagonalVariant = "hero" | "even" | "odd";
 
 interface DiagonalSectionProps {
   children: ReactNode;
   variant: DiagonalVariant;
   className?: string;
   parallaxSpeed?: number;
+  zIndex?: number;
 }
 
-/**
- * Wraps a section with diagonal clip-path dividers and parallax.
- * 
- * Variants control the diagonal directions:
- * - hero: flat top, diagonal bottom (left high → right low)
- * - left-to-right: diagonal top matching previous, diagonal bottom (right high → left low)  
- * - right-to-left: inverted diagonal top, diagonal bottom (left high → right low)
- * - flat: no diagonals
- */
 const DiagonalSection = ({
   children,
   variant,
   className = "",
   parallaxSpeed = 0.15,
+  zIndex = 1,
 }: DiagonalSectionProps) => {
   const { ref, offset } = useParallax(parallaxSpeed);
 
+  // Use SVG-style polygon clip-paths with ~5% angle height
   const clipPaths: Record<DiagonalVariant, string> = {
-    hero: "polygon(0 0, 100% 0, 100% calc(100% - 60px), 0 100%)",
-    "left-to-right": "polygon(0 0, 100% 60px, 100% 100%, 0 calc(100% - 60px))",
-    "right-to-left": "polygon(0 60px, 100% 0, 100% calc(100% - 60px), 0 100%)",
-    flat: "none",
+    // Hero: flat top, angled bottom (left full height, right shorter)
+    hero: "polygon(0 0, 100% 0, 100% calc(100% - 80px), 0 100%)",
+    // Even sections (2nd, 4th): top-left is cut, bottom-right is cut
+    even: "polygon(0 0, 100% 80px, 100% 100%, 0 calc(100% - 80px))",
+    // Odd sections (3rd): top-right is cut, bottom-left is cut  
+    odd: "polygon(0 80px, 100% 0, 100% calc(100% - 80px), 0 100%)",
   };
-
-  const overlapMargin = variant === "hero" ? "" : "-mt-[40px]";
-  const paddingCompensation = variant === "hero" ? "pb-32" : "py-32";
 
   return (
     <div
       ref={ref}
-      className={`relative ${overlapMargin} ${className}`}
-      style={{ zIndex: variant === "hero" ? 10 : undefined }}
+      className={`relative ${variant !== "hero" ? "-mt-[80px]" : ""} ${className}`}
+      style={{ zIndex, position: "relative" }}
     >
       <div
-        className={`relative ${paddingCompensation}`}
+        className="relative"
         style={{
           clipPath: clipPaths[variant],
-          transform: `translateY(${offset * 0.1}px)`,
+          transform: `translateY(${offset * 0.08}px)`,
           willChange: "transform",
         }}
       >
-        {children}
+        {/* Extra padding to keep content away from clipped edges */}
+        <div className={variant === "hero" ? "pb-20" : "pt-24 pb-24"}>
+          {children}
+        </div>
       </div>
     </div>
   );
