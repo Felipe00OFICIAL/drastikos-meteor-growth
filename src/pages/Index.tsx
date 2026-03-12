@@ -78,7 +78,20 @@ const Index = () => {
       {/* === Section 5: CTA + Footer — WHITE bg === */}
       <div className="bg-background">
         <CTASection className="my-0 mx-0 px-0 py-[12px]" />
-        <Footer />
+      </div>
+
+      {/* Diagonal white line between CTA and Footer */}
+      <div className="relative bg-foreground">
+        <svg
+          className="absolute top-0 left-0 w-full pointer-events-none"
+          style={{ height: `${DIAGONAL + 2}px` }}
+          preserveAspectRatio="none"
+        >
+          <line x1="0" y1="0" x2="100%" y2="100%" stroke="white" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />
+        </svg>
+        <div style={{ clipPath: `polygon(0 ${DIAGONAL}px, 100% 0, 100% 100%, 0 100%)` }}>
+          <Footer />
+        </div>
       </div>
     </div>);
 
