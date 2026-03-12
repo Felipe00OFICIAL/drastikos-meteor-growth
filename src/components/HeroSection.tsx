@@ -29,11 +29,11 @@ const HeroSection = () => {
       </div>
       
       <div className="container mx-auto px-4 sm:px-6 relative z-10 pt-20 pb-10">
-        <div className="max-w-4xl mx-auto">
-          <div className="flex flex-col sm:flex-row items-center gap-6 sm:gap-10">
+        <div className="max-w-6xl mx-auto">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-8 md:gap-12">
             
-            {/* Content */}
-            <div className="flex-1 text-center sm:text-left">
+            {/* Content - Left */}
+            <div className="flex-1 text-center md:text-left">
               {/* Badge */}
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-dark text-white/90 text-xs font-medium mb-4">
                 <span className="w-2 h-2 rounded-full bg-accent" />
@@ -41,7 +41,7 @@ const HeroSection = () => {
               </div>
 
               {/* Main Heading */}
-              <h1 className="text-xl sm:text-2xl md:text-2xl lg:text-3xl font-bold text-white leading-[1.1] mb-3 font-display tracking-tight">
+              <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white leading-[1.1] mb-3 font-display tracking-tight">
                 Agência de Marketing Digital Drastikos:{" "}
                 <span className="gradient-text-gold text-outline">
                   Impactante como um Meteoro
@@ -49,14 +49,14 @@ const HeroSection = () => {
               </h1>
               
               {/* Subheading */}
-              <p className="text-sm text-white/80 max-w-xl mx-auto sm:mx-0 mb-4 leading-relaxed">
+              <p className="text-sm md:text-base text-white/80 max-w-xl mx-auto md:mx-0 mb-4 leading-relaxed">
                 Tenha um time completo de Marketing por apenas{" "}
                 <span className="text-accent font-bold text-lg sm:text-xl text-outline">R$ 199,99</span>
                 <span className="text-white/80"> /mês</span>
               </p>
 
               {/* CTA Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4 justify-center sm:justify-start">
+              <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
                 <Button size="default" className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 py-3 text-sm font-semibold group animate-ignition" onClick={handleWhatsAppClick}>
                   Quero Acelerar Meus Resultados
                   <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -74,19 +74,18 @@ const HeroSection = () => {
               </p>
             </div>
 
-            {/* Meteor Visual */}
+            {/* Meteor Visual - Right */}
             <div className="flex-shrink-0">
               <div className="relative">
                 {/* Glow behind meteor */}
                 <div className="absolute inset-0 -inset-x-8 -inset-y-8 bg-gradient-to-b from-accent/30 via-accent/10 to-transparent rounded-full blur-3xl" />
                 
-                {/* Meteor Image - also LCP */}
                 <OptimizedImage
                   src={meteorHero}
                   alt="Drastikos - Impacto como meteoro"
                   priority
                   placeholderColor="transparent"
-                  className="relative w-28 sm:w-32 md:w-36 lg:w-44 h-auto drop-shadow-2xl"
+                  className="relative w-36 sm:w-44 md:w-52 lg:w-64 h-auto drop-shadow-2xl"
                   containerClassName="relative"
                 />
                 
