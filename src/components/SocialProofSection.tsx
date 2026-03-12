@@ -39,11 +39,11 @@ const AnimatedCounter = ({ end, duration = 2000 }: { end: number; duration?: num
 
 const StatItem = ({ value, suffix, label }: StatProps) => (
   <div className="text-center group">
-    <div className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-2 font-display tracking-tight">
+    <div className="text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-2 font-display tracking-tight">
       <AnimatedCounter end={value} />
       <span className="text-accent">{suffix}</span>
     </div>
-    <p className="text-white/60 font-medium text-sm sm:text-base tracking-wide uppercase">{label}</p>
+    <p className="text-muted-foreground font-medium text-sm sm:text-base tracking-wide uppercase">{label}</p>
   </div>
 );
 
