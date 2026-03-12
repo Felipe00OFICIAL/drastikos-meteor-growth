@@ -57,18 +57,18 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
 const WhatYouLookingFor = () => {
   return (
     <section className="relative py-10 sm:py-14 overflow-hidden">
-      <div className="absolute inset-0 bg-grid opacity-50" />
+      <div className="absolute inset-0 bg-grid-dark opacity-20" />
 
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-8">
-          <span className="inline-block px-4 py-2 rounded-full bg-foreground/10 text-accent text-sm font-medium mb-4 border border-accent/20">
+          <span className="inline-block px-4 py-2 rounded-full bg-white/10 text-accent text-sm font-medium mb-4 border border-accent/20">
             Soluções Personalizadas
           </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-display">
             Você está à procura de algum{" "}
-            <span className="text-foreground text-outline">desses objetivos...?</span>
+            <span className="text-white text-outline">desses objetivos...?</span>
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-white/60 max-w-2xl mx-auto">
             Identifique seu objetivo e descubra como podemos ajudar sua empresa a crescer.
           </p>
         </div>
