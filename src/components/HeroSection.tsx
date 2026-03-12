@@ -33,7 +33,7 @@ const HeroSection = () => {
           <div className="flex flex-col md:flex-row items-center justify-between gap-8 md:gap-12">
             
             {/* Content - Left */}
-            <div className="flex-1 text-center md:text-left">
+            <div className="flex-1 text-left">
               {/* Badge */}
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-dark text-white/90 text-xs font-medium mb-4">
                 <span className="w-2 h-2 rounded-full bg-accent" />
@@ -41,7 +41,7 @@ const HeroSection = () => {
               </div>
 
               {/* Main Heading */}
-              <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white leading-[1.1] mb-3 font-display tracking-tight">
+              <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-white leading-[1.15] mb-3 font-display tracking-tight">
                 Agência de Marketing Digital Drastikos:{" "}
                 <span className="gradient-text-gold text-outline">
                   Impactante como um Meteoro
@@ -49,14 +49,14 @@ const HeroSection = () => {
               </h1>
               
               {/* Subheading */}
-              <p className="text-sm md:text-base text-white/80 max-w-xl mx-auto md:mx-0 mb-4 leading-relaxed">
+              <p className="text-xs md:text-sm text-white/80 max-w-xl mb-4 leading-relaxed">
                 Tenha um time completo de Marketing por apenas{" "}
-                <span className="text-accent font-bold text-lg sm:text-xl text-outline">R$ 199,99</span>
+                <span className="text-accent font-bold text-base sm:text-lg text-outline">R$ 199,99</span>
                 <span className="text-white/80"> /mês</span>
               </p>
 
               {/* CTA Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start items-center md:items-start">
+              <div className="flex flex-col sm:flex-row gap-4 items-start">
                 <Button size="default" className="w-full sm:w-auto gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 py-3 text-sm font-semibold group animate-ignition" onClick={handleWhatsAppClick}>
                   Quero Acelerar Meus Resultados
                   <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
