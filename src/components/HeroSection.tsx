@@ -28,9 +28,9 @@ const HeroSection = () => {
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[400px] h-[200px] bg-gradient-to-t from-accent/15 via-accent/5 to-transparent blur-2xl" />
       </div>
       
-      <div className="container mx-auto px-4 sm:px-6 relative z-10 pt-28 pb-20">
-        <div className="max-w-5xl mx-auto">
-          <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+      <div className="container mx-auto px-4 sm:px-6 relative z-10 pt-20 pb-10">
+        <div className="max-w-4xl mx-auto">
+          <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-10">
             
             {/* Content */}
             <div className="flex-1 text-center lg:text-left">
