@@ -63,8 +63,7 @@ const WhatYouLookingFor = () => {
             Soluções Personalizadas
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display">
-            Você está à procura de algum{" "}
-            <span className="text-foreground text-outline">desses objetivos...?</span>
+            Você está à procura de algum desses objetivos...?
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Identifique seu objetivo e descubra como podemos ajudar sua empresa a crescer.
