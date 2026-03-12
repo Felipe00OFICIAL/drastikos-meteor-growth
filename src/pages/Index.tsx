@@ -13,9 +13,9 @@ const Index = () => {
       <Header />
       <HeroSection />
 
-      {/* Hero (dark/image) → Social Proof (white-ish) */}
+      {/* Hero (warm sunset bottom) → Social Proof (white-ish) */}
       <DiagonalDivider
-        topColor="hsl(210 30% 40%)"
+        topColor="hsl(25 60% 75%)"
         bottomColor="hsl(0 0% 100%)"
         direction="left-to-right"
         parallaxSpeed={0.12}
