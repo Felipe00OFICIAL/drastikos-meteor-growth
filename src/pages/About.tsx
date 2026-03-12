@@ -5,31 +5,6 @@ import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
 
 const About = () => {
-  const timeline = [{
-    year: "2019",
-    title: "Fundação",
-    description: "Drastikos nasce com a missão de democratizar o marketing digital"
-  }, {
-    year: "2020",
-    title: "Primeiro Marco",
-    description: "100 Projetos realizados e mais de R$ 85 Mil de orçamentos economizados"
-  }, {
-    year: "2021",
-    title: "Expansão",
-    description: "Chegamos a 250 Projetos realizados e crescimento acelerado"
-  }, {
-    year: "2022",
-    title: "Reconhecimento",
-    description: "91% de Feedback Positivos"
-  }, {
-    year: "2023",
-    title: "Investimento",
-    description: "Ampliação e contratações para solidificação de resultados"
-  }, {
-    year: "2024",
-    title: "Futuro",
-    description: "Aquisição de novas tecnologias e + 300 Projetos realizados"
-  }];
   const authorityStats = [{
     value: "50+",
     label: "Especialistas"
