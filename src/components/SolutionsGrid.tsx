@@ -83,8 +83,7 @@ const SolutionsGrid = () => {
             Metodologia
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-display">
-            Como fazemos sua marca{" "}
-            <span className="gradient-text text-outline">decolar</span>
+            Como fazemos sua marca decolar
           </h2>
           <p className="text-lg text-white/50 max-w-2xl mx-auto">
             Soluções completas de marketing digital para impulsionar seu negócio ao próximo nível.
