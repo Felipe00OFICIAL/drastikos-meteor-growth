@@ -66,57 +66,18 @@ const About = () => {
       {/* Nossa Jornada */}
        <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
             <span className="text-foreground">Nossa Jornada</span>
           </h2>
           
-          <div className="relative max-w-4xl mx-auto">
-            {/* Grid layout: image center, years around */}
-            <div className="grid grid-cols-3 grid-rows-3 gap-4 md:gap-6 items-center">
-              {/* Left column: 2019 (top-left), 2020 (bottom-left) */}
-              <div className="flex flex-col gap-8">
-                <div className="text-center md:text-right">
-                  <span className="text-2xl md:text-3xl font-bold text-foreground">{timeline[0].year}</span>
-                  <h3 className="text-sm font-bold text-accent mt-1">{timeline[0].title}</h3>
-                  <p className="text-muted-foreground text-xs mt-1">{timeline[0].description}</p>
-                </div>
-                <div className="text-center md:text-right">
-                  <span className="text-2xl md:text-3xl font-bold text-foreground">{timeline[1].year}</span>
-                  <h3 className="text-sm font-bold text-accent mt-1">{timeline[1].title}</h3>
-                  <p className="text-muted-foreground text-xs mt-1">{timeline[1].description}</p>
-                </div>
-              </div>
-
-              {/* Center: top items (2021, 2022, 2023) + image */}
-              <div className="flex flex-col items-center gap-4 row-span-3">
-                <div className="flex gap-4 md:gap-6 justify-center flex-wrap">
-                  {[2, 3, 4].map((i) => (
-                    <div key={i} className="text-center">
-                      <span className="text-lg md:text-2xl font-bold text-foreground">{timeline[i].year}</span>
-                      <h3 className="text-xs font-bold text-accent mt-1">{timeline[i].title}</h3>
-                      <p className="text-muted-foreground text-[10px] mt-1 max-w-[120px]">{timeline[i].description}</p>
-                    </div>
-                  ))}
-                </div>
-                
-                <OptimizedImage
-                  src={nossaJornadaBg}
-                  alt="Nossa Jornada Drastikos"
-                  placeholderColor="hsl(0 0% 95%)"
-                  className="w-full max-w-sm rounded-2xl shadow-elegant object-contain"
-                  containerClassName="w-full flex justify-center"
-                />
-              </div>
-
-              {/* Right column: 2024 */}
-              <div className="flex flex-col justify-center">
-                <div className="text-center md:text-left">
-                  <span className="text-2xl md:text-3xl font-bold text-foreground">{timeline[5].year}</span>
-                  <h3 className="text-sm font-bold text-accent mt-1">{timeline[5].title}</h3>
-                  <p className="text-muted-foreground text-xs mt-1">{timeline[5].description}</p>
-                </div>
-              </div>
-            </div>
+          <div className="flex justify-center">
+            <OptimizedImage
+              src={nossaJornadaBg}
+              alt="Nossa Jornada Drastikos"
+              placeholderColor="hsl(0 0% 95%)"
+              className="w-full max-w-2xl rounded-2xl shadow-elegant object-contain"
+              containerClassName="w-full flex justify-center"
+            />
           </div>
         </div>
       </section>
