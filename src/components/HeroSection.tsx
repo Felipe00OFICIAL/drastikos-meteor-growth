@@ -91,8 +91,6 @@ const HeroSection = () => {
         </div>
       </div>
 
-      {/* Bottom Gradient Fade */}
-      <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-background to-transparent border-none rounded-none shadow-none bg-black/0 text-white my-[240px]" />
     </section>;
 };
 export default HeroSection;
