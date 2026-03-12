@@ -56,7 +56,7 @@ const HeroSection = () => {
               </p>
 
               {/* CTA Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+              <div className="flex flex-col sm:flex-row gap-4 justify-center sm:justify-start">
                 <Button size="default" className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 py-3 text-sm font-semibold group animate-ignition" onClick={handleWhatsAppClick}>
                   Quero Acelerar Meus Resultados
                   <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
