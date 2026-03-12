@@ -77,11 +77,11 @@ const Index = () => {
 
       {/* === Section 5: CTA + Footer — WHITE bg === */}
       <div className="bg-background">
-        <CTASection className="my-0 mx-0 px-0 py-[12px]" />
+        <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
       </div>
 
       {/* Diagonal white line between CTA and Footer */}
-      <div className="relative my-[31px] py-[35px] bg-primary-foreground">
+      <div className="relative bg-primary-foreground my-0 py-0">
         <svg
           className="absolute top-0 left-0 w-full pointer-events-none"
           style={{ height: `${DIAGONAL + 2}px` }}
