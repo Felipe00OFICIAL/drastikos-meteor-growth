@@ -30,7 +30,7 @@ const App = () =>
       <BrowserRouter>
         <ScrollToTop />
         <Routes>
-          <Route path="/" element={<Index />} className="bg-primary" />
+          <Route path="/" element={<Index />} />
           <Route path="/sobre" element={<About />} />
           <Route path="/medicos" element={<Medicos />} />
           <Route path="/advogados" element={<Advogados />} />
