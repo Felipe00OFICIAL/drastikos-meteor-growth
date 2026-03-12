@@ -56,12 +56,12 @@ const HeroSection = () => {
               </p>
 
               {/* CTA Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-                <Button size="default" className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 py-3 text-sm font-semibold group animate-ignition" onClick={handleWhatsAppClick}>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start items-center md:items-start">
+                <Button size="default" className="w-full sm:w-auto gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 py-3 text-sm font-semibold group animate-ignition" onClick={handleWhatsAppClick}>
                   Quero Acelerar Meus Resultados
                   <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Button>
-                <Button variant="outline" size="default" className="border-0 px-6 py-3 text-sm" asChild>
+                <Button variant="outline" size="default" className="w-full sm:w-auto border-0 px-6 py-3 text-sm" asChild>
                   <Link to="/servicos" className="text-white bg-white/10 rounded-full no-underline hover:bg-white/20">
                     Conheça Nossos Serviços
                   </Link>
