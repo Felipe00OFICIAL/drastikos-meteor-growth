@@ -79,28 +79,28 @@ const About = () => {
           </h2>
           
           <div className="relative">
-            <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-primary to-accent hidden md:block"></div>
+            {/* Zigzag line */}
+            <div className="hidden md:block absolute left-0 right-0 top-1/2 -translate-y-1/2">
+              <svg className="w-full h-32" viewBox="0 0 1200 120" preserveAspectRatio="none" fill="none">
+                <path d="M0,60 L200,30 L400,90 L600,30 L800,90 L1000,30 L1200,60" stroke="hsl(16 100% 50%)" strokeWidth="2" strokeLinecap="round" />
+              </svg>
+            </div>
             
-            <div className="space-y-6">
-              {timeline.map((item, index) => <div key={index} className={`flex items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} flex-col md:gap-8`}>
-                  <div className="md:w-1/2 mb-4 md:mb-0">
-                    <div className={`p-4 rounded-xl bg-black/70 backdrop-blur-sm shadow-elegant hover:shadow-glow transition-all duration-300 ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'} text-center`}>
-                      <div className="text-xl font-bold text-primary mb-2">
-                        {item.year}
-                      </div>
-                      <h3 className="text-base font-bold text-white mb-2">
-                        {item.title}
-                      </h3>
-                      <p className="text-white/90 text-xs">
-                        {item.description}
-                      </p>
-                    </div>
-                  </div>
-                  
-                  <div className="hidden md:block w-4 h-4 bg-primary rounded-full border-2 border-background shadow-elegant"></div>
-                  
-                  <div className="md:w-1/2"></div>
-                </div>)}
+            <div className="grid grid-cols-2 md:grid-cols-6 gap-6 md:gap-4 relative z-10">
+              {timeline.map((item, index) => (
+                <div key={index} className={`flex flex-col items-center text-center ${index % 2 === 0 ? 'md:-translate-y-8' : 'md:translate-y-8'} transition-transform`}>
+                  <div className="w-3 h-3 bg-accent rounded-full mb-3 shadow-ignition"></div>
+                  <span className="text-2xl md:text-3xl font-bold text-white mb-1">
+                    {item.year}
+                  </span>
+                  <h3 className="text-sm font-bold text-accent mb-1">
+                    {item.title}
+                  </h3>
+                  <p className="text-white/80 text-xs max-w-[140px]">
+                    {item.description}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
         </div>
