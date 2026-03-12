@@ -62,7 +62,7 @@ const About = () => {
       <ImpactTimeline />
 
       {/* Missão, Visão, Compromissos */}
-      <section className="py-16 text-primary-foreground bg-slate-50">
+      <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-3 gap-8">
             <div className="text-center space-y-6">
