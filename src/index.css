@@ -42,21 +42,21 @@
     /* Borders & Inputs */
     --border: 0 0% 90%;
     --input: 0 0% 90%;
-    --ring: 16 100% 50%;
+    --ring: 174 72% 40%;
 
-    /* Gradients */
+    /* Gradients — Teal → Emerald → Purple */
     --gradient-hero: linear-gradient(165deg, hsl(0 0% 0%) 0%, hsl(0 0% 5%) 50%, hsl(0 0% 10%) 100%);
-    --gradient-cta: linear-gradient(135deg, hsl(16 100% 50%) 0%, hsl(6 100% 45%) 100%);
-    --gradient-ignition: linear-gradient(180deg, hsl(16 100% 50%) 0%, hsl(26 100% 55%) 50%, hsl(36 100% 65%) 100%);
+    --gradient-cta: linear-gradient(135deg, hsl(174 72% 40%) 0%, hsl(160 60% 38%) 40%, hsl(270 50% 45%) 100%);
+    --gradient-ignition: linear-gradient(180deg, hsl(174 72% 40%) 0%, hsl(155 55% 42%) 35%, hsl(270 50% 45%) 70%, hsl(280 55% 50%) 100%);
     --gradient-space: linear-gradient(180deg, hsl(0 0% 0%) 0%, hsl(0 0% 6%) 100%);
-    --gradient-light-trail: linear-gradient(180deg, hsl(16 100% 50% / 0.8) 0%, hsl(26 100% 55% / 0.4) 50%, transparent 100%);
+    --gradient-light-trail: linear-gradient(180deg, hsl(174 72% 40% / 0.8) 0%, hsl(270 50% 45% / 0.4) 50%, transparent 100%);
 
     /* Shadows */
     --shadow-elegant: 0 4px 24px -4px hsl(0 0% 0% / 0.12);
-    --shadow-glow: 0 0 40px hsl(16 100% 50% / 0.35);
+    --shadow-glow: 0 0 40px hsl(174 72% 40% / 0.35);
     --shadow-card: 0 8px 32px -12px hsl(0 0% 0% / 0.15);
     --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.08);
-    --shadow-ignition: 0 8px 40px hsl(16 100% 50% / 0.4);
+    --shadow-ignition: 0 8px 40px hsl(270 50% 45% / 0.4);
 
     --radius: 0.75rem;
 
