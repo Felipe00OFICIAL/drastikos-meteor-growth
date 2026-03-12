@@ -49,7 +49,7 @@ const HeroSection = () => {
               </h1>
               
               {/* Subheading */}
-              <p className="text-sm text-black max-w-xl mx-auto sm:mx-0 mb-4 leading-relaxed">
+              <p className="text-sm text-white/80 max-w-xl mx-auto sm:mx-0 mb-4 leading-relaxed">
                 Tenha um time completo de Marketing por apenas{" "}
                 <span className="text-accent font-bold text-lg sm:text-xl text-outline">R$ 199,99</span>
                 <span className="text-black"> /mês</span>
