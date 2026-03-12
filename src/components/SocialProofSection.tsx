@@ -47,7 +47,7 @@ const StatItem = ({ value, suffix, label }: StatProps) => (
   </div>
 );
 
-const SocialProofSection = () => {
+const SocialProofSection = ({ className }: { className?: string }) => {
   const stats = [
     { value: 10, suffix: "+", label: "Estados Atendidos" },
     { value: 300, suffix: "+", label: "Projetos Entregues" },
