@@ -62,7 +62,7 @@ const HeroSection = () => {
                   <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Button>
                 <Button variant="outline" size="default" className="border-0 px-6 py-3 text-sm" asChild>
-                  <Link to="/servicos" className="text-black bg-[#f2f2f2] rounded-full no-underline hover:bg-[#f2f2f2]">
+                  <Link to="/servicos" className="text-white bg-white/10 rounded-full no-underline hover:bg-white/20">
                     Conheça Nossos Serviços
                   </Link>
                 </Button>
