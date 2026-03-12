@@ -44,16 +44,16 @@ const About = () => {
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
             <span className="text-foreground">Nossa Jornada</span>
           </h2>
+        </div>
           
-          <div className="flex justify-center">
-            <OptimizedImage
-              src={nossaJornadaBg}
-              alt="Nossa Jornada Drastikos"
-              placeholderColor="hsl(0 0% 95%)"
-              className="w-full max-w-2xl rounded-2xl shadow-elegant object-contain"
-              containerClassName="w-full flex justify-center"
-            />
-          </div>
+        <div className="flex justify-center w-full">
+          <OptimizedImage
+            src={nossaJornadaBg}
+            alt="Nossa Jornada Drastikos"
+            placeholderColor="hsl(0 0% 95%)"
+            className="w-full object-contain"
+            containerClassName="w-full"
+          />
         </div>
       </section>
 
