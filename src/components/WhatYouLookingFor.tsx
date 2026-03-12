@@ -17,7 +17,7 @@ interface BannerProps {
 }
 
 const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, imageLeft = false }: BannerProps) => (
-  <div className="relative rounded-3xl overflow-hidden mb-8 max-w-6xl mx-auto border border-border">
+  <div className="relative rounded-3xl overflow-hidden mb-8 max-w-6xl mx-auto border border-white/10">
     <div className={`grid md:grid-cols-2 items-center ${imageLeft ? "" : "md:[direction:rtl]"}`}>
       {/* Imagem */}
       <div className={`relative h-full min-h-[300px] md:min-h-[400px] ${imageLeft ? "order-1" : "order-2 md:order-1"}`}>

@@ -74,14 +74,14 @@ const SocialProofSection = () => {
 
         {/* Especialidades */}
         <div className="mt-8 text-center">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-8 font-display">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-8 font-display">
             Especialista em marketing digital para:
           </h2>
           <div className="flex flex-wrap justify-center gap-4 max-w-3xl mx-auto">
             {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas"].map((item) => (
               <div
                 key={item}
-                className="px-6 py-3 rounded-lg bg-white/10 backdrop-blur-sm border border-white/10"
+                className="px-6 py-3 rounded-lg bg-foreground/10 backdrop-blur-sm border border-foreground/10"
               >
                 <span className="font-semibold text-sm sm:text-base text-accent">{item}</span>
               </div>
