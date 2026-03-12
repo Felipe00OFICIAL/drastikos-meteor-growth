@@ -35,7 +35,7 @@ const HeroSection = () => {
             {/* Content */}
             <div className="flex-1 text-center lg:text-left">
               {/* Badge */}
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/90 text-sm font-medium mb-8">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-dark text-white/90 text-xs font-medium mb-4">
                 <span className="w-2 h-2 rounded-full bg-accent" />
                 <span>Maior STARTUP de Marketing do Brasil</span>
               </div>
