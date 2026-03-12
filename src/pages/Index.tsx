@@ -25,9 +25,9 @@ const Index = () => {
         <div style={{ height: `${DIAGONAL}px` }} />
       </div>
 
-      {/* === Section 2: Social Proof — WHITE, top ↘ bottom ↗ === */}
+      {/* === Section 2: Social Proof — BLACK, top ↘ bottom ↗ === */}
       <div
-        className="relative bg-background"
+        className="relative bg-foreground"
         style={{
           clipPath: `polygon(0 0, 100% ${DIAGONAL}px, 100% 100%, 0 calc(100% - ${DIAGONAL}px))`,
           marginTop: `-${DIAGONAL + 20}px`,
@@ -39,9 +39,9 @@ const Index = () => {
         </div>
       </div>
 
-      {/* === Section 3: WhatYouLookingFor — BLACK, top ↗ bottom ↘ === */}
+      {/* === Section 3: WhatYouLookingFor — WHITE, top ↗ bottom ↘ === */}
       <div
-        className="relative bg-foreground"
+        className="relative bg-background"
         style={{
           clipPath: `polygon(0 ${DIAGONAL}px, 100% 0, 100% calc(100% - ${DIAGONAL}px), 0 100%)`,
           marginTop: `-${DIAGONAL + 20}px`,

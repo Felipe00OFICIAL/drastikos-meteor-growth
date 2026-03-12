@@ -17,7 +17,7 @@ interface BannerProps {
 }
 
 const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, imageLeft = false }: BannerProps) => (
-  <div className="relative rounded-3xl overflow-hidden mb-8 max-w-6xl mx-auto border border-white/10">
+  <div className="relative rounded-3xl overflow-hidden mb-8 max-w-6xl mx-auto border border-foreground/10">
     <div className={`grid md:grid-cols-2 items-center ${imageLeft ? "" : "md:[direction:rtl]"}`}>
       {/* Imagem */}
       <div className={`relative h-full min-h-[300px] md:min-h-[400px] ${imageLeft ? "order-1" : "order-2 md:order-1"}`}>
@@ -36,10 +36,10 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
         <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-accent/20 to-accent/5 border border-accent/20 mb-6">
           <div className="text-accent">{icon}</div>
         </div>
-        <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-4 font-display">
-          {title} <span className="text-white text-outline">{titleHighlight}</span>
+        <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
+          {title} <span className="text-foreground text-outline">{titleHighlight}</span>
         </h3>
-        <p className="text-white/70 text-base sm:text-lg leading-relaxed mb-6">
+        <p className="text-muted-foreground text-base sm:text-lg leading-relaxed mb-6">
           {description}
         </p>
         <Link
@@ -57,18 +57,16 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
 const WhatYouLookingFor = () => {
   return (
     <section className="relative py-10 sm:py-14 overflow-hidden">
-      <div className="absolute inset-0 bg-grid-dark opacity-20" />
-
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-8">
-          <span className="inline-block px-4 py-2 rounded-full bg-white/10 text-accent text-sm font-medium mb-4 border border-accent/20">
+          <span className="inline-block px-4 py-2 rounded-full bg-foreground/10 text-accent text-sm font-medium mb-4 border border-accent/20">
             Soluções Personalizadas
           </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-display">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display">
             Você está à procura de algum{" "}
-            <span className="text-white text-outline">desses objetivos...?</span>
+            <span className="text-foreground text-outline">desses objetivos...?</span>
           </h2>
-          <p className="text-lg text-white/60 max-w-2xl mx-auto">
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Identifique seu objetivo e descubra como podemos ajudar sua empresa a crescer.
           </p>
         </div>
