@@ -5,7 +5,7 @@ import { HTMLAttributes } from "react"
 interface GradientTextProps extends HTMLAttributes<HTMLDivElement> {
   /**
    * Array of colors for the gradient
-   * @default ["#ffaa40", "#9c40ff", "#ffaa40"]
+   * @default ["#1a9988", "#7c3aed", "#1a9988"]
    */
   colors?: string[]
   /**
