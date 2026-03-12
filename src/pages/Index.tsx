@@ -57,7 +57,7 @@ const Index = () => {
         }}>
         
         <div style={{ paddingTop: `${DIAGONAL + 40}px`, paddingBottom: `${DIAGONAL + 40}px` }}>
-          <WhatYouLookingFor className="py-0 pb-[5px] my-[2px]" />
+          <WhatYouLookingFor />
         </div>
       </div>
 
