@@ -45,24 +45,15 @@ const DiagonalDivider = ({
         zIndex: 10,
       }}
     >
-      {/* Top color fills completely */}
-      <div className="absolute inset-0" style={{ backgroundColor: topColor }} />
-      {/* Bottom color as diagonal overlay */}
       <svg
         className="absolute inset-0 w-full h-full"
         viewBox="0 0 100 100"
         preserveAspectRatio="none"
       >
         {direction === "left-to-right" ? (
-          <>
-            <polygon points="0,100 100,0 100,100" fill={bottomColor} />
-            <line x1="0" y1="100" x2="100" y2="0" stroke="white" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />
-          </>
+          <line x1="0" y1="100" x2="100" y2="0" stroke="white" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />
         ) : (
-          <>
-            <polygon points="0,0 100,100 0,100" fill={bottomColor} />
-            <line x1="0" y1="0" x2="100" y2="100" stroke="white" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />
-          </>
+          <line x1="0" y1="0" x2="100" y2="100" stroke="white" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />
         )}
       </svg>
     </div>
