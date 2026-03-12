@@ -30,11 +30,11 @@ const Index = () => {
         className="relative bg-foreground"
         style={{
           clipPath: `polygon(0 0, 100% ${DIAGONAL}px, 100% 100%, 0 calc(100% - ${DIAGONAL}px))`,
-          marginTop: `-${DIAGONAL + 20}px`,
+          marginTop: `-${DIAGONAL + 10}px`,
           zIndex: 30,
         }}
       >
-        <div style={{ paddingTop: `${DIAGONAL + 40}px`, paddingBottom: `${DIAGONAL + 40}px` }}>
+        <div style={{ paddingTop: `${DIAGONAL + 20}px`, paddingBottom: `${DIAGONAL + 40}px` }}>
           <SocialProofSection />
         </div>
       </div>
