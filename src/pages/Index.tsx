@@ -53,7 +53,7 @@ const Index = () => {
         </div>
       </div>
 
-      {/* === Section 4: Solutions + CTA + Footer — BLACK, top ↘ === */}
+      {/* === Section 4: Solutions — BLACK, top ↘ === */}
       <div
         className="relative bg-foreground"
         style={{
@@ -64,9 +64,13 @@ const Index = () => {
         
         <div style={{ paddingTop: `${DIAGONAL + 40}px` }}>
           <SolutionsGrid />
-          <CTASection className="my-0 mx-0 px-0 py-[12px]" />
-          <Footer />
         </div>
+      </div>
+
+      {/* === Section 5: CTA + Footer — WHITE bg === */}
+      <div className="bg-background">
+        <CTASection className="my-0 mx-0 px-0 py-[12px]" />
+        <Footer />
       </div>
     </div>);
 
