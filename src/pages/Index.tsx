@@ -6,7 +6,7 @@ import SolutionsGrid from "@/components/SolutionsGrid";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
 
-const DIAGONAL = 70; // px height of diagonal cut
+const DIAGONAL = 40; // px height of diagonal cut
 
 const Index = () => {
   return (
