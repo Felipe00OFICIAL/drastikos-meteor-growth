@@ -22,7 +22,7 @@ const Index = () => {
         }}>
         
         <HeroSection />
-        <div style={{ height: `${DIAGONAL}px` }} className="mx-0 my-[35px]" />
+        
         {/* White diagonal border line */}
         <svg
           className="absolute bottom-0 left-0 w-full pointer-events-none"
@@ -42,7 +42,7 @@ const Index = () => {
           zIndex: 30
         }}>
         
-        <div style={{ paddingTop: `${DIAGONAL + 20}px`, paddingBottom: `${DIAGONAL + 40}px` }} className="mb-0 border-0 mt-0 mx-px my-px mr-0 px-0 py-0 pt-[2px] border-primary">
+        <div style={{ paddingTop: `${DIAGONAL + 20}px`, paddingBottom: `${DIAGONAL + 40}px` }} className="mb-0 border-0 mt-0 mx-px mr-0 px-0 pt-[2px] border-primary py-[10px] my-[54px]">
           <SocialProofSection className="mx-[54px]" />
         </div>
       </div>
