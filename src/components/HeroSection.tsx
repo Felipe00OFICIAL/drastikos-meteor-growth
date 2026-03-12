@@ -86,7 +86,7 @@ const HeroSection = () => {
                   alt="Drastikos - Impacto como meteoro"
                   priority
                   placeholderColor="transparent"
-                  className="relative w-48 sm:w-56 md:w-64 lg:w-80 h-auto drop-shadow-2xl"
+                  className="relative w-28 sm:w-32 md:w-36 lg:w-44 h-auto drop-shadow-2xl"
                   containerClassName="relative"
                 />
                 
