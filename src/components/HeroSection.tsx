@@ -30,10 +30,10 @@ const HeroSection = () => {
       
       <div className="container mx-auto px-4 sm:px-6 relative z-10 pt-20 pb-10">
         <div className="max-w-6xl mx-auto">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-8 md:gap-12">
+          <div className="flex flex-row items-center justify-between gap-6 sm:gap-8 md:gap-12">
             
             {/* Content - Left */}
-            <div className="flex-1 text-left">
+            <div className="flex-1 text-left min-w-0">
               {/* Badge */}
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-dark text-white/90 text-xs font-medium mb-4">
                 <span className="w-2 h-2 rounded-full bg-accent" />
@@ -85,7 +85,7 @@ const HeroSection = () => {
                   alt="Drastikos - Impacto como meteoro"
                   priority
                   placeholderColor="transparent"
-                  className="relative w-44 sm:w-52 md:w-64 lg:w-80 h-auto drop-shadow-2xl"
+                  className="relative w-20 sm:w-32 md:w-48 lg:w-64 h-auto drop-shadow-2xl"
                   containerClassName="relative"
                 />
                 
