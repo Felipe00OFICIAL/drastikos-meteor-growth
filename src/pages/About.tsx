@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import { Badge } from "@/components/ui/badge";
 import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
+import ImpactTimeline from "@/components/ImpactTimeline";
 
 const About = () => {
   const authorityStats = [{
@@ -56,6 +57,9 @@ const About = () => {
           />
         </div>
       </section>
+
+      {/* Marcos de Impacto Timeline */}
+      <ImpactTimeline />
 
       {/* Missão, Visão, Compromissos */}
       <section className="py-16 text-primary-foreground bg-slate-50">
