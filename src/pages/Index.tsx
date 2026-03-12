@@ -5,38 +5,58 @@ import WhatYouLookingFor from "@/components/WhatYouLookingFor";
 import SolutionsGrid from "@/components/SolutionsGrid";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
-import DiagonalSection from "@/components/DiagonalSection";
+import DiagonalDivider from "@/components/DiagonalDivider";
 
 const Index = () => {
   return (
-    <div className="min-h-screen overflow-hidden">
+    <div className="min-h-screen">
       <Header />
+      <HeroSection />
 
-      {/* Hero: flat top, diagonal bottom L→R */}
-      <DiagonalSection variant="hero" parallaxSpeed={0.06} zIndex={5}>
-        <HeroSection />
-      </DiagonalSection>
+      {/* Hero (dark/image) → Social Proof (white-ish) */}
+      <DiagonalDivider
+        topColor="hsl(210 30% 40%)"
+        bottomColor="hsl(0 0% 100%)"
+        direction="left-to-right"
+        parallaxSpeed={0.12}
+        height={100}
+      />
 
-      {/* Social Proof: even pattern */}
-      <DiagonalSection variant="even" parallaxSpeed={0.1} zIndex={4}>
-        <SocialProofSection />
-      </DiagonalSection>
+      <SocialProofSection />
 
-      {/* What You Looking For: odd pattern (inverted) */}
-      <DiagonalSection variant="odd" parallaxSpeed={0.08} zIndex={3}>
-        <WhatYouLookingFor />
-      </DiagonalSection>
+      {/* Social Proof (white) → WhatYouLookingFor (black) */}
+      <DiagonalDivider
+        topColor="hsl(0 0% 100%)"
+        bottomColor="hsl(0 0% 0%)"
+        direction="right-to-left"
+        parallaxSpeed={0.15}
+        height={100}
+      />
 
-      {/* Solutions Grid: even pattern */}
-      <DiagonalSection variant="even" parallaxSpeed={0.1} zIndex={2}>
-        <SolutionsGrid />
-      </DiagonalSection>
+      <WhatYouLookingFor />
 
-      {/* CTA + Footer */}
-      <div className="-mt-[80px] relative z-[1] pt-20">
-        <CTASection className="my-0 mx-0 px-0 py-[12px]" />
-        <Footer />
-      </div>
+      {/* WhatYouLookingFor (black) → SolutionsGrid (white) */}
+      <DiagonalDivider
+        topColor="hsl(0 0% 0%)"
+        bottomColor="hsl(0 0% 100%)"
+        direction="left-to-right"
+        parallaxSpeed={0.1}
+        height={100}
+      />
+
+      <SolutionsGrid />
+
+      {/* SolutionsGrid (white) → CTA/Footer (dark) */}
+      <DiagonalDivider
+        topColor="hsl(0 0% 100%)"
+        bottomColor="hsl(0 0% 0%)"
+        direction="right-to-left"
+        parallaxSpeed={0.12}
+        height={100}
+      />
+
+      <CTASection className="my-0 mx-0 px-0 py-[12px]" />
+      <Footer />
     </div>
   );
 };
