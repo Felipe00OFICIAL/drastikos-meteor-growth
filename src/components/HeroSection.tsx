@@ -72,7 +72,7 @@ const HeroSection = () => {
             <div className="flex-shrink-0">
               <div className="relative">
                 {/* Glow behind meteor */}
-                <div className="absolute inset-0 -inset-x-8 -inset-y-8 bg-gradient-to-b from-accent/30 via-accent/10 to-transparent rounded-full blur-3xl" />
+                <div className="absolute inset-0 -inset-x-8 -inset-y-8 bg-gradient-to-b from-accent/30 via-accent/10 to-transparent blur-3xl rounded-none shadow-none border-none border-0 border-transparent text-transparent bg-transparent" />
                 
                 <OptimizedImage
                 src={meteorHero}
@@ -92,7 +92,7 @@ const HeroSection = () => {
       </div>
 
       {/* Bottom Gradient Fade */}
-      <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-background to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-background to-transparent border-none rounded-none shadow-none bg-black/0 text-white my-[240px]" />
     </section>;
 };
 export default HeroSection;

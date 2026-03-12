@@ -22,13 +22,13 @@ const Index = () => {
         }}>
         
         <HeroSection />
-        <div style={{ height: `${DIAGONAL}px` }} />
+        <div style={{ height: `${DIAGONAL}px` }} className="mx-0 my-[35px]" />
         {/* White diagonal border line */}
         <svg
           className="absolute bottom-0 left-0 w-full pointer-events-none"
           style={{ height: `${DIAGONAL + 2}px` }}
-          preserveAspectRatio="none"
-        >
+          preserveAspectRatio="none">
+          
           <line x1="0" y1="100%" x2="100%" y2="0" stroke="white" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />
         </svg>
       </div>
