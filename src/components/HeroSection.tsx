@@ -30,10 +30,10 @@ const HeroSection = () => {
       
       <div className="container mx-auto px-4 sm:px-6 relative z-10 pt-20 pb-10">
         <div className="max-w-4xl mx-auto">
-          <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-10">
+          <div className="flex flex-col sm:flex-row items-center gap-6 sm:gap-10">
             
             {/* Content */}
-            <div className="flex-1 text-center lg:text-left">
+            <div className="flex-1 text-center sm:text-left">
               {/* Badge */}
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-dark text-white/90 text-xs font-medium mb-4">
                 <span className="w-2 h-2 rounded-full bg-accent" />
