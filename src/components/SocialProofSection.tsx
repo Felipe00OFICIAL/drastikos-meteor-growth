@@ -47,7 +47,7 @@ const StatItem = ({ value, suffix, label }: StatProps) => (
   </div>
 );
 
-const SocialProofSection = () => {
+const SocialProofSection = ({ className }: { className?: string }) => {
   const stats = [
     { value: 10, suffix: "+", label: "Estados Atendidos" },
     { value: 300, suffix: "+", label: "Projetos Entregues" },
@@ -55,7 +55,7 @@ const SocialProofSection = () => {
   ];
 
   return (
-    <section className="relative py-10 sm:py-14 overflow-hidden">
+    <section className={`relative py-10 sm:py-14 overflow-hidden ${className || ''}`}>
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-8">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-display">
