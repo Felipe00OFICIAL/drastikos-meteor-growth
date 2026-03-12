@@ -69,7 +69,7 @@ const HeroSection = () => {
               </div>
 
               {/* Trust Badge */}
-              <p className="mt-4 text-white/60 text-xs">
+              <p className="mt-4 text-foreground text-xs">
                 ✓ Sem compromisso &nbsp;&nbsp; ✓ Resposta em 24h &nbsp;&nbsp; ✓ +150 clientes
               </p>
             </div>
