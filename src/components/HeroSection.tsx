@@ -41,7 +41,7 @@ const HeroSection = () => {
               </div>
 
               {/* Main Heading */}
-              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-[1.1] mb-6 font-display tracking-tight">
+              <h1 className="text-xl sm:text-2xl md:text-2xl lg:text-3xl font-bold text-white leading-[1.1] mb-3 font-display tracking-tight">
                 Agência de Marketing Digital Drastikos:{" "}
                 <span className="gradient-text-gold text-outline">
                   Impactante como um Meteoro
