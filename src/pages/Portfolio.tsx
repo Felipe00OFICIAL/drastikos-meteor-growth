@@ -8,7 +8,8 @@ import {
   Compass, 
   Gem, 
   Leaf, 
-  User 
+  User,
+  Briefcase 
 } from "lucide-react";
 
 
