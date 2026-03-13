@@ -33,9 +33,9 @@ const About = () => {
             <span className="gradient-hero bg-clip-text text-transparent">Sobre a Drastikos</span>
           </h1>
           
-          <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            A história por trás da maior startup de marketing do Brasil e como chegamos até aqui
-          </p>
+          
+
+        
         </div>
       </section>
 
@@ -49,12 +49,12 @@ const About = () => {
           
         <div className="flex justify-center w-full">
           <OptimizedImage
-            src={nossaJornadaBg}
-            alt="Nossa Jornada Drastikos"
-            placeholderColor="hsl(0 0% 95%)"
-            className="w-full object-contain"
-            containerClassName="w-full"
-          />
+          src={nossaJornadaBg}
+          alt="Nossa Jornada Drastikos"
+          placeholderColor="hsl(0 0% 95%)"
+          className="w-full object-contain"
+          containerClassName="w-full" />
+        
         </div>
       </section>
 
