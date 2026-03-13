@@ -97,9 +97,7 @@ const About = () => {
           </h2>
           
           <div className="grid md:grid-cols-4 gap-8">
-            {authorityStats.map((stat, index) => <div key={index} className="text-center p-8 gradient-card rounded-2xl shadow-elegant hover:shadow-glow transition-all duration-300 animate-float" style={{
-            animationDelay: `${index * 0.2}s`
-          }}>
+            {authorityStats.map((stat, index) => <div key={index} className="text-center p-8 gradient-card rounded-2xl shadow-elegant hover:shadow-glow transition-all duration-300">
                 <div className="text-4xl md:text-5xl font-bold gradient-hero bg-clip-text text-transparent mb-4">
                   {stat.value}
                 </div>
