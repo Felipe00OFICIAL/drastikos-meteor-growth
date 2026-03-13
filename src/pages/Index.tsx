@@ -42,7 +42,7 @@ const Index = () => {
           zIndex: 30
         }}>
         
-        <div style={{ paddingTop: `${DIAGONAL + 20}px`, paddingBottom: `${DIAGONAL + 40}px` }} className="mb-0 border-0 mt-0 mx-px mr-0 px-0 pt-[2px] border-primary py-[10px] my-[54px]">
+        <div style={{ paddingTop: `${DIAGONAL + 20}px`, paddingBottom: `${DIAGONAL + 40}px` }} className="mb-0 border-0 mt-0 mr-0 px-0 pt-[2px] border-primary my-px mx-0 py-0">
           <SocialProofSection className="mx-[54px]" />
         </div>
       </div>
