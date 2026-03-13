@@ -56,7 +56,7 @@ const Services = () => {
               key={index}
               className={`flex ${index % 2 === 0 ? 'justify-start' : 'justify-end'}`}
             >
-              <div className="w-full md:w-4/5 lg:w-3/4">
+              <div className="w-full md:w-1/2 lg:w-[48%]">
                 <OptimizedImage
                   src={service.image}
                   alt={service.alt}
