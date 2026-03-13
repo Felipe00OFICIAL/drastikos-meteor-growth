@@ -69,6 +69,14 @@ const sectors = [
     potential: 90,
     image: "https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=600&h=400&fit=crop",
   },
+  {
+    icon: Briefcase,
+    title: "MEIs no Geral",
+    subtitle: "Empreendedorismo: Em Expansão",
+    description: "Soluções acessíveis de marketing digital para microempreendedores de todos os setores.",
+    potential: 82,
+    image: "https://images.unsplash.com/photo-1556761175-4b46a572b786?w=600&h=400&fit=crop",
+  },
 ];
 
 
