@@ -91,6 +91,20 @@ const Footer = () => {
                 <Building2 className="w-5 h-5 text-accent flex-shrink-0" />
                 <span>CNPJ: 62.322.124/0001-40</span>
               </li>
+              <li className="flex gap-3 mt-2 ml-8">
+                {socialLinks.map((social) => (
+                  <a
+                    key={`contact-${social.label}`}
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-8 h-8 rounded-lg glass-dark flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-300 border border-white/10"
+                    aria-label={social.label}
+                  >
+                    <social.icon className="w-4 h-4" />
+                  </a>
+                ))}
+              </li>
             </ul>
           </div>
 
