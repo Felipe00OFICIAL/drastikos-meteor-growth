@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { MessageCircle, Mail, Clock, Building2 } from "lucide-react";
+import { MessageCircle, Mail, Clock, Building2, Instagram, Facebook, Linkedin } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import contatoBg from "@/assets/contato-bg.png";
@@ -91,6 +91,26 @@ const Contact = () => {
                   </div>
                 </CardContent>
               </Card>
+
+              {/* Redes Sociais */}
+              <div className="flex justify-center gap-4 pt-2">
+                {[
+                  { href: "https://www.instagram.com/drastikos/?next=%2F", icon: Instagram, label: "Instagram" },
+                  { href: "https://facebook.com/profile.php?id=61576940232710", icon: Facebook, label: "Facebook" },
+                  { href: "https://www.linkedin.com/company/drastikos/?viewAsMember=true", icon: Linkedin, label: "LinkedIn" },
+                ].map((social) => (
+                  <a
+                    key={social.label}
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-10 h-10 rounded-full bg-foreground/10 flex items-center justify-center hover:bg-accent hover:text-accent-foreground transition-all duration-300 text-muted-foreground"
+                    aria-label={social.label}
+                  >
+                    <social.icon className="w-5 h-5" />
+                  </a>
+                ))}
+              </div>
             </div>
           </div>
         </div>
