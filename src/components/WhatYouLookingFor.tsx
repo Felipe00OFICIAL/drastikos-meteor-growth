@@ -16,19 +16,19 @@ interface BannerProps {
   imageLeft?: boolean;
 }
 
-const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, imageLeft = false }: BannerProps) => (
-  <div className="relative rounded-2xl overflow-hidden mb-4 max-w-3xl mx-auto border border-foreground/10">
+const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, imageLeft = false }: BannerProps) =>
+<div className="relative rounded-2xl overflow-hidden mb-4 max-w-3xl mx-auto border border-foreground/10">
     <div className={`grid md:grid-cols-2 items-center ${imageLeft ? "" : "md:[direction:rtl]"}`}>
       {/* Imagem */}
       <div className={`relative h-full min-h-[150px] md:min-h-[200px] ${imageLeft ? "order-1" : "order-2 md:order-1"}`}>
         <OptimizedImage
-          src={image}
-          alt={imageAlt}
-          aspectRatio="4/3"
-          placeholderColor="hsl(0 0% 90%)"
-          className="w-full h-full object-cover"
-          containerClassName="w-full h-full"
-        />
+        src={image}
+        alt={imageAlt}
+        aspectRatio="4/3"
+        placeholderColor="hsl(0 0% 90%)"
+        className="w-full h-full object-cover"
+        containerClassName="w-full h-full" />
+      
       </div>
 
       {/* Texto */}
@@ -43,16 +43,16 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
           {description}
         </p>
         <Link
-          to="/servicos"
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-lg gradient-cta text-white font-semibold text-xs hover:shadow-glow transition-all duration-300 group"
-        >
+        to="/servicos"
+        className="inline-flex items-center gap-2 px-4 py-2 rounded-lg gradient-cta text-white font-semibold text-xs hover:shadow-glow transition-all duration-300 group">
+        
           Saiba mais
           <ArrowRight className="w-3 h-3 group-hover:translate-x-1 transition-transform" />
         </Link>
       </div>
     </div>
-  </div>
-);
+  </div>;
+
 
 const WhatYouLookingFor = () => {
   return (
@@ -65,9 +65,9 @@ const WhatYouLookingFor = () => {
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display">
             Você está à procura de algum desses objetivos...?
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Identifique seu objetivo e descubra como podemos ajudar sua empresa a crescer.
-          </p>
+          
+
+          
         </div>
 
         <Banner
@@ -77,8 +77,8 @@ const WhatYouLookingFor = () => {
           description="Funis de conversão otimizados para transformar visitantes em clientes. Estratégias comprovadas para maximizar seu faturamento online."
           image={vendasOnline}
           imageAlt="Vendas Online - E-commerce e produtos"
-          imageLeft={false}
-        />
+          imageLeft={false} />
+        
 
         <Banner
           icon={<Target className="w-6 h-6" />}
@@ -87,8 +87,8 @@ const WhatYouLookingFor = () => {
           description="Gestão de Tráfego Pago, Identidade Visual, Copywriting e Estratégias de Vendas. Posicione sua marca onde seu público está."
           image={marketingImg}
           imageAlt="Marketing e Divulgação - Mídia e publicidade"
-          imageLeft={true}
-        />
+          imageLeft={true} />
+        
 
         <Banner
           icon={<TrendingUp className="w-6 h-6" />}
@@ -97,8 +97,8 @@ const WhatYouLookingFor = () => {
           description="Aumente o tráfego qualificado do seu site com estratégias de SEO e mídia paga. Mais visibilidade, mais oportunidades de negócio."
           image={visitasImg}
           imageAlt="Ampliação de Visitas - SEO e tráfego qualificado"
-          imageLeft={false}
-        />
+          imageLeft={false} />
+        
 
         <Banner
           icon={<Megaphone className="w-6 h-6" />}
@@ -107,11 +107,11 @@ const WhatYouLookingFor = () => {
           description="Conteúdo estratégico para redes sociais que engaja e converte sua audiência. Planejamento, criação e gestão completa das suas mídias."
           image={conteudoImg}
           imageAlt="Gerenciamento de Conteúdo - Redes sociais e mídia"
-          imageLeft={true}
-        />
+          imageLeft={true} />
+        
       </div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default WhatYouLookingFor;
