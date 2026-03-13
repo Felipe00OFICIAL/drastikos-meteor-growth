@@ -13,7 +13,7 @@ const About = () => {
     value: "15+",
     label: "Certificações"
   }, {
-    value: "5",
+    value: "7",
     label: "Anos de Mercado"
   }, {
     value: "98%",
