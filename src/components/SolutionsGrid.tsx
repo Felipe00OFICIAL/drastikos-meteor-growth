@@ -14,64 +14,64 @@ interface SolutionCardProps {
   image?: string;
 }
 
-const SolutionCard = ({ title, description, features, image }: SolutionCardProps) => (
-  <div className="group relative h-full">
+const SolutionCard = ({ title, description, features, image }: SolutionCardProps) =>
+<div className="group relative h-full">
     <div className="relative rounded-2xl bg-white/5 border border-white/10 hover:border-accent/30 transition-all duration-300 hover:-translate-y-1 h-full overflow-hidden">
-      {image && (
-        <div className="w-full h-40 overflow-hidden">
+      {image &&
+    <div className="w-full h-40 overflow-hidden">
           <OptimizedImage
-            src={image}
-            alt={title}
-            aspectRatio="16/7"
-            placeholderColor="hsl(0 0% 10%)"
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-            containerClassName="w-full h-full"
-          />
+        src={image}
+        alt={title}
+        aspectRatio="16/7"
+        placeholderColor="hsl(0 0% 10%)"
+        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+        containerClassName="w-full h-full" />
+      
         </div>
-      )}
+    }
       <div className="p-8">
         <h3 className="text-xl font-bold text-white mb-3 font-display">{title}</h3>
         <p className="text-white/50 mb-6 leading-relaxed text-sm">{description}</p>
         <ul className="space-y-3">
-          {features.map((feature, index) => (
-            <li key={index} className="flex items-center gap-3 text-sm text-white/60">
+          {features.map((feature, index) =>
+        <li key={index} className="flex items-center gap-3 text-sm text-white/60">
               <div className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />
               {feature}
             </li>
-          ))}
+        )}
         </ul>
       </div>
     </div>
-  </div>
-);
+  </div>;
+
 
 const SolutionsGrid = () => {
   const solutions = [
-    {
-      title: "Geração de Leads",
-      image: geracaoLeadsBg,
-      description: "Capture leads qualificados com estratégias comprovadas de inbound marketing.",
-      features: ["Landing pages otimizadas", "Campanhas de captação", "Automação de marketing", "Lead scoring inteligente"],
-    },
-    {
-      title: "Aumento de Receita",
-      image: aumentoReceitaBg,
-      description: "Maximize seu ROI com campanhas de performance e otimização contínua.",
-      features: ["Google Ads & Meta Ads", "Remarketing estratégico", "Análise de conversão", "Relatórios detalhados"],
-    },
-    {
-      title: "Estratégia de Marca",
-      image: estrategiaMarcaBg,
-      description: "Construa uma identidade visual que transmite autoridade e confiança.",
-      features: ["Identidade visual completa", "Design para redes sociais", "Material institucional", "Guidelines da marca"],
-    },
-    {
-      title: "Tecnologia & Web",
-      image: tecnologiaWebBg,
-      description: "Soluções digitais modernas que impressionam e convertem visitantes.",
-      features: ["Sites responsivos", "E-commerces completos", "Aplicativos web", "Integrações e APIs"],
-    },
-  ];
+  {
+    title: "Geração de Leads",
+    image: geracaoLeadsBg,
+    description: "Capture leads qualificados com estratégias comprovadas de inbound marketing.",
+    features: ["Landing pages otimizadas", "Campanhas de captação", "Automação de marketing", "Lead scoring inteligente"]
+  },
+  {
+    title: "Aumento de Receita",
+    image: aumentoReceitaBg,
+    description: "Maximize seu ROI com campanhas de performance e otimização contínua.",
+    features: ["Google Ads & Meta Ads", "Remarketing estratégico", "Análise de conversão", "Relatórios detalhados"]
+  },
+  {
+    title: "Estratégia de Marca",
+    image: estrategiaMarcaBg,
+    description: "Construa uma identidade visual que transmite autoridade e confiança.",
+    features: ["Identidade visual completa", "Design para redes sociais", "Material institucional", "Guidelines da marca"]
+  },
+  {
+    title: "Tecnologia & Web",
+    image: tecnologiaWebBg,
+    description: "Soluções digitais modernas que impressionam e convertem visitantes.",
+    features: ["Sites responsivos", "E-commerces completos", "Aplicativos web", "Integrações e APIs"]
+  }];
+
 
   return (
     <section className="py-10 sm:py-14 relative overflow-hidden">
@@ -85,29 +85,29 @@ const SolutionsGrid = () => {
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-display">
             Como fazemos sua marca decolar
           </h2>
-          <p className="text-lg text-white/50 max-w-2xl mx-auto">
-            Soluções completas de marketing digital para impulsionar seu negócio ao próximo nível.
-          </p>
+          
+
+          
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-          {solutions.map((solution, index) => (
-            <SolutionCard
-              key={index}
-              title={solution.title}
-              description={solution.description}
-              features={solution.features}
-              image={solution.image}
-            />
-          ))}
+          {solutions.map((solution, index) =>
+          <SolutionCard
+            key={index}
+            title={solution.title}
+            description={solution.description}
+            features={solution.features}
+            image={solution.image} />
+
+          )}
         </div>
 
         <div className="text-center">
           <Button
             size="lg"
             className="gradient-cta text-white border-0 shadow-glow hover:shadow-ignition transition-all duration-300 px-8 py-6 text-lg font-semibold group"
-            asChild
-          >
+            asChild>
+            
             <Link to="/precos">
               Ver Todos os Planos
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -115,8 +115,8 @@ const SolutionsGrid = () => {
           </Button>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default SolutionsGrid;
