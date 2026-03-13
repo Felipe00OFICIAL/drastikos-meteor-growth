@@ -96,8 +96,7 @@ const Portfolio = () => {
               Portfólio
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              Analisamos o comportamento de busca dos setores mais competitivos de 2026 
-              para entregar sites e identidades que convertem visitantes em clientes.
+              Confira nosso portfólio completo no nosso Instagram.
             </p>
           </div>
         </section>
