@@ -78,7 +78,7 @@ const SocialProofSection = ({ className }: {className?: string;}) => {
             Especialista em marketing digital para:
           </h2>
           <div className="flex flex-wrap justify-center gap-4 max-w-3xl mx-auto">
-            {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas"].map((item) =>
+            {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas", "MEIs no Geral"].map((item) =>
             <div
               key={item}
               className="px-6 py-3 rounded-lg bg-white/10 backdrop-blur-sm border border-white/10">
