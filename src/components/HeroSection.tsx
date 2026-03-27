@@ -73,8 +73,7 @@ const HeroSection = () => {
                 containerClassName="relative" />
               
                 
-                {/* Light trail under meteor */}
-                <div className="absolute top-full left-1/2 -translate-x-1/2 w-1 h-32 bg-gradient-to-b from-accent/60 via-accent/20 to-transparent blur-sm" />
+                
               </div>
             </div>
           </div>
