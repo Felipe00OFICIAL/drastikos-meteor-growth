@@ -48,7 +48,7 @@ const SolutionCard = ({ title, description, features, image }: SolutionCardProps
 const SolutionsGrid = () => {
   const solutions = [
   {
-    title: "Geração de Leads",
+    title: "Atraia mais Clientes",
     image: geracaoLeadsBg,
     description: "Capture leads qualificados com estratégias comprovadas de inbound marketing.",
     features: ["Landing pages otimizadas", "Campanhas de captação", "Automação de marketing", "Lead scoring inteligente"]
