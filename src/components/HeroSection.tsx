@@ -62,7 +62,7 @@ const HeroSection = () => {
             <div className="flex-shrink-0">
               <div className="relative">
                 {/* Glow behind meteor */}
-                <div className="absolute inset-0 -inset-x-8 -inset-y-8 bg-gradient-to-b from-accent/30 via-accent/10 to-transparent blur-3xl rounded-none shadow-none border-none border-0 border-transparent text-transparent bg-transparent" />
+                
                 
                 <OptimizedImage
                 src={meteorHero}
