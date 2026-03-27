@@ -6,7 +6,6 @@ import {
   Scale, 
   Smile, 
   Compass, 
-  Gem, 
   Leaf, 
   User,
   Briefcase 
