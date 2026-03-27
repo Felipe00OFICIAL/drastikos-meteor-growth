@@ -16,12 +16,7 @@ const HeroSection = () => {
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${heroBg})` }}
       />
-      <div className="absolute inset-0 bg-black/40" />
       
-      {/* Ambient Glow */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none hidden sm:block">
-        <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[400px] h-[200px] bg-gradient-to-t from-accent/15 via-accent/5 to-transparent blur-2xl" />
-      </div>
       
       <div className="container sm:px-6 relative z-10 my-0 px-0 py-[240px]">
         <div className="max-w-6xl mx-auto">
@@ -67,7 +62,7 @@ const HeroSection = () => {
             <div className="flex-shrink-0">
               <div className="relative">
                 {/* Glow behind meteor */}
-                <div className="absolute inset-0 -inset-x-8 -inset-y-8 bg-gradient-to-b from-accent/30 via-accent/10 to-transparent blur-3xl rounded-none shadow-none border-none border-0 border-transparent text-transparent bg-transparent" />
+                
                 
                 <OptimizedImage
                 src={meteorHero}
@@ -78,8 +73,7 @@ const HeroSection = () => {
                 containerClassName="relative" />
               
                 
-                {/* Light trail under meteor */}
-                <div className="absolute top-full left-1/2 -translate-x-1/2 w-1 h-32 bg-gradient-to-b from-accent/60 via-accent/20 to-transparent blur-sm" />
+                
               </div>
             </div>
           </div>
