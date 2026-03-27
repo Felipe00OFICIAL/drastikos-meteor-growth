@@ -63,7 +63,7 @@ const WhatYouLookingFor = () => {
             Soluções Personalizadas
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display">
-            Você está à procura de algum desses objetivos...?
+            Você está à procura de algum desses objetivos?
           </h2>
           
 
