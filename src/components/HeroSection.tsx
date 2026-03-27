@@ -11,17 +11,6 @@ const HeroSection = () => {
     openWhatsApp("Olá! Quero acelerar meus resultados com a Drastikos!", "hero_cta");
   };
   return <section className="relative min-h-[65vh] flex items-center justify-center overflow-hidden">
-      {/* Background Image - LCP priority */}
-      <div className="absolute inset-0">
-        <OptimizedImage
-        src={heroBg}
-        alt=""
-        priority
-        placeholderColor="hsl(0 0% 5%)"
-        className="w-full h-full object-cover"
-        containerClassName="w-full h-full" />
-      
-      </div>
       
       {/* Ambient Glow */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none hidden sm:block">
