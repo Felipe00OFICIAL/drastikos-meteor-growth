@@ -38,7 +38,7 @@ const Index = () => {
         className="relative bg-foreground"
         style={{
           clipPath: `polygon(0 0, 100% ${DIAGONAL}px, 100% 100%, 0 calc(100% - ${DIAGONAL}px))`,
-          marginTop: `-${DIAGONAL + 10}px`,
+          marginTop: `-${DIAGONAL - 30}px`,
           zIndex: 30
         }}>
         
