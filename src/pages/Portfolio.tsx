@@ -47,14 +47,6 @@ const sectors = [
     image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600&h=400&fit=crop",
   },
   {
-    icon: Gem,
-    title: "Corretores de Luxo",
-    subtitle: "Conversão: Exclusiva",
-    description: "Estratégias digitais para um público de alto poder aquisitivo.",
-    potential: 88,
-    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop",
-  },
-  {
     icon: Leaf,
     title: "Nutricionistas",
     subtitle: "Saúde e Bem-Estar",
