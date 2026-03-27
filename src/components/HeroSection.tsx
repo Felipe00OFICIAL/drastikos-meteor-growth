@@ -11,6 +11,12 @@ const HeroSection = () => {
     openWhatsApp("Olá! Quero acelerar meus resultados com a Drastikos!", "hero_cta");
   };
   return <section className="relative min-h-[65vh] flex items-center justify-center overflow-hidden">
+      {/* Background Image */}
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${heroBg})` }}
+      />
+      <div className="absolute inset-0 bg-black/40" />
       
       {/* Ambient Glow */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none hidden sm:block">
