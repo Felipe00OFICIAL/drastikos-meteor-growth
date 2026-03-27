@@ -17,10 +17,10 @@ interface BannerProps {
 }
 
 const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, imageLeft = false }: BannerProps) =>
-<div className="relative rounded-2xl overflow-hidden mb-4 max-w-3xl mx-auto border border-foreground/10">
+<div className="relative rounded-2xl overflow-hidden mb-4 max-w-4xl mx-auto border border-foreground/10">
     <div className={`grid md:grid-cols-2 items-center ${imageLeft ? "" : "md:[direction:rtl]"}`}>
       {/* Imagem */}
-      <div className={`relative h-full min-h-[150px] md:min-h-[200px] ${imageLeft ? "order-1" : "order-2 md:order-1"}`}>
+      <div className={`relative h-full min-h-[188px] md:min-h-[250px] ${imageLeft ? "order-1" : "order-2 md:order-1"}`}>
         <OptimizedImage
         src={image}
         alt={imageAlt}
