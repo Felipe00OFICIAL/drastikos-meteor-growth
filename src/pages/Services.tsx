@@ -54,7 +54,7 @@ const Services = () => {
           {services.map((service, index) => (
             <div
               key={index}
-              className={`flex ${index % 2 === 0 ? 'justify-start' : 'justify-end'} ${index === 0 || index === 1 ? 'items-center gap-8' : ''}`}
+              className={`flex ${index % 2 === 0 ? 'justify-start' : 'justify-end'} ${index <= 2 ? 'items-center gap-8' : ''}`}
             >
               {index === 0 && (
                 <div className="hidden md:block md:w-1/2 lg:w-[48%]">
