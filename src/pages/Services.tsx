@@ -69,6 +69,11 @@ const Services = () => {
                     O Caminho para Vender <span className="text-accent">Todos os Dias</span>
                   </h2>
                 )}
+                {index === 1 && (
+                  <h2 className="md:hidden text-2xl font-bold text-foreground font-display mb-4 text-center">
+                    Sua Loja Virtual com <span className="text-accent">Tecnologia de Ponta</span>
+                  </h2>
+                )}
                 <OptimizedImage
                   src={service.image}
                   alt={service.alt}
@@ -78,6 +83,13 @@ const Services = () => {
                   containerClassName="rounded-2xl"
                 />
               </div>
+              {index === 1 && (
+                <div className="hidden md:block md:w-1/2 lg:w-[48%]">
+                  <h2 className="text-3xl lg:text-5xl font-bold text-foreground font-display leading-tight">
+                    Sua Loja Virtual com <span className="text-accent">Tecnologia de Ponta</span>
+                  </h2>
+                </div>
+              )}
             </div>
           ))}
         </div>
