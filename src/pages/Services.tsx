@@ -107,6 +107,13 @@ const Services = () => {
                   </h2>
                 </div>
               )}
+              {index === 3 && (
+                <div className="hidden md:block md:w-1/2 lg:w-[48%]">
+                  <h2 className="text-3xl lg:text-5xl font-bold text-foreground font-display leading-tight">
+                    Engajamento que Transforma <span className="text-accent">Seguidores em Clientes</span>
+                  </h2>
+                </div>
+              )}
             </div>
           ))}
         </div>
