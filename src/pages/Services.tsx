@@ -112,13 +112,6 @@ const Services = () => {
                   </h2>
                 </div>
               )}
-              {index === 2 && (
-                <div className="hidden md:block md:w-1/2 lg:w-[48%]">
-                  <h2 className="text-3xl lg:text-5xl font-bold text-foreground font-display leading-tight">
-                    Seu Site: O Cartão de Visita <span className="text-accent">Digital Perfeito</span>
-                  </h2>
-                </div>
-              )}
               {index === 1 && (
                 <div className="hidden md:block md:w-1/2 lg:w-[48%]">
                   <h2 className="text-3xl lg:text-5xl font-bold text-foreground font-display leading-tight">
