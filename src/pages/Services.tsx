@@ -63,6 +63,13 @@ const Services = () => {
                   </h2>
                 </div>
               )}
+              {index === 2 && (
+                <div className="hidden md:block md:w-1/2 lg:w-[48%]">
+                  <h2 className="text-3xl lg:text-5xl font-bold text-foreground font-display leading-tight">
+                    Seu Site: O Cartão de Visita <span className="text-accent">Digital Perfeito</span>
+                  </h2>
+                </div>
+              )}
               <div className="w-full md:w-1/2 lg:w-[48%]">
                 {index === 0 && (
                   <h2 className="md:hidden text-2xl font-bold text-foreground font-display mb-4 text-center">
@@ -102,13 +109,6 @@ const Services = () => {
                 <div className="hidden md:block md:w-1/2 lg:w-[48%]">
                   <h2 className="text-3xl lg:text-5xl font-bold text-foreground font-display leading-tight">
                     Produção Audiovisual de <span className="text-accent">Alta Qualidade</span>
-                  </h2>
-                </div>
-              )}
-              {index === 2 && (
-                <div className="hidden md:block md:w-1/2 lg:w-[48%]">
-                  <h2 className="text-3xl lg:text-5xl font-bold text-foreground font-display leading-tight">
-                    Seu Site: O Cartão de Visita <span className="text-accent">Digital Perfeito</span>
                   </h2>
                 </div>
               )}
