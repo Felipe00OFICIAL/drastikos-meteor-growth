@@ -47,47 +47,43 @@ const About = () => {
           </h2>
         </div>
           
-        <div className="flex justify-center w-full">
+        <div className="relative w-full">
           <OptimizedImage
-          src={nossaJornadaBg}
-          alt="Nossa Jornada Drastikos"
-          placeholderColor="hsl(0 0% 95%)"
-          className="w-full object-contain"
-          containerClassName="w-full" />
-        
+            src={nossaJornadaBg}
+            alt="Nossa Jornada Drastikos"
+            placeholderColor="hsl(0 0% 95%)"
+            className="w-full object-contain"
+            containerClassName="w-full" />
+          
+          {/* Cards translúcidos sobre a imagem */}
+          <div className="absolute inset-0 flex items-center justify-center">
+            <div className="container mx-auto px-4">
+              <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-w-5xl mx-auto">
+                {[
+                  { title: "Missão", text: "Democratizar o marketing digital de alta qualidade para empresas de todos os tamanhos" },
+                  { title: "Visão", text: "Ser a maior e mais respeitada startup de marketing da América Latina até 2025" },
+                  { title: "Compromissos", text: "Resultados mensuráveis, transparência total e relacionamento duradouro com nossos clientes" },
+                ].map((item, index) => (
+                  <div
+                    key={index}
+                    className="group text-center p-6 md:p-8 rounded-2xl backdrop-blur-md bg-background/10 border border-white/10 opacity-30 hover:opacity-100 hover:bg-background/80 hover:backdrop-blur-xl hover:shadow-glow transition-all duration-500 cursor-pointer"
+                  >
+                    <h3 className="text-xl md:text-2xl font-bold text-white group-hover:text-accent transition-colors duration-500 mb-3">
+                      {item.title}
+                    </h3>
+                    <p className="text-sm md:text-base leading-relaxed text-white/70 group-hover:text-foreground transition-colors duration-500">
+                      {item.text}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
       {/* Marcos de Impacto Timeline */}
       <ImpactTimeline />
-
-      {/* Missão, Visão, Compromissos */}
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="text-center space-y-6">
-              <h3 className="text-2xl font-bold text-accent text-outline">Missão</h3>
-              <p className="text-lg leading-relaxed text-zinc-950">
-                Democratizar o marketing digital de alta qualidade para empresas de todos os tamanhos
-              </p>
-            </div>
-            
-            <div className="text-center space-y-6">
-              <h3 className="text-2xl font-bold text-accent text-outline">Visão</h3>
-              <p className="text-lg leading-relaxed text-zinc-950">
-                Ser a maior e mais respeitada startup de marketing da América Latina até 2025
-              </p>
-            </div>
-            
-            <div className="text-center space-y-6">
-              <h3 className="text-2xl font-bold text-accent text-outline">Compromissos</h3>
-              <p className="text-lg leading-relaxed text-zinc-950">
-                Resultados mensuráveis, transparência total e relacionamento duradouro com nossos clientes
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* Autoridade */}
       <section className="py-16 bg-background">
