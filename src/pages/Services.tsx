@@ -54,9 +54,21 @@ const Services = () => {
           {services.map((service, index) => (
             <div
               key={index}
-              className={`flex ${index % 2 === 0 ? 'justify-start' : 'justify-end'}`}
+              className={`flex ${index % 2 === 0 ? 'justify-start' : 'justify-end'} ${index === 0 ? 'items-center gap-8' : ''}`}
             >
+              {index === 0 && (
+                <div className="hidden md:block md:w-1/2 lg:w-[48%]">
+                  <h2 className="text-3xl lg:text-5xl font-bold text-foreground font-display leading-tight">
+                    O Caminho para Vender <span className="text-accent">Todos os Dias</span>
+                  </h2>
+                </div>
+              )}
               <div className="w-full md:w-1/2 lg:w-[48%]">
+                {index === 0 && (
+                  <h2 className="md:hidden text-2xl font-bold text-foreground font-display mb-4 text-center">
+                    O Caminho para Vender <span className="text-accent">Todos os Dias</span>
+                  </h2>
+                )}
                 <OptimizedImage
                   src={service.image}
                   alt={service.alt}
