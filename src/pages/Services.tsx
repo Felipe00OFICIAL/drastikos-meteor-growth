@@ -74,6 +74,11 @@ const Services = () => {
                     Sua Loja Virtual com <span className="text-accent">Tecnologia de Ponta</span>
                   </h2>
                 )}
+                {index === 2 && (
+                  <h2 className="md:hidden text-2xl font-bold text-foreground font-display mb-4 text-center">
+                    Seu Site: O Cartão de Visita <span className="text-accent">Digital Perfeito</span>
+                  </h2>
+                )}
                 <OptimizedImage
                   src={service.image}
                   alt={service.alt}
