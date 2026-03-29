@@ -84,6 +84,11 @@ const Services = () => {
                     Engajamento que Transforma <span className="text-accent">Seguidores em Clientes</span>
                   </h2>
                 )}
+                {index === 4 && (
+                  <h2 className="md:hidden text-2xl font-bold text-foreground font-display mb-4 text-center">
+                    Produção Audiovisual de <span className="text-accent">Alta Qualidade</span>
+                  </h2>
+                )}
                 <OptimizedImage
                   src={service.image}
                   alt={service.alt}
