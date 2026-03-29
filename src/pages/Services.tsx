@@ -54,7 +54,7 @@ const Services = () => {
           {services.map((service, index) => (
             <div
               key={index}
-              className={`flex ${index % 2 === 0 ? 'justify-start' : 'justify-end'} ${index <= 3 ? 'items-center gap-8' : ''}`}
+              className={`flex ${index % 2 === 0 ? 'justify-start' : 'justify-end'} items-center gap-8`}
             >
               {index === 0 && (
                 <div className="hidden md:block md:w-1/2 lg:w-[48%]">
@@ -84,6 +84,11 @@ const Services = () => {
                     Engajamento que Transforma <span className="text-accent">Seguidores em Clientes</span>
                   </h2>
                 )}
+                {index === 4 && (
+                  <h2 className="md:hidden text-2xl font-bold text-foreground font-display mb-4 text-center">
+                    Produção Audiovisual de <span className="text-accent">Alta Qualidade</span>
+                  </h2>
+                )}
                 <OptimizedImage
                   src={service.image}
                   alt={service.alt}
@@ -93,6 +98,13 @@ const Services = () => {
                   containerClassName="rounded-2xl"
                 />
               </div>
+              {index === 4 && (
+                <div className="hidden md:block md:w-1/2 lg:w-[48%]">
+                  <h2 className="text-3xl lg:text-5xl font-bold text-foreground font-display leading-tight">
+                    Produção Audiovisual de <span className="text-accent">Alta Qualidade</span>
+                  </h2>
+                </div>
+              )}
               {index === 2 && (
                 <div className="hidden md:block md:w-1/2 lg:w-[48%]">
                   <h2 className="text-3xl lg:text-5xl font-bold text-foreground font-display leading-tight">
