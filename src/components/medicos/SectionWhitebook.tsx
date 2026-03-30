@@ -46,7 +46,7 @@ const SectionWhitebook = () => {
               <div className="p-6 rounded-2xl border border-border bg-card">
                 <h4 className="text-lg font-bold text-foreground mb-2">Medscape</h4>
                 <p className="text-sm text-muted-foreground mb-4">A referência global. Gratuito, em inglês, com atualizações mais rápidas e artigos científicos de alto impacto.</p>
-                <a href="#" target="_blank" rel="noopener noreferrer" className="text-accent text-sm font-medium hover:underline inline-flex items-center gap-1">Acessar Medscape Global <ExternalLink className="w-3 h-3" /></a>
+                <a href={googleSearchUrl("Medscape Global")} target="_blank" rel="noopener noreferrer" className="text-accent text-sm font-medium hover:underline inline-flex items-center gap-1">Acessar Medscape Global <ExternalLink className="w-3 h-3" /></a>
               </div>
             </div>
           </div>
