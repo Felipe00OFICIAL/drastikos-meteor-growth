@@ -41,7 +41,7 @@ const SectionWhitebook = () => {
               <div className="p-6 rounded-2xl border border-border bg-card">
                 <h4 className="text-lg font-bold text-foreground mb-2">Whitebook (Afya)</h4>
                 <p className="text-sm text-muted-foreground mb-4">O favorito dos brasileiros. Conteúdo 100% em português, com foco em condutas baseadas no SUS e calculadoras específicas.</p>
-                <a href="#" target="_blank" rel="noopener noreferrer" className="text-accent text-sm font-medium hover:underline inline-flex items-center gap-1">Acessar Whitebook Web <ExternalLink className="w-3 h-3" /></a>
+                <a href={googleSearchUrl("Whitebook Web Afya")} target="_blank" rel="noopener noreferrer" className="text-accent text-sm font-medium hover:underline inline-flex items-center gap-1">Acessar Whitebook Web <ExternalLink className="w-3 h-3" /></a>
               </div>
               <div className="p-6 rounded-2xl border border-border bg-card">
                 <h4 className="text-lg font-bold text-foreground mb-2">Medscape</h4>
