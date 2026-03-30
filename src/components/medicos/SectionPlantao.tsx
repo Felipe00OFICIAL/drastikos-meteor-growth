@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
 import imgPlantao from "@/assets/medicos/plantao.jpg";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionPlantao = () => {
   const handleCTA = () => {
@@ -38,10 +39,10 @@ const SectionPlantao = () => {
             <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 Onde estão as melhores oportunidades?</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
-                { label: "Escalas do Estado/Município", desc: "Portal da Secretaria de Saúde", url: "#" },
-                { label: "Plataformas de Gestão (Sclique/Plandok)", desc: "Verificar Escalas Abertas", url: "#" },
-                { label: "Vagas em Hospitais Privados", desc: "Página de Recrutamento", url: "#" },
-                { label: "LinkedIn Health", desc: "Vagas de Plantão na sua cidade", url: "#" },
+                { label: "Escalas do Estado/Município", desc: "Portal da Secretaria de Saúde", url: googleSearchUrl("Escalas do Estado/Município Portal da Secretaria de Saúde") },
+                { label: "Plataformas de Gestão (Sclique/Plandok)", desc: "Verificar Escalas Abertas", url: googleSearchUrl("Plataformas de Gestão (Sclique/Plandok) Verificar Escalas Abertas") },
+                { label: "Vagas em Hospitais Privados", desc: "Página de Recrutamento", url: googleSearchUrl("Vagas em Hospitais Privados Página de Recrutamento") },
+                { label: "LinkedIn Health", desc: "Vagas de Plantão na sua cidade", url: googleSearchUrl("LinkedIn Health Vagas de Plantão na sua cidade") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-card transition-all duration-300 group">
                   <div>
@@ -103,9 +104,9 @@ const SectionPlantao = () => {
             <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos Úteis</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                { label: "Cálculo de Impostos (PJ vs PF): Simulador para Médicos", url: "#" },
-                { label: "Consulta de CRM Ativo: Portal CFM", url: "#" },
-                { label: "Dicas de Gestão de Carreira: Instagram Drastikos", url: "#" },
+                { label: "Cálculo de Impostos (PJ vs PF): Simulador para Médicos", url: googleSearchUrl("Cálculo de Impostos (PJ vs PF): Simulador para Médicos") },
+                { label: "Consulta de CRM Ativo: Portal CFM", url: googleSearchUrl("Consulta de CRM Ativo: Portal CFM") },
+                { label: "Dicas de Gestão de Carreira: Instagram Drastikos", url: googleSearchUrl("Dicas de Gestão de Carreira: Instagram Drastikos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border bg-card hover:border-accent/50 text-sm text-muted-foreground hover:text-accent transition-all duration-300">
                   {link.label} <ExternalLink className="w-3 h-3" />

@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
 import imgApps from "@/assets/medicos/apps.png";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionWhitebook = () => {
   const handleCTA = () => {
@@ -40,12 +41,12 @@ const SectionWhitebook = () => {
               <div className="p-6 rounded-2xl border border-border bg-card">
                 <h4 className="text-lg font-bold text-foreground mb-2">Whitebook (Afya)</h4>
                 <p className="text-sm text-muted-foreground mb-4">O favorito dos brasileiros. Conteúdo 100% em português, com foco em condutas baseadas no SUS e calculadoras específicas.</p>
-                <a href="#" target="_blank" rel="noopener noreferrer" className="text-accent text-sm font-medium hover:underline inline-flex items-center gap-1">Acessar Whitebook Web <ExternalLink className="w-3 h-3" /></a>
+                <a href={googleSearchUrl("Whitebook Web Afya")} target="_blank" rel="noopener noreferrer" className="text-accent text-sm font-medium hover:underline inline-flex items-center gap-1">Acessar Whitebook Web <ExternalLink className="w-3 h-3" /></a>
               </div>
               <div className="p-6 rounded-2xl border border-border bg-card">
                 <h4 className="text-lg font-bold text-foreground mb-2">Medscape</h4>
                 <p className="text-sm text-muted-foreground mb-4">A referência global. Gratuito, em inglês, com atualizações mais rápidas e artigos científicos de alto impacto.</p>
-                <a href="#" target="_blank" rel="noopener noreferrer" className="text-accent text-sm font-medium hover:underline inline-flex items-center gap-1">Acessar Medscape Global <ExternalLink className="w-3 h-3" /></a>
+                <a href={googleSearchUrl("Medscape Global")} target="_blank" rel="noopener noreferrer" className="text-accent text-sm font-medium hover:underline inline-flex items-center gap-1">Acessar Medscape Global <ExternalLink className="w-3 h-3" /></a>
               </div>
             </div>
           </div>
@@ -124,9 +125,9 @@ const SectionWhitebook = () => {
             <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos Úteis</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                { label: "Calculadora de Dose Pediátrica: Acesso Rápido", url: "#" },
-                { label: "Interações Medicamentosas: Consultar no Medscape", url: "#" },
-                { label: "Dicas de Produtividade Médica: Instagram Drastikos", url: "#" },
+                { label: "Calculadora de Dose Pediátrica: Acesso Rápido", url: googleSearchUrl("Calculadora de Dose Pediátrica: Acesso Rápido") },
+                { label: "Interações Medicamentosas: Consultar no Medscape", url: googleSearchUrl("Interações Medicamentosas: Consultar no Medscape") },
+                { label: "Dicas de Produtividade Médica: Instagram Drastikos", url: googleSearchUrl("Dicas de Produtividade Médica: Instagram Drastikos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border bg-card hover:border-accent/50 text-sm text-muted-foreground hover:text-accent transition-all duration-300">
                   {link.label} <ExternalLink className="w-3 h-3" />

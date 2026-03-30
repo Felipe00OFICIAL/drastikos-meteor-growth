@@ -2,6 +2,7 @@ import { ArrowRight, ExternalLink, Award } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionPosGraduacao = () => {
   const handleCTA = () => {
@@ -54,10 +55,10 @@ const SectionPosGraduacao = () => {
             <h3 className="text-xl font-bold text-foreground mb-6 font-display">🛠️ Links e Ferramentas de Verificação</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
-                { label: "Consulta e-MEC", desc: "Verificar Cadastro da Instituição", url: "#" },
-                { label: "Plataforma Sucupira (CAPES)", desc: "Consultar Mestrados e Doutorados", url: "#" },
-                { label: "AMB - Títulos de Especialista", desc: "Regras para Prova de Título", url: "#" },
-                { label: "CNE - Resoluções", desc: "Regras de Pós-graduação para Médicos", url: "#" },
+                { label: "Consulta e-MEC", desc: "Verificar Cadastro da Instituição", url: googleSearchUrl("Consulta e-MEC Verificar Cadastro da Instituição") },
+                { label: "Plataforma Sucupira (CAPES)", desc: "Consultar Mestrados e Doutorados", url: googleSearchUrl("Plataforma Sucupira (CAPES) Consultar Mestrados e Doutorados") },
+                { label: "AMB - Títulos de Especialista", desc: "Regras para Prova de Título", url: googleSearchUrl("AMB - Títulos de Especialista Regras para Prova de Título") },
+                { label: "CNE - Resoluções", desc: "Regras de Pós-graduação para Médicos", url: googleSearchUrl("CNE - Resoluções Regras de Pós-graduação para Médicos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-card transition-all duration-300 group">
                   <div>
@@ -118,9 +119,9 @@ const SectionPosGraduacao = () => {
             <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos Úteis</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                { label: "Lista de Especialidades Reconhecidas: Resolução CFM/AMB", url: "#" },
-                { label: "Validação de Diplomas Estrangeiros: Portal Carolina Bori", url: "#" },
-                { label: "Dicas de Carreira Acadêmica: Blog Drastikos", url: "#" },
+                { label: "Lista de Especialidades Reconhecidas: Resolução CFM/AMB", url: googleSearchUrl("Lista de Especialidades Reconhecidas: Resolução CFM/AMB") },
+                { label: "Validação de Diplomas Estrangeiros: Portal Carolina Bori", url: googleSearchUrl("Validação de Diplomas Estrangeiros: Portal Carolina Bori") },
+                { label: "Dicas de Carreira Acadêmica: Blog Drastikos", url: googleSearchUrl("Dicas de Carreira Acadêmica: Blog Drastikos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border bg-card hover:border-accent/50 text-sm text-muted-foreground hover:text-accent transition-all duration-300">
                   {link.label} <ExternalLink className="w-3 h-3" />

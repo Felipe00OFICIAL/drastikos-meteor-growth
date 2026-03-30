@@ -2,6 +2,7 @@ import { ArrowRight, ExternalLink, Landmark } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionBanco = () => {
   const handleCTA = () => {
@@ -63,10 +64,10 @@ const SectionBanco = () => {
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-border">
-                  <tr className="bg-card"><td className="p-4 text-foreground font-medium">Inter / Nubank</td><td className="p-4 text-muted-foreground">Taxa Zero de Manutenção</td><td className="p-4 text-muted-foreground">Recém-formados e Plantonistas</td><td className="p-4"><a href="#" className="text-accent hover:underline inline-flex items-center gap-1">Abrir Conta <ExternalLink className="w-3 h-3" /></a></td></tr>
-                  <tr className="bg-card"><td className="p-4 text-foreground font-medium">BTG Pactual</td><td className="p-4 text-muted-foreground">Gestão de Investimentos</td><td className="p-4 text-muted-foreground">Médicos com Alta Renda</td><td className="p-4"><a href="#" className="text-accent hover:underline inline-flex items-center gap-1">Abrir Conta <ExternalLink className="w-3 h-3" /></a></td></tr>
-                  <tr className="bg-card"><td className="p-4 text-foreground font-medium">Santander Select</td><td className="p-4 text-muted-foreground">Linhas de Crédito Específicas</td><td className="p-4 text-muted-foreground">Montagem de Clínicas</td><td className="p-4"><a href="#" className="text-accent hover:underline inline-flex items-center gap-1">Abrir Conta <ExternalLink className="w-3 h-3" /></a></td></tr>
-                  <tr className="bg-card"><td className="p-4 text-foreground font-medium">Itaú Personnalité</td><td className="p-4 text-muted-foreground">Gerente Exclusivo / Crédito</td><td className="p-4 text-muted-foreground">Quem prefere suporte humano</td><td className="p-4"><a href="#" className="text-accent hover:underline inline-flex items-center gap-1">Abrir Conta <ExternalLink className="w-3 h-3" /></a></td></tr>
+                  <tr className="bg-card"><td className="p-4 text-foreground font-medium">Inter / Nubank</td><td className="p-4 text-muted-foreground">Taxa Zero de Manutenção</td><td className="p-4 text-muted-foreground">Recém-formados e Plantonistas</td><td className="p-4"><a href={googleSearchUrl("Inter Nubank abrir conta PJ médico")} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline inline-flex items-center gap-1">Abrir Conta <ExternalLink className="w-3 h-3" /></a></td></tr>
+                  <tr className="bg-card"><td className="p-4 text-foreground font-medium">BTG Pactual</td><td className="p-4 text-muted-foreground">Gestão de Investimentos</td><td className="p-4 text-muted-foreground">Médicos com Alta Renda</td><td className="p-4"><a href={googleSearchUrl("BTG Pactual abrir conta PJ médico")} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline inline-flex items-center gap-1">Abrir Conta <ExternalLink className="w-3 h-3" /></a></td></tr>
+                  <tr className="bg-card"><td className="p-4 text-foreground font-medium">Santander Select</td><td className="p-4 text-muted-foreground">Linhas de Crédito Específicas</td><td className="p-4 text-muted-foreground">Montagem de Clínicas</td><td className="p-4"><a href={googleSearchUrl("Santander Select abrir conta PJ médico")} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline inline-flex items-center gap-1">Abrir Conta <ExternalLink className="w-3 h-3" /></a></td></tr>
+                  <tr className="bg-card"><td className="p-4 text-foreground font-medium">Itaú Personnalité</td><td className="p-4 text-muted-foreground">Gerente Exclusivo / Crédito</td><td className="p-4 text-muted-foreground">Quem prefere suporte humano</td><td className="p-4"><a href={googleSearchUrl("Itaú Personnalité abrir conta PJ médico")} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline inline-flex items-center gap-1">Abrir Conta <ExternalLink className="w-3 h-3" /></a></td></tr>
                 </tbody>
               </table>
             </div>
@@ -96,9 +97,9 @@ const SectionBanco = () => {
             <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos Úteis para sua Empresa</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                { label: "Comparador de Taxas de Maquininha", url: "#" },
-                { label: "Consulta de Crédito (Serasa Experian)", url: "#" },
-                { label: "Dicas de Finanças Médicas: Blog Drastikos", url: "#" },
+                { label: "Comparador de Taxas de Maquininha", url: googleSearchUrl("Comparador de Taxas de Maquininha") },
+                { label: "Consulta de Crédito (Serasa Experian)", url: googleSearchUrl("Consulta de Crédito (Serasa Experian)") },
+                { label: "Dicas de Finanças Médicas: Blog Drastikos", url: googleSearchUrl("Dicas de Finanças Médicas: Blog Drastikos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border bg-card hover:border-accent/50 text-sm text-muted-foreground hover:text-accent transition-all duration-300">
                   {link.label} <ExternalLink className="w-3 h-3" />
