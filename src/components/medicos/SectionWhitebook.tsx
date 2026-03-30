@@ -2,7 +2,7 @@ import { ArrowRight, ExternalLink, Smartphone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
-import imgApps from "@/assets/medicos/apps.jpg";
+import imgApps from "@/assets/medicos/apps.png";
 
 const SectionWhitebook = () => {
   const handleCTA = () => {
