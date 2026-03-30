@@ -1,12 +1,21 @@
-import { ArrowRight, ShieldCheck, CalendarCheck, Scale, Search, Target, BarChart3 } from "lucide-react";
+import { ArrowRight, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import logoWhite from "@/assets/logo-white.png";
 import imgConsultorio from "@/assets/medicos/consultorio.webp";
-import imgJaleco from "@/assets/medicos/jaleco.webp";
-import imgCirurgia from "@/assets/medicos/cirurgia.webp";
 import OptimizedImage from "@/components/OptimizedImage";
+import SectionDivider from "@/components/medicos/SectionDivider";
+import SectionResidencia from "@/components/medicos/SectionResidencia";
+import SectionPlantao from "@/components/medicos/SectionPlantao";
+import SectionCNPJ from "@/components/medicos/SectionCNPJ";
+import SectionFIES from "@/components/medicos/SectionFIES";
+import SectionBanco from "@/components/medicos/SectionBanco";
+import SectionWhitebook from "@/components/medicos/SectionWhitebook";
+import SectionSeguro from "@/components/medicos/SectionSeguro";
+import SectionCRM from "@/components/medicos/SectionCRM";
+import SectionPosGraduacao from "@/components/medicos/SectionPosGraduacao";
+import SectionPrescricao from "@/components/medicos/SectionPrescricao";
 
 const Medicos = () => {
   const handleCTA = () => {
@@ -75,120 +84,26 @@ const Medicos = () => {
         <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent" />
       </section>
 
-      {/* ===== DORES ===== */}
-      <section className="py-20 sm:py-28 bg-background">
-        <div className="container mx-auto px-6 sm:px-8">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground text-center mb-4 font-display">
-            O que sua clínica <span className="gradient-text">merece</span>
-          </h2>
-          <p className="text-muted-foreground text-center max-w-xl mx-auto mb-16">
-            Chega de depender apenas de convênios. Construa uma prática médica sustentável.
-          </p>
-
-          <div className="grid sm:grid-cols-3 gap-8 max-w-4xl mx-auto">
-            {[
-              { icon: ShieldCheck, title: "Fim da dependência de convênios", desc: "Atraia pacientes particulares com posicionamento digital estratégico." },
-              { icon: CalendarCheck, title: "Agenda previsível", desc: "Tenha controle total sobre seu fluxo de pacientes mês a mês." },
-              { icon: Scale, title: "Segurança jurídica", desc: "Marketing 100% alinhado às normas do CFM. Sem riscos éticos." },
-            ].map((item) => (
-              <div key={item.title} className="text-center p-8 rounded-2xl border border-border bg-card hover:shadow-card transition-shadow duration-300">
-                <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-accent/10 mb-6">
-                  <item.icon className="w-7 h-7 text-accent" />
-                </div>
-                <h3 className="text-lg font-bold text-foreground mb-3 font-display">{item.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ===== IMAGE BREAK ===== */}
-      <section className="relative h-64 sm:h-80 overflow-hidden">
-        <OptimizedImage
-          src={imgJaleco}
-          alt="Jaleco médico - símbolo da medicina"
-          aspectRatio="21/9"
-          placeholderColor="hsl(var(--primary))"
-          className="w-full h-full object-cover"
-          containerClassName="w-full h-full"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-primary/60 via-primary/30 to-transparent" />
-      </section>
-
-      {/* ===== MÉTODO DRASTIKOS ===== */}
-      <section className="py-20 sm:py-28 bg-background">
-        <div className="container mx-auto px-6 sm:px-8">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground text-center mb-4 font-display">
-            Método <span className="gradient-text">Drastikos</span>
-          </h2>
-          <p className="text-muted-foreground text-center max-w-xl mx-auto mb-16">
-            Três passos comprovados para transformar sua presença digital em resultados reais.
-          </p>
-
-          <div className="grid sm:grid-cols-3 gap-6 lg:gap-10 max-w-5xl mx-auto">
-            {[
-              { step: "01", icon: Search, title: "Análise de Nicho", desc: "Mapeamos sua especialidade, concorrência e oportunidades de posicionamento." },
-              { step: "02", icon: Target, title: "Campanhas Segmentadas", desc: "Criamos campanhas de tráfego pago direcionadas ao seu paciente ideal." },
-              { step: "03", icon: BarChart3, title: "Dashboard de Resultados", desc: "Acompanhe leads, agendamentos e ROI em tempo real no seu painel exclusivo." },
-            ].map((item, i) => (
-              <div key={item.step} className="relative">
-                {i < 2 && <div className="hidden sm:block absolute top-12 right-0 translate-x-1/2 w-10 h-px bg-border z-10" />}
-                <div className="text-center p-8 rounded-2xl border border-border bg-card">
-                  <span className="text-5xl font-bold text-accent/15 font-display">{item.step}</span>
-                  <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-accent/10 mt-2 mb-4">
-                    <item.icon className="w-6 h-6 text-accent" />
-                  </div>
-                  <h3 className="text-lg font-bold text-foreground mb-3 font-display">{item.title}</h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ===== LEGAL & ÉTICA ===== */}
-      <section className="relative py-20 sm:py-28 overflow-hidden gradient-space">
-        <div className="absolute inset-0 bg-grid-dark opacity-20" />
-        <div className="container mx-auto px-6 sm:px-8 relative z-10">
-          <div className="flex flex-col lg:flex-row items-center gap-12 max-w-5xl mx-auto">
-            <div className="hidden lg:block flex-shrink-0">
-              <div className="w-64 h-64 rounded-2xl overflow-hidden shadow-2xl">
-                <OptimizedImage
-                  src={imgCirurgia}
-                  alt="Profissionais médicos"
-                  aspectRatio="1/1"
-                  placeholderColor="hsl(0 0% 15%)"
-                  className="w-full h-full object-cover"
-                  containerClassName="w-full h-full"
-                />
-              </div>
-            </div>
-            <div className="flex-1 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/80 text-xs font-medium mb-6 uppercase tracking-widest">
-                <ShieldCheck className="w-4 h-4 text-accent" />
-                Conformidade CFM
-              </div>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-6 font-display leading-tight">
-                Marketing Ético:{" "}
-                <span className="gradient-text-gold">sua publicidade segura.</span>
-              </h2>
-              <p className="text-white/50 text-base leading-relaxed max-w-lg mx-auto lg:mx-0 mb-8">
-                Nossa equipe monitora todas as resoluções do CFM para garantir que sua publicidade seja informativa, ética e segura. Nenhuma peça é publicada sem revisão de conformidade.
-              </p>
-              <Button
-                size="lg"
-                onClick={handleCTA}
-                className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 sm:px-8 py-5 sm:py-6 text-sm sm:text-base font-semibold group rounded-full w-full sm:w-auto"
-              >
-                Solicitar Diagnóstico Gratuito
-                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </Button>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* ===== CONTENT SECTIONS ===== */}
+      <SectionResidencia />
+      <SectionDivider />
+      <SectionPlantao />
+      <SectionDivider />
+      <SectionCNPJ />
+      <SectionDivider />
+      <SectionFIES />
+      <SectionDivider />
+      <SectionBanco />
+      <SectionDivider />
+      <SectionWhitebook />
+      <SectionDivider />
+      <SectionSeguro />
+      <SectionDivider />
+      <SectionCRM />
+      <SectionDivider />
+      <SectionPosGraduacao />
+      <SectionDivider />
+      <SectionPrescricao />
 
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
