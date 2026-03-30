@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
 import imgApps from "@/assets/medicos/apps.png";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionWhitebook = () => {
   const handleCTA = () => {
@@ -124,9 +125,9 @@ const SectionWhitebook = () => {
             <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos Úteis</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                { label: "Calculadora de Dose Pediátrica: Acesso Rápido", url: "#" },
-                { label: "Interações Medicamentosas: Consultar no Medscape", url: "#" },
-                { label: "Dicas de Produtividade Médica: Instagram Drastikos", url: "#" },
+                { label: "Calculadora de Dose Pediátrica: Acesso Rápido", url: googleSearchUrl("Calculadora de Dose Pediátrica: Acesso Rápido") },
+                { label: "Interações Medicamentosas: Consultar no Medscape", url: googleSearchUrl("Interações Medicamentosas: Consultar no Medscape") },
+                { label: "Dicas de Produtividade Médica: Instagram Drastikos", url: googleSearchUrl("Dicas de Produtividade Médica: Instagram Drastikos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border bg-card hover:border-accent/50 text-sm text-muted-foreground hover:text-accent transition-all duration-300">
                   {link.label} <ExternalLink className="w-3 h-3" />

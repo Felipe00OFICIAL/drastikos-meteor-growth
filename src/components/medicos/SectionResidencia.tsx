@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
 import imgResidencia from "@/assets/medicos/residencia.jpg";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionResidencia = () => {
   const handleCTA = () => {
@@ -38,10 +39,10 @@ const SectionResidencia = () => {
             <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 Central de Editais e Fontes Oficiais</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
-                { label: "ENARE 2026", desc: "Acessar Portal do Exame Nacional", url: "#" },
-                { label: "SUS-SP", desc: "Consultar Editais Vunesp", url: "#" },
-                { label: "SURCE", desc: "Página de Seleção Unificada", url: "#" },
-                { label: "Diário Oficial da União", desc: "Pesquisar Retificações", url: "#" },
+                { label: "ENARE 2026", desc: "Acessar Portal do Exame Nacional", url: googleSearchUrl("ENARE 2026 Acessar Portal do Exame Nacional") },
+                { label: "SUS-SP", desc: "Consultar Editais Vunesp", url: googleSearchUrl("SUS-SP Consultar Editais Vunesp") },
+                { label: "SURCE", desc: "Página de Seleção Unificada", url: googleSearchUrl("SURCE Página de Seleção Unificada") },
+                { label: "Diário Oficial da União", desc: "Pesquisar Retificações", url: googleSearchUrl("Diário Oficial da União Pesquisar Retificações") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-card transition-all duration-300 group">
                   <div>
@@ -104,9 +105,9 @@ const SectionResidencia = () => {
             <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Links Úteis (Autoatendimento)</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                { label: "Dúvidas sobre Isenção? Consulte o CadÚnico", url: "#" },
-                { label: "Consultar CRM: Portal CFM", url: "#" },
-                { label: "Dicas de Carreira: Blog Drastikos", url: "#" },
+                { label: "Dúvidas sobre Isenção? Consulte o CadÚnico", url: googleSearchUrl("Dúvidas sobre Isenção? Consulte o CadÚnico") },
+                { label: "Consultar CRM: Portal CFM", url: googleSearchUrl("Consultar CRM: Portal CFM") },
+                { label: "Dicas de Carreira: Blog Drastikos", url: googleSearchUrl("Dicas de Carreira: Blog Drastikos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border bg-card hover:border-accent/50 text-sm text-muted-foreground hover:text-accent transition-all duration-300">
                   {link.label} <ExternalLink className="w-3 h-3" />

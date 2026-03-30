@@ -2,6 +2,7 @@ import { ArrowRight, ExternalLink, Landmark } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionBanco = () => {
   const handleCTA = () => {
@@ -96,9 +97,9 @@ const SectionBanco = () => {
             <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos Úteis para sua Empresa</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                { label: "Comparador de Taxas de Maquininha", url: "#" },
-                { label: "Consulta de Crédito (Serasa Experian)", url: "#" },
-                { label: "Dicas de Finanças Médicas: Blog Drastikos", url: "#" },
+                { label: "Comparador de Taxas de Maquininha", url: googleSearchUrl("Comparador de Taxas de Maquininha") },
+                { label: "Consulta de Crédito (Serasa Experian)", url: googleSearchUrl("Consulta de Crédito (Serasa Experian)") },
+                { label: "Dicas de Finanças Médicas: Blog Drastikos", url: googleSearchUrl("Dicas de Finanças Médicas: Blog Drastikos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border bg-card hover:border-accent/50 text-sm text-muted-foreground hover:text-accent transition-all duration-300">
                   {link.label} <ExternalLink className="w-3 h-3" />

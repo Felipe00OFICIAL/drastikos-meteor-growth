@@ -2,6 +2,7 @@ import { ArrowRight, ExternalLink, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionFIES = () => {
   const handleCTA = () => {
@@ -32,10 +33,10 @@ const SectionFIES = () => {
             <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 O Caminho das Pedras: Simuladores e Regras</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
-                { label: "Simulador Oficial (SisFIES)", desc: "Cálculo de Saldo Devedor", url: "#" },
-                { label: "App FIES Caixa", desc: "Gerenciar Boletos e Parcelas", url: "#" },
-                { label: "Abatimento FIES (Saúde)", desc: "Regras para Médicos do SUS/ESF", url: "#" },
-                { label: "Renegociação de Dívida", desc: "Portal do FNDE", url: "#" },
+                { label: "Simulador Oficial (SisFIES)", desc: "Cálculo de Saldo Devedor", url: googleSearchUrl("Simulador Oficial (SisFIES) Cálculo de Saldo Devedor") },
+                { label: "App FIES Caixa", desc: "Gerenciar Boletos e Parcelas", url: googleSearchUrl("App FIES Caixa Gerenciar Boletos e Parcelas") },
+                { label: "Abatimento FIES (Saúde)", desc: "Regras para Médicos do SUS/ESF", url: googleSearchUrl("Abatimento FIES (Saúde) Regras para Médicos do SUS/ESF") },
+                { label: "Renegociação de Dívida", desc: "Portal do FNDE", url: googleSearchUrl("Renegociação de Dívida Portal do FNDE") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-card transition-all duration-300 group">
                   <div>
@@ -121,9 +122,9 @@ const SectionFIES = () => {
             <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos para sua Liberdade</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                { label: "Dúvidas sobre o Edital FIES: FAQ Oficial", url: "#" },
-                { label: "Médicos pelo Brasil (Abatimento): Consultar Vagas", url: "#" },
-                { label: "Gestão Financeira para Médicos: Blog Drastikos", url: "#" },
+                { label: "Dúvidas sobre o Edital FIES: FAQ Oficial", url: googleSearchUrl("Dúvidas sobre o Edital FIES: FAQ Oficial") },
+                { label: "Médicos pelo Brasil (Abatimento): Consultar Vagas", url: googleSearchUrl("Médicos pelo Brasil (Abatimento): Consultar Vagas") },
+                { label: "Gestão Financeira para Médicos: Blog Drastikos", url: googleSearchUrl("Gestão Financeira para Médicos: Blog Drastikos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border bg-card hover:border-accent/50 text-sm text-muted-foreground hover:text-accent transition-all duration-300">
                   {link.label} <ExternalLink className="w-3 h-3" />

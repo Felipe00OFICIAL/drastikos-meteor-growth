@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
 import imgPrescricao from "@/assets/medicos/prescricao.jpg";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionPrescricao = () => {
   const handleCTA = () => {
@@ -38,10 +39,10 @@ const SectionPrescricao = () => {
             <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 Fontes de Consulta Rápida</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
-                { label: "Bulário Eletrônico da ANVISA", desc: "Consulta Oficial de Bulas", url: "#" },
-                { label: "Dicionário de Especialidades Farmacêuticas (DEF)", desc: "Guia de Medicamentos", url: "#" },
-                { label: "Calculadoras de Dose (Pediátrica/Renal)", desc: "Acesso Rápido", url: "#" },
-                { label: "Interações Medicamentosas", desc: "Checar Combinações no Medscape", url: "#" },
+                { label: "Bulário Eletrônico da ANVISA", desc: "Consulta Oficial de Bulas", url: googleSearchUrl("Bulário Eletrônico da ANVISA Consulta Oficial de Bulas") },
+                { label: "Dicionário de Especialidades Farmacêuticas (DEF)", desc: "Guia de Medicamentos", url: googleSearchUrl("Dicionário de Especialidades Farmacêuticas (DEF) Guia de Medicamentos") },
+                { label: "Calculadoras de Dose (Pediátrica/Renal)", desc: "Acesso Rápido", url: googleSearchUrl("Calculadoras de Dose (Pediátrica/Renal) Acesso Rápido") },
+                { label: "Interações Medicamentosas", desc: "Checar Combinações no Medscape", url: googleSearchUrl("Interações Medicamentosas Checar Combinações no Medscape") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-card transition-all duration-300 group">
                   <div>
@@ -127,9 +128,9 @@ const SectionPrescricao = () => {
             <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos Úteis</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                { label: "Relação Nacional de Medicamentos (RENAME): Consultar SUS", url: "#" },
-                { label: "Padrão de Receita Digital (ITI): Validar Assinatura Digital", url: "#" },
-                { label: "Dicas de Comunicação com o Paciente: Blog Drastikos", url: "#" },
+                { label: "Relação Nacional de Medicamentos (RENAME): Consultar SUS", url: googleSearchUrl("Relação Nacional de Medicamentos (RENAME): Consultar SUS") },
+                { label: "Padrão de Receita Digital (ITI): Validar Assinatura Digital", url: googleSearchUrl("Padrão de Receita Digital (ITI): Validar Assinatura Digital") },
+                { label: "Dicas de Comunicação com o Paciente: Blog Drastikos", url: googleSearchUrl("Dicas de Comunicação com o Paciente: Blog Drastikos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border bg-card hover:border-accent/50 text-sm text-muted-foreground hover:text-accent transition-all duration-300">
                   {link.label} <ExternalLink className="w-3 h-3" />

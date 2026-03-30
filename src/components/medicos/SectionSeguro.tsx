@@ -2,6 +2,7 @@ import { ArrowRight, ExternalLink, Shield } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionSeguro = () => {
   const handleCTA = () => {
@@ -55,10 +56,10 @@ const SectionSeguro = () => {
             <h3 className="text-xl font-bold text-foreground mb-6 font-display">🛠️ Onde Cotar e Pesquisar (Fontes Seguras)</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
-                { label: "Corretoras Especializadas (Anadem/Aproseg)", desc: "Comparar Planos", url: "#" },
-                { label: "Seguradoras de Referência (Unimed/Porto)", desc: "Ver Coberturas Médicas", url: "#" },
-                { label: "Sociedades de Especialidade", desc: "Verifique Convênios com seu Conselho", url: "#" },
-                { label: "Direito Médico", desc: "Consultar Jurisprudências Recentes", url: "#" },
+                { label: "Corretoras Especializadas (Anadem/Aproseg)", desc: "Comparar Planos", url: googleSearchUrl("Corretoras Especializadas (Anadem/Aproseg) Comparar Planos") },
+                { label: "Seguradoras de Referência (Unimed/Porto)", desc: "Ver Coberturas Médicas", url: googleSearchUrl("Seguradoras de Referência (Unimed/Porto) Ver Coberturas Médicas") },
+                { label: "Sociedades de Especialidade", desc: "Verifique Convênios com seu Conselho", url: googleSearchUrl("Sociedades de Especialidade Verifique Convênios com seu Conselho") },
+                { label: "Direito Médico", desc: "Consultar Jurisprudências Recentes", url: googleSearchUrl("Direito Médico Consultar Jurisprudências Recentes") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-card transition-all duration-300 group">
                   <div>
@@ -119,9 +120,9 @@ const SectionSeguro = () => {
             <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos Úteis para sua Segurança</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                { label: "Código de Ética Médica (Atualizado): Portal CFM", url: "#" },
-                { label: "Checklist: Termo de Consentimento", url: "#" },
-                { label: "Dicas de Prevenção de Erro Médico: Instagram Drastikos", url: "#" },
+                { label: "Código de Ética Médica (Atualizado): Portal CFM", url: googleSearchUrl("Código de Ética Médica (Atualizado): Portal CFM") },
+                { label: "Checklist: Termo de Consentimento", url: googleSearchUrl("Checklist: Termo de Consentimento") },
+                { label: "Dicas de Prevenção de Erro Médico: Instagram Drastikos", url: googleSearchUrl("Dicas de Prevenção de Erro Médico: Instagram Drastikos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border bg-card hover:border-accent/50 text-sm text-muted-foreground hover:text-accent transition-all duration-300">
                   {link.label} <ExternalLink className="w-3 h-3" />

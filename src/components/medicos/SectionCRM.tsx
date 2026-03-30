@@ -2,6 +2,7 @@ import { ArrowRight, ExternalLink, FileCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionCRM = () => {
   const handleCTA = () => {
@@ -57,10 +58,10 @@ const SectionCRM = () => {
             <h3 className="text-xl font-bold text-foreground mb-6 font-display">🛠️ Links Diretos por Região (Fontes Oficiais)</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
-                { label: "CRM-SP (Cremesp)", desc: "Agendamento e Pré-Inscrição", url: "#" },
-                { label: "CRM-RJ (Cremerj)", desc: "Portal do Médico", url: "#" },
-                { label: "CRM-MG (CRMMG)", desc: "Serviços Online", url: "#" },
-                { label: "Portal CFM", desc: "Busca de outros Estados", url: "#" },
+                { label: "CRM-SP (Cremesp)", desc: "Agendamento e Pré-Inscrição", url: googleSearchUrl("CRM-SP (Cremesp) Agendamento e Pré-Inscrição") },
+                { label: "CRM-RJ (Cremerj)", desc: "Portal do Médico", url: googleSearchUrl("CRM-RJ (Cremerj) Portal do Médico") },
+                { label: "CRM-MG (CRMMG)", desc: "Serviços Online", url: googleSearchUrl("CRM-MG (CRMMG) Serviços Online") },
+                { label: "Portal CFM", desc: "Busca de outros Estados", url: googleSearchUrl("Portal CFM Busca de outros Estados") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-card transition-all duration-300 group">
                   <div>
@@ -120,9 +121,9 @@ const SectionCRM = () => {
             <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos Úteis</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                { label: "Consulta de Situação Cadastral: Portal CFM", url: "#" },
-                { label: "Emissão de Certidões Ético-Profissionais", url: "#" },
-                { label: "Dicas para o Recém-Formado: Blog Drastikos", url: "#" },
+                { label: "Consulta de Situação Cadastral: Portal CFM", url: googleSearchUrl("Consulta de Situação Cadastral: Portal CFM") },
+                { label: "Emissão de Certidões Ético-Profissionais", url: googleSearchUrl("Emissão de Certidões Ético-Profissionais") },
+                { label: "Dicas para o Recém-Formado: Blog Drastikos", url: googleSearchUrl("Dicas para o Recém-Formado: Blog Drastikos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border bg-card hover:border-accent/50 text-sm text-muted-foreground hover:text-accent transition-all duration-300">
                   {link.label} <ExternalLink className="w-3 h-3" />

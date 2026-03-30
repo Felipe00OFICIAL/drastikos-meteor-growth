@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
 import imgCnpj from "@/assets/medicos/cnpj.jpg";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionCNPJ = () => {
   const handleCTA = () => {
@@ -63,10 +64,10 @@ const SectionCNPJ = () => {
             <h3 className="text-xl font-bold text-foreground mb-6 font-display">🛠️ Links e Ferramentas Essenciais</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
-                { label: "Viabilidade de Nome/Local", desc: "Redesim", url: "#" },
-                { label: "Emissão de Nota Fiscal (NFS-e)", desc: "Portal Nacional da Nota Fiscal", url: "#" },
-                { label: "Consulta de Simples Nacional", desc: "Portal do Empreendedor", url: "#" },
-                { label: "Registro de Empresa no CRM", desc: "Portal de Serviços CRM-SP/BR", url: "#" },
+                { label: "Viabilidade de Nome/Local", desc: "Redesim", url: googleSearchUrl("Viabilidade de Nome/Local Redesim") },
+                { label: "Emissão de Nota Fiscal (NFS-e)", desc: "Portal Nacional da Nota Fiscal", url: googleSearchUrl("Emissão de Nota Fiscal (NFS-e) Portal Nacional da Nota Fiscal") },
+                { label: "Consulta de Simples Nacional", desc: "Portal do Empreendedor", url: googleSearchUrl("Consulta de Simples Nacional Portal do Empreendedor") },
+                { label: "Registro de Empresa no CRM", desc: "Portal de Serviços CRM-SP/BR", url: googleSearchUrl("Registro de Empresa no CRM Portal de Serviços CRM-SP/BR") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-card transition-all duration-300 group">
                   <div>
@@ -127,9 +128,9 @@ const SectionCNPJ = () => {
             <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Links de Apoio (Autoatendimento)</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                { label: "Certificado Digital (e-CPF/e-CNPJ): Onde emitir seu token", url: "#" },
-                { label: "Abertura Grátis: Plataforma de Contabilidade Online", url: "#" },
-                { label: "Dicas de Gestão de Gastos: Blog Drastikos", url: "#" },
+                { label: "Certificado Digital (e-CPF/e-CNPJ): Onde emitir seu token", url: googleSearchUrl("Certificado Digital (e-CPF/e-CNPJ): Onde emitir seu token") },
+                { label: "Abertura Grátis: Plataforma de Contabilidade Online", url: googleSearchUrl("Abertura Grátis: Plataforma de Contabilidade Online") },
+                { label: "Dicas de Gestão de Gastos: Blog Drastikos", url: googleSearchUrl("Dicas de Gestão de Gastos: Blog Drastikos") },
               ].map((link) => (
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border bg-card hover:border-accent/50 text-sm text-muted-foreground hover:text-accent transition-all duration-300">
                   {link.label} <ExternalLink className="w-3 h-3" />
