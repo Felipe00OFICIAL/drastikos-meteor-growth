@@ -113,6 +113,24 @@ const Medicos = () => {
       <SectionPosGraduacao />
       <SectionDivider />
       <SectionPrescricao />
+      <SectionDivider />
+      <SectionPacientesParticulares />
+      <SectionDivider />
+      <SectionSoftwareGestao />
+      <SectionDivider />
+      <SectionIAMedicina />
+      <SectionDivider />
+      <SectionAutoridadeInstagram />
+      <SectionDivider />
+      <SectionInvestimentos />
+      <SectionDivider />
+      <SectionDireitoMedico />
+      <SectionDivider />
+      <SectionFidelizacao />
+      <SectionDivider />
+      <SectionTrafegoPago />
+      <SectionDivider />
+      <SectionBurnout />
 
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
