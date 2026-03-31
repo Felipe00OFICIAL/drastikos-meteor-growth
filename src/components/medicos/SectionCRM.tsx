@@ -15,14 +15,19 @@ const SectionCRM = () => {
     <section className="py-20 sm:py-28 bg-muted/30">
       <div className="container mx-auto px-6 sm:px-8">
         <AnimatedSection>
-          <div className="max-w-4xl mx-auto text-center mb-16">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-6 uppercase tracking-widest">
-              <FileCheck className="w-4 h-4" />
-              Registro Profissional
+          <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
+            <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl flex-shrink-0">
+              <img src={imgCrm} alt="CRM Médico - Tudo que você precisa saber" className="w-full h-auto object-cover" />
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
-              Inscrição definitiva <span className="gradient-text">CRM [Estado]</span> documentos
-            </h2>
+            <div className="flex-1 text-center lg:text-left">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-6 uppercase tracking-widest">
+                <FileCheck className="w-4 h-4" />
+                Registro Profissional
+              </div>
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
+                Inscrição definitiva <span className="gradient-text">CRM [Estado]</span> documentos
+              </h2>
+            </div>
           </div>
         </AnimatedSection>
 
