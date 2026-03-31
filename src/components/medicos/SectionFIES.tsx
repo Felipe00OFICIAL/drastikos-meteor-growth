@@ -30,7 +30,7 @@ const SectionFIES = () => {
         {/* Links oficiais */}
         <AnimatedSection delay={100}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 Simuladores e Regras</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Simuladores e Regras</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
                 { label: "Simulador Oficial (SisFIES)", desc: "Cálculo de Saldo Devedor", url: googleSearchUrl("Simulador Oficial (SisFIES) Cálculo de Saldo Devedor") },

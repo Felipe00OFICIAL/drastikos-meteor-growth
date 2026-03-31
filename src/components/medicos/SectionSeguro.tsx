@@ -27,7 +27,7 @@ const SectionSeguro = () => {
         {/* Pilares */}
         <AnimatedSection delay={100}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 O que você precisa saber</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> O que você precisa saber</h3>
             <p className="text-muted-foreground mb-6">Antes de contratar qualquer apólice, verifique se o seguro cobre estes 4 pilares essenciais:</p>
             <div className="grid sm:grid-cols-2 gap-4">
               {[

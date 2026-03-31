@@ -36,7 +36,7 @@ const SectionResidencia = () => {
         {/* Links Oficiais */}
         <AnimatedSection delay={100}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 Central de Editais e Fontes Oficiais</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Central de Editais e Fontes Oficiais</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
                 { label: "ENARE 2026", desc: "Acessar Portal do Exame Nacional", url: googleSearchUrl("ENARE 2026 Acessar Portal do Exame Nacional") },
