@@ -1,4 +1,5 @@
 import meteoroIcon from "@/assets/meteoro-icon.png";
+import imgSeguro from "@/assets/medicos/seguro.png";
 import { ArrowRight, ExternalLink, Shield } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
@@ -14,14 +15,19 @@ const SectionSeguro = () => {
     <section className="py-20 sm:py-28 bg-background">
       <div className="container mx-auto px-6 sm:px-8">
         <AnimatedSection>
-          <div className="max-w-4xl mx-auto text-center mb-16">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-6 uppercase tracking-widest">
-              <Shield className="w-4 h-4" />
-              Segurança Profissional
+          <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
+            <div className="flex-1 text-center lg:text-left">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-6 uppercase tracking-widest">
+                <Shield className="w-4 h-4" />
+                Segurança Profissional
+              </div>
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
+                Seguro de responsabilidade civil para <span className="gradient-text">recém-formados</span>
+              </h2>
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
-              Seguro de responsabilidade civil para <span className="gradient-text">recém-formados</span>
-            </h2>
+            <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl">
+              <img src={imgSeguro} alt="Seguro de responsabilidade civil profissional" className="w-full h-auto object-cover" />
+            </div>
           </div>
         </AnimatedSection>
 
