@@ -16,7 +16,10 @@ const SectionPrescricao = () => {
       <div className="container mx-auto px-6 sm:px-8">
         <AnimatedSection>
           <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
-            <div className="flex-1">
+            <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl flex-shrink-0">
+              <img src={imgPrescricao} alt="Médico escrevendo prescrição" loading="lazy" width={1280} height={720} className="w-full h-full object-cover" />
+            </div>
+            <div className="flex-1 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-6 uppercase tracking-widest">
                 <ClipboardList className="w-4 h-4" />
                 Prescrição Médica
@@ -27,9 +30,6 @@ const SectionPrescricao = () => {
               <p className="text-muted-foreground leading-relaxed">
                 Não confie apenas na memória. Utilize as bases de dados atualizadas para garantir a segurança do paciente.
               </p>
-            </div>
-            <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl">
-              <img src={imgPrescricao} alt="Médico escrevendo prescrição" loading="lazy" width={1280} height={720} className="w-full h-full object-cover" />
             </div>
           </div>
         </AnimatedSection>
