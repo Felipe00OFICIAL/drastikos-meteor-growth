@@ -1,4 +1,5 @@
 import meteoroIcon from "@/assets/meteoro-icon.png";
+import imgFies from "@/assets/medicos/fies.png";
 import { ArrowRight, ExternalLink, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
@@ -14,17 +15,22 @@ const SectionFIES = () => {
     <section className="py-20 sm:py-28 bg-muted/30">
       <div className="container mx-auto px-6 sm:px-8">
         <AnimatedSection>
-          <div className="max-w-4xl mx-auto text-center mb-16">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-6 uppercase tracking-widest">
-              <GraduationCap className="w-4 h-4" />
-              FIES Medicina
+          <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
+            <div className="flex-1">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-6 uppercase tracking-widest">
+                <GraduationCap className="w-4 h-4" />
+                FIES Medicina
+              </div>
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
+                Cálculo de parcelas <span className="gradient-text">FIES Medicina</span>
+              </h2>
+              <p className="text-muted-foreground leading-relaxed">
+                Não faça contas de cabeça. Use os canais oficiais para entender o impacto das taxas de juros e o tempo de carência.
+              </p>
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
-              Cálculo de parcelas <span className="gradient-text">FIES Medicina</span>
-            </h2>
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto">
-              Não faça contas de cabeça. Use os canais oficiais para entender o impacto das taxas de juros e o tempo de carência.
-            </p>
+            <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl">
+              <img src={imgFies} alt="FIES Medicina" loading="lazy" width={1280} height={720} className="w-full h-full object-cover" />
+            </div>
           </div>
         </AnimatedSection>
 
