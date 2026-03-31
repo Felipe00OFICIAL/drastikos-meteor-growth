@@ -15,14 +15,19 @@ const SectionBanco = () => {
     <section className="py-20 sm:py-28 bg-background">
       <div className="container mx-auto px-6 sm:px-8">
         <AnimatedSection>
-          <div className="max-w-4xl mx-auto text-center mb-16">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-6 uppercase tracking-widest">
-              <Landmark className="w-4 h-4" />
-              Conta Jurídica
+          <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
+            <div className="flex-1">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-6 uppercase tracking-widest">
+                <Landmark className="w-4 h-4" />
+                Conta Jurídica
+              </div>
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
+                Melhor banco para <span className="gradient-text">conta jurídica médica</span>
+              </h2>
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
-              Melhor banco para <span className="gradient-text">conta jurídica médica</span>
-            </h2>
+            <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl">
+              <img src={imgBanco} alt="Bancos parceiros para conta jurídica médica" className="w-full h-auto object-cover" loading="lazy" />
+            </div>
           </div>
         </AnimatedSection>
 
