@@ -1,3 +1,4 @@
+import meteoroIcon from "@/assets/meteoro-icon.png";
 import { ArrowRight, ExternalLink, Award } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
