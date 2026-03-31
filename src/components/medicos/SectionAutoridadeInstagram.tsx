@@ -3,7 +3,7 @@ import { ArrowRight, ExternalLink, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import AnimatedSection from "./AnimatedSection";
-import imgInstagram from "@/assets/medicos/autoridade-instagram.jpg";
+import imgInstagram from "@/assets/medicos/autoridade-instagram.png";
 import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionAutoridadeInstagram = () => {
