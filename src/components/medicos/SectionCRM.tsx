@@ -27,7 +27,7 @@ const SectionCRM = () => {
         {/* Checklist */}
         <AnimatedSection delay={100}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 O Caminho das Pedras: Checklist Geral</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 Checklist Geral</h3>
             <p className="text-muted-foreground mb-6">Embora cada estado tenha pequenas variações, estes são os documentos essenciais:</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
