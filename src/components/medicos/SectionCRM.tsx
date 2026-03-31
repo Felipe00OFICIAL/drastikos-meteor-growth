@@ -1,3 +1,4 @@
+import meteoroIcon from "@/assets/meteoro-icon.png";
 import { ArrowRight, ExternalLink, FileCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
@@ -27,7 +28,7 @@ const SectionCRM = () => {
         {/* Checklist */}
         <AnimatedSection delay={100}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 Checklist Geral</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Checklist Geral</h3>
             <p className="text-muted-foreground mb-6">Embora cada estado tenha pequenas variações, estes são os documentos essenciais:</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[

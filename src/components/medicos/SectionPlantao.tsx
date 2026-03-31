@@ -1,3 +1,4 @@
+import meteoroIcon from "@/assets/meteoro-icon.png";
 import { ArrowRight, ExternalLink, Stethoscope } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
@@ -36,7 +37,7 @@ const SectionPlantao = () => {
         {/* Links */}
         <AnimatedSection delay={100}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 Onde estão as melhores oportunidades?</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Onde estão as melhores oportunidades?</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
                 { label: "Escalas do Estado/Município", desc: "Portal da Secretaria de Saúde", url: googleSearchUrl("Escalas do Estado/Município Portal da Secretaria de Saúde") },

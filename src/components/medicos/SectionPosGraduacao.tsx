@@ -1,3 +1,4 @@
+import meteoroIcon from "@/assets/meteoro-icon.png";
 import { ArrowRight, ExternalLink, Award } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
@@ -27,7 +28,7 @@ const SectionPosGraduacao = () => {
         {/* Passo a passo */}
         <AnimatedSection delay={100}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 Como Consultar</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Como Consultar</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
                 { num: "1", title: "Portal e-MEC", desc: "A única fonte oficial do Ministério da Educação." },

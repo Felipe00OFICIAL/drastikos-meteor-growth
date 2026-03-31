@@ -1,3 +1,4 @@
+import meteoroIcon from "@/assets/meteoro-icon.png";
 import { ArrowRight, ExternalLink, Smartphone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
@@ -36,7 +37,7 @@ const SectionWhitebook = () => {
         {/* Comparativo rápido */}
         <AnimatedSection delay={100}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 Comparativo Rápido</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Comparativo Rápido</h3>
             <div className="grid sm:grid-cols-2 gap-6">
               <div className="p-6 rounded-2xl border border-border bg-card">
                 <h4 className="text-lg font-bold text-foreground mb-2">Whitebook (Afya)</h4>
