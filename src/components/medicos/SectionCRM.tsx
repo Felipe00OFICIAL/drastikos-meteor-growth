@@ -1,4 +1,5 @@
 import meteoroIcon from "@/assets/meteoro-icon.png";
+import imgCrm from "@/assets/medicos/crm.png";
 import { ArrowRight, ExternalLink, FileCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
