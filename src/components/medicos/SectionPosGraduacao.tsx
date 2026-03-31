@@ -15,14 +15,19 @@ const SectionPosGraduacao = () => {
     <section className="py-20 sm:py-28 bg-background">
       <div className="container mx-auto px-6 sm:px-8">
         <AnimatedSection>
-          <div className="max-w-4xl mx-auto text-center mb-16">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-6 uppercase tracking-widest">
-              <Award className="w-4 h-4" />
-              Educação Continuada
+          <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
+            <div className="flex-1 text-center lg:text-left">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-6 uppercase tracking-widest">
+                <Award className="w-4 h-4" />
+                Educação Continuada
+              </div>
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
+                Pós-graduação médica reconhecida pelo <span className="gradient-text">MEC</span>
+              </h2>
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
-              Pós-graduação médica reconhecida pelo <span className="gradient-text">MEC</span>
-            </h2>
+            <div className="lg:w-[35%] flex-shrink-0">
+              <img src={imgSeloMec} alt="Selo Pós-Graduação Reconhecida pelo MEC" className="w-full max-w-[280px] mx-auto h-auto object-contain" />
+            </div>
           </div>
         </AnimatedSection>
 
