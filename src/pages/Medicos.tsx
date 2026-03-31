@@ -16,6 +16,15 @@ import SectionSeguro from "@/components/medicos/SectionSeguro";
 import SectionCRM from "@/components/medicos/SectionCRM";
 import SectionPosGraduacao from "@/components/medicos/SectionPosGraduacao";
 import SectionPrescricao from "@/components/medicos/SectionPrescricao";
+import SectionPacientesParticulares from "@/components/medicos/SectionPacientesParticulares";
+import SectionSoftwareGestao from "@/components/medicos/SectionSoftwareGestao";
+import SectionIAMedicina from "@/components/medicos/SectionIAMedicina";
+import SectionAutoridadeInstagram from "@/components/medicos/SectionAutoridadeInstagram";
+import SectionInvestimentos from "@/components/medicos/SectionInvestimentos";
+import SectionDireitoMedico from "@/components/medicos/SectionDireitoMedico";
+import SectionFidelizacao from "@/components/medicos/SectionFidelizacao";
+import SectionTrafegoPago from "@/components/medicos/SectionTrafegoPago";
+import SectionBurnout from "@/components/medicos/SectionBurnout";
 
 const Medicos = () => {
   const handleCTA = () => {
@@ -104,6 +113,24 @@ const Medicos = () => {
       <SectionPosGraduacao />
       <SectionDivider />
       <SectionPrescricao />
+      <SectionDivider />
+      <SectionPacientesParticulares />
+      <SectionDivider />
+      <SectionSoftwareGestao />
+      <SectionDivider />
+      <SectionIAMedicina />
+      <SectionDivider />
+      <SectionAutoridadeInstagram />
+      <SectionDivider />
+      <SectionInvestimentos />
+      <SectionDivider />
+      <SectionDireitoMedico />
+      <SectionDivider />
+      <SectionFidelizacao />
+      <SectionDivider />
+      <SectionTrafegoPago />
+      <SectionDivider />
+      <SectionBurnout />
 
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
