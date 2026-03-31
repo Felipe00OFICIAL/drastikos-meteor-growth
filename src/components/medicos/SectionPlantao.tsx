@@ -59,7 +59,7 @@ const SectionPlantao = () => {
         {/* Checklist */}
         <AnimatedSection delay={200}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">🛠️ O Caminho das Pedras: Como conseguir os melhores plantões</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display">🛠️ Como conseguir os melhores plantões</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
                 { num: "1", title: "Documentação em Nuvem", desc: "Tenha PDF do CRM, Diploma e Comprovante de Residência salvos no celular." },
