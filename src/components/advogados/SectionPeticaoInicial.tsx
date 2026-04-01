@@ -1,0 +1,82 @@
+import { ArrowRight, FileText, Search, CheckSquare, Paperclip, Wrench, BarChart3, Rocket } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { openWhatsApp } from "@/lib/tracking";
+import img from "@/assets/advogados/peticao-inicial.jpg";
+
+const SectionPeticaoInicial = () => {
+  const handleCTA = () => openWhatsApp("Olá! Quero transformar minha produtividade jurídica em faturamento real.", "lp_advogados_peticao");
+
+  return (
+    <section className="py-20 sm:py-28 bg-background">
+      <div className="container mx-auto px-6 sm:px-8">
+        {/* Header: Text LEFT, Image RIGHT */}
+        <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
+          <div className="flex-1 text-center lg:text-left">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest">
+              <FileText className="w-4 h-4" /> Modelos
+            </div>
+            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 leading-tight">
+              Modelos de <span className="gradient-text">petição inicial</span>
+            </h2>
+            <p className="text-muted-foreground leading-relaxed">
+              Um modelo é um mapa, não o destino. Para garantir o êxito da sua inicial, siga este checklist de revisão.
+            </p>
+          </div>
+          <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl flex-shrink-0">
+            <img src={img} alt="Modelos de petição inicial" className="w-full h-full object-cover" loading="lazy" />
+          </div>
+        </div>
+
+        <div className="grid sm:grid-cols-2 gap-6 max-w-5xl mx-auto mb-16">
+          {[
+            { icon: FileText, title: "Fatos Personalizados", desc: "Fuja do \"copia e cola\" genérico. O juiz valoriza a narrativa específica do seu cliente." },
+            { icon: Search, title: "Jurisprudência Atualizada", desc: "Verifique se as decisões citadas no modelo ainda são o entendimento dominante dos Tribunais Superiores." },
+            { icon: CheckSquare, title: "Pedidos e Valor da Causa", desc: "Revise se todos os pedidos estão em conformidade com o novo CPC e se o valor da causa está retificado." },
+            { icon: Paperclip, title: "Provas Anexas", desc: "Use o modelo para checar se você esqueceu algum documento indispensável para aquela tese específica." },
+          ].map((item) => (
+            <div key={item.title} className="p-6 rounded-2xl border border-border bg-card hover:shadow-card transition-shadow">
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0"><item.icon className="w-5 h-5 text-accent" /></div>
+                <div><h3 className="font-serif font-bold text-foreground mb-2">{item.title}</h3><p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p></div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="max-w-5xl mx-auto mb-16">
+          <div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Repositórios e Geradores de Peças</h3></div>
+          <div className="grid sm:grid-cols-2 gap-4">
+            {["Jusbrasil: Acessar Banco de Petições", "Dizer o Direito: Teses de Alta Performance", "Geradores de Iniciais com IA: Escrita Jurídica Inteligente", "Portal de Prática Jurídica OAB: Modelos Oficiais"].map((t) => (
+              <div key={t} className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</div>
+            ))}
+          </div>
+        </div>
+
+        <div className="max-w-5xl mx-auto mb-16">
+          <div className="flex items-center gap-2 mb-6"><BarChart3 className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Petição "Padrão" vs. Petição Estratégica</h3></div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-border rounded-xl overflow-hidden">
+              <thead><tr className="bg-accent/10"><th className="p-3 text-left font-semibold text-foreground">Critério</th><th className="p-3 text-left font-semibold text-foreground">Modelo Comum</th><th className="p-3 text-left font-semibold text-accent">Petição Drastikos (Visual Law)</th></tr></thead>
+              <tbody className="divide-y divide-border">
+                {[["Leitura", "Cansativa e densa", "Escaneável e Direta"], ["Elementos Visuais", "Apenas texto jurídico", "Gráficos, QR Codes e negrito estratégico"], ["Impacto no Juiz", "Mais uma no meio de milhares", "Destaque imediato pela clareza"], ["Resultado", "Leitura superficial", "Compreensão rápida da tese"]].map(([c, a, b]) => (
+                  <tr key={c} className="hover:bg-muted/30"><td className="p-3 text-muted-foreground">{c}</td><td className="p-3 text-muted-foreground">{a}</td><td className="p-3 text-foreground font-medium">{b}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div className="max-w-3xl mx-auto text-center">
+          <div className="flex items-center gap-2 justify-center mb-4"><Rocket className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Da Petição Inicial ao Honorário de Êxito</h3></div>
+          <p className="text-muted-foreground mb-8 leading-relaxed">Enquanto você utiliza os melhores modelos para ganhar tempo no tribunal, a Drastikos utiliza as melhores estratégias para garantir que seu escritório seja a autoridade máxima no Google.</p>
+          <Button size="lg" onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-8 py-6 font-semibold group rounded-full">
+            Transformar produtividade em faturamento
+            <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default SectionPeticaoInicial;
