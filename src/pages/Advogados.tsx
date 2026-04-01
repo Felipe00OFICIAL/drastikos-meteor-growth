@@ -8,6 +8,28 @@ import imgBiblioteca from "@/assets/advogados/biblioteca.webp";
 import imgReuniao from "@/assets/advogados/reuniao.webp";
 import OptimizedImage from "@/components/OptimizedImage";
 
+// Section components
+import SectionDivider from "@/components/advogados/SectionDivider";
+import SectionPrimeirosClientes from "@/components/advogados/SectionPrimeirosClientes";
+import SectionPeticaoInicial from "@/components/advogados/SectionPeticaoInicial";
+import SectionHonorarios from "@/components/advogados/SectionHonorarios";
+import SectionCertificadoDigital from "@/components/advogados/SectionCertificadoDigital";
+import SectionCorrespondenteSP from "@/components/advogados/SectionCorrespondenteSP";
+import SectionDanoMoral from "@/components/advogados/SectionDanoMoral";
+import SectionMarketingInstagram from "@/components/advogados/SectionMarketingInstagram";
+import SectionSoftwareJuridico from "@/components/advogados/SectionSoftwareJuridico";
+import SectionSociedadeUnipessoal from "@/components/advogados/SectionSociedadeUnipessoal";
+import SectionPosGraduacao from "@/components/advogados/SectionPosGraduacao";
+import SectionIAProcessos from "@/components/advogados/SectionIAProcessos";
+import SectionAltoTicket from "@/components/advogados/SectionAltoTicket";
+import SectionPlanejamentoTributario from "@/components/advogados/SectionPlanejamentoTributario";
+import SectionSoftwareAutomacao from "@/components/advogados/SectionSoftwareAutomacao";
+import SectionJurimetria from "@/components/advogados/SectionJurimetria";
+import SectionLGPD from "@/components/advogados/SectionLGPD";
+import SectionSucessao from "@/components/advogados/SectionSucessao";
+import SectionFidelizacaoCRM from "@/components/advogados/SectionFidelizacaoCRM";
+import SectionTesesTributarias from "@/components/advogados/SectionTesesTributarias";
+
 const Advogados = () => {
   const handleCTA = () => {
     openWhatsApp(
@@ -42,7 +64,7 @@ const Advogados = () => {
             <h1 className="text-base sm:text-lg font-semibold text-white/70 mb-3 tracking-wide uppercase">
               Marketing Digital para Advogados
             </h1>
-            <h2 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 tracking-tight">
+            <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 tracking-tight">
               Transforme seu escritório em uma máquina de{" "}
               <span className="gradient-text-gold">prospecção ética.</span>
             </h2>
@@ -64,7 +86,7 @@ const Advogados = () => {
       {/* ===== DORES ===== */}
       <section className="py-20 sm:py-28 bg-background">
         <div className="container mx-auto px-6 sm:px-8">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground text-center mb-4">
+          <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground text-center mb-4">
             O que seu escritório <span className="gradient-text">merece</span>
           </h2>
           <p className="text-muted-foreground text-center max-w-xl mx-auto mb-16">
@@ -81,7 +103,7 @@ const Advogados = () => {
                 <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-accent/10 mb-6">
                   <item.icon className="w-7 h-7 text-accent" />
                 </div>
-                <h3 className="text-lg font-bold text-foreground mb-3">{item.title}</h3>
+                <h3 className="font-serif text-lg font-bold text-foreground mb-3">{item.title}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
               </div>
             ))}
@@ -98,7 +120,7 @@ const Advogados = () => {
       {/* ===== MÉTODO DRASTIKOS ===== */}
       <section className="py-20 sm:py-28 bg-background">
         <div className="container mx-auto px-6 sm:px-8">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground text-center mb-4">
+          <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground text-center mb-4">
             Método <span className="gradient-text">Drastikos</span>
           </h2>
           <p className="text-muted-foreground text-center max-w-xl mx-auto mb-16">
@@ -118,7 +140,7 @@ const Advogados = () => {
                   <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-accent/10 mt-2 mb-4">
                     <item.icon className="w-6 h-6 text-accent" />
                   </div>
-                  <h3 className="text-lg font-bold text-foreground mb-3">{item.title}</h3>
+                  <h3 className="font-serif text-lg font-bold text-foreground mb-3">{item.title}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
                 </div>
               </div>
@@ -142,7 +164,7 @@ const Advogados = () => {
                 <ShieldCheck className="w-4 h-4 text-accent" />
                 Conformidade OAB
               </div>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-6 leading-tight">
+              <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-6 leading-tight">
                 Garantia de{" "}
                 <span className="gradient-text-gold">Compliance Total.</span>
               </h2>
@@ -158,10 +180,49 @@ const Advogados = () => {
         </div>
       </section>
 
+      {/* ===== NEW CONTENT SECTIONS ===== */}
+      <SectionPrimeirosClientes />
+      <SectionDivider />
+      <SectionPeticaoInicial />
+      <SectionDivider />
+      <SectionHonorarios />
+      <SectionDivider />
+      <SectionCertificadoDigital />
+      <SectionDivider />
+      <SectionCorrespondenteSP />
+      <SectionDivider />
+      <SectionDanoMoral />
+      <SectionDivider />
+      <SectionMarketingInstagram />
+      <SectionDivider />
+      <SectionSoftwareJuridico />
+      <SectionDivider />
+      <SectionSociedadeUnipessoal />
+      <SectionDivider />
+      <SectionPosGraduacao />
+      <SectionDivider />
+      <SectionIAProcessos />
+      <SectionDivider />
+      <SectionAltoTicket />
+      <SectionDivider />
+      <SectionPlanejamentoTributario />
+      <SectionDivider />
+      <SectionSoftwareAutomacao />
+      <SectionDivider />
+      <SectionJurimetria />
+      <SectionDivider />
+      <SectionLGPD />
+      <SectionDivider />
+      <SectionSucessao />
+      <SectionDivider />
+      <SectionFidelizacaoCRM />
+      <SectionDivider />
+      <SectionTesesTributarias />
+
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
         <div className="container mx-auto px-6 sm:px-8 text-center max-w-2xl">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4">
+          <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4">
             Pronto para escalar seu escritório com{" "}
             <span className="gradient-text">causas de alto valor?</span>
           </h2>
