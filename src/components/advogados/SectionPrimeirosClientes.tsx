@@ -2,6 +2,7 @@ import { ArrowRight, Lightbulb, Search, MapPin, Handshake, Wrench, BarChart3, Ro
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import img from "@/assets/advogados/primeiros-clientes.jpg";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionPrimeirosClientes = () => {
   const handleCTA = () => openWhatsApp("Olá! Sou advogado(a) e gostaria de fechar meus primeiros contratos particulares.", "lp_advogados_primeiros_clientes");
