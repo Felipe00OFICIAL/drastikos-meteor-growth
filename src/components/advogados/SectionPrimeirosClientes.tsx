@@ -1,4 +1,5 @@
 import { ArrowRight, Lightbulb, Search, MapPin, Handshake, Wrench, BarChart3, Rocket } from "lucide-react";
+import { googleSearchUrl } from "@/lib/google-search";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import img from "@/assets/advogados/primeiros-clientes.jpg";
