@@ -2,6 +2,7 @@ import { ArrowRight, KeyRound, Monitor, ShieldCheck, Globe, Wrench, BarChart3, R
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import img from "@/assets/advogados/certificado-digital.jpg";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionCertificadoDigital = () => {
   const handleCTA = () => openWhatsApp("Olá! Minha tecnologia está em dia, mas minha agenda está vazia. Quero ajuda!", "lp_advogados_certificado");
@@ -44,7 +45,7 @@ const SectionCertificadoDigital = () => {
           <div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Links Oficiais de Downloads e Drivers</h3></div>
           <div className="grid sm:grid-cols-2 gap-4">
             {["Repositório de Drivers OAB: Baixar instaladores por modelo", "PJeOffice: Download da versão atualizada", "Teste de Certificado: Verificar se seu token está lendo", "Suporte Remoto AC-OAB: Canais de Atendimento"].map((t) => (
-              <div key={t} className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</div>
+              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
             ))}
           </div>
         </div>

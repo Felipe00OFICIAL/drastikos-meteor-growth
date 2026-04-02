@@ -2,6 +2,7 @@ import { ArrowRight, Heart, MessageSquare, Star, Calendar, Wrench, BarChart3, Ro
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import img from "@/assets/advogados/fidelizacao-crm.jpg";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionFidelizacaoCRM = () => {
   const handleCTA = () => openWhatsApp("Olá! Quero transformar minha base de clientes em fonte de novas causas.", "lp_advogados_fidelizacao");
@@ -22,7 +23,7 @@ const SectionFidelizacaoCRM = () => {
           ))}
         </div>
         <div className="max-w-5xl mx-auto mb-16"><div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent"/><h3 className="font-serif text-xl font-bold text-foreground">Melhores CRMs Jurídicos</h3></div>
-          <div className="grid sm:grid-cols-2 gap-4">{["Pipedrive / RD Station: Funil de vendas jurídico","Astrea / Projuris: Gestão + histórico do cliente","WhatsApp Business API: Mensagens de Status","Calculadora de LTV Drastikos: Valor do cliente fiel"].map(t=>(<div key={t} className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0"/> {t}</div>))}</div>
+          <div className="grid sm:grid-cols-2 gap-4">{["Pipedrive / RD Station: Funil de vendas jurídico","Astrea / Projuris: Gestão + histórico do cliente","WhatsApp Business API: Mensagens de Status","Calculadora de LTV Drastikos: Valor do cliente fiel"].map(t=>(<a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0"/> {t}</a>))}</div>
         </div>
         <div className="max-w-5xl mx-auto mb-16"><div className="flex items-center gap-2 mb-6"><BarChart3 className="w-5 h-5 text-accent"/><h3 className="font-serif text-xl font-bold text-foreground">Transacional vs. Relacionamento</h3></div>
           <div className="overflow-x-auto"><table className="w-full text-sm border border-border rounded-xl overflow-hidden"><thead><tr className="bg-accent/10"><th className="p-3 text-left font-semibold text-foreground">Critério</th><th className="p-3 text-left font-semibold text-foreground">"Um Caso"</th><th className="p-3 text-left font-semibold text-accent">Recorrente (Drastikos)</th></tr></thead><tbody className="divide-y divide-border">{[["Custo de Aquisição","Alto (Sempre pagando anúncios)","Baixo (Indicações e novos contratos)"],["Confiança","Conquistada do zero","Já estabelecida e consolidada"],["Previsibilidade","Oscila conforme o mercado","Carteira estável"],["Marketing","Focado em pesca de leads","Focado em Nutrição e Autoridade"]].map(([c,a,b])=>(<tr key={c} className="hover:bg-muted/30"><td className="p-3 text-muted-foreground">{c}</td><td className="p-3 text-muted-foreground">{a}</td><td className="p-3 text-foreground font-medium">{b}</td></tr>))}</tbody></table></div>

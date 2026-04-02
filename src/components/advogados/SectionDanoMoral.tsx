@@ -2,6 +2,7 @@ import { ArrowRight, AlertTriangle, ShieldCheck, RotateCcw, BookOpen, Wrench, Ba
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import img from "@/assets/advogados/dano-moral.jpg";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionDanoMoral = () => {
   const handleCTA = () => openWhatsApp("Olá! Quero lotar minha pauta com casos de negativação indevida.", "lp_advogados_dano_moral");
@@ -44,7 +45,7 @@ const SectionDanoMoral = () => {
           <div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Modelos e Ferramentas de Apoio</h3></div>
           <div className="grid sm:grid-cols-2 gap-4">
             {["Consulta Serasa/SPC: Extrato do Consumidor", "Jurisprudência STJ: Decisões sobre Dano Moral", "Consumidor.gov: Provar tentativa de solução amigável", "Calculadora de Indenização: Média dos Tribunais"].map((t) => (
-              <div key={t} className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</div>
+              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
             ))}
           </div>
         </div>

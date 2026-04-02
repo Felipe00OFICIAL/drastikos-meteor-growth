@@ -2,6 +2,7 @@ import { ArrowRight, FileText, Search, CheckSquare, Paperclip, Wrench, BarChart3
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import img from "@/assets/advogados/peticao-inicial.jpg";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionPeticaoInicial = () => {
   const handleCTA = () => openWhatsApp("Olá! Quero transformar minha produtividade jurídica em faturamento real.", "lp_advogados_peticao");
@@ -47,7 +48,7 @@ const SectionPeticaoInicial = () => {
           <div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Repositórios e Geradores de Peças</h3></div>
           <div className="grid sm:grid-cols-2 gap-4">
             {["Jusbrasil: Acessar Banco de Petições", "Dizer o Direito: Teses de Alta Performance", "Geradores de Iniciais com IA: Escrita Jurídica Inteligente", "Portal de Prática Jurídica OAB: Modelos Oficiais"].map((t) => (
-              <div key={t} className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</div>
+              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
             ))}
           </div>
         </div>

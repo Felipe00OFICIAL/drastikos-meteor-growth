@@ -2,6 +2,7 @@ import { ArrowRight, Building2, Award, FileText, BookOpen, Wrench, BarChart3, Ro
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import img from "@/assets/advogados/sucessao.jpg";
+import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionSucessao = () => {
   const handleCTA = () => openWhatsApp("Olá! Quero planejar a perenidade do meu escritório.", "lp_advogados_sucessao");
@@ -22,7 +23,7 @@ const SectionSucessao = () => {
           ))}
         </div>
         <div className="max-w-5xl mx-auto mb-16"><div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent"/><h3 className="font-serif text-xl font-bold text-foreground">Ferramentas de Governança</h3></div>
-          <div className="grid sm:grid-cols-2 gap-4">{["Modelos de Acordo de Quotistas","Software de CRM: Histórico de relacionamentos","Consultoria de Valuation Jurídico","Guia Drastikos de Branding Institucional"].map(t=>(<div key={t} className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0"/> {t}</div>))}</div>
+          <div className="grid sm:grid-cols-2 gap-4">{["Modelos de Acordo de Quotistas","Software de CRM: Histórico de relacionamentos","Consultoria de Valuation Jurídico","Guia Drastikos de Branding Institucional"].map(t=>(<a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0"/> {t}</a>))}</div>
         </div>
         <div className="max-w-5xl mx-auto mb-16"><div className="flex items-center gap-2 mb-6"><BarChart3 className="w-5 h-5 text-accent"/><h3 className="font-serif text-xl font-bold text-foreground">Centralizado vs. Institucionalizado</h3></div>
           <div className="overflow-x-auto"><table className="w-full text-sm border border-border rounded-xl overflow-hidden"><thead><tr className="bg-accent/10"><th className="p-3 text-left font-semibold text-foreground">Critério</th><th className="p-3 text-left font-semibold text-foreground">Centralizado (Risco)</th><th className="p-3 text-left font-semibold text-accent">Institucionalizado</th></tr></thead><tbody className="divide-y divide-border">{[["Dependência","Se o fundador parar, faturamento cai","Estrutura opera de forma autônoma"],["Clientes","Baseada apenas no networking","Marca, SEO e autoridade digital"],["Valor de Venda","Baixo (O valor é a pessoa)","Alto (O valor é o sistema)"],["Sucessão","Traumática e conflituosa","Planejada e meritocrática"]].map(([c,a,b])=>(<tr key={c} className="hover:bg-muted/30"><td className="p-3 text-muted-foreground">{c}</td><td className="p-3 text-muted-foreground">{a}</td><td className="p-3 text-foreground font-medium">{b}</td></tr>))}</tbody></table></div>
