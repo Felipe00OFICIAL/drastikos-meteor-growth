@@ -58,9 +58,9 @@ const SectionPrimeirosClientes = () => {
           </div>
           <div className="grid sm:grid-cols-2 gap-4">
             {["Provimento 205/21 OAB: Guia de Publicidade Permitida", "Google Ads para Advogados: Descobrir o que os clientes buscam", "Calculadora de Honorários: Quanto cobrar na primeira consulta?", "Canva Jurídico: Templates de Posts que passam Autoridade"].map((t) => (
-              <div key={t} className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2">
+              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300">
                 <ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}
-              </div>
+              </a>
             ))}
           </div>
         </div>
