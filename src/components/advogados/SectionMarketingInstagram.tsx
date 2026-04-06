@@ -1,7 +1,7 @@
 import { ArrowRight, Instagram, CheckCircle, XCircle, Wrench, BarChart3, Rocket } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
-import img from "@/assets/advogados/marketing-instagram-v2.png";
+import img from "@/assets/advogados/marketing-instagram-v3.png";
 import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionMarketingInstagram = () => {
@@ -11,8 +11,8 @@ const SectionMarketingInstagram = () => {
     <section className="py-20 sm:py-28 bg-background">
       <div className="container mx-auto px-6 sm:px-8">
         <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
-          <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl flex-shrink-0">
-            <img src={img} alt="Marketing jurídico no Instagram" className="w-full h-full object-cover" loading="lazy" />
+          <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl flex-shrink-0 bg-card/40">
+            <img src={img} alt="Marketing jurídico no Instagram" className="w-full h-full object-contain p-4 sm:p-6" loading="lazy" />
           </div>
           <div className="flex-1 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest">
