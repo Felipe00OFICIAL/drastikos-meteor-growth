@@ -1,7 +1,7 @@
 import { ArrowRight, Instagram, CheckCircle, XCircle, Wrench, BarChart3, Rocket } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
-import img from "@/assets/advogados/marketing-instagram.jpg";
+import img from "@/assets/advogados/marketing-instagram.png";
 import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionMarketingInstagram = () => {
