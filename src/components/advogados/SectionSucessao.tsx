@@ -1,7 +1,7 @@
 import { ArrowRight, Building2, Award, FileText, BookOpen, Wrench, BarChart3, Rocket } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
-import img from "@/assets/advogados/sucessao-v3.png";
+import img from "@/assets/advogados/sucessao-v4.png";
 import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionSucessao = () => {
