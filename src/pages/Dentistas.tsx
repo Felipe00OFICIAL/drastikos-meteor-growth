@@ -1,4 +1,4 @@
-import { ArrowRight, ShieldCheck, Sparkles, MapPin, Megaphone, HeadphonesIcon, Star, Filter, Smile } from "lucide-react";
+import { ArrowRight, Smile } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import WhatsAppButton from "@/components/WhatsAppButton";
