@@ -2,7 +2,7 @@ import { ArrowRight, Instagram, CheckCircle, XCircle, Wrench, BarChart3, Rocket 
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import { googleSearchUrl } from "@/lib/google-search";
-
+import img from "@/assets/advogados/marketing-instagram.png";
 const SectionMarketingInstagram = () => {
   const handleCTA = () => openWhatsApp("Olá! Quero um Instagram profissional sem problemas com a OAB.", "lp_advogados_instagram");
 
