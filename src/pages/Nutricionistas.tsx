@@ -115,6 +115,10 @@ const Nutricionistas = () => {
       <SectionLongevidade />
       <SectionDivider />
       <SectionMarketingInfluencia />
+      <SectionDivider />
+      <SectionBioimpedancia />
+      <SectionDivider />
+      <SectionPlanejamentoTributario />
 
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
