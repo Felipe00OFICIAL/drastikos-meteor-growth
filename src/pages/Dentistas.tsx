@@ -1,13 +1,10 @@
-import { ArrowRight, ShieldCheck, Sparkles, MapPin, Megaphone, HeadphonesIcon, Star, Filter, Smile } from "lucide-react";
+import { ArrowRight, Smile } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import logoWhite from "@/assets/logo-white.png";
 import imgClinica from "@/assets/dentistas/clinica.webp";
-import imgTecnologia from "@/assets/dentistas/tecnologia.webp";
-import imgConsulta from "@/assets/dentistas/consulta.webp";
 import OptimizedImage from "@/components/OptimizedImage";
-
 import SectionDivider from "@/components/dentistas/SectionDivider";
 import SectionProtocolos from "@/components/dentistas/SectionProtocolos";
 import SectionScanner from "@/components/dentistas/SectionScanner";
@@ -77,100 +74,6 @@ const Dentistas = () => {
         </div>
 
         <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent" />
-      </section>
-
-      {/* ===== DORES ===== */}
-      <section className="py-20 sm:py-28 bg-background">
-        <div className="container mx-auto px-6 sm:px-8">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground text-center mb-4">
-            Sua clínica merece pacientes que{" "}
-            <span className="gradient-text">valorizam</span> seu trabalho
-          </h2>
-          <p className="text-muted-foreground text-center max-w-xl mx-auto mb-16">Pare de competir por preço. Posicione-se como referência e atraia quem busca excelência.</p>
-
-          <div className="grid sm:grid-cols-3 gap-8 max-w-4xl mx-auto">
-            {[
-              { icon: Star, title: "Diferencie-se das clínicas populares", desc: "Posicionamento digital premium que atrai pacientes de implantes, lentes de contato e harmonização." },
-              { icon: Sparkles, title: "Atraia pacientes que valorizam seu trabalho", desc: "Campanhas direcionadas para quem busca qualidade, não o menor preço. Ticket médio mais alto." },
-              { icon: Filter, title: "Filtro inteligente de leads para seu WhatsApp", desc: "Receba apenas contatos qualificados, prontos para agendar procedimentos de alto valor." },
-            ].map((item) => (
-              <div key={item.title} className="text-center p-8 rounded-2xl border border-border bg-card hover:shadow-card transition-shadow duration-300">
-                <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-accent/10 mb-6">
-                  <item.icon className="w-7 h-7 text-accent" />
-                </div>
-                <h3 className="text-lg font-bold text-foreground mb-3">{item.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ===== IMAGE BREAK ===== */}
-      <section className="relative h-64 sm:h-80 overflow-hidden">
-        <OptimizedImage src={imgTecnologia} alt="Tecnologia odontológica" aspectRatio="21/9" placeholderColor="hsl(0 0% 5%)" className="w-full h-full object-cover" containerClassName="w-full h-full" />
-        <div className="absolute inset-0 bg-gradient-to-r from-primary/60 via-primary/30 to-transparent" />
-      </section>
-
-      {/* ===== MÉTODO DRASTIKOS ===== */}
-      <section className="py-20 sm:py-28 bg-background">
-        <div className="container mx-auto px-6 sm:px-8">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground text-center mb-4">
-            Método <span className="gradient-text">Drastikos</span> para Odonto
-          </h2>
-          <p className="text-muted-foreground text-center max-w-xl mx-auto mb-16">Três passos comprovados para lotar sua agenda com pacientes de alto valor.</p>
-
-          <div className="grid sm:grid-cols-3 gap-6 lg:gap-10 max-w-5xl mx-auto">
-            {[
-              { step: "01", icon: MapPin, title: "Geolocalização Inteligente", desc: "Anúncios exibidos no raio da sua clínica. Alcançamos quem está perto e pronto para agendar." },
-              { step: "02", icon: Megaphone, title: "Anúncios Magnéticos", desc: "Criativos focados em estética e reabilitação oral que despertam desejo e geram cliques qualificados." },
-              { step: "03", icon: HeadphonesIcon, title: "Treinamento para sua Secretária", desc: "Ensinamos sua equipe a converter leads do WhatsApp em consultas agendadas com alta taxa de fechamento." },
-            ].map((item, i) => (
-              <div key={item.step} className="relative">
-                {i < 2 && <div className="hidden sm:block absolute top-12 right-0 translate-x-1/2 w-10 h-px bg-border z-10" />}
-                <div className="text-center p-8 rounded-2xl border border-border bg-card">
-                  <span className="text-5xl font-bold text-accent/15">{item.step}</span>
-                  <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-accent/10 mt-2 mb-4">
-                    <item.icon className="w-6 h-6 text-accent" />
-                  </div>
-                  <h3 className="text-lg font-bold text-foreground mb-3">{item.title}</h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ===== COMPLIANCE CFO ===== */}
-      <section className="relative py-20 sm:py-28 overflow-hidden gradient-space">
-        <div className="absolute inset-0 bg-grid-dark opacity-20" />
-        <div className="container mx-auto px-6 sm:px-8 relative z-10">
-          <div className="flex flex-col lg:flex-row items-center gap-12 max-w-5xl mx-auto">
-            <div className="hidden lg:block flex-shrink-0">
-              <div className="w-64 h-64 rounded-2xl overflow-hidden shadow-2xl">
-                <OptimizedImage src={imgConsulta} alt="Consulta odontológica" aspectRatio="1/1" placeholderColor="hsl(0 0% 15%)" className="w-full h-full object-cover" containerClassName="w-full h-full" />
-              </div>
-            </div>
-            <div className="flex-1 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/80 text-xs font-medium mb-6 uppercase tracking-widest">
-                <ShieldCheck className="w-4 h-4 text-accent" />
-                Conformidade CFO
-              </div>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-6 leading-tight">
-                Marketing em total conformidade com o{" "}
-                <span className="gradient-text-gold">CFO.</span>
-              </h2>
-              <p className="text-white/50 text-base leading-relaxed max-w-lg mx-auto lg:mx-0 mb-8">
-                Nossas campanhas seguem rigorosamente as normas do Conselho Federal de Odontologia. Cada peça é revisada para garantir ética, profissionalismo e segurança para sua imagem.
-              </p>
-              <Button size="lg" onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 sm:px-8 py-5 sm:py-6 text-sm sm:text-base font-semibold group rounded-full w-full sm:w-auto">
-                Solicitar Consultoria Estratégica
-                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </Button>
-            </div>
-          </div>
-        </div>
       </section>
 
       {/* ===== CONTENT SECTIONS ===== */}
