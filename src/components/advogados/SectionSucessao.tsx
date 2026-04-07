@@ -1,7 +1,6 @@
 import { ArrowRight, Building2, Award, FileText, BookOpen, Wrench, BarChart3, Rocket } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
-import img from "@/assets/advogados/sucessao-v4.png";
 import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionSucessao = () => {
@@ -9,13 +8,10 @@ const SectionSucessao = () => {
   return (
     <section className="py-20 sm:py-28 bg-background">
       <div className="container mx-auto px-6 sm:px-8">
-        <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
-          <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl flex-shrink-0"><img src={img} alt="Sucessão em escritório" className="w-full h-full object-cover" loading="lazy"/></div>
-          <div className="flex-1 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest"><Building2 className="w-4 h-4"/> Sucessão</div>
-            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 leading-tight">Sucessão em escritório de <span className="gradient-text">advocacia</span></h2>
-            <p className="text-muted-foreground leading-relaxed">A sucessão jurídica é um processo de governança que exige planejamento.</p>
-          </div>
+        <div className="max-w-6xl mx-auto mb-16 text-center">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest"><Building2 className="w-4 h-4"/> Sucessão</div>
+          <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 leading-tight">Sucessão em escritório de <span className="gradient-text">advocacia</span></h2>
+          <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto">A sucessão jurídica é um processo de governança que exige planejamento.</p>
         </div>
         <div className="grid sm:grid-cols-2 gap-6 max-w-5xl mx-auto mb-16">
           {[{icon:Building2,title:"Institucionalização da Marca",desc:"O marketing deve focar na \"Banca X\", não no \"Dr. Fundador\". Transfira a autoridade para a estrutura."},{icon:Award,title:"Plano de Carreira",desc:"Regras claras de como um associado se torna sócio de capital. Retenção de talentos."},{icon:FileText,title:"Acordo Buy-Sell",desc:"Prevê saída de sócios, valuation e critérios de sucessão em caso de morte ou aposentadoria."},{icon:BookOpen,title:"Gestão do Conhecimento",desc:"Repositório digital de teses e carteira de clientes para que o capital intelectual não saia com o fundador."}].map(i=>(
