@@ -25,6 +25,8 @@ import SectionGestaoFinanceira from "@/components/nutricionistas/SectionGestaoFi
 import SectionIndependencia from "@/components/nutricionistas/SectionIndependencia";
 import SectionLongevidade from "@/components/nutricionistas/SectionLongevidade";
 import SectionMarketingInfluencia from "@/components/nutricionistas/SectionMarketingInfluencia";
+import SectionBioimpedancia from "@/components/nutricionistas/SectionBioimpedancia";
+import SectionPlanejamentoTributario from "@/components/nutricionistas/SectionPlanejamentoTributario";
 
 const Nutricionistas = () => {
   const handleCTA = () => {
@@ -113,6 +115,10 @@ const Nutricionistas = () => {
       <SectionLongevidade />
       <SectionDivider />
       <SectionMarketingInfluencia />
+      <SectionDivider />
+      <SectionBioimpedancia />
+      <SectionDivider />
+      <SectionPlanejamentoTributario />
 
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
