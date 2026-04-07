@@ -2,6 +2,7 @@ import { ArrowRight, GraduationCap, Calculator, Users, Award, Wrench, BarChart3,
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import { googleSearchUrl } from "@/lib/google-search";
+import img from "@/assets/advogados/pos-graduacao.png";
 
 const SectionPosGraduacao = () => {
   const handleCTA = () => openWhatsApp("Olá! Quero transformar meu título de pós em uma agenda lotada.", "lp_advogados_pos");
@@ -9,14 +10,19 @@ const SectionPosGraduacao = () => {
   return (
     <section className="py-20 sm:py-28 bg-background">
       <div className="container mx-auto px-6 sm:px-8">
-        <div className="max-w-6xl mx-auto mb-16 text-center">
+        <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
+          <div className="flex-1 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest">
               <GraduationCap className="w-4 h-4" /> Especialização
             </div>
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 leading-tight">
               Pós-graduação em Direito <span className="gradient-text">Previdenciário/Trabalhista</span>
             </h2>
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto">Nestas áreas, a teoria muda rápido. Para não investir em um curso desatualizado, verifique estes pontos.</p>
+            <p className="text-muted-foreground leading-relaxed">Nestas áreas, a teoria muda rápido. Para não investir em um curso desatualizado, verifique estes pontos.</p>
+          </div>
+          <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl flex-shrink-0">
+            <img src={img} alt="Pós-graduação em Direito" className="w-full h-full object-cover" loading="lazy" />
+          </div>
         </div>
 
         <div className="grid sm:grid-cols-2 gap-6 max-w-5xl mx-auto mb-16">
