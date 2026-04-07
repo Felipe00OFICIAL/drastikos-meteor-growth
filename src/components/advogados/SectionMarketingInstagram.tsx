@@ -2,21 +2,26 @@ import { ArrowRight, Instagram, CheckCircle, XCircle, Wrench, BarChart3, Rocket 
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import { googleSearchUrl } from "@/lib/google-search";
-
+import img from "@/assets/advogados/marketing-instagram.png";
 const SectionMarketingInstagram = () => {
   const handleCTA = () => openWhatsApp("Olá! Quero um Instagram profissional sem problemas com a OAB.", "lp_advogados_instagram");
 
   return (
     <section className="py-20 sm:py-28 bg-background">
       <div className="container mx-auto px-6 sm:px-8">
-        <div className="max-w-6xl mx-auto mb-16 text-center">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest">
-            <Instagram className="w-4 h-4" /> Instagram
+        <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
+          <div className="lg:w-[45%] rounded-2xl overflow-hidden flex-shrink-0 p-4 bg-card/40">
+            <img src={img} alt="Marketing jurídico no Instagram" className="w-full h-full object-contain" />
           </div>
-          <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 leading-tight">
-            Marketing jurídico no Instagram <span className="gradient-text">o que pode</span>
-          </h2>
-          <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto">O Instagram deve ser sua vitrine de conhecimento. Siga estas diretrizes para uma presença inatacável.</p>
+          <div className="flex-1 text-center lg:text-left">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest">
+              <Instagram className="w-4 h-4" /> Instagram
+            </div>
+            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 leading-tight">
+              Marketing jurídico no Instagram <span className="gradient-text">o que pode</span>
+            </h2>
+            <p className="text-muted-foreground leading-relaxed">O Instagram deve ser sua vitrine de conhecimento. Siga estas diretrizes para uma presença inatacável.</p>
+          </div>
         </div>
 
         <div className="grid sm:grid-cols-2 gap-6 max-w-5xl mx-auto mb-16">
