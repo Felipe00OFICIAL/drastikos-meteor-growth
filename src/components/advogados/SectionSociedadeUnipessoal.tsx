@@ -2,6 +2,7 @@ import { ArrowRight, Building, FileText, CreditCard, Receipt, Wrench, BarChart3,
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import { googleSearchUrl } from "@/lib/google-search";
+import img from "@/assets/advogados/sociedade-unipessoal.png";
 
 const SectionSociedadeUnipessoal = () => {
   const handleCTA = () => openWhatsApp("Olá! Quero abrir minha Sociedade Unipessoal de Advocacia.", "lp_advogados_sua");
@@ -9,14 +10,19 @@ const SectionSociedadeUnipessoal = () => {
   return (
     <section className="py-20 sm:py-28 bg-background">
       <div className="container mx-auto px-6 sm:px-8">
-        <div className="max-w-6xl mx-auto mb-16 text-center">
+        <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
+          <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl flex-shrink-0">
+            <img src={img} alt="Sociedade Unipessoal de Advocacia" className="w-full h-full object-cover" loading="lazy" />
+          </div>
+          <div className="flex-1 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest">
               <Building className="w-4 h-4" /> Abertura
             </div>
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 leading-tight">
               Como abrir <span className="gradient-text">Sociedade Unipessoal</span> de Advocacia
             </h2>
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto">A abertura não passa pela Junta Comercial, mas sim pela OAB. Siga este fluxo.</p>
+            <p className="text-muted-foreground leading-relaxed">A abertura não passa pela Junta Comercial, mas sim pela OAB. Siga este fluxo.</p>
+          </div>
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto mb-16">
