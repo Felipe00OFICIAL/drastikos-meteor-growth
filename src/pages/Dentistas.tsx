@@ -4,9 +4,6 @@ import { openWhatsApp } from "@/lib/tracking";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import logoWhite from "@/assets/logo-white.png";
 import imgClinica from "@/assets/dentistas/clinica.webp";
-import imgTecnologia from "@/assets/dentistas/tecnologia.webp";
-import imgConsulta from "@/assets/dentistas/consulta.webp";
-import OptimizedImage from "@/components/OptimizedImage";
 
 import SectionDivider from "@/components/dentistas/SectionDivider";
 import SectionProtocolos from "@/components/dentistas/SectionProtocolos";
