@@ -8,6 +8,26 @@ import imgTecnologia from "@/assets/dentistas/tecnologia.webp";
 import imgConsulta from "@/assets/dentistas/consulta.webp";
 import OptimizedImage from "@/components/OptimizedImage";
 
+import SectionDivider from "@/components/dentistas/SectionDivider";
+import SectionProtocolos from "@/components/dentistas/SectionProtocolos";
+import SectionScanner from "@/components/dentistas/SectionScanner";
+import SectionGestaoFinanceira from "@/components/dentistas/SectionGestaoFinanceira";
+import SectionConvenioParticular from "@/components/dentistas/SectionConvenioParticular";
+import SectionAutoridade from "@/components/dentistas/SectionAutoridade";
+import SectionImpressao3D from "@/components/dentistas/SectionImpressao3D";
+import SectionTreinarSecretaria from "@/components/dentistas/SectionTreinarSecretaria";
+import SectionPlanejamentoTributario from "@/components/dentistas/SectionPlanejamentoTributario";
+import SectionSucessao from "@/components/dentistas/SectionSucessao";
+import SectionSedacao from "@/components/dentistas/SectionSedacao";
+import SectionMateriais from "@/components/dentistas/SectionMateriais";
+import SectionPrimeirosPacientes from "@/components/dentistas/SectionPrimeirosPacientes";
+import SectionPrecificacao from "@/components/dentistas/SectionPrecificacao";
+import SectionFranquias from "@/components/dentistas/SectionFranquias";
+import SectionPosHOF from "@/components/dentistas/SectionPosHOF";
+import SectionPrescricao from "@/components/dentistas/SectionPrescricao";
+import SectionContabilidade from "@/components/dentistas/SectionContabilidade";
+import SectionSoftwareAgenda from "@/components/dentistas/SectionSoftwareAgenda";
+
 const Dentistas = () => {
   const handleCTA = () => {
     openWhatsApp(
@@ -152,6 +172,43 @@ const Dentistas = () => {
           </div>
         </div>
       </section>
+
+      {/* ===== CONTENT SECTIONS ===== */}
+      <SectionProtocolos />
+      <SectionDivider />
+      <SectionScanner />
+      <SectionDivider />
+      <SectionGestaoFinanceira />
+      <SectionDivider />
+      <SectionConvenioParticular />
+      <SectionDivider />
+      <SectionAutoridade />
+      <SectionDivider />
+      <SectionImpressao3D />
+      <SectionDivider />
+      <SectionTreinarSecretaria />
+      <SectionDivider />
+      <SectionPlanejamentoTributario />
+      <SectionDivider />
+      <SectionSucessao />
+      <SectionDivider />
+      <SectionSedacao />
+      <SectionDivider />
+      <SectionMateriais />
+      <SectionDivider />
+      <SectionPrimeirosPacientes />
+      <SectionDivider />
+      <SectionPrecificacao />
+      <SectionDivider />
+      <SectionFranquias />
+      <SectionDivider />
+      <SectionPosHOF />
+      <SectionDivider />
+      <SectionPrescricao />
+      <SectionDivider />
+      <SectionContabilidade />
+      <SectionDivider />
+      <SectionSoftwareAgenda />
 
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
