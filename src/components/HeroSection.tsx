@@ -1,43 +1,144 @@
+import { useState, useRef, useCallback } from "react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+
+const slides = [
+  { type: "video" as const, src: "/videos/hero.mp4" },
+  { type: "image" as const, src: "/images/hero-slide-2.jpg" },
+  { type: "image" as const, src: "/images/hero-slide-3.jpg" },
+  { type: "image" as const, src: "/images/hero-slide-4.jpg" },
+  { type: "image" as const, src: "/images/hero-slide-5.jpg" },
+];
 
 const HeroSection = () => {
+  const [current, setCurrent] = useState(0);
+  const videoRef = useRef<HTMLVideoElement>(null);
+
   const handleWhatsAppClick = () => {
     openWhatsApp("Olá! Quero acelerar meus resultados com a Drastikos!", "hero_cta");
   };
 
+  const goTo = useCallback((index: number) => {
+    setCurrent(index);
+  }, []);
+
+  const prev = useCallback(() => {
+    setCurrent((c) => (c === 0 ? slides.length - 1 : c - 1));
+  }, []);
+
+  const next = useCallback(() => {
+    setCurrent((c) => (c === slides.length - 1 ? 0 : c + 1));
+  }, []);
+
   return (
-    <section className="relative min-h-[85vh] flex items-center justify-center bg-background">
-      <div className="container mx-auto px-4 sm:px-6 relative z-10 py-32">
-        <div className="max-w-3xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-foreground/10 text-foreground text-xs font-medium mb-6">
-            <span className="w-2 h-2 rounded-full bg-accent" />
-            <span>Maior STARTUP de Marketing do Brasil</span>
+    <section className="relative w-full h-[85vh] overflow-hidden bg-background">
+      {/* Slides */}
+      <div
+        className="flex h-full transition-transform duration-500 ease-in-out"
+        style={{ transform: `translateX(-${current * 100}%)` }}
+      >
+        {slides.map((slide, i) => (
+          <div key={i} className="relative min-w-full h-full flex-shrink-0">
+            {slide.type === "video" ? (
+              <>
+                <video
+                  ref={videoRef}
+                  src={slide.src}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
+                {/* Dark overlay for text readability */}
+                <div className="absolute inset-0 bg-black/50" />
+                {/* Hero text overlay - left side */}
+                <div className="absolute inset-0 flex items-center z-10">
+                  <div className="container mx-auto px-4 sm:px-6">
+                    <div className="max-w-xl">
+                      <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-sm text-white text-xs font-medium mb-6">
+                        <span className="w-2 h-2 rounded-full bg-accent" />
+                        <span>Maior STARTUP de Marketing do Brasil</span>
+                      </div>
+
+                      <h1 className="font-bold text-white leading-[1.15] mb-4 font-display tracking-tight">
+                        <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
+                          Agência de Marketing Digital Drastikos:
+                        </span>
+                        <span
+                          className="block text-white/80 text-base sm:text-lg md:text-xl lg:text-2xl mt-2 font-normal"
+                          style={{ fontFamily: "'Montserrat', sans-serif" }}
+                        >
+                          Impactante como um Meteoro
+                        </span>
+                      </h1>
+
+                      <p className="text-sm md:text-base text-white/80 mb-6 leading-relaxed">
+                        Tenha um time completo de Marketing por apenas{" "}
+                        <span className="text-accent font-bold text-lg sm:text-xl">R$ 199,99</span>
+                        <span className="text-white/70"> /mês</span>
+                      </p>
+
+                      <div className="flex mb-6">
+                        <Button
+                          size="lg"
+                          className="gradient-cta text-white border-0 px-8 py-4 text-base font-semibold"
+                          onClick={handleWhatsAppClick}
+                        >
+                          Quero Vender Mais
+                        </Button>
+                      </div>
+
+                      <p className="text-white/60 text-xs">
+                        ✓ Sem compromisso &nbsp;&nbsp; ✓ Resposta em 24h &nbsp;&nbsp; ✓ +150 clientes
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </>
+            ) : (
+              <img
+                src={slide.src}
+                alt={`Serviço Drastikos ${i}`}
+                className="absolute inset-0 w-full h-full object-cover"
+                loading={i <= 1 ? "eager" : "lazy"}
+              />
+            )}
           </div>
+        ))}
+      </div>
 
-          <h1 className="font-bold text-foreground leading-[1.15] mb-4 font-display tracking-tight">
-            <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl">Agência de Marketing Digital Drastikos:</span>
-            <span className="block text-muted-foreground text-base sm:text-lg md:text-xl lg:text-2xl mt-2 font-normal" style={{ fontFamily: "'Montserrat', sans-serif" }}>
-              Impactante como um Meteoro
-            </span>
-          </h1>
+      {/* Arrow buttons */}
+      <button
+        onClick={prev}
+        className="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm flex items-center justify-center text-white hover:bg-black/60 transition-colors"
+        aria-label="Slide anterior"
+      >
+        <ChevronLeft className="w-5 h-5" />
+      </button>
+      <button
+        onClick={next}
+        className="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm flex items-center justify-center text-white hover:bg-black/60 transition-colors"
+        aria-label="Próximo slide"
+      >
+        <ChevronRight className="w-5 h-5" />
+      </button>
 
-          <p className="text-sm md:text-base text-muted-foreground mb-6 leading-relaxed">
-            Tenha um time completo de Marketing por apenas{" "}
-            <span className="text-accent font-bold text-lg sm:text-xl">R$ 199,99</span>
-            <span className="text-muted-foreground"> /mês</span>
-          </p>
-
-          <div className="flex justify-center mb-6">
-            <Button size="lg" className="gradient-cta text-white border-0 px-8 py-4 text-base font-semibold" onClick={handleWhatsAppClick}>
-              Quero Vender Mais
-            </Button>
-          </div>
-
-          <p className="text-muted-foreground text-xs">
-            ✓ Sem compromisso &nbsp;&nbsp; ✓ Resposta em 24h &nbsp;&nbsp; ✓ +150 clientes
-          </p>
-        </div>
+      {/* Dots */}
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-20 flex gap-2">
+        {slides.map((_, i) => (
+          <button
+            key={i}
+            onClick={() => goTo(i)}
+            className={`w-3 h-3 rounded-full transition-all duration-300 ${
+              i === current
+                ? "bg-white scale-110"
+                : "bg-white/40 hover:bg-white/60"
+            }`}
+            aria-label={`Ir para slide ${i + 1}`}
+          />
+        ))}
       </div>
     </section>
   );
