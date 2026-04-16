@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { useState } from "react";
 import { Menu, Moon, Sun } from "lucide-react";
 import logoWhite from "@/assets/logo-white.png";
+import logoBlack from "@/assets/logo-black.jpg";
 import { openWhatsApp } from "@/lib/tracking";
 import { useTheme } from "@/hooks/use-theme";
 import { ScrambleHover } from "@/components/ui/scramble-hover";
@@ -31,7 +32,7 @@ const Header = () => {
       <div className="container mx-auto sm:px-6 items-center justify-between px-[20px] flex flex-row py-[6px]">
         <Link to="/" className="flex items-center">
           <img
-            src={logoWhite}
+            src={isDark ? logoWhite : logoBlack}
             alt="DRASTIKOS Logo"
             loading="eager"
             decoding="async"
