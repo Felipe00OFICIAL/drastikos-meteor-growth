@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Progress } from "@/components/ui/progress";
 import { Cross, Scale, Smile, Compass, Leaf, User, Briefcase } from "lucide-react";
+import { GradientDots } from "@/components/ui/gradient-dots";
 
 const sectors = [
   { icon: Cross, title: "Especialidades Médicas", subtitle: "Oportunidade de Mercado: Alta", description: "Design focado em agendamento e autoridade técnica, respeitando as normas do CFM.", potential: 85, image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=400&fit=crop" },
@@ -15,61 +16,63 @@ const sectors = [
 
 const Portfolio = () => {
   return (
-    <div className="min-h-screen bg-background">
-      <Header />
-      <main className="pt-32 pb-16">
-        <section className="container mx-auto px-4 mb-20">
-          <div className="text-center max-w-4xl mx-auto">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 font-display">Portfólio</h1>
-            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">Confira nosso portfólio completo no nosso Instagram.</p>
-          </div>
-        </section>
-
-        <section className="container mx-auto px-4 mb-24">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground text-center mb-4 font-display">Setores Atendidos</h2>
-          <p className="text-muted-foreground text-center mb-12 max-w-2xl mx-auto">Expertise especializada para cada segmento do mercado</p>
-
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-3">
-            {sectors.map((sector, index) => (
-              <div key={index} className="bg-[hsl(210,20%,96%)] rounded-xl border border-white/60 overflow-hidden">
-                <div className="aspect-[3/2] overflow-hidden">
-                  <img src={sector.image} alt={sector.title} loading="lazy" className="w-full h-full object-cover" />
-                </div>
-                <div className="p-4">
-                  <div className="flex items-center gap-2 mb-2">
-                    <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center">
-                      <sector.icon className="w-4 h-4 text-accent" strokeWidth={1.5} />
-                    </div>
-                    <h3 className="text-sm font-bold text-foreground font-display leading-tight">{sector.title}</h3>
-                  </div>
-                  <p className="text-xs text-accent mb-2">{sector.subtitle}</p>
-                  <p className="text-xs text-muted-foreground mb-3 leading-relaxed">{sector.description}</p>
-                  <div className="space-y-1">
-                    <div className="flex justify-between text-[10px]">
-                      <span className="text-muted-foreground">Potencial</span>
-                      <span className="text-accent font-medium">{sector.potential}%</span>
-                    </div>
-                    <Progress value={sector.potential} className="h-1.5 bg-white/60" />
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <section className="container mx-auto px-4">
-          <div className="bg-[hsl(210,20%,96%)] rounded-2xl p-5 md:p-6 border border-white/60 max-w-xl mx-auto text-center">
-            <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center mx-auto mb-3">
-              <span className="text-xl">🔒</span>
+    <div className="min-h-screen bg-background relative">
+      <GradientDots className="fixed inset-0 z-0" />
+      <div className="relative z-10">
+        <Header />
+        <main className="pt-32 pb-16">
+          <section className="container mx-auto px-4 mb-20">
+            <div className="text-center max-w-4xl mx-auto">
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 font-display">Portfólio</h1>
+              <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">Confira nosso portfólio completo no nosso Instagram.</p>
             </div>
-            <h2 className="text-lg md:text-xl font-bold text-foreground mb-2 font-display">Compromisso com a Privacidade e Ética</h2>
-            <p className="text-xs text-muted-foreground leading-relaxed max-w-md mx-auto">
-              Na Drastikos, todos os dados coletados em nossas campanhas e sites são tratados sob os mais rigorosos padrões da <span className="text-accent font-medium">LGPD (Lei 13.709/2018)</span>. Garantimos a segurança das informações de seus clientes e a conformidade ética junto aos conselhos de classe <span className="text-accent font-medium">(OAB, CRM, CRO)</span>.
-            </p>
-          </div>
-        </section>
-      </main>
-      <Footer />
+          </section>
+
+          <section className="container mx-auto px-4 mb-24">
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground text-center mb-4 font-display">Setores Atendidos</h2>
+            <p className="text-muted-foreground text-center mb-12 max-w-2xl mx-auto">Expertise especializada para cada segmento do mercado</p>
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-3">
+              {sectors.map((sector, index) => (
+                <div key={index} className="bg-background/80 backdrop-blur-sm rounded-xl border border-border overflow-hidden">
+                  <div className="aspect-[3/2] overflow-hidden">
+                    <img src={sector.image} alt={sector.title} loading="lazy" className="w-full h-full object-cover" />
+                  </div>
+                  <div className="p-4">
+                    <div className="flex items-center gap-2 mb-2">
+                      <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center">
+                        <sector.icon className="w-4 h-4 text-accent" strokeWidth={1.5} />
+                      </div>
+                      <h3 className="text-sm font-bold text-foreground font-display leading-tight">{sector.title}</h3>
+                    </div>
+                    <p className="text-xs text-accent mb-2">{sector.subtitle}</p>
+                    <p className="text-xs text-muted-foreground mb-3 leading-relaxed">{sector.description}</p>
+                    <div className="space-y-1">
+                      <div className="flex justify-between text-[10px]">
+                        <span className="text-muted-foreground">Potencial</span>
+                        <span className="text-accent font-medium">{sector.potential}%</span>
+                      </div>
+                      <Progress value={sector.potential} className="h-1.5 bg-foreground/10" />
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section className="container mx-auto px-4">
+            <div className="bg-background/80 backdrop-blur-sm rounded-2xl p-5 md:p-6 border border-border max-w-xl mx-auto text-center">
+              <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center mx-auto mb-3">
+                <span className="text-xl">🔒</span>
+              </div>
+              <h2 className="text-lg md:text-xl font-bold text-foreground mb-2 font-display">Compromisso com a Privacidade e Ética</h2>
+              <p className="text-xs text-muted-foreground leading-relaxed max-w-md mx-auto">
+                Na Drastikos, todos os dados coletados em nossas campanhas e sites são tratados sob os mais rigorosos padrões da <span className="text-accent font-medium">LGPD (Lei 13.709/2018)</span>. Garantimos a segurança das informações de seus clientes e a conformidade ética junto aos conselhos de classe <span className="text-accent font-medium">(OAB, CRM, CRO)</span>.
+              </p>
+            </div>
+          </section>
+        </main>
+        <Footer />
+      </div>
     </div>
   );
 };

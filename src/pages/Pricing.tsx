@@ -5,6 +5,7 @@ import { Check } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { openWhatsApp } from "@/lib/tracking";
+import { GradientDots } from "@/components/ui/gradient-dots";
 
 const Pricing = () => {
   const goldFeatures = ["BRANDING COMPLETO: Identidade visual, posicionamento, arquitetura, gestão de reputação, comunicação, branding digital, experiência do cliente e branding de serviços", "SITE PROFISSIONAL: Responsivo, conectado ao Google, links diretos para WhatsApp e redes sociais, layout personalizado, sem manutenção", "REDES SOCIAIS: Otimização, orientação estratégica de posts, estratégia individualizada e 20 artes para posts e campanhas", "CONSULTORIA ESTRATÉGICA: Planejamento de campanhas, scripts para Facebook e Google, indicação de softwares e prospecção, material em PDF", "NOVIDADE: Orientação para Registro de Marca"];
@@ -12,65 +13,68 @@ const Pricing = () => {
   const sapphireFeatures = ["Soluções 100% personalizadas", "Consultoria exclusiva", "Desenvolvimento customizado", "Suporte dedicado", "Integração completa", "Análise detalhada do negócio", "Estratégia sob medida"];
 
   return (
-    <div className="min-h-screen bg-background">
-      <Header />
-      <main className="container mx-auto px-4 pt-32 pb-16">
-        <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">Escolha seu Plano</h1>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">Soluções personalizadas para cada necessidade da sua empresa</p>
-        </div>
+    <div className="min-h-screen bg-background relative">
+      <GradientDots className="fixed inset-0 z-0" />
+      <div className="relative z-10">
+        <Header />
+        <main className="container mx-auto px-4 pt-32 pb-16">
+          <div className="text-center mb-16">
+            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">Escolha seu Plano</h1>
+            <p className="text-xl text-muted-foreground max-w-3xl mx-auto">Soluções personalizadas para cada necessidade da sua empresa</p>
+          </div>
 
-        <div className="grid md:grid-cols-3 gap-6 max-w-7xl mx-auto">
-          <Card className="relative border-2">
-            <Badge className="absolute -top-3 left-6 bg-red-600 hover:bg-red-700">Promoção</Badge>
-            <CardHeader className="text-center pb-8">
-              <CardTitle className="text-2xl font-bold text-primary">Pacote Gold</CardTitle>
-              <div className="mt-4"><span className="text-4xl font-bold text-foreground">R$ 199,99</span><span className="text-muted-foreground"> por mês</span></div>
-              <p className="text-sm text-muted-foreground mt-2">(Conteúdo Digital)</p>
-            </CardHeader>
-            <CardContent className="space-y-6">
-              <div className="space-y-4">
-                {goldFeatures.map((feature, index) => <div key={index} className="flex items-start gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" /><span className="text-foreground font-medium text-sm leading-relaxed">{feature}</span></div>)}
-              </div>
-              <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de contratar o Pacote Gold!", "pacote_gold")}>Começar Agora</Button>
-            </CardContent>
-          </Card>
+          <div className="grid md:grid-cols-3 gap-6 max-w-7xl mx-auto">
+            <Card className="relative border-2 bg-background/80 backdrop-blur-sm">
+              <Badge className="absolute -top-3 left-6 bg-red-600 hover:bg-red-700">Promoção</Badge>
+              <CardHeader className="text-center pb-8">
+                <CardTitle className="text-2xl font-bold text-primary">Pacote Gold</CardTitle>
+                <div className="mt-4"><span className="text-4xl font-bold text-foreground">R$ 199,99</span><span className="text-muted-foreground"> por mês</span></div>
+                <p className="text-sm text-muted-foreground mt-2">(Conteúdo Digital)</p>
+              </CardHeader>
+              <CardContent className="space-y-6">
+                <div className="space-y-4">
+                  {goldFeatures.map((feature, index) => <div key={index} className="flex items-start gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" /><span className="text-foreground font-medium text-sm leading-relaxed">{feature}</span></div>)}
+                </div>
+                <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de contratar o Pacote Gold!", "pacote_gold")}>Começar Agora</Button>
+              </CardContent>
+            </Card>
 
-          <Card className="relative border-2 border-primary/30">
-            <CardHeader className="text-center pb-8">
-              <CardTitle className="text-2xl font-bold text-primary">Pacote Diamante</CardTitle>
-              <div className="mt-4"><span className="text-4xl font-bold text-foreground">R$ 259,99</span><span className="text-muted-foreground"> por mês</span></div>
-              <p className="text-sm text-muted-foreground mt-2">(Conteúdo Impresso)</p>
-            </CardHeader>
-            <CardContent className="space-y-6">
-              <div className="space-y-4">
-                {diamondFeatures.map((feature, index) => <div key={index} className="flex items-center gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0" /><span className="text-foreground font-medium">{feature}</span></div>)}
-              </div>
-              <Button className="w-full bg-gradient-primary text-white" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de contratar o Pacote Diamante!", "pacote_diamante")}>Quero o Melhor</Button>
-            </CardContent>
-          </Card>
+            <Card className="relative border-2 border-primary/30 bg-background/80 backdrop-blur-sm">
+              <CardHeader className="text-center pb-8">
+                <CardTitle className="text-2xl font-bold text-primary">Pacote Diamante</CardTitle>
+                <div className="mt-4"><span className="text-4xl font-bold text-foreground">R$ 259,99</span><span className="text-muted-foreground"> por mês</span></div>
+                <p className="text-sm text-muted-foreground mt-2">(Conteúdo Impresso)</p>
+              </CardHeader>
+              <CardContent className="space-y-6">
+                <div className="space-y-4">
+                  {diamondFeatures.map((feature, index) => <div key={index} className="flex items-center gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0" /><span className="text-foreground font-medium">{feature}</span></div>)}
+                </div>
+                <Button className="w-full bg-gradient-primary text-white" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de contratar o Pacote Diamante!", "pacote_diamante")}>Quero o Melhor</Button>
+              </CardContent>
+            </Card>
 
-          <Card className="relative border-2 border-blue-500/30">
-            <CardHeader className="text-center pb-8">
-              <CardTitle className="text-2xl font-bold text-blue-600">Pacote Safira</CardTitle>
-              <div className="mt-4"><span className="text-4xl font-bold text-foreground">Sob Medida</span></div>
-              <p className="text-sm text-muted-foreground mt-2">(Consulte-nos)</p>
-            </CardHeader>
-            <CardContent className="space-y-6">
-              <div className="space-y-4">
-                {sapphireFeatures.map((feature, index) => <div key={index} className="flex items-center gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0" /><span className="text-foreground font-medium">{feature}</span></div>)}
-              </div>
-              <Button className="w-full bg-blue-600 text-white" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de solicitar um orçamento para o Pacote Safira sob medida!", "pacote_safira")}>Solicitar Orçamento</Button>
-            </CardContent>
-          </Card>
-        </div>
+            <Card className="relative border-2 border-blue-500/30 bg-background/80 backdrop-blur-sm">
+              <CardHeader className="text-center pb-8">
+                <CardTitle className="text-2xl font-bold text-blue-600">Pacote Safira</CardTitle>
+                <div className="mt-4"><span className="text-4xl font-bold text-foreground">Sob Medida</span></div>
+                <p className="text-sm text-muted-foreground mt-2">(Consulte-nos)</p>
+              </CardHeader>
+              <CardContent className="space-y-6">
+                <div className="space-y-4">
+                  {sapphireFeatures.map((feature, index) => <div key={index} className="flex items-center gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0" /><span className="text-foreground font-medium">{feature}</span></div>)}
+                </div>
+                <Button className="w-full bg-blue-600 text-white" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de solicitar um orçamento para o Pacote Safira sob medida!", "pacote_safira")}>Solicitar Orçamento</Button>
+              </CardContent>
+            </Card>
+          </div>
 
-        <div className="text-center mt-16">
-          <p className="text-muted-foreground mb-6">Ainda tem dúvidas? Fale com nossos especialistas</p>
-          <Button variant="outline" size="lg">Agendar Consultoria Gratuita</Button>
-        </div>
-      </main>
-      <Footer />
+          <div className="text-center mt-16">
+            <p className="text-muted-foreground mb-6">Ainda tem dúvidas? Fale com nossos especialistas</p>
+            <Button variant="outline" size="lg">Agendar Consultoria Gratuita</Button>
+          </div>
+        </main>
+        <Footer />
+      </div>
     </div>
   );
 };

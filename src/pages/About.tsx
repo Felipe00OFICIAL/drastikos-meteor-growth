@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
 import ImpactTimeline from "@/components/ImpactTimeline";
+import { GradientDots } from "@/components/ui/gradient-dots";
 
 const About = () => {
   const authorityStats = [
@@ -13,68 +14,58 @@ const About = () => {
   ];
 
   return (
-    <div className="min-h-screen">
-      <Header />
+    <div className="min-h-screen relative">
+      <GradientDots className="fixed inset-0 z-0" />
+      <div className="relative z-10">
+        <Header />
 
-      {/* Nossa Jornada */}
-      <section className="pt-16 pb-4 bg-white">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
-            <span className="text-foreground">Nossa Jornada</span>
-          </h2>
-        </div>
-
-        <div className="relative w-full">
-          <OptimizedImage
-            src={nossaJornadaBg}
-            alt="Nossa Jornada Drastikos"
-            placeholderColor="hsl(0 0% 95%)"
-            className="w-full object-contain"
-            containerClassName="w-full"
-          />
-
-          <div className="absolute inset-0 flex items-center justify-center">
-            <div className="container mx-auto px-4">
-              <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-w-5xl mx-auto">
-                {[
-                  { title: "Missão", text: "Democratizar o marketing digital de alta qualidade para empresas de todos os tamanhos" },
-                  { title: "Visão", text: "Ser a maior e mais respeitada startup de marketing da América Latina até 2025" },
-                  { title: "Compromissos", text: "Resultados mensuráveis, transparência total e relacionamento duradouro com nossos clientes" },
-                ].map((item, index) => (
-                  <div key={index} className="text-center p-6 md:p-8 rounded-2xl bg-background/80 border border-white/10">
-                    <h3 className="text-xl md:text-2xl font-bold text-accent mb-3">{item.title}</h3>
-                    <p className="text-sm md:text-base leading-relaxed text-foreground">{item.text}</p>
-                  </div>
-                ))}
+        <section className="pt-16 pb-4">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
+              <span className="text-foreground">Nossa Jornada</span>
+            </h2>
+          </div>
+          <div className="relative w-full">
+            <OptimizedImage src={nossaJornadaBg} alt="Nossa Jornada Drastikos" placeholderColor="hsl(0 0% 95%)" className="w-full object-contain" containerClassName="w-full" />
+            <div className="absolute inset-0 flex items-center justify-center">
+              <div className="container mx-auto px-4">
+                <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-w-5xl mx-auto">
+                  {[
+                    { title: "Missão", text: "Democratizar o marketing digital de alta qualidade para empresas de todos os tamanhos" },
+                    { title: "Visão", text: "Ser a maior e mais respeitada startup de marketing da América Latina até 2025" },
+                    { title: "Compromissos", text: "Resultados mensuráveis, transparência total e relacionamento duradouro com nossos clientes" },
+                  ].map((item, index) => (
+                    <div key={index} className="text-center p-6 md:p-8 rounded-2xl bg-background/80 border border-border">
+                      <h3 className="text-xl md:text-2xl font-bold text-accent mb-3">{item.title}</h3>
+                      <p className="text-sm md:text-base leading-relaxed text-foreground">{item.text}</p>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <ImpactTimeline />
+        <ImpactTimeline />
 
-      {/* Autoridade */}
-      <section className="py-16 bg-background">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">
-            <span className="gradient-hero bg-clip-text text-transparent">Autoridade de Quem Entende</span>
-          </h2>
-
-          <div className="grid md:grid-cols-4 gap-8">
-            {authorityStats.map((stat, index) => (
-              <div key={index} className="text-center p-8 gradient-card rounded-2xl">
-                <div className="text-4xl md:text-5xl font-bold gradient-hero bg-clip-text text-transparent mb-4">
-                  {stat.value}
+        <section className="py-16">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">
+              <span className="text-foreground">Autoridade de Quem Entende</span>
+            </h2>
+            <div className="grid md:grid-cols-4 gap-8">
+              {authorityStats.map((stat, index) => (
+                <div key={index} className="text-center p-8 bg-background/80 border border-border rounded-2xl">
+                  <div className="text-4xl md:text-5xl font-bold text-accent mb-4">{stat.value}</div>
+                  <p className="text-lg text-muted-foreground font-medium">{stat.label}</p>
                 </div>
-                <p className="text-lg text-muted-foreground font-medium">{stat.label}</p>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <Footer />
+        <Footer />
+      </div>
     </div>
   );
 };
