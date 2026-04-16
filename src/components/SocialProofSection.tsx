@@ -1,24 +1,26 @@
+import { GooeyText } from "@/components/ui/gooey-text-morphing";
+import { CountUp } from "@/components/ui/count-up";
+
 interface StatProps {
-  value: string;
+  value: number;
+  suffix?: string;
   label: string;
 }
 
-const StatItem = ({ value, label }: StatProps) => (
+const StatItem = ({ value, suffix = "+", label }: StatProps) => (
   <div className="text-center">
     <div className="text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-2 font-display tracking-tight">
-      {value}
+      <CountUp end={value} suffix={suffix} />
     </div>
     <p className="text-muted-foreground font-medium text-sm sm:text-base tracking-wide uppercase">{label}</p>
   </div>
 );
 
-import { GooeyText } from "@/components/ui/gooey-text-morphing";
-
 const SocialProofSection = ({ className }: { className?: string }) => {
   const stats = [
-    { value: "10+", label: "Estados Atendidos" },
-    { value: "300+", label: "Projetos Entregues" },
-    { value: "150+", label: "Clientes Satisfeitos" },
+    { value: 10, label: "Estados Atendidos" },
+    { value: 300, label: "Projetos Entregues" },
+    { value: 150, label: "Clientes Satisfeitos" },
   ];
 
   return (
