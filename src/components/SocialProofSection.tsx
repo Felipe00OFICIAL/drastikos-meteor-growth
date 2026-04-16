@@ -1,96 +1,54 @@
-import { useEffect, useState, useRef } from "react";
-
 interface StatProps {
-  value: number;
-  suffix: string;
+  value: string;
   label: string;
 }
 
-const AnimatedCounter = ({ end, duration = 2000 }: {end: number;duration?: number;}) => {
-  const [count, setCount] = useState(0);
-  const [isVisible, setIsVisible] = useState(false);
-  const ref = useRef<HTMLSpanElement>(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) setIsVisible(true);
-      },
-      { threshold: 0.1 }
-    );
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
-    if (!isVisible) return;
-    let startTime: number;
-    const step = (timestamp: number) => {
-      if (!startTime) startTime = timestamp;
-      const progress = Math.min((timestamp - startTime) / duration, 1);
-      setCount(Math.floor(progress * end));
-      if (progress < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  }, [isVisible, end, duration]);
-
-  return <span ref={ref}>{count}</span>;
-};
-
-const StatItem = ({ value, suffix, label }: StatProps) =>
-<div className="text-center group">
+const StatItem = ({ value, label }: StatProps) => (
+  <div className="text-center">
     <div className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-2 font-display tracking-tight">
-      <AnimatedCounter end={value} />
-      <span className="text-accent">{suffix}</span>
+      {value}
     </div>
     <p className="text-white/60 font-medium text-sm sm:text-base tracking-wide uppercase">{label}</p>
-  </div>;
+  </div>
+);
 
-
-const SocialProofSection = ({ className }: {className?: string;}) => {
+const SocialProofSection = ({ className }: { className?: string }) => {
   const stats = [
-  { value: 10, suffix: "+", label: "Estados Atendidos" },
-  { value: 300, suffix: "+", label: "Projetos Entregues" },
-  { value: 150, suffix: "+", label: "Clientes Satisfeitos" }];
-
+    { value: "10+", label: "Estados Atendidos" },
+    { value: "300+", label: "Projetos Entregues" },
+    { value: "150+", label: "Clientes Satisfeitos" },
+  ];
 
   return (
-    <section className={`relative py-10 sm:py-14 overflow-hidden ${className || ''}`}>
+    <section className={`relative py-10 sm:py-14 ${className || ""}`}>
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-8">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-display">
             Resultados que <span className="text-accent text-outline">Impressionam</span>
           </h2>
-          
-
-          
         </div>
 
         <div className="grid sm:grid-cols-3 gap-8 lg:gap-16 max-w-4xl mx-auto">
-          {stats.map((stat, index) =>
-          <StatItem key={index} value={stat.value} suffix={stat.suffix} label={stat.label} />
-          )}
+          {stats.map((stat, index) => (
+            <StatItem key={index} value={stat.value} label={stat.label} />
+          ))}
         </div>
 
-        {/* Especialidades */}
         <div className="mt-8 text-center">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-8 font-display">
             Especialista em marketing digital para:
           </h2>
           <div className="flex flex-wrap justify-center gap-4 max-w-3xl mx-auto">
-            {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas", "MEIs no Geral"].map((item) =>
-            <div
-              key={item}
-              className="px-6 py-3 rounded-lg bg-white/10 backdrop-blur-sm border border-white/10">
-              
+            {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas", "MEIs no Geral"].map((item) => (
+              <div key={item} className="px-6 py-3 rounded-lg bg-white/10 border border-white/10">
                 <span className="font-semibold text-sm sm:text-base text-accent">{item}</span>
               </div>
-            )}
+            ))}
           </div>
         </div>
       </div>
-    </section>);
-
+    </section>
+  );
 };
 
 export default SocialProofSection;
