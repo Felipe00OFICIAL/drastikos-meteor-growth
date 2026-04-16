@@ -5,7 +5,7 @@ import marketingImg from "@/assets/marketing-divulgacao.png";
 import visitasImg from "@/assets/ampliacao-visitas.png";
 import conteudoImg from "@/assets/gerenciamento-conteudo.png";
 import OptimizedImage from "@/components/OptimizedImage";
-import { GooeyHeading } from "@/components/ui/gooey-heading";
+import { GooeyText } from "@/components/ui/gooey-text-morphing";
 
 interface BannerProps {
   icon: React.ReactNode;

@@ -5,7 +5,7 @@ import aumentoReceitaBg from "@/assets/aumento-receita-bg.jpg";
 import estrategiaMarcaBg from "@/assets/estrategia-marca-bg.jpg";
 import tecnologiaWebBg from "@/assets/tecnologia-web-bg.jpg";
 import OptimizedImage from "@/components/OptimizedImage";
-import { GooeyHeading } from "@/components/ui/gooey-heading";
+import { GooeyText } from "@/components/ui/gooey-text-morphing";
 
 interface SolutionCardProps {
   title: string;
