@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/button";
+import { Button } from "@/components/ui/button"; 
 import { Link } from "react-router-dom";
 import geracaoLeadsBg from "@/assets/geracao-leads-bg.jpg";
 import aumentoReceitaBg from "@/assets/aumento-receita-bg.jpg";
