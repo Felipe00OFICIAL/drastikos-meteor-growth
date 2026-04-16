@@ -161,6 +161,10 @@ export default {
 				boxShadow: '0 0 50px hsl(174 72% 40% / 0.6), 0 0 100px hsl(270 50% 45% / 0.3)',
 				transform: 'scale(1.02)'
 			}
+		},
+		'aurora': {
+			from: { backgroundPosition: '50% 50%, 50% 50%' },
+			to: { backgroundPosition: '350% 50%, 350% 50%' }
 		}
 			},
 			animation: {
@@ -172,7 +176,8 @@ export default {
 				'slide-up': 'slide-up 0.5s ease-out forwards',
 				'float': 'float 6s ease-in-out infinite',
 				'glow-pulse': 'glow-pulse 3s ease-in-out infinite',
-				'ignition': 'ignition 2s ease-in-out infinite'
+				'ignition': 'ignition 2s ease-in-out infinite',
+				'aurora': 'aurora 60s linear infinite'
 			}
 		}
 	},
