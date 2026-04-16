@@ -32,7 +32,7 @@ const Header = () => {
       <div className="container mx-auto sm:px-6 items-center justify-between px-[20px] flex flex-row py-[6px]">
         <Link to="/" className="flex items-center">
           <img
-            src={logoWhite}
+            src={isDark ? logoWhite : logoBlack}
             alt="DRASTIKOS Logo"
             loading="eager"
             decoding="async"
