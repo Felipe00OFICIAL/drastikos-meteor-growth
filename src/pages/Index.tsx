@@ -5,10 +5,14 @@ import WhatYouLookingFor from "@/components/WhatYouLookingFor";
 import SolutionsGrid from "@/components/SolutionsGrid";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
+import { AuroraBackground } from "@/components/ui/aurora-background";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background relative">
+    <div className="min-h-screen bg-background relative overflow-hidden">
+      <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
+        <div />
+      </AuroraBackground>
       <div className="relative z-10">
         <Header />
         <HeroSection />
