@@ -24,7 +24,7 @@ const Header = () => {
   ];
 
   return (
-    <header className="w-full fixed top-0 z-50 bg-void-900 border-b border-white/5">
+    <header className="w-full fixed top-0 z-50 bg-white border-b border-foreground/10">
       <div className="container mx-auto sm:px-6 items-center justify-between px-[20px] flex flex-row py-[6px]">
         <Link to="/" className="flex items-center">
           <img
@@ -42,48 +42,33 @@ const Header = () => {
 
         <nav className="hidden lg:flex items-center gap-8">
           {navLinks.map((link) => (
-            <Link
-              key={link.to}
-              to={link.to}
-              className="text-white/70 hover:text-accent text-sm font-medium"
-            >
+            <Link key={link.to} to={link.to} className="text-foreground/70 hover:text-accent text-sm font-medium">
               {link.label}
             </Link>
           ))}
         </nav>
 
-        <Button
-          className="hidden lg:flex gradient-cta text-white border-0 font-semibold px-6"
-          onClick={handleWhatsAppClick}
-        >
+        <Button className="hidden lg:flex gradient-cta text-white border-0 font-semibold px-6" onClick={handleWhatsAppClick}>
           Começar Agora
         </Button>
 
         <Sheet open={isOpen} onOpenChange={setIsOpen}>
           <SheetTrigger asChild>
-            <Button variant="ghost" className="lg:hidden p-2 text-white hover:bg-white/10" size="sm">
+            <Button variant="ghost" className="lg:hidden p-2 text-foreground" size="sm">
               <Menu className="h-6 w-6" />
             </Button>
           </SheetTrigger>
-          <SheetContent side="right" className="w-full sm:w-[400px] gradient-hero border-l border-white/10">
+          <SheetContent side="right" className="w-full sm:w-[400px] bg-white border-l border-foreground/10">
             <div className="flex flex-col h-full py-8">
               <nav className="flex flex-col gap-2 mt-8">
                 {navLinks.map((link) => (
-                  <Link
-                    key={link.to}
-                    to={link.to}
-                    className="text-white/80 hover:text-accent text-xl font-medium py-4 px-4 rounded-lg"
-                    onClick={closeMenu}
-                  >
+                  <Link key={link.to} to={link.to} className="text-foreground/80 hover:text-accent text-xl font-medium py-4 px-4 rounded-lg" onClick={closeMenu}>
                     {link.label}
                   </Link>
                 ))}
               </nav>
               <div className="mt-auto">
-                <Button
-                  className="w-full gradient-cta text-white border-0 py-6 text-lg font-semibold"
-                  onClick={() => { handleWhatsAppClick(); closeMenu(); }}
-                >
+                <Button className="w-full gradient-cta text-white border-0 py-6 text-lg font-semibold" onClick={() => { handleWhatsAppClick(); closeMenu(); }}>
                   Começar Agora
                 </Button>
               </div>

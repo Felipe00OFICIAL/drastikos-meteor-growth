@@ -8,42 +8,36 @@ import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-white">
       <Header />
 
-      {/* Hero */}
-      <div className="bg-foreground">
+      <div className="bg-white">
         <HeroSection />
       </div>
 
-      {/* Social Proof */}
-      <div className="bg-foreground">
+      <div className="bg-white">
         <div className="py-16 px-0">
           <SocialProofSection className="mx-[54px]" />
         </div>
       </div>
 
-      {/* What You Looking For */}
-      <div className="bg-background">
+      <div className="bg-white">
         <div className="py-16">
           <WhatYouLookingFor />
         </div>
       </div>
 
-      {/* Solutions */}
-      <div className="bg-foreground">
+      <div className="bg-white">
         <div className="py-16">
           <SolutionsGrid />
         </div>
       </div>
 
-      {/* CTA */}
-      <div className="bg-background">
+      <div className="bg-white">
         <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
       </div>
 
-      {/* Footer */}
-      <div className="bg-primary-foreground">
+      <div className="bg-white">
         <Footer />
       </div>
     </div>
