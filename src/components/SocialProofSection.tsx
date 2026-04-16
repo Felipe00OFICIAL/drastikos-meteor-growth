@@ -12,7 +12,7 @@ const StatItem = ({ value, label }: StatProps) => (
   </div>
 );
 
-import { GooeyHeading } from "@/components/ui/gooey-heading";
+import { GooeyText } from "@/components/ui/gooey-text-morphing";
 
 const SocialProofSection = ({ className }: { className?: string }) => {
   const stats = [
