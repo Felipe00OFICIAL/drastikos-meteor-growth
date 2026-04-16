@@ -1,7 +1,6 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
-import { GradientDots } from "@/components/ui/gradient-dots";
 
 import marketingConteudo from "@/assets/services/marketing-conteudo.jpg";
 import lojaVirtual from "@/assets/services/loja-virtual.jpg";
@@ -20,7 +19,6 @@ const services = [
 const Services = () => {
   return (
     <div className="min-h-screen bg-background relative">
-      <GradientDots className="fixed inset-0 z-0" />
       <div className="relative z-10">
         <Header />
         <main className="pt-32 pb-16">
