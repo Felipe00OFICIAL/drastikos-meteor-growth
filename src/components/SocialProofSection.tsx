@@ -12,7 +12,7 @@ const StatItem = ({ value, label }: StatProps) => (
   </div>
 );
 
-import { GooeyHeading } from "@/components/ui/gooey-heading";
+import { GooeyText } from "@/components/ui/gooey-text-morphing";
 
 const SocialProofSection = ({ className }: { className?: string }) => {
   const stats = [
@@ -25,9 +25,13 @@ const SocialProofSection = ({ className }: { className?: string }) => {
     <section className={`relative py-10 sm:py-14 ${className || ""}`}>
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-8">
-          <GooeyHeading className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display">
-            Resultados que <span className="text-accent">Impressionam</span>
-          </GooeyHeading>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-3">
+            <span>Resultados que</span>
+            <GooeyText
+              texts={["Resultados", "Impacto", "Crescimento", "Conversão"]}
+              className="text-accent"
+            />
+          </h2>
         </div>
 
         <div className="grid sm:grid-cols-3 gap-8 lg:gap-16 max-w-4xl mx-auto">
@@ -37,9 +41,9 @@ const SocialProofSection = ({ className }: { className?: string }) => {
         </div>
 
         <div className="mt-8 text-center">
-          <GooeyHeading className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-8 font-display">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-8 font-display">
             Especialista em marketing digital para:
-          </GooeyHeading>
+          </h2>
           <div className="flex flex-wrap justify-center gap-4 max-w-3xl mx-auto">
             {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas", "MEIs no Geral"].map((item) => (
               <div key={item} className="px-6 py-3 rounded-lg bg-foreground/5 border border-foreground/10">

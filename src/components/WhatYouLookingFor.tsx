@@ -5,7 +5,7 @@ import marketingImg from "@/assets/marketing-divulgacao.png";
 import visitasImg from "@/assets/ampliacao-visitas.png";
 import conteudoImg from "@/assets/gerenciamento-conteudo.png";
 import OptimizedImage from "@/components/OptimizedImage";
-import { GooeyHeading } from "@/components/ui/gooey-heading";
+import { GooeyText } from "@/components/ui/gooey-text-morphing";
 
 interface BannerProps {
   icon: React.ReactNode;
@@ -59,9 +59,14 @@ const WhatYouLookingFor = () => {
           <span className="inline-block px-4 py-2 rounded-full bg-foreground/10 text-accent text-sm font-medium mb-4 border border-accent/20">
             Soluções Personalizadas
           </span>
-          <GooeyHeading className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display">
-            Você está à procura de algum desses objetivos?
-          </GooeyHeading>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-3">
+            <span>Você procura mais</span>
+            <GooeyText
+              texts={["Vendas", "Leads", "Visitas", "Conteúdo"]}
+              className="text-accent"
+            />
+            <span>?</span>
+          </h2>
         </div>
 
         <Banner icon={<ShoppingCart className="w-6 h-6" />} title="Aumento de" titleHighlight="Vendas" description="Funis de conversão otimizados para transformar visitantes em clientes. Estratégias comprovadas para maximizar seu faturamento online." image={vendasOnline} imageAlt="Vendas Online - E-commerce e produtos" imageLeft={false} />
