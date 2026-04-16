@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 
 type GradientDotsProps = React.ComponentProps<typeof motion.div> & {
@@ -9,25 +9,45 @@ type GradientDotsProps = React.ComponentProps<typeof motion.div> & {
 	backgroundColor?: string;
 };
 
+function useAutoThemeBg(explicitBg?: string) {
+	const [bg, setBg] = useState(() => {
+		if (explicitBg) return explicitBg;
+		if (typeof window === 'undefined') return '#ffffff';
+		return document.documentElement.classList.contains('dark') ? '#050505' : '#ffffff';
+	});
+
+	useEffect(() => {
+		if (explicitBg) { setBg(explicitBg); return; }
+		const observer = new MutationObserver(() => {
+			setBg(document.documentElement.classList.contains('dark') ? '#050505' : '#ffffff');
+		});
+		observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+		return () => observer.disconnect();
+	}, [explicitBg]);
+
+	return bg;
+}
+
 export function GradientDots({
 	dotSize = 8,
 	spacing = 10,
 	duration = 30,
 	colorCycleDuration = 6,
-	backgroundColor = '#ffffff',
+	backgroundColor,
 	className,
 	...props
 }: GradientDotsProps) {
+	const bg = useAutoThemeBg(backgroundColor);
 	const hexSpacing = spacing * 1.732;
 
 	return (
 		<motion.div
 			className={`absolute inset-0 ${className || ''}`}
 			style={{
-				backgroundColor,
+				backgroundColor: bg,
 				backgroundImage: `
-          radial-gradient(circle at 50% 50%, transparent 1.5px, ${backgroundColor} 0 ${dotSize}px, transparent ${dotSize}px),
-          radial-gradient(circle at 50% 50%, transparent 1.5px, ${backgroundColor} 0 ${dotSize}px, transparent ${dotSize}px),
+          radial-gradient(circle at 50% 50%, transparent 1.5px, ${bg} 0 ${dotSize}px, transparent ${dotSize}px),
+          radial-gradient(circle at 50% 50%, transparent 1.5px, ${bg} 0 ${dotSize}px, transparent ${dotSize}px),
           radial-gradient(circle at 50% 50%, #f00, transparent 60%),
           radial-gradient(circle at 50% 50%, #ff0, transparent 60%),
           radial-gradient(circle at 50% 50%, #0f0, transparent 60%),
