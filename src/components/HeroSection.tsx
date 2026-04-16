@@ -1,8 +1,5 @@
 import { Button } from "@/components/ui/button";
-import meteorHero from "@/assets/meteor-hero.png";
-import heroBg from "@/assets/hero-bg.jpg";
 import { openWhatsApp } from "@/lib/tracking";
-import OptimizedImage from "@/components/OptimizedImage";
 
 const HeroSection = () => {
   const handleWhatsAppClick = () => {
@@ -10,56 +7,36 @@ const HeroSection = () => {
   };
 
   return (
-    <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden">
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${heroBg})` }}
-      />
-
-      <div className="container sm:px-6 relative z-10 my-0 px-0 py-[240px]">
-        <div className="max-w-6xl mx-auto">
-          <div className="flex flex-row items-center justify-between gap-6 sm:gap-8 md:gap-12">
-            <div className="flex-1 text-left min-w-0">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-dark text-white/90 text-xs font-medium mb-4">
-                <span className="w-2 h-2 rounded-full bg-accent" />
-                <span>Maior STARTUP de Marketing do Brasil</span>
-              </div>
-
-              <h1 className="font-bold text-white leading-[1.15] mb-3 font-display tracking-tight">
-                <span className="block text-lg sm:text-xl md:text-2xl lg:text-3xl">Agência de Marketing Digital Drastikos:</span>
-                <span className="block text-white text-sm sm:text-base md:text-lg lg:text-xl mt-1 font-normal" style={{ fontFamily: "'Montserrat', sans-serif" }}>
-                  Impactante como um Meteoro
-                </span>
-              </h1>
-
-              <p className="text-xs md:text-sm text-white/80 max-w-xl mb-4 leading-relaxed">
-                Tenha um time completo de Marketing por apenas{" "}
-                <span className="text-accent font-bold text-base sm:text-lg text-outline">R$ 199,99</span>
-                <span className="text-white/80"> /mês</span>
-              </p>
-
-              <div className="flex flex-col sm:flex-row gap-4 items-start">
-                <Button size="default" className="w-full sm:w-auto gradient-cta text-white border-0 px-6 py-3 text-sm font-semibold" onClick={handleWhatsAppClick}>
-                  Quero Vender Mais
-                </Button>
-              </div>
-
-              <p className="mt-4 text-foreground text-xs">
-                ✓ Sem compromisso &nbsp;&nbsp; ✓ Resposta em 24h &nbsp;&nbsp; ✓ +150 clientes
-              </p>
-            </div>
-
-            <div className="flex-shrink-0">
-              <OptimizedImage
-                src={meteorHero}
-                alt="Drastikos - Impacto como meteoro"
-                priority
-                placeholderColor="transparent"
-                className="relative w-20 sm:w-32 md:w-48 lg:w-64 h-auto"
-                containerClassName="relative"
-              />
-            </div>
+    <section className="relative min-h-[85vh] flex items-center justify-center">
+      <div className="container mx-auto px-4 sm:px-6 relative z-10 py-32">
+        <div className="max-w-3xl mx-auto text-center">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 text-white/90 text-xs font-medium mb-6">
+            <span className="w-2 h-2 rounded-full bg-accent" />
+            <span>Maior STARTUP de Marketing do Brasil</span>
           </div>
+
+          <h1 className="font-bold text-white leading-[1.15] mb-4 font-display tracking-tight">
+            <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl">Agência de Marketing Digital Drastikos:</span>
+            <span className="block text-white text-base sm:text-lg md:text-xl lg:text-2xl mt-2 font-normal" style={{ fontFamily: "'Montserrat', sans-serif" }}>
+              Impactante como um Meteoro
+            </span>
+          </h1>
+
+          <p className="text-sm md:text-base text-white/80 mb-6 leading-relaxed">
+            Tenha um time completo de Marketing por apenas{" "}
+            <span className="text-accent font-bold text-lg sm:text-xl">R$ 199,99</span>
+            <span className="text-white/80"> /mês</span>
+          </p>
+
+          <div className="flex justify-center mb-6">
+            <Button size="lg" className="gradient-cta text-white border-0 px-8 py-4 text-base font-semibold" onClick={handleWhatsAppClick}>
+              Quero Vender Mais
+            </Button>
+          </div>
+
+          <p className="text-foreground text-xs">
+            ✓ Sem compromisso &nbsp;&nbsp; ✓ Resposta em 24h &nbsp;&nbsp; ✓ +150 clientes
+          </p>
         </div>
       </div>
     </section>
