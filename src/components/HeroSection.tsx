@@ -1,6 +1,4 @@
 import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
 import meteorHero from "@/assets/meteor-hero.png";
 import heroBg from "@/assets/hero-bg.jpg";
 import { openWhatsApp } from "@/lib/tracking";
@@ -10,76 +8,62 @@ const HeroSection = () => {
   const handleWhatsAppClick = () => {
     openWhatsApp("Olá! Quero acelerar meus resultados com a Drastikos!", "hero_cta");
   };
-  return <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden">
-      {/* Background Image */}
-      <div 
+
+  return (
+    <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden">
+      <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${heroBg})` }}
       />
-      
-      
+
       <div className="container sm:px-6 relative z-10 my-0 px-0 py-[240px]">
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-row items-center justify-between gap-6 sm:gap-8 md:gap-12">
-            
-            {/* Content - Left */}
             <div className="flex-1 text-left min-w-0">
-              {/* Badge */}
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-dark text-white/90 text-xs font-medium mb-4">
                 <span className="w-2 h-2 rounded-full bg-accent" />
                 <span>Maior STARTUP de Marketing do Brasil</span>
               </div>
 
-              {/* Main Heading */}
               <h1 className="font-bold text-white leading-[1.15] mb-3 font-display tracking-tight">
                 <span className="block text-lg sm:text-xl md:text-2xl lg:text-3xl">Agência de Marketing Digital Drastikos:</span>
                 <span className="block text-white text-sm sm:text-base md:text-lg lg:text-xl mt-1 font-normal" style={{ fontFamily: "'Montserrat', sans-serif" }}>
                   Impactante como um Meteoro
                 </span>
               </h1>
-              
-              {/* Subheading */}
+
               <p className="text-xs md:text-sm text-white/80 max-w-xl mb-4 leading-relaxed">
                 Tenha um time completo de Marketing por apenas{" "}
                 <span className="text-accent font-bold text-base sm:text-lg text-outline">R$ 199,99</span>
                 <span className="text-white/80"> /mês</span>
               </p>
 
-              {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 items-start">
-                <Button size="default" className="w-full sm:w-auto gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 py-3 text-sm font-semibold animate-ignition" onClick={handleWhatsAppClick}>
+                <Button size="default" className="w-full sm:w-auto gradient-cta text-white border-0 px-6 py-3 text-sm font-semibold" onClick={handleWhatsAppClick}>
                   Quero Vender Mais
                 </Button>
               </div>
 
-              {/* Trust Badge */}
               <p className="mt-4 text-foreground text-xs">
                 ✓ Sem compromisso &nbsp;&nbsp; ✓ Resposta em 24h &nbsp;&nbsp; ✓ +150 clientes
               </p>
             </div>
 
-            {/* Meteor Visual - Right */}
             <div className="flex-shrink-0">
-              <div className="relative">
-                {/* Glow behind meteor */}
-                
-                
-                <OptimizedImage
+              <OptimizedImage
                 src={meteorHero}
                 alt="Drastikos - Impacto como meteoro"
                 priority
                 placeholderColor="transparent"
-                className="relative w-20 sm:w-32 md:w-48 lg:w-64 h-auto drop-shadow-2xl"
-                containerClassName="relative" />
-              
-                
-                
-              </div>
+                className="relative w-20 sm:w-32 md:w-48 lg:w-64 h-auto"
+                containerClassName="relative"
+              />
             </div>
           </div>
         </div>
       </div>
-
-    </section>;
+    </section>
+  );
 };
+
 export default HeroSection;

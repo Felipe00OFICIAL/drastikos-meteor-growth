@@ -3,7 +3,7 @@ import { Instagram, Facebook, Linkedin, Mail, Phone, MapPin, Building2 } from "l
 
 const Footer = () => {
   const handleLinkClick = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0 });
   };
 
   const quickLinks = [
@@ -23,11 +23,8 @@ const Footer = () => {
 
   return (
     <footer className="gradient-hero text-white">
-      {/* Main Footer */}
       <div className="container mx-auto px-4 sm:px-6 py-16">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
-          
-          {/* Brand Column */}
           <div className="sm:col-span-2 lg:col-span-1">
             <Link to="/" onClick={handleLinkClick}>
               <div className="text-3xl font-bold gradient-text-gold text-outline inline-block mb-4 font-display">
@@ -39,12 +36,12 @@ const Footer = () => {
             </p>
             <div className="flex gap-3">
               {socialLinks.map((social) => (
-                <a 
+                <a
                   key={social.label}
-                  href={social.href} 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="w-10 h-10 rounded-lg glass-dark flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-300 border border-white/10"
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-10 h-10 rounded-lg glass-dark flex items-center justify-center border border-white/10"
                   aria-label={social.label}
                 >
                   <social.icon className="w-5 h-5" />
@@ -53,17 +50,12 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Quick Links */}
           <div>
             <h3 className="text-lg font-bold text-white mb-6 font-display">Links Rápidos</h3>
             <ul className="space-y-3">
               {quickLinks.map((link) => (
                 <li key={link.to}>
-                  <Link 
-                    to={link.to} 
-                    onClick={handleLinkClick} 
-                    className="text-white/50 hover:text-accent transition-colors text-sm"
-                  >
+                  <Link to={link.to} onClick={handleLinkClick} className="text-white/50 hover:text-accent text-sm">
                     {link.label}
                   </Link>
                 </li>
@@ -71,7 +63,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact Info */}
           <div>
             <h3 className="text-lg font-bold text-white mb-6 font-display">Contato</h3>
             <ul className="space-y-4">
@@ -98,7 +89,7 @@ const Footer = () => {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-8 h-8 rounded-lg glass-dark flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-300 border border-white/10"
+                    className="w-8 h-8 rounded-lg glass-dark flex items-center justify-center border border-white/10"
                     aria-label={social.label}
                   >
                     <social.icon className="w-4 h-4" />
@@ -108,7 +99,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Hours */}
           <div>
             <h3 className="text-lg font-bold text-white mb-6 font-display">Horário de Atendimento</h3>
             <div className="space-y-3 text-white/50 text-sm">
@@ -120,14 +110,13 @@ const Footer = () => {
         </div>
       </div>
 
-      {/* Bottom Bar */}
       <div className="border-t border-white/10">
         <div className="container mx-auto px-4 sm:px-6 py-6">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-white/40">
             <p>© 2024 Drastikos - CNPJ: 62.322.124/0001-40. Todos os direitos reservados.</p>
             <div className="flex gap-6">
-              <a href="#" className="hover:text-accent transition-colors">Política de Privacidade</a>
-              <a href="#" className="hover:text-accent transition-colors">Termos de Uso</a>
+              <a href="#">Política de Privacidade</a>
+              <a href="#">Termos de Uso</a>
             </div>
           </div>
         </div>
