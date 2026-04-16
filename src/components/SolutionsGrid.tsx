@@ -53,9 +53,13 @@ const SolutionsGrid = () => {
           <span className="inline-block px-4 py-2 rounded-full bg-foreground/10 text-foreground text-sm font-medium mb-4">
             Metodologia
           </span>
-          <GooeyHeading className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display">
-            Como fazemos sua marca decolar
-          </GooeyHeading>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-3">
+            <span>Como fazemos sua marca</span>
+            <GooeyText
+              texts={["Decolar", "Crescer", "Escalar", "Converter"]}
+              className="text-accent"
+            />
+          </h2>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
