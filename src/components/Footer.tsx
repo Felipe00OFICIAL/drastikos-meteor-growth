@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
 import { Instagram, Facebook, Linkedin, Mail, Phone, MapPin, Building2 } from "lucide-react";
+import { TextScramble } from "@/components/ui/text-scramble";
+import { ScrambleHover } from "@/components/ui/scramble-hover";
 
 const Footer = () => {
   const handleLinkClick = () => {
@@ -27,7 +29,9 @@ const Footer = () => {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
           <div className="sm:col-span-2 lg:col-span-1">
             <Link to="/" onClick={handleLinkClick}>
-              <div className="text-3xl font-bold text-white inline-block mb-4 font-display">Drastikos</div>
+              <TextScramble as="div" className="text-3xl font-bold text-white inline-block mb-4 font-display" duration={1} speed={0.04}>
+                Drastikos
+              </TextScramble>
             </Link>
             <p className="text-white/50 leading-relaxed mb-6 text-sm">Transformando negócios através do marketing digital. Sua marca merece decolar.</p>
             <div className="flex gap-3">
@@ -40,16 +44,24 @@ const Footer = () => {
           </div>
 
           <div>
-            <h3 className="text-lg font-bold text-white mb-6 font-display">Links Rápidos</h3>
+            <TextScramble as="h3" className="text-lg font-bold text-white mb-6 font-display" duration={0.8}>
+              Links Rápidos
+            </TextScramble>
             <ul className="space-y-3">
               {quickLinks.map((link) => (
-                <li key={link.to}><Link to={link.to} onClick={handleLinkClick} className="text-white/50 hover:text-accent text-sm">{link.label}</Link></li>
+                <li key={link.to}>
+                  <Link to={link.to} onClick={handleLinkClick} className="text-white/50 hover:text-accent text-sm">
+                    <ScrambleHover>{link.label}</ScrambleHover>
+                  </Link>
+                </li>
               ))}
             </ul>
           </div>
 
           <div>
-            <h3 className="text-lg font-bold text-white mb-6 font-display">Contato</h3>
+            <TextScramble as="h3" className="text-lg font-bold text-white mb-6 font-display" duration={0.8}>
+              Contato
+            </TextScramble>
             <ul className="space-y-4">
               <li className="flex items-center gap-3 text-white/50 text-sm"><Mail className="w-5 h-5 text-accent flex-shrink-0" /><span className="break-all">contato@drastikos.com.br</span></li>
               <li className="flex items-center gap-3 text-white/50 text-sm"><Phone className="w-5 h-5 text-accent flex-shrink-0" /><span>+55 (11) 9.8543-9284</span></li>
@@ -59,7 +71,9 @@ const Footer = () => {
           </div>
 
           <div>
-            <h3 className="text-lg font-bold text-white mb-6 font-display">Horário de Atendimento</h3>
+            <TextScramble as="h3" className="text-lg font-bold text-white mb-6 font-display" duration={0.8}>
+              Horário de Atendimento
+            </TextScramble>
             <div className="space-y-3 text-white/50 text-sm">
               <p>Segunda a Sexta</p>
               <p className="text-2xl font-bold text-accent">09:00 - 18:00</p>
