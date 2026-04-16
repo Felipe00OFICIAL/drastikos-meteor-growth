@@ -7,7 +7,7 @@ const HeroSection = () => {
   };
 
   return (
-    <section className="relative min-h-[85vh] flex items-center justify-center bg-white">
+    <section className="relative min-h-[85vh] flex items-center justify-center bg-background">
       <div className="container mx-auto px-4 sm:px-6 relative z-10 py-32">
         <div className="max-w-3xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-foreground/10 text-foreground text-xs font-medium mb-6">
