@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { useState } from "react";
 import { Menu, Moon, Sun } from "lucide-react";
 import logoWhite from "@/assets/logo-white.png";
+import logoBlack from "@/assets/logo-black.jpg";
 import { openWhatsApp } from "@/lib/tracking";
 import { useTheme } from "@/hooks/use-theme";
 import { ScrambleHover } from "@/components/ui/scramble-hover";
