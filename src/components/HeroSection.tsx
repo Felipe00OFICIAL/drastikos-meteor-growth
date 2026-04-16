@@ -32,7 +32,7 @@ const HeroSection = () => {
   }, []);
 
   return (
-    <section className="relative w-full h-[85vh] overflow-hidden bg-background">
+    <section className="relative w-full h-[60vh] sm:h-[75vh] md:h-[85vh] overflow-hidden bg-background">
       {/* Slides */}
       <div
         className="flex h-full transition-transform duration-500 ease-in-out"
@@ -101,7 +101,7 @@ const HeroSection = () => {
               <img
                 src={slide.src}
                 alt={`Serviço Drastikos ${i}`}
-                className="absolute inset-0 w-full h-full object-cover"
+                className="absolute inset-0 w-full h-full object-contain sm:object-cover bg-background"
                 loading={i <= 1 ? "eager" : "lazy"}
               />
             )}
