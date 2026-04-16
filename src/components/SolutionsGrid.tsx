@@ -5,6 +5,7 @@ import aumentoReceitaBg from "@/assets/aumento-receita-bg.jpg";
 import estrategiaMarcaBg from "@/assets/estrategia-marca-bg.jpg";
 import tecnologiaWebBg from "@/assets/tecnologia-web-bg.jpg";
 import OptimizedImage from "@/components/OptimizedImage";
+import { GooeyHeading } from "@/components/ui/gooey-heading";
 
 interface SolutionCardProps {
   title: string;
@@ -52,9 +53,9 @@ const SolutionsGrid = () => {
           <span className="inline-block px-4 py-2 rounded-full bg-foreground/10 text-foreground text-sm font-medium mb-4">
             Metodologia
           </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display">
+          <GooeyHeading className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display">
             Como fazemos sua marca decolar
-          </h2>
+          </GooeyHeading>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
