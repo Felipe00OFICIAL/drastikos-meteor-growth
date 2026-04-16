@@ -5,10 +5,10 @@ interface StatProps {
 
 const StatItem = ({ value, label }: StatProps) => (
   <div className="text-center">
-    <div className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-2 font-display tracking-tight">
+    <div className="text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-2 font-display tracking-tight">
       {value}
     </div>
-    <p className="text-white/60 font-medium text-sm sm:text-base tracking-wide uppercase">{label}</p>
+    <p className="text-muted-foreground font-medium text-sm sm:text-base tracking-wide uppercase">{label}</p>
   </div>
 );
 
@@ -23,8 +23,8 @@ const SocialProofSection = ({ className }: { className?: string }) => {
     <section className={`relative py-10 sm:py-14 ${className || ""}`}>
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-8">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-display">
-            Resultados que <span className="text-accent text-outline">Impressionam</span>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display">
+            Resultados que <span className="text-accent">Impressionam</span>
           </h2>
         </div>
 
@@ -35,12 +35,12 @@ const SocialProofSection = ({ className }: { className?: string }) => {
         </div>
 
         <div className="mt-8 text-center">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-8 font-display">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-8 font-display">
             Especialista em marketing digital para:
           </h2>
           <div className="flex flex-wrap justify-center gap-4 max-w-3xl mx-auto">
             {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas", "MEIs no Geral"].map((item) => (
-              <div key={item} className="px-6 py-3 rounded-lg bg-white/10 border border-white/10">
+              <div key={item} className="px-6 py-3 rounded-lg bg-foreground/5 border border-foreground/10">
                 <span className="font-semibold text-sm sm:text-base text-accent">{item}</span>
               </div>
             ))}

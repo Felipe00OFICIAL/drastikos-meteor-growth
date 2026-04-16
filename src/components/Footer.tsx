@@ -22,28 +22,17 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="gradient-hero text-white">
+    <footer className="bg-foreground text-white">
       <div className="container mx-auto px-4 sm:px-6 py-16">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
           <div className="sm:col-span-2 lg:col-span-1">
             <Link to="/" onClick={handleLinkClick}>
-              <div className="text-3xl font-bold gradient-text-gold text-outline inline-block mb-4 font-display">
-                Drastikos
-              </div>
+              <div className="text-3xl font-bold text-white inline-block mb-4 font-display">Drastikos</div>
             </Link>
-            <p className="text-white/50 leading-relaxed mb-6 text-sm">
-              Transformando negócios através do marketing digital. Sua marca merece decolar.
-            </p>
+            <p className="text-white/50 leading-relaxed mb-6 text-sm">Transformando negócios através do marketing digital. Sua marca merece decolar.</p>
             <div className="flex gap-3">
               {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-lg glass-dark flex items-center justify-center border border-white/10"
-                  aria-label={social.label}
-                >
+                <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center border border-white/10" aria-label={social.label}>
                   <social.icon className="w-5 h-5" />
                 </a>
               ))}
@@ -54,11 +43,7 @@ const Footer = () => {
             <h3 className="text-lg font-bold text-white mb-6 font-display">Links Rápidos</h3>
             <ul className="space-y-3">
               {quickLinks.map((link) => (
-                <li key={link.to}>
-                  <Link to={link.to} onClick={handleLinkClick} className="text-white/50 hover:text-accent text-sm">
-                    {link.label}
-                  </Link>
-                </li>
+                <li key={link.to}><Link to={link.to} onClick={handleLinkClick} className="text-white/50 hover:text-accent text-sm">{link.label}</Link></li>
               ))}
             </ul>
           </div>
@@ -66,36 +51,10 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-bold text-white mb-6 font-display">Contato</h3>
             <ul className="space-y-4">
-              <li className="flex items-center gap-3 text-white/50 text-sm">
-                <Mail className="w-5 h-5 text-accent flex-shrink-0" />
-                <span className="break-all">contato@drastikos.com.br</span>
-              </li>
-              <li className="flex items-center gap-3 text-white/50 text-sm">
-                <Phone className="w-5 h-5 text-accent flex-shrink-0" />
-                <span>+55 (11) 9.8543-9284</span>
-              </li>
-              <li className="flex items-start gap-3 text-white/50 text-sm">
-                <MapPin className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                <span>Av. Brig. Luís Antônio, 2367 - São Paulo, SP</span>
-              </li>
-              <li className="flex items-center gap-3 text-white/50 text-sm">
-                <Building2 className="w-5 h-5 text-accent flex-shrink-0" />
-                <span>CNPJ: 62.322.124/0001-40</span>
-              </li>
-              <li className="flex gap-3 mt-2 ml-8">
-                {socialLinks.map((social) => (
-                  <a
-                    key={`contact-${social.label}`}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-8 h-8 rounded-lg glass-dark flex items-center justify-center border border-white/10"
-                    aria-label={social.label}
-                  >
-                    <social.icon className="w-4 h-4" />
-                  </a>
-                ))}
-              </li>
+              <li className="flex items-center gap-3 text-white/50 text-sm"><Mail className="w-5 h-5 text-accent flex-shrink-0" /><span className="break-all">contato@drastikos.com.br</span></li>
+              <li className="flex items-center gap-3 text-white/50 text-sm"><Phone className="w-5 h-5 text-accent flex-shrink-0" /><span>+55 (11) 9.8543-9284</span></li>
+              <li className="flex items-start gap-3 text-white/50 text-sm"><MapPin className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" /><span>Av. Brig. Luís Antônio, 2367 - São Paulo, SP</span></li>
+              <li className="flex items-center gap-3 text-white/50 text-sm"><Building2 className="w-5 h-5 text-accent flex-shrink-0" /><span>CNPJ: 62.322.124/0001-40</span></li>
             </ul>
           </div>
 
