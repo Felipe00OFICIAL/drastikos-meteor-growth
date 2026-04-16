@@ -2,7 +2,6 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Progress } from "@/components/ui/progress";
 import { Cross, Scale, Smile, Compass, Leaf, User, Briefcase } from "lucide-react";
-import { GradientDots } from "@/components/ui/gradient-dots";
 
 const sectors = [
   { icon: Cross, title: "Especialidades Médicas", subtitle: "Oportunidade de Mercado: Alta", description: "Design focado em agendamento e autoridade técnica, respeitando as normas do CFM.", potential: 85, image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=400&fit=crop" },
@@ -17,7 +16,6 @@ const sectors = [
 const Portfolio = () => {
   return (
     <div className="min-h-screen bg-background relative">
-      <GradientDots className="fixed inset-0 z-0" />
       <div className="relative z-10">
         <Header />
         <main className="pt-32 pb-16">

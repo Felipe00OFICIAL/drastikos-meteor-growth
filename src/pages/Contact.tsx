@@ -4,12 +4,10 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import contatoBg from "@/assets/contato-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
-import { GradientDots } from "@/components/ui/gradient-dots";
 
 const Contact = () => {
   return (
     <div className="min-h-screen bg-background relative">
-      <GradientDots className="fixed inset-0 z-0" />
       <div className="relative z-10">
         <Header />
 

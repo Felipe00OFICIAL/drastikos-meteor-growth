@@ -3,7 +3,6 @@ import Footer from "@/components/Footer";
 import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
 import ImpactTimeline from "@/components/ImpactTimeline";
-import { GradientDots } from "@/components/ui/gradient-dots";
 
 const About = () => {
   const authorityStats = [
@@ -14,8 +13,7 @@ const About = () => {
   ];
 
   return (
-    <div className="min-h-screen relative">
-      <GradientDots className="fixed inset-0 z-0" />
+    <div className="min-h-screen bg-background relative">
       <div className="relative z-10">
         <Header />
 

@@ -5,13 +5,10 @@ import WhatYouLookingFor from "@/components/WhatYouLookingFor";
 import SolutionsGrid from "@/components/SolutionsGrid";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
-import { GradientDots } from "@/components/ui/gradient-dots";
 
 const Index = () => {
   return (
     <div className="min-h-screen bg-background relative">
-      <GradientDots className="fixed inset-0 z-0" />
-
       <div className="relative z-10">
         <Header />
         <HeroSection />

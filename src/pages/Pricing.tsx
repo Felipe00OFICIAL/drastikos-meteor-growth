@@ -5,7 +5,6 @@ import { Check } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { openWhatsApp } from "@/lib/tracking";
-import { GradientDots } from "@/components/ui/gradient-dots";
 
 const Pricing = () => {
   const goldFeatures = ["BRANDING COMPLETO: Identidade visual, posicionamento, arquitetura, gestão de reputação, comunicação, branding digital, experiência do cliente e branding de serviços", "SITE PROFISSIONAL: Responsivo, conectado ao Google, links diretos para WhatsApp e redes sociais, layout personalizado, sem manutenção", "REDES SOCIAIS: Otimização, orientação estratégica de posts, estratégia individualizada e 20 artes para posts e campanhas", "CONSULTORIA ESTRATÉGICA: Planejamento de campanhas, scripts para Facebook e Google, indicação de softwares e prospecção, material em PDF", "NOVIDADE: Orientação para Registro de Marca"];
@@ -14,7 +13,6 @@ const Pricing = () => {
 
   return (
     <div className="min-h-screen bg-background relative">
-      <GradientDots className="fixed inset-0 z-0" />
       <div className="relative z-10">
         <Header />
         <main className="container mx-auto px-4 pt-32 pb-16">
