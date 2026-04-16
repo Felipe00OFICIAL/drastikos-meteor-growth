@@ -14,7 +14,7 @@ export function GradientDots({
 	spacing = 10,
 	duration = 30,
 	colorCycleDuration = 6,
-	backgroundColor = 'var(--background)',
+	backgroundColor = '#ffffff',
 	className,
 	...props
 }: GradientDotsProps) {
@@ -22,7 +22,7 @@ export function GradientDots({
 
 	return (
 		<motion.div
-			className={`absolute inset-0 ${className}`}
+			className={`absolute inset-0 ${className || ''}`}
 			style={{
 				backgroundColor,
 				backgroundImage: `
