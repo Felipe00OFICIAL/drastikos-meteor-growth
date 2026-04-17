@@ -1,5 +1,7 @@
 import { GooeyText } from "@/components/ui/gooey-text-morphing";
 import { CountUp } from "@/components/ui/count-up";
+import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import { cn } from "@/lib/utils";
 
 interface StatProps {
   value: number;
