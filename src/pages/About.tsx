@@ -4,6 +4,7 @@ import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
 import ImpactTimeline from "@/components/ImpactTimeline";
 import { GooeyText } from "@/components/ui/gooey-text-morphing";
+import { AuroraBackground } from "@/components/ui/aurora-background";
 
 const About = () => {
   const authorityStats = [
@@ -14,7 +15,10 @@ const About = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-background relative">
+    <div className="min-h-screen bg-background relative overflow-hidden">
+      <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
+        <div />
+      </AuroraBackground>
       <div className="relative z-10">
         <Header />
 
