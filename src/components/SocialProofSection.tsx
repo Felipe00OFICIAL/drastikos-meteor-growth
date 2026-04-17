@@ -1,5 +1,7 @@
 import { GooeyText } from "@/components/ui/gooey-text-morphing";
 import { CountUp } from "@/components/ui/count-up";
+import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import { cn } from "@/lib/utils";
 
 interface StatProps {
   value: number;
@@ -23,35 +25,62 @@ const SocialProofSection = ({ className }: { className?: string }) => {
     { value: 150, label: "Clientes Satisfeitos" },
   ];
 
+  const heading = useScrollAnimation(0.15);
+  const statsAnim = useScrollAnimation(0.15);
+  const nichesHeading = useScrollAnimation(0.15);
+  const nichesGrid = useScrollAnimation(0.15);
+
+  const slideClass = (visible: boolean) =>
+    cn(
+      "transition-all duration-700 ease-out will-change-transform",
+      visible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-24"
+    );
+
   return (
-    <section className={`relative py-10 sm:py-14 ${className || ""}`}>
+    <section className={`relative py-10 sm:py-14 overflow-hidden ${className || ""}`}>
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
-        <div className="text-center mb-8">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-3">
-            <span>Resultados que</span>
-            <GooeyText
-              texts={["Resultados", "Impacto", "Crescimento", "Conversão"]}
-              className="text-accent"
-            />
-          </h2>
+        <div ref={heading.ref} className={slideClass(heading.isVisible)}>
+          <div className="text-center mb-8">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-3">
+              <span>Resultados que</span>
+              <GooeyText
+                texts={["Resultados", "Impacto", "Crescimento", "Conversão"]}
+                className="text-accent"
+              />
+            </h2>
+          </div>
         </div>
 
-        <div className="grid sm:grid-cols-3 gap-8 lg:gap-16 max-w-4xl mx-auto">
-          {stats.map((stat, index) => (
-            <StatItem key={index} value={stat.value} label={stat.label} />
-          ))}
+        <div
+          ref={statsAnim.ref}
+          className={slideClass(statsAnim.isVisible)}
+          style={{ transitionDelay: "150ms" }}
+        >
+          <div className="grid sm:grid-cols-3 gap-8 lg:gap-16 max-w-4xl mx-auto">
+            {stats.map((stat, index) => (
+              <StatItem key={index} value={stat.value} label={stat.label} />
+            ))}
+          </div>
         </div>
 
         <div className="mt-8 text-center">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-8 font-display">
-            Especialista em marketing digital para:
-          </h2>
-          <div className="flex flex-wrap justify-center gap-4 max-w-3xl mx-auto">
-            {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas", "MEIs no Geral"].map((item) => (
-              <div key={item} className="px-6 py-3 rounded-lg bg-foreground/5 border border-foreground/10">
-                <span className="font-semibold text-sm sm:text-base text-accent">{item}</span>
-              </div>
-            ))}
+          <div ref={nichesHeading.ref} className={slideClass(nichesHeading.isVisible)}>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-8 font-display">
+              Especialista em marketing digital para:
+            </h2>
+          </div>
+          <div
+            ref={nichesGrid.ref}
+            className={slideClass(nichesGrid.isVisible)}
+            style={{ transitionDelay: "150ms" }}
+          >
+            <div className="flex flex-wrap justify-center gap-4 max-w-3xl mx-auto">
+              {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas", "MEIs no Geral"].map((item) => (
+                <div key={item} className="px-6 py-3 rounded-lg bg-foreground/5 border border-foreground/10">
+                  <span className="font-semibold text-sm sm:text-base text-accent">{item}</span>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>
