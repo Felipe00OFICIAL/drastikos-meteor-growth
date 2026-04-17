@@ -13,7 +13,7 @@ const SolutionsGrid = () => {
       id: 1,
       title: "Atraia mais Clientes",
       imageUrl: geracaoLeadsBg,
-      description: "Capture leads qualificados com landing pages otimizadas, campanhas de captação e automação de marketing.",
+      description: "Capture leads qualificados com landing pages otimizadas, Campanhas de captação e automação de marketing.",
     },
     {
       id: 2,
