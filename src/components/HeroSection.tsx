@@ -70,6 +70,10 @@ const HeroSection = () => {
                   loop
                   muted
                   playsInline
+                  preload="auto"
+                  // @ts-ignore
+                  fetchpriority="high"
+                  poster="/images/hero-mobile-1.jpg"
                   className="absolute inset-0 w-full h-full object-cover"
                 />
                 {/* Dark overlay for text readability */}
