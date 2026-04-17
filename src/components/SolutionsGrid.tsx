@@ -1,49 +1,38 @@
-import { Button } from "@/components/ui/button"; 
+import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import geracaoLeadsBg from "@/assets/geracao-leads-bg.jpg";
 import aumentoReceitaBg from "@/assets/aumento-receita-bg.jpg";
 import estrategiaMarcaBg from "@/assets/estrategia-marca-bg.jpg";
 import tecnologiaWebBg from "@/assets/tecnologia-web-bg.jpg";
-import OptimizedImage from "@/components/OptimizedImage";
 import { GooeyText } from "@/components/ui/gooey-text-morphing";
-
-interface SolutionCardProps {
-  title: string;
-  description: string;
-  features: string[];
-  image?: string;
-}
-
-const SolutionCard = ({ title, description, features, image }: SolutionCardProps) => (
-  <div className="relative h-full">
-    <div className="relative rounded-2xl bg-foreground/5 border border-foreground/10 h-full overflow-hidden">
-      {image && (
-        <div className="w-full h-40 overflow-hidden">
-          <OptimizedImage src={image} alt={title} aspectRatio="16/7" placeholderColor="hsl(0 0% 90%)" className="w-full h-full object-cover" containerClassName="w-full h-full" />
-        </div>
-      )}
-      <div className="p-8">
-        <h3 className="text-xl font-bold text-foreground mb-3 font-display">{title}</h3>
-        <p className="text-muted-foreground mb-6 leading-relaxed text-sm">{description}</p>
-        <ul className="space-y-3">
-          {features.map((feature, index) => (
-            <li key={index} className="flex items-center gap-3 text-sm text-muted-foreground">
-              <div className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />
-              {feature}
-            </li>
-          ))}
-        </ul>
-      </div>
-    </div>
-  </div>
-);
+import { InteractiveImageAccordion } from "@/components/ui/interactive-image-accordion";
 
 const SolutionsGrid = () => {
   const solutions = [
-    { title: "Atraia mais Clientes", image: geracaoLeadsBg, description: "Capture leads qualificados com estratégias comprovadas de inbound marketing.", features: ["Landing pages otimizadas", "Campanhas de captação", "Automação de marketing", "Lead scoring inteligente"] },
-    { title: "Aumento de Receita", image: aumentoReceitaBg, description: "Maximize seu ROI com campanhas de performance e otimização contínua.", features: ["Google Ads & Meta Ads", "Remarketing estratégico", "Análise de conversão", "Relatórios detalhados"] },
-    { title: "Estratégia de Marca", image: estrategiaMarcaBg, description: "Construa uma identidade visual que transmite autoridade e confiança.", features: ["Identidade visual completa", "Design para redes sociais", "Material institucional", "Guidelines da marca"] },
-    { title: "Tecnologia & Web", image: tecnologiaWebBg, description: "Soluções digitais modernas que impressionam e convertem visitantes.", features: ["Sites responsivos", "E-commerces completos", "Aplicativos web", "Integrações e APIs"] },
+    {
+      id: 1,
+      title: "Atraia mais Clientes",
+      imageUrl: geracaoLeadsBg,
+      description: "Capture leads qualificados com landing pages otimizadas, campanhas de captação e automação de marketing.",
+    },
+    {
+      id: 2,
+      title: "Aumento de Receita",
+      imageUrl: aumentoReceitaBg,
+      description: "Maximize seu ROI com Google Ads, Meta Ads, remarketing estratégico e relatórios detalhados de conversão.",
+    },
+    {
+      id: 3,
+      title: "Estratégia de Marca",
+      imageUrl: estrategiaMarcaBg,
+      description: "Construa uma identidade visual que transmite autoridade: design para redes sociais e guidelines da marca.",
+    },
+    {
+      id: 4,
+      title: "Tecnologia & Web",
+      imageUrl: tecnologiaWebBg,
+      description: "Sites responsivos, e-commerces completos, aplicativos web e integrações com APIs modernas.",
+    },
   ];
 
   return (
@@ -62,10 +51,8 @@ const SolutionsGrid = () => {
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-          {solutions.map((solution, index) => (
-            <SolutionCard key={index} title={solution.title} description={solution.description} features={solution.features} image={solution.image} />
-          ))}
+        <div className="mb-12">
+          <InteractiveImageAccordion items={solutions} defaultActiveIndex={0} />
         </div>
 
         <div className="text-center">
