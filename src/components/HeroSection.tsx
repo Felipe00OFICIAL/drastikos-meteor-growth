@@ -75,7 +75,7 @@ const HeroSection = () => {
                       </h1>
 
                       <p className="text-sm md:text-base text-white/80 mb-6 leading-relaxed">
-                        Tenha um time completo de Marketing por apenas{" "}
+                        Tenha um time completo de Marketing a partir de{" "}
                         <span className="text-accent font-bold text-lg sm:text-xl">R$ 199,99</span>
                         <span className="text-white/70"> /mês</span>
                       </p>
