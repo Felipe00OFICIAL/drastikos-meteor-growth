@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
 import ImpactTimeline from "@/components/ImpactTimeline";
+import { GooeyText } from "@/components/ui/gooey-text-morphing";
 
 const About = () => {
   const authorityStats = [
@@ -19,8 +20,9 @@ const About = () => {
 
         <section className="pt-16 pb-4">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
-              <span className="text-foreground">Nossa Jornada</span>
+            <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 flex flex-wrap items-baseline justify-center gap-x-3">
+              <span className="text-foreground">Nossa</span>
+              <GooeyText texts={["Jornada", "História", "Trajetória", "Missão"]} className="text-accent" />
             </h2>
           </div>
           <div className="relative w-full">
@@ -48,8 +50,9 @@ const About = () => {
 
         <section className="py-16">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">
-              <span className="text-foreground">Autoridade de Quem Entende</span>
+            <h2 className="text-3xl md:text-4xl font-bold text-center mb-16 flex flex-wrap items-baseline justify-center gap-x-3">
+              <span className="text-foreground">Autoridade de Quem</span>
+              <GooeyText texts={["Entende", "Executa", "Entrega", "Domina"]} className="text-accent" />
             </h2>
             <div className="grid md:grid-cols-4 gap-8">
               {authorityStats.map((stat, index) => (
