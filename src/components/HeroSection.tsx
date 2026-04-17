@@ -133,8 +133,9 @@ const HeroSection = () => {
               <img
                 src={slide.src}
                 alt={`Serviço Drastikos ${i}`}
-                className="absolute inset-0 w-full h-full object-contain sm:object-cover bg-background"
+                className="absolute inset-0 w-full h-full object-cover"
                 loading={i <= 1 ? "eager" : "lazy"}
+                onError={(e) => console.error("Hero img falhou:", slide.src, e)}
               />
             )}
           </div>
