@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
+import { GooeyText } from "@/components/ui/gooey-text-morphing";
 
 import marketingConteudo from "@/assets/services/marketing-conteudo.jpg";
 import lojaVirtual from "@/assets/services/loja-virtual.jpg";
