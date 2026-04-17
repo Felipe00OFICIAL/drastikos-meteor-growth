@@ -21,6 +21,13 @@ const mobileSlides = [
   { type: "image" as const, src: "/images/hero-mobile-5.jpg" },
   { type: "image" as const, src: "/images/hero-mobile-6.jpg" },
   { type: "image" as const, src: "/images/hero-mobile-7.jpg" },
+  { type: "image" as const, src: "/images/hero-mobile-8.jpg" },
+  { type: "image" as const, src: "/images/hero-mobile-9.jpg" },
+  { type: "image" as const, src: "/images/hero-mobile-10.jpg" },
+  { type: "image" as const, src: "/images/hero-mobile-11.jpg" },
+  { type: "image" as const, src: "/images/hero-mobile-12.jpg" },
+  { type: "image" as const, src: "/images/hero-mobile-13.jpg" },
+  { type: "image" as const, src: "/images/hero-mobile-14.jpg" },
 ];
 
 const HeroSection = () => {
