@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Check } from "lucide-react";
 
 interface AccordionItemData {
   id: number;
@@ -46,13 +47,6 @@ const AccordionItem: React.FC<AccordionItemProps> = ({ item, isActive, onMouseEn
       >
         {item.title}
       </span>
-
-      {/* Description (only when active) */}
-      {isActive && item.description && (
-        <p className="absolute bottom-16 left-1/2 -translate-x-1/2 text-sm text-white/90 max-w-[340px] text-center animate-fade-in px-4">
-          {item.description}
-        </p>
-      )}
     </div>
   );
 };
@@ -67,17 +61,44 @@ export const InteractiveImageAccordion: React.FC<InteractiveImageAccordionProps>
   defaultActiveIndex = 0,
 }) => {
   const [activeIndex, setActiveIndex] = useState(defaultActiveIndex);
+  const activeItem = items[activeIndex];
 
   return (
-    <div className="flex flex-row items-center justify-center gap-4 overflow-x-auto p-4 w-full">
-      {items.map((item, index) => (
-        <AccordionItem
-          key={item.id}
-          item={item}
-          isActive={activeIndex === index}
-          onMouseEnter={() => setActiveIndex(index)}
-        />
-      ))}
+    <div className="w-full">
+      <div className="flex flex-row items-center justify-center gap-4 overflow-x-auto p-4 w-full">
+        {items.map((item, index) => (
+          <AccordionItem
+            key={item.id}
+            item={item}
+            isActive={activeIndex === index}
+            onMouseEnter={() => setActiveIndex(index)}
+          />
+        ))}
+      </div>
+
+      {/* Description list — outside the cards */}
+      {activeItem?.description && (
+        <div
+          key={activeItem.id}
+          className="max-w-2xl mx-auto mt-8 px-4 animate-fade-in"
+        >
+          <h3 className="text-xl sm:text-2xl font-display font-bold text-foreground mb-4 text-center">
+            {activeItem.title}
+          </h3>
+          <ul className="space-y-3">
+            {activeItem.description
+              .split(/[.,]\s+/)
+              .map((part) => part.trim().replace(/\.$/, ""))
+              .filter(Boolean)
+              .map((part, i) => (
+                <li key={i} className="flex items-start gap-3 text-foreground/90">
+                  <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+                  <span className="text-base sm:text-lg leading-relaxed">{part}</span>
+                </li>
+              ))}
+          </ul>
+        </div>
+      )}
     </div>
   );
 };
