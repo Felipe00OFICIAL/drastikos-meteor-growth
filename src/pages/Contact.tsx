@@ -4,10 +4,14 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import contatoBg from "@/assets/contato-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
+import { AuroraBackground } from "@/components/ui/aurora-background";
 
 const Contact = () => {
   return (
-    <div className="min-h-screen bg-background relative">
+    <div className="min-h-screen bg-background relative overflow-hidden">
+      <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
+        <div />
+      </AuroraBackground>
       <div className="relative z-10">
         <Header />
 
