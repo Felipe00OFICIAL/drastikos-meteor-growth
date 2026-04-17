@@ -1,22 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
   <head>
-    <!-- Google Fonts - Otimizado para performance -->
+    <!-- Google Fonts - Otimizado: apenas pesos realmente usados -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Preload das fontes críticas -->
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700;800&display=swap">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript>
-      <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     </noscript>
 
-    <!-- Preload do vídeo do Hero para carregamento instantâneo -->
-    <link rel="preload" as="video" href="/videos/hero.mp4" type="video/mp4">
-    
-    <!-- Google tag (gtag.js) - GA4 + Google Ads -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VW0TD1TTTK"></script>
-    <script>
+    <!-- Google tag (gtag.js) - GA4 + Google Ads (defer para não bloquear render) -->
+    <script defer src="https://www.googletagmanager.com/gtag/js?id=G-VW0TD1TTTK"></script>
+    <script defer>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
@@ -91,7 +87,7 @@
     <meta name="twitter:image" content="https://www.drastikos.com.br/images/og-image.png" />
 
     <!-- Meta Pixel Code -->
-    <script>
+    <script defer>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
     n.callMethod.apply(n,arguments):n.queue.push(arguments)};
