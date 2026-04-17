@@ -1,4 +1,4 @@
-import { useState, useRef, useCallback } from "react";
+import { useState, useRef, useCallback, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import { ChevronLeft, ChevronRight } from "lucide-react";
@@ -50,7 +50,17 @@ const HeroSection = () => {
 
   const next = useCallback(() => {
     setCurrent((c) => (c === slides.length - 1 ? 0 : c + 1));
-  }, []);
+  }, [slides.length]);
+
+  // Autoplay: avança a cada 5s (vídeo fica 8s para dar tempo de assistir)
+  useEffect(() => {
+    const isVideo = slides[current]?.type === "video";
+    const delay = isVideo ? 8000 : 5000;
+    const timer = setTimeout(() => {
+      setCurrent((c) => (c === slides.length - 1 ? 0 : c + 1));
+    }, delay);
+    return () => clearTimeout(timer);
+  }, [current, slides]);
 
   return (
     <section className="relative w-full h-[60vh] sm:h-[75vh] md:h-[85vh] overflow-hidden bg-background">
