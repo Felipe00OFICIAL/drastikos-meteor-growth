@@ -16,13 +16,13 @@ const Index = () => {
       <div className="relative z-10">
         <Header />
         <HeroSection />
-        <div className="py-16 px-0">
+        <div className="py-8 px-0">
           <SocialProofSection className="mx-[54px]" />
         </div>
-        <div className="py-16">
+        <div className="py-8">
           <WhatYouLookingFor />
         </div>
-        <div className="py-16">
+        <div className="py-8">
           <SolutionsGrid />
         </div>
         <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
