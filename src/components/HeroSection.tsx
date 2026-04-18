@@ -144,20 +144,20 @@ const HeroSection = () => {
         ))}
       </div>
 
-      {/* Arrow buttons - escondidas em mobile para não cobrir texto */}
+      {/* Arrow buttons - desktop discreto, mobile destacado */}
       <button
         onClick={prev}
-        className="hidden md:flex absolute left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm items-center justify-center text-white hover:bg-black/60 transition-colors"
+        className="flex absolute left-2 md:left-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 md:w-10 md:h-10 rounded-full bg-accent md:bg-black/40 backdrop-blur-sm items-center justify-center text-white shadow-lg shadow-accent/50 md:shadow-none ring-2 ring-white/80 md:ring-0 hover:bg-accent/90 md:hover:bg-black/60 transition-colors"
         aria-label="Slide anterior"
       >
-        <ChevronLeft className="w-5 h-5" />
+        <ChevronLeft className="w-6 h-6 md:w-5 md:h-5" />
       </button>
       <button
         onClick={next}
-        className="hidden md:flex absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm items-center justify-center text-white hover:bg-black/60 transition-colors"
+        className="flex absolute right-2 md:right-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 md:w-10 md:h-10 rounded-full bg-accent md:bg-black/40 backdrop-blur-sm items-center justify-center text-white shadow-lg shadow-accent/50 md:shadow-none ring-2 ring-white/80 md:ring-0 hover:bg-accent/90 md:hover:bg-black/60 transition-colors"
         aria-label="Próximo slide"
       >
-        <ChevronRight className="w-5 h-5" />
+        <ChevronRight className="w-6 h-6 md:w-5 md:h-5" />
       </button>
 
       {/* Dots */}
