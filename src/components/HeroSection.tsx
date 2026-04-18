@@ -87,10 +87,10 @@ const HeroSection = () => {
                 <div className="absolute inset-0 bg-black/50" />
                 {/* Hero text overlay - left side */}
                 <div className="absolute inset-0 flex items-center z-10">
-                  <div className="container mx-auto px-4 sm:px-6">
-                    <div className="max-w-xl">
+                  <div className="container mx-auto px-6 sm:px-8">
+                    <div className="max-w-xl pr-12 sm:pr-16 md:pr-0">
                       <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-sm text-white text-xs font-medium mb-6">
-                        <span className="w-2 h-2 rounded-full bg-accent" />
+                        <span className="w-2 h-2 rounded-full bg-accent flex-shrink-0" />
                         <span>Maior STARTUP de Marketing do Brasil</span>
                       </div>
 
@@ -108,7 +108,7 @@ const HeroSection = () => {
 
                       <p className="text-sm md:text-base text-white/80 mb-6 leading-relaxed">
                         Tenha um time completo de Marketing a partir de{" "}
-                        <span className="text-accent font-bold text-lg sm:text-xl">R$ 199,99</span>
+                        <span className="text-accent font-bold text-lg sm:text-xl whitespace-nowrap">R$ 199,99</span>
                         <span className="text-white/70"> /mês</span>
                       </p>
 
@@ -122,9 +122,11 @@ const HeroSection = () => {
                         </Button>
                       </div>
 
-                      <p className="text-white/60 text-xs">
-                        ✓ Sem compromisso &nbsp;&nbsp; ✓ Resposta em 24h &nbsp;&nbsp; ✓ +150 clientes
-                      </p>
+                      <div className="flex flex-wrap gap-x-4 gap-y-1 text-white/60 text-xs">
+                        <span className="whitespace-nowrap">✓ Sem compromisso</span>
+                        <span className="whitespace-nowrap">✓ Resposta em 24h</span>
+                        <span className="whitespace-nowrap">✓ +150 clientes</span>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -142,17 +144,17 @@ const HeroSection = () => {
         ))}
       </div>
 
-      {/* Arrow buttons */}
+      {/* Arrow buttons - escondidas em mobile para não cobrir texto */}
       <button
         onClick={prev}
-        className="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm flex items-center justify-center text-white hover:bg-black/60 transition-colors"
+        className="hidden md:flex absolute left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm items-center justify-center text-white hover:bg-black/60 transition-colors"
         aria-label="Slide anterior"
       >
         <ChevronLeft className="w-5 h-5" />
       </button>
       <button
         onClick={next}
-        className="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm flex items-center justify-center text-white hover:bg-black/60 transition-colors"
+        className="hidden md:flex absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm items-center justify-center text-white hover:bg-black/60 transition-colors"
         aria-label="Próximo slide"
       >
         <ChevronRight className="w-5 h-5" />

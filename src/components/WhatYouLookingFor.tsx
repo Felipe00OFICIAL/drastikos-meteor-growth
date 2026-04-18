@@ -19,8 +19,8 @@ interface BannerProps {
 
 const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, imageLeft = false }: BannerProps) => (
   <div className="relative rounded-2xl overflow-hidden mb-6 max-w-6xl mx-auto border border-foreground/10">
-    <div className={`grid md:grid-cols-2 items-center ${imageLeft ? "" : "md:[direction:rtl]"}`}>
-      <div className={`relative h-full min-h-[282px] md:min-h-[375px] ${imageLeft ? "order-1" : "order-2 md:order-1"}`}>
+    <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-0">
+      <div className={`relative w-full aspect-[4/3] md:aspect-auto md:h-full ${imageLeft ? "md:order-1" : "md:order-2"}`}>
         <OptimizedImage
           src={image}
           alt={imageAlt}
@@ -30,14 +30,14 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
           containerClassName="w-full h-full"
         />
       </div>
-      <div className={`p-4 sm:p-6 lg:p-8 relative z-10 ${imageLeft ? "order-2" : "order-1 md:order-2"} [direction:ltr]`}>
+      <div className={`p-6 sm:p-6 lg:p-8 relative z-10 ${imageLeft ? "md:order-2" : "md:order-1"}`}>
         <div className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-accent/20 border border-accent/20 mb-3">
           <div className="text-accent">{icon}</div>
         </div>
-        <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-foreground mb-2 font-display">
+        <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-foreground mb-4 font-display">
           {title} {titleHighlight}
         </h3>
-        <p className="text-muted-foreground text-xs sm:text-sm leading-relaxed mb-3">
+        <p className="text-muted-foreground text-xs sm:text-sm leading-relaxed mb-4">
           {description}
         </p>
         <Link
@@ -54,7 +54,7 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
 const WhatYouLookingFor = () => {
   return (
     <section className="relative py-10 sm:py-14">
-      <div className="container mx-auto px-4 sm:px-6 relative z-10">
+      <div className="container mx-auto px-6 sm:px-6 relative z-10">
         <div className="text-center mb-8">
           <span className="inline-block px-4 py-2 rounded-full bg-foreground/10 text-accent text-sm font-medium mb-4 border border-accent/20">
             Soluções Personalizadas
