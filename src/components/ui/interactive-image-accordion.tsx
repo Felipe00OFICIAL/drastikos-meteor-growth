@@ -17,8 +17,8 @@ interface AccordionItemProps {
 const AccordionItem: React.FC<AccordionItemProps> = ({ item, isActive, onMouseEnter }) => {
   return (
     <div
-      className={`relative h-[450px] rounded-2xl overflow-hidden cursor-pointer transition-all duration-700 ease-in-out flex-shrink-0 ${
-        isActive ? "w-[400px]" : "w-[60px]"
+      className={`relative h-[225px] md:h-[450px] rounded-2xl overflow-hidden cursor-pointer transition-all duration-700 ease-in-out flex-shrink-0 ${
+        isActive ? "w-[200px] md:w-[400px]" : "w-[40px] md:w-[60px]"
       }`}
       onMouseEnter={onMouseEnter}
       onClick={onMouseEnter}
