@@ -31,21 +31,37 @@ const About = () => {
           </div>
           <div className="relative w-full">
             <OptimizedImage src={nossaJornadaBg} alt="Nossa Jornada Drastikos" placeholderColor="hsl(0 0% 95%)" className="w-full object-contain" containerClassName="w-full" />
-            <div className="absolute inset-0 flex items-center justify-center">
+            {/* Desktop: cards sobrepostos */}
+            <div className="hidden md:flex absolute inset-0 items-center justify-center">
               <div className="container mx-auto px-4">
-                <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-w-5xl mx-auto">
+                <div className="grid grid-cols-3 gap-6 max-w-5xl mx-auto">
                   {[
                     { title: "Missão", text: "Democratizar o marketing digital de alta qualidade para empresas de todos os tamanhos" },
                     { title: "Visão", text: "Ser a maior e mais respeitada startup de marketing da América Latina até 2025" },
                     { title: "Compromissos", text: "Resultados mensuráveis, transparência total e relacionamento duradouro com nossos clientes" },
                   ].map((item, index) => (
-                    <div key={index} className="text-center p-6 md:p-8 rounded-2xl bg-background/80 border border-border">
-                      <h3 className="text-xl md:text-2xl font-bold text-accent mb-3">{item.title}</h3>
-                      <p className="text-sm md:text-base leading-relaxed text-foreground">{item.text}</p>
+                    <div key={index} className="text-center p-8 rounded-2xl bg-background/80 border border-border">
+                      <h3 className="text-2xl font-bold text-accent mb-3">{item.title}</h3>
+                      <p className="text-base leading-relaxed text-foreground">{item.text}</p>
                     </div>
                   ))}
                 </div>
               </div>
+            </div>
+          </div>
+          {/* Mobile: cards abaixo da foto, lado a lado */}
+          <div className="md:hidden container mx-auto px-3 mt-4">
+            <div className="grid grid-cols-3 gap-2">
+              {[
+                { title: "Missão", text: "Democratizar o marketing digital de alta qualidade" },
+                { title: "Visão", text: "Ser a maior startup de marketing da América Latina" },
+                { title: "Compromissos", text: "Resultados, transparência e relacionamento duradouro" },
+              ].map((item, index) => (
+                <div key={index} className="text-center p-2 rounded-lg bg-background/80 border border-border">
+                  <h3 className="text-xs font-bold text-accent mb-1">{item.title}</h3>
+                  <p className="text-[10px] leading-snug text-foreground">{item.text}</p>
+                </div>
+              ))}
             </div>
           </div>
         </section>
