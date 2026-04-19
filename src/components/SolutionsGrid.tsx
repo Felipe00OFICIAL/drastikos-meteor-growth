@@ -19,6 +19,7 @@ const SolutionsGrid = () => {
       id: 2,
       title: "Aumento de Receita",
       imageUrl: aumentoReceitaBg,
+      imageClassName: "!object-contain scale-75 bg-background",
       description: "Maximize seu ROI com Google Ads, Meta Ads, Remarketing estratégico e relatórios detalhados de conversão.",
     },
     {

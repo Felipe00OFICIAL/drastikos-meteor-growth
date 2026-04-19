@@ -6,6 +6,7 @@ interface AccordionItemData {
   title: string;
   description?: string;
   imageUrl: string;
+  imageClassName?: string;
 }
 
 interface AccordionItemProps {
@@ -26,7 +27,7 @@ const AccordionItem: React.FC<AccordionItemProps> = ({ item, isActive, onMouseEn
       <img
         src={item.imageUrl}
         alt={item.title}
-        className="absolute inset-0 w-full h-full object-cover"
+        className={`absolute inset-0 w-full h-full object-cover ${item.imageClassName ?? ""}`}
         loading="lazy"
         onError={(e) => {
           const target = e.target as HTMLImageElement;
