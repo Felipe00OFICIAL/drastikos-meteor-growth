@@ -128,37 +128,7 @@ const HeroSection = () => {
         ))}
       </div>
 
-      {/* Arrow buttons - desktop discreto, mobile destacado */}
-      <button
-        onClick={prev}
-        className="flex absolute left-2 md:left-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 md:w-10 md:h-10 rounded-full bg-accent md:bg-black/40 backdrop-blur-sm items-center justify-center text-white shadow-lg shadow-accent/50 md:shadow-none ring-2 ring-white/80 md:ring-0 hover:bg-accent/90 md:hover:bg-black/60 transition-colors"
-        aria-label="Slide anterior"
-      >
-        <ChevronLeft className="w-6 h-6 md:w-5 md:h-5" />
-      </button>
-      <button
-        onClick={next}
-        className="flex absolute right-2 md:right-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 md:w-10 md:h-10 rounded-full bg-accent md:bg-black/40 backdrop-blur-sm items-center justify-center text-white shadow-lg shadow-accent/50 md:shadow-none ring-2 ring-white/80 md:ring-0 hover:bg-accent/90 md:hover:bg-black/60 transition-colors"
-        aria-label="Próximo slide"
-      >
-        <ChevronRight className="w-6 h-6 md:w-5 md:h-5" />
-      </button>
-
-      {/* Dots */}
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-20 flex gap-2">
-        {slides.map((_, i) => (
-          <button
-            key={i}
-            onClick={() => goTo(i)}
-            className={`w-3 h-3 rounded-full transition-all duration-300 ${
-              i === current
-                ? "bg-white scale-110"
-                : "bg-white/40 hover:bg-white/60"
-            }`}
-            aria-label={`Ir para slide ${i + 1}`}
-          />
-        ))}
-      </div>
+      {/* Setas e dots removidos: apenas um slide */}
     </section>
   );
 };
