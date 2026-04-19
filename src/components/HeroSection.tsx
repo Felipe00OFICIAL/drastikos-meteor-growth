@@ -136,7 +136,7 @@ const HeroSection = () => {
                 <img
                   src={slide.src}
                   alt={`Serviço Drastikos ${i}`}
-                  className="w-[95%] h-[95%] my-0 py-0 object-fill"
+                  className="max-w-full max-h-full w-auto h-auto object-contain"
                   loading={i <= 1 ? "eager" : "lazy"}
                   onError={(e) => console.error("Hero img falhou:", slide.src, e)}
                 />
