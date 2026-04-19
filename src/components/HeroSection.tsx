@@ -132,13 +132,15 @@ const HeroSection = () => {
                 </div>
               </>
             ) : (
-              <img
-                src={slide.src}
-                alt={`Serviço Drastikos ${i}`}
-                className="absolute inset-0 w-full h-full object-cover"
-                loading={i <= 1 ? "eager" : "lazy"}
-                onError={(e) => console.error("Hero img falhou:", slide.src, e)}
-              />
+              <div className="absolute inset-0 flex items-center justify-center bg-background">
+                <img
+                  src={slide.src}
+                  alt={`Serviço Drastikos ${i}`}
+                  className="w-[95%] h-[95%] object-contain"
+                  loading={i <= 1 ? "eager" : "lazy"}
+                  onError={(e) => console.error("Hero img falhou:", slide.src, e)}
+                />
+              </div>
             )}
           </div>
         ))}
