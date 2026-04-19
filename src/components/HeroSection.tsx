@@ -6,28 +6,10 @@ import { useIsMobile } from "@/hooks/use-mobile";
 
 const desktopSlides = [
   { type: "video" as const, src: "/videos/hero.mp4" },
-  { type: "image" as const, src: "/images/hero-slide-2.jpg" },
-  { type: "image" as const, src: "/images/hero-slide-3.jpg" },
-  { type: "image" as const, src: "/images/hero-slide-4.jpg" },
-  { type: "image" as const, src: "/images/hero-slide-5.jpg" },
 ];
 
 const mobileSlides = [
   { type: "video" as const, src: "/videos/hero.mp4" },
-  { type: "image" as const, src: "/images/hero-mobile-1.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-2.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-3.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-4.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-5.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-6.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-7.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-8.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-9.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-10.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-11.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-12.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-13.jpg" },
-  { type: "image" as const, src: "/images/hero-mobile-14.jpg" },
 ];
 
 const HeroSection = () => {
