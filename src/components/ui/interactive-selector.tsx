@@ -56,7 +56,8 @@ const InteractiveSelector: React.FC<InteractiveSelectorProps> = ({ options, clas
             )}
             style={{
               backgroundImage: `url(${option.image})`,
-              transitionProperty: "flex-grow, opacity, transform, box-shadow",
+              transitionProperty: "flex-grow, opacity, transform, box-shadow, filter",
+              filter: isActive ? "blur(0px)" : "blur(6px)",
             }}
           >
             {/* Gradient overlay */}
