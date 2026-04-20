@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { cn } from "@/lib/utils";
+import { useIsMobile } from "@/hooks/use-mobile";
 
 interface GooeyTextProps {
   texts: string[];
@@ -18,10 +19,12 @@ export function GooeyText({
   className,
   textClassName,
 }: GooeyTextProps) {
+  const isMobile = useIsMobile();
   const text1Ref = React.useRef<HTMLSpanElement>(null);
   const text2Ref = React.useRef<HTMLSpanElement>(null);
 
   React.useEffect(() => {
+    if (isMobile) return;
     let textIndex = texts.length - 1;
     let time = new Date();
     let morph = 0;
@@ -83,7 +86,11 @@ export function GooeyText({
 
     animate();
     return () => cancelAnimationFrame(raf);
-  }, [texts, morphTime, cooldownTime]);
+  }, [texts, morphTime, cooldownTime, isMobile]);
+
+  if (isMobile) {
+    return <span className={cn("inline-block align-baseline", className, textClassName)}>{texts[0]}</span>;
+  }
 
   return (
     <span className={cn("relative inline-block align-baseline", className)}>
