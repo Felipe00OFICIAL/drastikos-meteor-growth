@@ -39,11 +39,11 @@ const SocialProofSection = ({ className }: { className?: string }) => {
     );
 
   return (
-    <section className={`relative py-10 sm:py-14 overflow-hidden ${className || ""}`}>
+    <section className={`relative py-6 sm:py-14 overflow-hidden ${className || ""}`}>
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div ref={heading.ref} className={slideClass(heading.isVisible)}>
-          <div className="text-center mb-8">
-            <h2 className="text-[clamp(1rem,5.2vw,1.875rem)] sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-nowrap items-baseline justify-center gap-x-1.5 sm:gap-x-3 whitespace-nowrap">
+          <div className="text-center mb-5 sm:mb-8">
+            <h2 className="text-[clamp(0.95rem,4.8vw,1.5rem)] sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-nowrap items-baseline justify-center gap-x-1.5 sm:gap-x-3 whitespace-nowrap">
               <span>Resultados que</span>
               {isMobile ? (
                 <span className="text-accent">Resultados</span>
@@ -62,16 +62,21 @@ const SocialProofSection = ({ className }: { className?: string }) => {
           className={slideClass(statsAnim.isVisible)}
           style={{ transitionDelay: "150ms" }}
         >
-          <div className="grid sm:grid-cols-3 gap-8 lg:gap-16 max-w-4xl mx-auto">
+          <div className="grid grid-cols-3 gap-2 sm:gap-8 lg:gap-16 max-w-4xl mx-auto">
             {stats.map((stat, index) => (
-              <StatItem key={index} value={stat.value} label={stat.label} />
+              <div key={index} className="text-center">
+                <div className="text-2xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-1 sm:mb-2 font-display tracking-tight">
+                  <CountUp end={stat.value} suffix="+" />
+                </div>
+                <p className="text-muted-foreground font-medium text-[0.6rem] sm:text-base tracking-wide uppercase leading-tight">{stat.label}</p>
+              </div>
             ))}
           </div>
         </div>
 
-        <div className="mt-8 text-center">
+        <div className="mt-6 sm:mt-8 text-center">
           <div ref={nichesHeading.ref} className={slideClass(nichesHeading.isVisible)}>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-8 font-display">
+            <h2 className="text-base sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 sm:mb-8 font-display">
               Especialista em marketing digital para:
             </h2>
           </div>
@@ -80,10 +85,10 @@ const SocialProofSection = ({ className }: { className?: string }) => {
             className={slideClass(nichesGrid.isVisible)}
             style={{ transitionDelay: "150ms" }}
           >
-            <div className="flex flex-wrap justify-center gap-4 max-w-3xl mx-auto">
+            <div className="flex flex-wrap justify-center gap-2 sm:gap-4 max-w-3xl mx-auto">
               {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas", "MEIs no Geral"].map((item) => (
-                <div key={item} className="px-6 py-3 rounded-lg bg-foreground/5 border border-foreground/10">
-                  <span className="font-semibold text-sm sm:text-base text-accent">{item}</span>
+                <div key={item} className="px-3 py-1.5 sm:px-6 sm:py-3 rounded-lg bg-foreground/5 border border-foreground/10">
+                  <span className="font-semibold text-xs sm:text-base text-accent">{item}</span>
                 </div>
               ))}
             </div>
