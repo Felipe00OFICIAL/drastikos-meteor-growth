@@ -51,7 +51,7 @@ const InteractiveSelector: React.FC<InteractiveSelectorProps> = ({ options, clas
             className={cn(
               "relative cursor-pointer overflow-hidden rounded-2xl transition-all duration-700 ease-in-out",
               "border border-border/40 shadow-lg",
-              isActive ? "flex-[6] sm:flex-[7]" : "flex-[1]",
+              isActive ? "flex-[12] sm:flex-[7]" : "flex-[0.35] sm:flex-[1]",
               isAnimated ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-8"
             )}
           >
