@@ -12,7 +12,7 @@ const About = () => {
   const authorityStats = [
     { value: "7", label: "Anos de Mercado" },
     { value: "50+", label: "Especialistas" },
-    { value: "15+", label: "Certificações" },
+    { value: "+ 15", label: "Certificações" },
     { value: "98%", label: "Satisfação" },
   ];
 
