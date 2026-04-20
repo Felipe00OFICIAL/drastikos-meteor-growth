@@ -76,7 +76,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
 
         <div className="mt-6 sm:mt-8 text-center">
           <div ref={nichesHeading.ref} className={slideClass(nichesHeading.isVisible)}>
-            <h2 className="text-base sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 sm:mb-8 font-display">
+            <h2 className="text-sm sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-8 font-display">
               Especialista em marketing digital para:
             </h2>
           </div>
@@ -85,10 +85,10 @@ const SocialProofSection = ({ className }: { className?: string }) => {
             className={slideClass(nichesGrid.isVisible)}
             style={{ transitionDelay: "150ms" }}
           >
-            <div className="flex flex-wrap justify-center gap-2 sm:gap-4 max-w-3xl mx-auto">
+            <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:justify-center gap-2 sm:gap-4 max-w-xs sm:max-w-3xl mx-auto">
               {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas", "MEIs no Geral"].map((item) => (
-                <div key={item} className="px-3 py-1.5 sm:px-6 sm:py-3 rounded-lg bg-foreground/5 border border-foreground/10">
-                  <span className="font-semibold text-xs sm:text-base text-accent">{item}</span>
+                <div key={item} className="px-2 py-1.5 sm:px-6 sm:py-3 rounded-lg bg-foreground/5 border border-foreground/10 flex items-center justify-center">
+                  <span className="font-semibold text-[0.7rem] sm:text-base text-accent">{item}</span>
                 </div>
               ))}
             </div>
