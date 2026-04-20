@@ -6,6 +6,8 @@ import { AuroraBackground } from "@/components/ui/aurora-background";
 
 import lojaVirtual from "@/assets/services/loja-virtual.jpg";
 import criacaoDesenvolvimento from "@/assets/services/criacao-desenvolvimento.jpg";
+import midiasSociais from "@/assets/services/midias-sociais.jpg";
+import elaboracaoVideos from "@/assets/services/elaboracao-videos.jpg";
 
 const services = [
   { image: lojaVirtual, alt: "Loja Virtual, Sistemas Web e Business Analytics" },
