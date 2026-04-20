@@ -12,6 +12,12 @@ import gestaoRedesSociais from "@/assets/servicos-cards/gestao-redes-sociais.jpg
 import trafegoPago from "@/assets/servicos-cards/trafego-pago.jpg";
 import automacoesDesktop from "@/assets/servicos-cards/automacoes-desktop.jpg";
 import automacoesMobile from "@/assets/servicos-cards/automacoes-mobile.jpg";
+import setorAutomatizar from "@/assets/servicos-cards/setor-automatizar.jpg";
+import setorComercial from "@/assets/servicos-cards/setor-comercial.jpg";
+import setorLogistica from "@/assets/servicos-cards/setor-logistica.jpg";
+import setorJuridico from "@/assets/servicos-cards/setor-juridico.jpg";
+import setorAdmFinanceiro from "@/assets/servicos-cards/setor-adm-financeiro.jpg";
+import setorAtendimento from "@/assets/servicos-cards/setor-atendimento.jpg";
 
 const Services = () => {
   const cards = [
@@ -70,6 +76,25 @@ const Services = () => {
                 loading="lazy"
                 className="block sm:hidden w-full h-auto rounded-2xl shadow-lg"
               />
+            </div>
+
+            <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+              {[
+                { src: setorAutomatizar, alt: "O que posso automatizar" },
+                { src: setorComercial, alt: "Setor Comercial" },
+                { src: setorLogistica, alt: "Setor Logística" },
+                { src: setorJuridico, alt: "Setor Jurídico" },
+                { src: setorAdmFinanceiro, alt: "Setor ADM/Financeiro" },
+                { src: setorAtendimento, alt: "Setor Atendimento" },
+              ].map((card) => (
+                <img
+                  key={card.alt}
+                  src={card.src}
+                  alt={card.alt}
+                  loading="lazy"
+                  className="w-full h-auto rounded-2xl shadow-lg"
+                />
+              ))}
             </div>
           </div>
         </main>
