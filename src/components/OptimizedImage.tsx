@@ -50,7 +50,7 @@ const OptimizedImage = ({
       height={height}
       loading={loadingAttr}
       decoding={priority ? "sync" : "async"}
-      fetchPriority={fetchPriorityAttr}
+      {...({ fetchpriority: fetchPriorityAttr } as Record<string, string>)}
       onLoad={() => setIsLoaded(true)}
       className={`${priority ? "" : "transition-opacity duration-300"} ${isLoaded ? "opacity-100" : "opacity-0"} ${className}`}
       style={aspectStyle}
