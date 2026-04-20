@@ -5,8 +5,10 @@ import OptimizedImage from "@/components/OptimizedImage";
 import ImpactTimeline from "@/components/ImpactTimeline";
 import { GooeyText } from "@/components/ui/gooey-text-morphing";
 import { AuroraBackground } from "@/components/ui/aurora-background";
+import { useIsMobile } from "@/hooks/use-mobile";
 
 const About = () => {
+  const isMobile = useIsMobile();
   const authorityStats = [
     { value: "50+", label: "Especialistas" },
     { value: "15+", label: "Certificações" },
@@ -68,17 +70,21 @@ const About = () => {
 
         <ImpactTimeline />
 
-        <section className="py-16">
+        <section className="py-8 sm:py-16">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl md:text-4xl font-bold text-center mb-16 flex flex-wrap items-baseline justify-center gap-x-3">
+            <h2 className="text-[clamp(0.95rem,4.8vw,1.5rem)] sm:text-3xl md:text-4xl font-bold text-center mb-6 sm:mb-16 flex flex-nowrap items-baseline justify-center gap-x-1.5 sm:gap-x-3 whitespace-nowrap">
               <span className="text-foreground">Autoridade de Quem</span>
-              <GooeyText texts={["Entende", "Executa", "Entrega", "Domina"]} className="text-accent" />
+              {isMobile ? (
+                <span className="text-accent">Entende</span>
+              ) : (
+                <GooeyText texts={["Entende", "Executa", "Entrega", "Domina"]} className="text-accent" />
+              )}
             </h2>
-            <div className="grid md:grid-cols-4 gap-8">
+            <div className="grid grid-cols-4 md:grid-cols-4 gap-2 sm:gap-8">
               {authorityStats.map((stat, index) => (
-                <div key={index} className="text-center p-8 bg-background/80 border border-border rounded-2xl">
-                  <div className="text-4xl md:text-5xl font-bold text-accent mb-4">{stat.value}</div>
-                  <p className="text-lg text-muted-foreground font-medium">{stat.label}</p>
+                <div key={index} className="text-center p-2 sm:p-8 bg-background/80 border border-border rounded-lg sm:rounded-2xl">
+                  <div className="text-xl sm:text-4xl md:text-5xl font-bold text-accent mb-1 sm:mb-4">{stat.value}</div>
+                  <p className="text-[0.65rem] sm:text-lg text-muted-foreground font-medium leading-tight">{stat.label}</p>
                 </div>
               ))}
             </div>
