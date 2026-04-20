@@ -51,7 +51,7 @@ const Pricing = () => {
                 <div className="space-y-4">
                   {diamondFeatures.map((feature, index) => <div key={index} className="flex items-center gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0" /><span className="text-foreground font-medium">{feature}</span></div>)}
                 </div>
-                <Button className="w-full bg-gradient-primary text-white" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de contratar o Pacote Diamante!", "pacote_diamante")}>Quero o Melhor</Button>
+                <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de contratar o Pacote Diamante!", "pacote_diamante")}>Quero o Melhor</Button>
               </CardContent>
             </Card>
 
@@ -65,7 +65,7 @@ const Pricing = () => {
                 <div className="space-y-4">
                   {sapphireFeatures.map((feature, index) => <div key={index} className="flex items-center gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0" /><span className="text-foreground font-medium">{feature}</span></div>)}
                 </div>
-                <Button className="w-full bg-blue-600 text-white" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de solicitar um orçamento para o Pacote Safira sob medida!", "pacote_safira")}>Solicitar Orçamento</Button>
+                <Button className="w-full bg-black hover:bg-black/90 text-white" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de solicitar um orçamento para o Pacote Safira sob medida!", "pacote_safira")}>Solicitar Orçamento</Button>
               </CardContent>
             </Card>
           </div>
