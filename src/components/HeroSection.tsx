@@ -64,16 +64,17 @@ const HeroSection = () => {
                   muted
                   playsInline
                   preload="metadata"
-                  poster="/videos/hero-poster.jpg"
                   className="absolute inset-0 w-full h-full object-cover"
-                  onLoadedData={() => setVideoLoaded(true)}
                 />
-                {/* Mobile static fallback - show poster image */}
+                {/* Mobile: video estático (pausado no primeiro frame) */}
                 {isMobile && (
-                  <div 
-                    className="absolute inset-0 w-full h-full bg-cover bg-center"
-                    style={{ backgroundImage: 'url(/videos/hero-poster.jpg)' }}
-                  />
+                  <div className="absolute inset-0 w-full h-full overflow-hidden">
+                    <video
+                      src={slide.src}
+                      muted
+                      className="absolute inset-0 w-full h-full object-cover"
+                    />
+                  </div>
                 )}
                 {/* Dark overlay for text readability */}
                 <div className="absolute inset-0 bg-black/50" />
