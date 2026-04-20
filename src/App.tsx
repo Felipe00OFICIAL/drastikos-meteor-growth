@@ -7,6 +7,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import WhatsAppButton from "./components/WhatsAppButton";
 import ScrollToTop from "./components/ScrollToTop";
+import PageTracker from "./components/PageTracker";
 
 // Lazy load das rotas secundárias para reduzir o bundle inicial
 const About = lazy(() => import("./pages/About"));
@@ -35,6 +36,7 @@ const App = () =>
       <Sonner />
       <BrowserRouter>
         <ScrollToTop />
+        <PageTracker />
         <Suspense fallback={<RouteFallback />}>
           <Routes>
             <Route path="/" element={<Index />} />
