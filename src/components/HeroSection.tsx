@@ -59,12 +59,14 @@ const HeroSection = () => {
                 <video
                   ref={videoRef}
                   src={slide.src}
-                  autoPlay
-                  loop
+                  autoPlay={!isMobile}
+                  loop={!isMobile}
                   muted
                   playsInline
                   preload="metadata"
+                  poster="/videos/hero-poster.jpg"
                   className="absolute inset-0 w-full h-full object-cover"
+                  onLoadedData={() => setVideoLoaded(true)}
                 />
                 {/* Dark overlay for text readability */}
                 <div className="absolute inset-0 bg-black/50" />
