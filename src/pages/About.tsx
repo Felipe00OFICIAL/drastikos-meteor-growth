@@ -10,9 +10,9 @@ import { useIsMobile } from "@/hooks/use-mobile";
 const About = () => {
   const isMobile = useIsMobile();
   const authorityStats = [
+    { value: "7", label: "Anos de Mercado" },
     { value: "50+", label: "Especialistas" },
     { value: "15+", label: "Certificações" },
-    { value: "7", label: "Anos de Mercado" },
     { value: "98%", label: "Satisfação" },
   ];
 
