@@ -56,25 +56,24 @@ const HeroSection = () => {
           <div key={i} className="relative min-w-full h-full flex-shrink-0">
             {slide.type === "video" ? (
               <>
-                <video
-                  ref={videoRef}
-                  src={slide.src}
-                  autoPlay={!isMobile}
-                  loop={!isMobile}
-                  muted
-                  playsInline
-                  preload="metadata"
-                  className="absolute inset-0 w-full h-full object-cover"
-                />
-                {/* Mobile: video estático (pausado no primeiro frame) */}
-                {isMobile && (
-                  <div className="absolute inset-0 w-full h-full overflow-hidden">
-                    <video
-                      src={slide.src}
-                      muted
-                      className="absolute inset-0 w-full h-full object-cover"
-                    />
-                  </div>
+                {isMobile ? (
+                  /* Mobile: imagem estática do vídeo */
+                  <div 
+                    className="absolute inset-0 w-full h-full bg-cover bg-center"
+                    style={{ backgroundImage: 'url(/videos/hero-poster.jpg)' }}
+                  />
+                ) : (
+                  /* Desktop: vídeo com autoplay */
+                  <video
+                    ref={videoRef}
+                    src={slide.src}
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    preload="metadata"
+                    className="absolute inset-0 w-full h-full object-cover"
+                  />
                 )}
                 {/* Dark overlay for text readability */}
                 <div className="absolute inset-0 bg-black/50" />
