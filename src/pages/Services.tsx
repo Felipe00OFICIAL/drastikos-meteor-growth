@@ -2,7 +2,27 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { AuroraBackground } from "@/components/ui/aurora-background";
 
+import sitePersonalizado from "@/assets/servicos-cards/site-personalizado.jpg";
+import brandingCompleto from "@/assets/servicos-cards/branding-completo.jpg";
+import relatorioMercadologico from "@/assets/servicos-cards/relatorio-mercadologico.jpg";
+import artesDigitais from "@/assets/servicos-cards/artes-digitais.jpg";
+import banners from "@/assets/servicos-cards/banners.jpg";
+import padronizacaoDestaque from "@/assets/servicos-cards/padronizacao-destaque.jpg";
+import gestaoRedesSociais from "@/assets/servicos-cards/gestao-redes-sociais.jpg";
+import trafegoPago from "@/assets/servicos-cards/trafego-pago.jpg";
+
 const Services = () => {
+  const cards = [
+    { src: sitePersonalizado, alt: "Site Personalizado" },
+    { src: brandingCompleto, alt: "Branding Completo" },
+    { src: relatorioMercadologico, alt: "Relatório Mercadológico" },
+    { src: artesDigitais, alt: "Artes Digitais" },
+    { src: banners, alt: "Banners" },
+    { src: padronizacaoDestaque, alt: "Padronização & Destaque" },
+    { src: gestaoRedesSociais, alt: "Gestão Redes Sociais" },
+    { src: trafegoPago, alt: "Tráfego Pago" },
+  ];
+
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
       <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
@@ -19,6 +39,20 @@ const Services = () => {
               <p className="text-lg text-muted-foreground">
                 Soluções completas em marketing digital para impulsionar seu negócio
               </p>
+            </div>
+          </div>
+
+          <div className="container mx-auto px-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+              {cards.map((card) => (
+                <img
+                  key={card.alt}
+                  src={card.src}
+                  alt={card.alt}
+                  loading="lazy"
+                  className="w-full h-auto rounded-2xl shadow-lg"
+                />
+              ))}
             </div>
           </div>
         </main>
