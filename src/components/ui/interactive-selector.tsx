@@ -34,7 +34,7 @@ const InteractiveSelector: React.FC<InteractiveSelectorProps> = ({ options, clas
     <div
       className={cn(
         "flex w-full items-stretch gap-2 sm:gap-3 overflow-hidden",
-        "h-[700px] sm:h-[820px] lg:h-[900px]",
+        "h-[820px] sm:h-[960px] lg:h-[1080px]",
         className
       )}
     >
