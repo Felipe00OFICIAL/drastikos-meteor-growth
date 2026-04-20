@@ -68,6 +68,13 @@ const HeroSection = () => {
                   className="absolute inset-0 w-full h-full object-cover"
                   onLoadedData={() => setVideoLoaded(true)}
                 />
+                {/* Mobile static fallback - show poster image */}
+                {isMobile && (
+                  <div 
+                    className="absolute inset-0 w-full h-full bg-cover bg-center"
+                    style={{ backgroundImage: 'url(/videos/hero-poster.jpg)' }}
+                  />
+                )}
                 {/* Dark overlay for text readability */}
                 <div className="absolute inset-0 bg-black/50" />
                 {/* Hero text overlay - left side */}
