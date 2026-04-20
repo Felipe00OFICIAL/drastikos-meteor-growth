@@ -86,12 +86,12 @@ const HeroSection = () => {
                         <span>Maior STARTUP de Marketing do Brasil</span>
                       </div>
 
-                      <h1 className="font-bold text-white leading-[1.15] mb-4 font-display tracking-tight">
-                        <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
+                      <h1 className={`font-bold text-white leading-[1.15] mb-4 font-display tracking-tight ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
+                        <span className={`block text-2xl sm:text-3xl md:text-4xl lg:text-5xl ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
                           Agência de Marketing Digital Drastikos:
                         </span>
                         <span
-                          className="block text-white/80 text-base sm:text-lg md:text-xl lg:text-2xl mt-2 font-normal"
+                          className={`block text-white/80 text-base sm:text-lg md:text-xl lg:text-2xl mt-2 font-normal ${isMobile ? '[animation:none] [transition:none]' : ''}`}
                           style={{ fontFamily: "'Montserrat', sans-serif" }}
                         >
                           Impactante como um Meteoro
