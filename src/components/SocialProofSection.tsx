@@ -43,7 +43,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div ref={heading.ref} className={slideClass(heading.isVisible)}>
           <div className="text-center mb-8">
-            <h2 className="text-[clamp(1.5rem,7vw,1.875rem)] sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-nowrap items-baseline justify-center gap-x-2 sm:gap-x-3 whitespace-nowrap">
+            <h2 className="text-[clamp(1rem,5.2vw,1.875rem)] sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-nowrap items-baseline justify-center gap-x-1.5 sm:gap-x-3 whitespace-nowrap">
               <span>Resultados que</span>
               {isMobile ? (
                 <span className="text-accent">Resultados</span>
