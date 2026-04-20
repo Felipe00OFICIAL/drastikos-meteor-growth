@@ -49,24 +49,29 @@ const InteractiveSelector: React.FC<InteractiveSelectorProps> = ({ options, clas
             onClick={() => setActiveIndex(index)}
             onMouseEnter={() => setActiveIndex(index)}
             className={cn(
-              "relative cursor-pointer overflow-hidden rounded-2xl bg-cover bg-center transition-all duration-700 ease-in-out",
+              "relative cursor-pointer overflow-hidden rounded-2xl transition-all duration-700 ease-in-out",
               "border border-border/40 shadow-lg",
               isActive ? "flex-[6] sm:flex-[7]" : "flex-[1]",
               isAnimated ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-8"
             )}
-            style={{
-              backgroundImage: `url(${option.image})`,
-              transitionProperty: "flex-grow, opacity, transform, box-shadow, filter",
-              filter: isActive ? "blur(0px)" : "blur(6px)",
-            }}
           >
+            {/* Background image - only this layer blurs */}
+            <div
+              className="absolute inset-0 bg-cover bg-center transition-[filter,transform] duration-700 ease-in-out"
+              style={{
+                backgroundImage: `url(${option.image})`,
+                filter: isActive ? "blur(0px)" : "blur(8px)",
+                transform: isActive ? "scale(1)" : "scale(1.1)",
+              }}
+            />
+
             {/* Gradient overlay */}
             <div
               className={cn(
                 "absolute inset-0 transition-opacity duration-500",
                 isActive
                   ? "bg-gradient-to-t from-black/85 via-black/30 to-transparent"
-                  : "bg-gradient-to-t from-black/70 via-black/40 to-black/20"
+                  : "bg-gradient-to-t from-black/80 via-black/50 to-black/40"
               )}
             />
 
@@ -95,12 +100,16 @@ const InteractiveSelector: React.FC<InteractiveSelectorProps> = ({ options, clas
               </div>
             </div>
 
-            {/* Vertical title for collapsed state */}
+            {/* Vertical title for collapsed state - sharp, above blur */}
             {!isActive && (
               <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                 <span
-                  className="text-white font-bold text-sm sm:text-base font-display tracking-wide drop-shadow-lg"
-                  style={{ writingMode: "vertical-rl", transform: "rotate(180deg)" }}
+                  className="text-white font-extrabold text-lg sm:text-xl lg:text-2xl font-display tracking-wider uppercase"
+                  style={{
+                    writingMode: "vertical-rl",
+                    transform: "rotate(180deg)",
+                    textShadow: "0 2px 12px rgba(0,0,0,0.95), 0 0 24px rgba(0,0,0,0.7)",
+                  }}
                 >
                   {option.title}
                 </span>
