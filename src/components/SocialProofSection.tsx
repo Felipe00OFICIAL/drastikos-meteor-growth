@@ -41,7 +41,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div ref={heading.ref} className={slideClass(heading.isVisible)}>
           <div className="text-center mb-8">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-3">
+            <h2 className="text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-nowrap items-baseline justify-center gap-x-2 sm:gap-x-3 whitespace-nowrap">
               <span>Resultados que</span>
               <GooeyText
                 texts={["Resultados", "Impacto", "Crescimento", "Conversão"]}
