@@ -1,7 +1,8 @@
-// Tracking helper para Google Ads e GA4
+// Tracking helper para Google Ads, GA4 e Meta Pixel
 declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void;
+    fbq?: (...args: unknown[]) => void;
     trackWhatsAppConversion?: () => void;
   }
 }
@@ -18,6 +19,16 @@ export const trackWhatsAppClick = (label?: string) => {
     window.gtag('event', 'generate_lead', {
       event_category: 'contato',
       event_label: label || 'whatsapp',
+    });
+  }
+  // Meta Pixel - Lead + Contact
+  if (window.fbq) {
+    window.fbq('track', 'Lead', {
+      content_name: label || 'whatsapp_click',
+      content_category: 'contato',
+    });
+    window.fbq('track', 'Contact', {
+      content_name: label || 'whatsapp_click',
     });
   }
 };
