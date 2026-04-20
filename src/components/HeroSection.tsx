@@ -56,10 +56,16 @@ const HeroSection = () => {
             {slide.type === "video" ? (
               <>
                 {isMobile ? (
-                  /* Mobile: imagem estática do vídeo */
-                  <div 
-                    className="absolute inset-0 w-full h-full bg-cover bg-center"
-                    style={{ backgroundImage: 'url(/videos/hero-poster.jpg)' }}
+                  /* Mobile: vídeo otimizado mais leve */
+                  <video
+                    src="/videos/hero-mobile.mp4"
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    preload="metadata"
+                    poster="/videos/hero-poster.jpg"
+                    className="absolute inset-0 w-full h-full object-cover"
                   />
                 ) : (
                   /* Desktop: vídeo com autoplay */
