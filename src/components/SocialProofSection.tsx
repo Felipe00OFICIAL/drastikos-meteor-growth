@@ -56,7 +56,6 @@ const SocialProofSection = ({ className }: { className?: string }) => {
             </h2>
           </div>
         </div>
-        </div>
 
         <div
           ref={statsAnim.ref}
