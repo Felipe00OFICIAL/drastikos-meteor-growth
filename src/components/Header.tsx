@@ -36,7 +36,7 @@ const Header = () => {
             alt="DRASTIKOS Logo"
             loading="eager"
             decoding="async"
-            fetchpriority="high"
+            {...({ fetchpriority: "high" } as Record<string, string>)}
             width={140}
             height={56}
             className="h-10 sm:h-12 lg:h-14 object-contain"
