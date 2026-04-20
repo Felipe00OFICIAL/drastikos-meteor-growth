@@ -10,6 +10,8 @@ import banners from "@/assets/servicos-cards/banners.jpg";
 import padronizacaoDestaque from "@/assets/servicos-cards/padronizacao-destaque.jpg";
 import gestaoRedesSociais from "@/assets/servicos-cards/gestao-redes-sociais.jpg";
 import trafegoPago from "@/assets/servicos-cards/trafego-pago.jpg";
+import automacoesDesktop from "@/assets/servicos-cards/automacoes-desktop.jpg";
+import automacoesMobile from "@/assets/servicos-cards/automacoes-mobile.jpg";
 
 const Services = () => {
   const cards = [
@@ -53,6 +55,21 @@ const Services = () => {
                   className="w-full h-auto rounded-2xl shadow-lg"
                 />
               ))}
+            </div>
+
+            <div className="mt-10">
+              <img
+                src={automacoesDesktop}
+                alt="Automações Avançadas"
+                loading="lazy"
+                className="hidden sm:block w-full h-auto rounded-2xl shadow-lg"
+              />
+              <img
+                src={automacoesMobile}
+                alt="Automações com I.A Avançadas"
+                loading="lazy"
+                className="block sm:hidden w-full h-auto rounded-2xl shadow-lg"
+              />
             </div>
           </div>
         </main>
