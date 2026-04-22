@@ -9,8 +9,8 @@ const SectionSucessao = () => {
   return (
     <section className="py-20 sm:py-28 bg-background">
       <div className="container mx-auto px-6 sm:px-8">
-        <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
-          <div className="flex-1 text-center lg:text-left">
+        <div className="flex flex-col lg:flex-row-reverse items-center gap-12 max-w-6xl mx-auto mb-16">
+          <div className="flex-1 text-center lg:text-right">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest"><Building2 className="w-4 h-4"/> Sucessão</div>
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 leading-tight">Sucessão em escritório de <span className="gradient-text">advocacia</span></h2>
             <p className="text-muted-foreground leading-relaxed">A sucessão jurídica é um processo de governança que exige planejamento.</p>
