@@ -87,43 +87,43 @@ const Advogados = () => {
 
 
       {/* ===== NEW CONTENT SECTIONS ===== */}
-      <SectionPrimeirosClientes />
+      <div id="prospeccao"><SectionPrimeirosClientes /></div>
       <SectionDivider />
-      <SectionPeticaoInicial />
+      <div id="peticao-inicial"><SectionPeticaoInicial /></div>
       <SectionDivider />
-      <SectionHonorarios />
+      <div id="honorarios"><SectionHonorarios /></div>
       <SectionDivider />
-      <SectionCertificadoDigital />
+      <div id="certificado-digital"><SectionCertificadoDigital /></div>
       <SectionDivider />
-      <SectionCorrespondenteSP />
+      <div id="correspondente-sp"><SectionCorrespondenteSP /></div>
       <SectionDivider />
-      <SectionDanoMoral />
+      <div id="dano-moral"><SectionDanoMoral /></div>
       <SectionDivider />
-      <SectionMarketingInstagram />
+      <div id="marketing-instagram"><SectionMarketingInstagram /></div>
       <SectionDivider />
-      <SectionSoftwareJuridico />
+      <div id="software-juridico"><SectionSoftwareJuridico /></div>
       <SectionDivider />
-      <SectionSociedadeUnipessoal />
+      <div id="sociedade-unipessoal"><SectionSociedadeUnipessoal /></div>
       <SectionDivider />
-      <SectionPosGraduacao />
+      <div id="pos-graduacao"><SectionPosGraduacao /></div>
       <SectionDivider />
-      <SectionIAProcessos />
+      <div id="ia-processos"><SectionIAProcessos /></div>
       <SectionDivider />
-      <SectionAltoTicket />
+      <div id="alto-ticket"><SectionAltoTicket /></div>
       <SectionDivider />
-      <SectionPlanejamentoTributario />
+      <div id="planejamento-tributario"><SectionPlanejamentoTributario /></div>
       <SectionDivider />
-      <SectionSoftwareAutomacao />
+      <div id="software-automacao"><SectionSoftwareAutomacao /></div>
       <SectionDivider />
-      <SectionJurimetria />
+      <div id="jurimetria"><SectionJurimetria /></div>
       <SectionDivider />
-      <SectionLGPD />
+      <div id="lgpd"><SectionLGPD /></div>
       <SectionDivider />
-      <SectionSucessao />
+      <div id="sucessao"><SectionSucessao /></div>
       <SectionDivider />
-      <SectionFidelizacaoCRM />
+      <div id="fidelizacao-crm"><SectionFidelizacaoCRM /></div>
       <SectionDivider />
-      <SectionTesesTributarias />
+      <div id="teses-tributarias"><SectionTesesTributarias /></div>
 
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
