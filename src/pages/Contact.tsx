@@ -39,7 +39,7 @@ const Contact = () => {
                   <Card className="border-l-4 border-l-blue-500 bg-background/80">
                     <CardContent className="flex items-center gap-4 p-6">
                       <div className="bg-blue-100 dark:bg-blue-900/20 p-3 rounded-full"><Mail className="w-6 h-6 text-blue-600" /></div>
-                      <div><h3 className="font-semibold text-foreground">E-mail</h3><p className="text-muted-foreground">contato@drastikos.com</p></div>
+                      <div><h3 className="font-semibold text-foreground">E-mail</h3><p className="text-muted-foreground">contato@drastikos.com.br</p></div>
                     </CardContent>
                   </Card>
 
