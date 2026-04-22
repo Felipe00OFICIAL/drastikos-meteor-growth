@@ -44,7 +44,7 @@ const Pricing = () => {
             <Card className="relative border-2 border-primary/30 bg-background/80 backdrop-blur-sm">
               <CardHeader className="text-center pb-8">
                 <CardTitle className="text-2xl font-bold text-primary">Pacote Diamante</CardTitle>
-                <div className="mt-4"><span className="text-4xl font-bold text-foreground">R$ 259,99</span><span className="text-muted-foreground"> por mês</span></div>
+                <div className="mt-4"><span className="text-4xl font-bold text-foreground">R$ 279,99</span><span className="text-muted-foreground"> por mês</span></div>
                 <p className="text-sm text-muted-foreground mt-2">(Conteúdo Impresso)</p>
               </CardHeader>
               <CardContent className="space-y-6">
