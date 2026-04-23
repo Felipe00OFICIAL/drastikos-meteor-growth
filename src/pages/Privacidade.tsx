@@ -1,16 +1,30 @@
-import { Helmet } from "react-helmet-async";
+import { useEffect } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 const Privacidade = () => {
+  useEffect(() => {
+    document.title = "Política de Privacidade | Drastikos";
+    const desc = "Política de Privacidade da Drastikos. Saiba como tratamos e protegemos seus dados pessoais conforme a LGPD.";
+    let meta = document.querySelector('meta[name="description"]');
+    if (!meta) {
+      meta = document.createElement("meta");
+      meta.setAttribute("name", "description");
+      document.head.appendChild(meta);
+    }
+    meta.setAttribute("content", desc);
+
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.setAttribute("rel", "canonical");
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute("href", "https://lp.drastikos.com.br/privacidade");
+  }, []);
+
   return (
     <div className="min-h-screen bg-background">
-      <Helmet>
-        <title>Política de Privacidade | Drastikos</title>
-        <meta name="description" content="Política de Privacidade da Drastikos. Saiba como tratamos e protegemos seus dados pessoais conforme a LGPD." />
-        <link rel="canonical" href="https://lp.drastikos.com.br/privacidade" />
-      </Helmet>
-
       <Header />
 
       <main className="pt-24 pb-16">
