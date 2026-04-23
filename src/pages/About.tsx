@@ -3,12 +3,9 @@ import Footer from "@/components/Footer";
 import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
 import ImpactTimeline from "@/components/ImpactTimeline";
-import { GooeyText } from "@/components/ui/gooey-text-morphing";
 import { AuroraBackground } from "@/components/ui/aurora-background";
-import { useIsMobile } from "@/hooks/use-mobile";
 
 const About = () => {
-  const isMobile = useIsMobile();
   const authorityStats = [
     { value: "7", label: "Anos de Mercado" },
     { value: "50+", label: "Especialistas" },
@@ -28,7 +25,7 @@ const About = () => {
           <div className="container mx-auto px-4">
             <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 flex flex-wrap items-baseline justify-center gap-x-3">
               <span className="text-foreground">Nossa</span>
-              <GooeyText texts={["Jornada", "História", "Trajetória", "Missão"]} className="text-accent" />
+              <span className="text-accent">Jornada</span>
             </h2>
           </div>
           <div className="relative w-full">
@@ -74,11 +71,7 @@ const About = () => {
           <div className="container mx-auto px-4">
             <h2 className="text-[clamp(0.95rem,4.8vw,1.5rem)] sm:text-3xl md:text-4xl font-bold text-center mb-6 sm:mb-16 flex flex-nowrap items-baseline justify-center gap-x-1.5 sm:gap-x-3 whitespace-nowrap">
               <span className="text-foreground">Autoridade de Quem</span>
-              {isMobile ? (
-                <span className="text-accent">Entende</span>
-              ) : (
-                <GooeyText texts={["Entende", "Executa", "Entrega", "Domina"]} className="text-accent" />
-              )}
+              <span className="text-accent">Entende</span>
             </h2>
             <div className="grid grid-cols-4 md:grid-cols-4 gap-2 sm:gap-8">
               {authorityStats.map((stat, index) => (

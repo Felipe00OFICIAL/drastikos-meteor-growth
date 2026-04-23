@@ -5,7 +5,7 @@ import marketingImg from "@/assets/marketing-divulgacao.png";
 import visitasImg from "@/assets/ampliacao-visitas.png";
 import conteudoImg from "@/assets/gerenciamento-conteudo.png";
 import OptimizedImage from "@/components/OptimizedImage";
-import { GooeyText } from "@/components/ui/gooey-text-morphing";
+
 
 interface BannerProps {
   icon: React.ReactNode;
@@ -61,10 +61,7 @@ const WhatYouLookingFor = () => {
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-3">
             <span>Você procura mais</span>
-            <GooeyText
-              texts={["Vendas", "Leads", "Visitas", "Conteúdo"]}
-              className="text-accent"
-            />
+            <span className="text-accent">Vendas</span>
             <span>?</span>
           </h2>
         </div>

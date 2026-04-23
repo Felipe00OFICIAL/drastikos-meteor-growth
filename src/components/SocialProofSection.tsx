@@ -1,7 +1,5 @@
-import { GooeyText } from "@/components/ui/gooey-text-morphing";
 import { CountUp } from "@/components/ui/count-up";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
-import { useIsMobile } from "@/hooks/use-mobile";
 import { cn } from "@/lib/utils";
 
 interface StatProps {
@@ -20,7 +18,6 @@ const StatItem = ({ value, suffix = "+", label }: StatProps) => (
 );
 
 const SocialProofSection = ({ className }: { className?: string }) => {
-  const isMobile = useIsMobile();
   const stats = [
     { value: 10, label: "Estados Atendidos" },
     { value: 300, label: "Projetos Entregues" },
@@ -45,14 +42,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
           <div className="text-center mb-5 sm:mb-8">
             <h2 className="text-[clamp(0.95rem,4.8vw,1.5rem)] sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-nowrap items-baseline justify-center gap-x-1.5 sm:gap-x-3 whitespace-nowrap">
               <span>Resultados que</span>
-              {isMobile ? (
-                <span className="text-accent">Resultados</span>
-              ) : (
-                <GooeyText
-                  texts={["Resultados", "Impacto", "Crescimento", "Conversão"]}
-                  className="text-accent"
-                />
-              )}
+              <span className="text-accent">Impactam</span>
             </h2>
           </div>
         </div>
