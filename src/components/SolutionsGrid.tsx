@@ -37,7 +37,7 @@ const SolutionsGrid = () => {
   ];
 
   return (
-    <section className="py-10 sm:py-14 relative">
+    <section className="py-5 sm:py-7 relative">
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-8">
           <span className="inline-block px-4 py-2 rounded-full bg-foreground/10 text-foreground text-sm font-medium mb-4">
