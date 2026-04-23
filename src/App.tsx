@@ -43,11 +43,17 @@ const App = () =>
             <Route path="/" element={<Index />} />
             <Route path="/sobre" element={<About />} />
             <Route path="/medicos" element={<Medicos />} />
+            <Route path="/medicos/:anchor" element={<Medicos />} />
             <Route path="/advogados" element={<Advogados />} />
+            <Route path="/advogados/:anchor" element={<Advogados />} />
             <Route path="/dentistas" element={<Dentistas />} />
+            <Route path="/dentistas/:anchor" element={<Dentistas />} />
             <Route path="/nutricionistas" element={<Nutricionistas />} />
+            <Route path="/nutricionistas/:anchor" element={<Nutricionistas />} />
             <Route path="/estetica" element={<Estetica />} />
+            <Route path="/estetica/:anchor" element={<Estetica />} />
             <Route path="/mei" element={<Mei />} />
+            <Route path="/mei/:anchor" element={<Mei />} />
             <Route path="/servicos" element={<Services />} />
             <Route path="/portfolio" element={<Portfolio />} />
             <Route path="/precos" element={<Pricing />} />
