@@ -86,7 +86,7 @@ const Footer = () => {
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-white/40 dark:text-black/60">
             <p>© 2024 Drastikos - CNPJ: 62.322.124/0001-40. Todos os direitos reservados.</p>
             <div className="flex gap-6">
-              <a href="#">Política de Privacidade</a>
+              <Link to="/privacidade" onClick={handleLinkClick} className="hover:text-accent">Política de Privacidade</Link>
               <a href="#">Termos de Uso</a>
             </div>
           </div>

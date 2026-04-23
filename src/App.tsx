@@ -22,6 +22,7 @@ const Dentistas = lazy(() => import("./pages/Dentistas"));
 const Nutricionistas = lazy(() => import("./pages/Nutricionistas"));
 const Estetica = lazy(() => import("./pages/Estetica"));
 const Mei = lazy(() => import("./pages/Mei"));
+const Privacidade = lazy(() => import("./pages/Privacidade"));
 
 const queryClient = new QueryClient();
 
@@ -51,6 +52,7 @@ const App = () =>
             <Route path="/portfolio" element={<Portfolio />} />
             <Route path="/precos" element={<Pricing />} />
             <Route path="/contato" element={<Contact />} />
+            <Route path="/privacidade" element={<Privacidade />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
