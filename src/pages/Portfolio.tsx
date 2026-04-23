@@ -32,7 +32,7 @@ const Portfolio = () => {
           </section>
 
           <section className="container mx-auto px-4 mb-24">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground text-center mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-3"><span>Setores</span><GooeyText texts={["Atendidos", "Especialistas", "Estratégicos", "Premium"]} className="text-accent" /></h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground text-center mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-3"><span>Setores</span><span className="text-accent">Atendidos</span></h2>
             <p className="text-muted-foreground text-center mb-12 max-w-2xl mx-auto">Expertise especializada para cada segmento do mercado</p>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-3">
               {sectors.map((sector, index) => (
