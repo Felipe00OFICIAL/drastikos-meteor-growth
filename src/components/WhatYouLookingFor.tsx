@@ -53,7 +53,7 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
 
 const WhatYouLookingFor = () => {
   return (
-    <section className="relative py-10 sm:py-14">
+    <section className="relative py-5 sm:py-7">
       <div className="container mx-auto px-6 sm:px-6 relative z-10">
         <div className="text-center mb-8">
           <span className="inline-block px-4 py-2 rounded-full bg-foreground/10 text-accent text-sm font-medium mb-4 border border-accent/20">

@@ -36,7 +36,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
     );
 
   return (
-    <section className={`relative py-6 sm:py-14 overflow-hidden ${className || ""}`}>
+    <section className={`relative py-3 sm:py-7 overflow-hidden ${className || ""}`}>
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div ref={heading.ref} className={slideClass(heading.isVisible)}>
           <div className="text-center mb-5 sm:mb-8">
