@@ -3,12 +3,9 @@ import Footer from "@/components/Footer";
 import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
 import ImpactTimeline from "@/components/ImpactTimeline";
-import { GooeyText } from "@/components/ui/gooey-text-morphing";
 import { AuroraBackground } from "@/components/ui/aurora-background";
-import { useIsMobile } from "@/hooks/use-mobile";
 
 const About = () => {
-  const isMobile = useIsMobile();
   const authorityStats = [
     { value: "7", label: "Anos de Mercado" },
     { value: "50+", label: "Especialistas" },

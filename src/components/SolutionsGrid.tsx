@@ -4,7 +4,7 @@ import geracaoLeadsBg from "@/assets/geracao-leads-bg.jpg";
 import aumentoReceitaBg from "@/assets/aumento-receita-bg.jpg";
 import estrategiaMarcaBg from "@/assets/estrategia-marca-bg.jpg";
 import tecnologiaWebBg from "@/assets/tecnologia-web-bg.jpg";
-import { GooeyText } from "@/components/ui/gooey-text-morphing";
+
 import { InteractiveImageAccordion } from "@/components/ui/interactive-image-accordion";
 
 const SolutionsGrid = () => {

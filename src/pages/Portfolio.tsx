@@ -2,7 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Progress } from "@/components/ui/progress";
 import { Cross, Scale, Smile, Compass, Leaf, User, Briefcase } from "lucide-react";
-import { GooeyText } from "@/components/ui/gooey-text-morphing";
+
 import { AuroraBackground } from "@/components/ui/aurora-background";
 
 const sectors = [

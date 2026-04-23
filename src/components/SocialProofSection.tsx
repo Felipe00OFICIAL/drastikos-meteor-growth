@@ -1,7 +1,5 @@
-import { GooeyText } from "@/components/ui/gooey-text-morphing";
 import { CountUp } from "@/components/ui/count-up";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
-import { useIsMobile } from "@/hooks/use-mobile";
 import { cn } from "@/lib/utils";
 
 interface StatProps {
@@ -20,7 +18,6 @@ const StatItem = ({ value, suffix = "+", label }: StatProps) => (
 );
 
 const SocialProofSection = ({ className }: { className?: string }) => {
-  const isMobile = useIsMobile();
   const stats = [
     { value: 10, label: "Estados Atendidos" },
     { value: 300, label: "Projetos Entregues" },
