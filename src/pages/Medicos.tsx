@@ -94,43 +94,43 @@ const Medicos = () => {
       </section>
 
       {/* ===== CONTENT SECTIONS ===== */}
-      <SectionResidencia />
+      <div id="residencia"><SectionResidencia /></div>
       <SectionDivider />
-      <SectionPlantao />
+      <div id="plantao"><SectionPlantao /></div>
       <SectionDivider />
-      <SectionCNPJ />
+      <div id="cnpj"><SectionCNPJ /></div>
       <SectionDivider />
-      <SectionFIES />
+      <div id="fies"><SectionFIES /></div>
       <SectionDivider />
-      <SectionBanco />
+      <div id="banco"><SectionBanco /></div>
       <SectionDivider />
-      <SectionWhitebook />
+      <div id="whitebook"><SectionWhitebook /></div>
       <SectionDivider />
-      <SectionSeguro />
+      <div id="seguro"><SectionSeguro /></div>
       <SectionDivider />
-      <SectionCRM />
+      <div id="crm"><SectionCRM /></div>
       <SectionDivider />
-      <SectionPosGraduacao />
+      <div id="pos-graduacao"><SectionPosGraduacao /></div>
       <SectionDivider />
-      <SectionPrescricao />
+      <div id="prescricao"><SectionPrescricao /></div>
       <SectionDivider />
-      <SectionPacientesParticulares />
+      <div id="pacientes-particulares"><SectionPacientesParticulares /></div>
       <SectionDivider />
-      <SectionSoftwareGestao />
+      <div id="software-gestao"><SectionSoftwareGestao /></div>
       <SectionDivider />
-      <SectionIAMedicina />
+      <div id="ia-medicina"><SectionIAMedicina /></div>
       <SectionDivider />
-      <SectionAutoridadeInstagram />
+      <div id="autoridade-instagram"><SectionAutoridadeInstagram /></div>
       <SectionDivider />
-      <SectionInvestimentos />
+      <div id="investimentos"><SectionInvestimentos /></div>
       <SectionDivider />
-      <SectionDireitoMedico />
+      <div id="direito-medico"><SectionDireitoMedico /></div>
       <SectionDivider />
-      <SectionFidelizacao />
+      <div id="fidelizacao"><SectionFidelizacao /></div>
       <SectionDivider />
-      <SectionTrafegoPago />
+      <div id="trafego-pago"><SectionTrafegoPago /></div>
       <SectionDivider />
-      <SectionBurnout />
+      <div id="burnout"><SectionBurnout /></div>
 
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
