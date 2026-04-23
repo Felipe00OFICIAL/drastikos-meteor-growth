@@ -41,11 +41,26 @@ const ScrollToTop = () => {
     let settleTimeout: number | null = null;
     let attempts = 0;
 
+    const revealAnimatedAncestors = (element: HTMLElement) => {
+      // Force-reveal any AnimatedSection ancestors so getBoundingClientRect is accurate
+      let node: HTMLElement | null = element;
+      while (node && node !== document.body) {
+        const cls = node.className;
+        if (typeof cls === "string" && cls.includes("opacity-0")) {
+          node.classList.remove("opacity-0", "translate-y-10", "translate-y-5", "translate-y-20");
+          node.classList.add("opacity-100", "translate-y-0");
+        }
+        node = node.parentElement;
+      }
+    };
+
     const scrollToElement = (behavior: ScrollBehavior = "auto") => {
       const element = document.getElementById(targetId);
       if (!element) {
         return false;
       }
+
+      revealAnimatedAncestors(element);
 
       const top = Math.max(0, element.getBoundingClientRect().top + window.scrollY - HEADER_OFFSET);
       window.scrollTo({ top, behavior });
