@@ -126,6 +126,16 @@ const Privacidade = () => {
             <p>
               Se tiver dúvidas ou preocupações sobre nossa Política de Privacidade ou práticas de dados, por favor, não hesite em nos contatar em <a href="mailto:contato@drastikos.com.br" className="text-accent hover:underline">contato@drastikos.com.br</a>. Estamos comprometidos em resolver quaisquer questões relacionadas à privacidade de nossos usuários e clientes.
             </p>
+
+            <div className="mt-12 bg-background/80 backdrop-blur-sm rounded-2xl p-5 md:p-6 border border-border max-w-xl mx-auto text-center">
+              <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center mx-auto mb-3">
+                <span className="text-xl">🔒</span>
+              </div>
+              <h2 className="text-lg md:text-xl font-bold text-foreground mb-2 font-display">Compromisso com a Privacidade e Ética</h2>
+              <p className="text-xs text-foreground/70 leading-relaxed max-w-md mx-auto">
+                Na Drastikos, todos os dados coletados em nossas campanhas e sites são tratados sob os mais rigorosos padrões da <span className="text-accent font-medium">LGPD (Lei 13.709/2018)</span>. Garantimos a segurança das informações de seus clientes e a conformidade ética junto aos conselhos de classe <span className="text-accent font-medium">(OAB, CRM, CRO)</span>.
+              </p>
+            </div>
           </div>
         </article>
       </main>
