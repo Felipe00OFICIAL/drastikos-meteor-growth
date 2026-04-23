@@ -2,24 +2,47 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 const HEADER_OFFSET = 80;
+const ANCHOR_BASE_PATHS = [
+  "/medicos",
+  "/advogados",
+  "/dentistas",
+  "/nutricionistas",
+  "/estetica",
+  "/mei",
+];
+
+const getPathAnchor = (pathname: string) => {
+  const matchedBasePath = ANCHOR_BASE_PATHS.find(
+    (basePath) => pathname.startsWith(`${basePath}/`) && pathname.length > basePath.length + 1,
+  );
+
+  if (!matchedBasePath) {
+    return "";
+  }
+
+  return decodeURIComponent(pathname.slice(matchedBasePath.length + 1).split("/")[0]);
+};
 
 const ScrollToTop = () => {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    if (!hash) {
+    const targetId = hash
+      ? decodeURIComponent(hash.replace("#", ""))
+      : getPathAnchor(pathname);
+
+    if (!targetId) {
       window.scrollTo({ top: 0, left: 0, behavior: "auto" });
       return;
     }
 
-    const id = decodeURIComponent(hash.replace("#", ""));
     let observer: MutationObserver | null = null;
     let retryTimeout: number | null = null;
     let settleTimeout: number | null = null;
     let attempts = 0;
 
     const scrollToElement = (behavior: ScrollBehavior = "auto") => {
-      const element = document.getElementById(id);
+      const element = document.getElementById(targetId);
       if (!element) {
         return false;
       }
