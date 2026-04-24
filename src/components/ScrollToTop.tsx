@@ -1,7 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-const HEADER_OFFSET = 80;
 const ANCHOR_BASE_PATHS = [
   "/medico",
   "/medicos",
@@ -28,6 +27,7 @@ const ScrollToTop = () => {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const targetId = hash
       ? decodeURIComponent(hash.replace("#", ""))
       : getPathAnchor(pathname);
@@ -38,8 +38,9 @@ const ScrollToTop = () => {
     }
 
     let observer: MutationObserver | null = null;
+    let resizeObserver: ResizeObserver | null = null;
     let retryTimeout: number | null = null;
-    let settleTimeout: number | null = null;
+    const settleTimeouts: number[] = [];
     let attempts = 0;
 
     const revealAnimatedAncestors = (element: HTMLElement) => {
@@ -55,7 +56,7 @@ const ScrollToTop = () => {
       }
     };
 
-    const scrollToElement = (behavior: ScrollBehavior = "auto") => {
+    const scrollToElement = (behavior: ScrollBehavior = prefersReducedMotion ? "auto" : "smooth") => {
       const element = document.getElementById(targetId);
       if (!element) {
         return false;
@@ -63,14 +64,18 @@ const ScrollToTop = () => {
 
       revealAnimatedAncestors(element);
 
-      const top = Math.max(0, element.getBoundingClientRect().top + window.scrollY - HEADER_OFFSET);
-      window.scrollTo({ top, behavior });
+      element.scrollIntoView({
+        behavior,
+        block: "start",
+        inline: "nearest",
+      });
+
       return true;
     };
 
     const tryScroll = () => {
       attempts += 1;
-      const found = scrollToElement(attempts === 1 ? "auto" : "smooth");
+      const found = scrollToElement();
 
       if (found) {
         if (observer) {
@@ -78,14 +83,23 @@ const ScrollToTop = () => {
           observer = null;
         }
 
+        if (resizeObserver) {
+          resizeObserver.disconnect();
+          resizeObserver = null;
+        }
+
         if (retryTimeout) {
           window.clearTimeout(retryTimeout);
           retryTimeout = null;
         }
 
-        settleTimeout = window.setTimeout(() => {
-          scrollToElement("auto");
-        }, 450);
+        [150, 400, 900, 1400].forEach((delay) => {
+          const timeout = window.setTimeout(() => {
+            scrollToElement(prefersReducedMotion ? "auto" : "smooth");
+          }, delay);
+
+          settleTimeouts.push(timeout);
+        });
 
         return;
       }
@@ -102,10 +116,17 @@ const ScrollToTop = () => {
     observer.observe(document.body, {
       childList: true,
       subtree: true,
+      attributes: true,
     });
 
-    const onLoad = () => {
+    resizeObserver = new ResizeObserver(() => {
       scrollToElement("auto");
+    });
+
+    resizeObserver.observe(document.body);
+
+    const onLoad = () => {
+      scrollToElement(prefersReducedMotion ? "auto" : "smooth");
       window.setTimeout(() => scrollToElement("auto"), 300);
     };
 
@@ -116,13 +137,12 @@ const ScrollToTop = () => {
 
     return () => {
       observer?.disconnect();
+      resizeObserver?.disconnect();
       window.removeEventListener("load", onLoad);
       if (retryTimeout) {
         window.clearTimeout(retryTimeout);
       }
-      if (settleTimeout) {
-        window.clearTimeout(settleTimeout);
-      }
+      settleTimeouts.forEach((timeout) => window.clearTimeout(timeout));
     };
   }, [pathname, hash]);
 
