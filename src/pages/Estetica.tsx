@@ -77,41 +77,41 @@ const Estetica = () => {
       </section>
 
       {/* ===== CONTENT SECTIONS ===== */}
-      <SectionEquipamentos />
+      <div id="equipamentos" className="scroll-mt-[100px]"><SectionEquipamentos /></div>
       <SectionDivider />
-      <SectionBairroNovo />
+      <div id="bairro-novo" className="scroll-mt-[100px]"><SectionBairroNovo /></div>
       <SectionDivider />
-      <SectionTabelaPrecos />
+      <div id="tabela-precos" className="scroll-mt-[100px]"><SectionTabelaPrecos /></div>
       <SectionDivider />
-      <SectionCosmeticos />
+      <div id="cosmeticos" className="scroll-mt-[100px]"><SectionCosmeticos /></div>
       <SectionDivider />
-      <SectionInfluenciadoras />
+      <div id="influenciadoras" className="scroll-mt-[100px]"><SectionInfluenciadoras /></div>
       <SectionDivider />
-      <SectionAnvisa />
+      <div id="anvisa" className="scroll-mt-[100px]"><SectionAnvisa /></div>
       <SectionDivider />
-      <SectionCursosLimpeza />
+      <div id="cursos-limpeza" className="scroll-mt-[100px]"><SectionCursosLimpeza /></div>
       <SectionDivider />
-      <SectionSoftwareAgenda />
+      <div id="software-agenda" className="scroll-mt-[100px]"><SectionSoftwareAgenda /></div>
       <SectionDivider />
-      <SectionMEI />
+      <div id="mei" className="scroll-mt-[100px]"><SectionMEI /></div>
       <SectionDivider />
-      <SectionLaser />
+      <div id="laser" className="scroll-mt-[100px]"><SectionLaser /></div>
       <SectionDivider />
-      <SectionHighTicket />
+      <div id="high-ticket" className="scroll-mt-[100px]"><SectionHighTicket /></div>
       <SectionDivider />
-      <SectionComissao />
+      <div id="comissao" className="scroll-mt-[100px]"><SectionComissao /></div>
       <SectionDivider />
-      <SectionMarketingLuxo />
+      <div id="marketing-luxo" className="scroll-mt-[100px]"><SectionMarketingLuxo /></div>
       <SectionDivider />
-      <SectionCRM />
+      <div id="crm" className="scroll-mt-[100px]"><SectionCRM /></div>
       <SectionDivider />
-      <SectionBioestimuladores />
+      <div id="bioestimuladores" className="scroll-mt-[100px]"><SectionBioestimuladores /></div>
       <SectionDivider />
-      <SectionFranquia />
+      <div id="franquia" className="scroll-mt-[100px]"><SectionFranquia /></div>
       <SectionDivider />
-      <SectionAutomacaoWhatsApp />
+      <div id="automacao-whatsapp" className="scroll-mt-[100px]"><SectionAutomacaoWhatsApp /></div>
       <SectionDivider />
-      <SectionPlanejamentoTributario />
+      <div id="planejamento-tributario" className="scroll-mt-[100px]"><SectionPlanejamentoTributario /></div>
 
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
