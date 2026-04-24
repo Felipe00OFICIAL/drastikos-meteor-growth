@@ -87,43 +87,43 @@ const Advogados = () => {
 
 
       {/* ===== NEW CONTENT SECTIONS ===== */}
-      <div id="prospeccao"><SectionPrimeirosClientes /></div>
+      <div id="prospeccao" className="scroll-mt-[100px]"><SectionPrimeirosClientes /></div>
       <SectionDivider />
-      <div id="peticao-inicial"><SectionPeticaoInicial /></div>
+      <div id="peticao-inicial" className="scroll-mt-[100px]"><SectionPeticaoInicial /></div>
       <SectionDivider />
-      <div id="honorarios"><SectionHonorarios /></div>
+      <div id="honorarios" className="scroll-mt-[100px]"><SectionHonorarios /></div>
       <SectionDivider />
-      <div id="certificado-digital"><SectionCertificadoDigital /></div>
+      <div id="certificado-digital" className="scroll-mt-[100px]"><SectionCertificadoDigital /></div>
       <SectionDivider />
-      <div id="correspondente-sp"><SectionCorrespondenteSP /></div>
+      <div id="correspondente-sp" className="scroll-mt-[100px]"><SectionCorrespondenteSP /></div>
       <SectionDivider />
-      <div id="dano-moral"><SectionDanoMoral /></div>
+      <div id="dano-moral" className="scroll-mt-[100px]"><SectionDanoMoral /></div>
       <SectionDivider />
-      <div id="marketing-instagram"><SectionMarketingInstagram /></div>
+      <div id="marketing-instagram" className="scroll-mt-[100px]"><SectionMarketingInstagram /></div>
       <SectionDivider />
-      <div id="software-juridico"><SectionSoftwareJuridico /></div>
+      <div id="software-juridico" className="scroll-mt-[100px]"><SectionSoftwareJuridico /></div>
       <SectionDivider />
-      <div id="sociedade-unipessoal"><SectionSociedadeUnipessoal /></div>
+      <div id="sociedade-unipessoal" className="scroll-mt-[100px]"><SectionSociedadeUnipessoal /></div>
       <SectionDivider />
-      <div id="pos-graduacao"><SectionPosGraduacao /></div>
+      <div id="pos-graduacao" className="scroll-mt-[100px]"><SectionPosGraduacao /></div>
       <SectionDivider />
-      <div id="ia-processos"><SectionIAProcessos /></div>
+      <div id="ia-processos" className="scroll-mt-[100px]"><SectionIAProcessos /></div>
       <SectionDivider />
-      <div id="alto-ticket"><SectionAltoTicket /></div>
+      <div id="alto-ticket" className="scroll-mt-[100px]"><SectionAltoTicket /></div>
       <SectionDivider />
-      <div id="planejamento-tributario"><SectionPlanejamentoTributario /></div>
+      <div id="planejamento-tributario" className="scroll-mt-[100px]"><SectionPlanejamentoTributario /></div>
       <SectionDivider />
-      <div id="software-automacao"><SectionSoftwareAutomacao /></div>
+      <div id="software-automacao" className="scroll-mt-[100px]"><SectionSoftwareAutomacao /></div>
       <SectionDivider />
-      <div id="jurimetria"><SectionJurimetria /></div>
+      <div id="jurimetria" className="scroll-mt-[100px]"><SectionJurimetria /></div>
       <SectionDivider />
-      <div id="lgpd"><SectionLGPD /></div>
+      <div id="lgpd" className="scroll-mt-[100px]"><SectionLGPD /></div>
       <SectionDivider />
-      <div id="sucessao"><SectionSucessao /></div>
+      <div id="sucessao" className="scroll-mt-[100px]"><SectionSucessao /></div>
       <SectionDivider />
-      <div id="fidelizacao-crm"><SectionFidelizacaoCRM /></div>
+      <div id="fidelizacao-crm" className="scroll-mt-[100px]"><SectionFidelizacaoCRM /></div>
       <SectionDivider />
-      <div id="teses-tributarias"><SectionTesesTributarias /></div>
+      <div id="teses-tributarias" className="scroll-mt-[100px]"><SectionTesesTributarias /></div>
 
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">

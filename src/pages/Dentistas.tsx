@@ -77,41 +77,41 @@ const Dentistas = () => {
       </section>
 
       {/* ===== CONTENT SECTIONS ===== */}
-      <div id="protocolos"><SectionProtocolos /></div>
+      <div id="protocolos" className="scroll-mt-[100px]"><SectionProtocolos /></div>
       <SectionDivider />
-      <div id="scanner"><SectionScanner /></div>
+      <div id="scanner" className="scroll-mt-[100px]"><SectionScanner /></div>
       <SectionDivider />
-      <div id="gestao-financeira"><SectionGestaoFinanceira /></div>
+      <div id="gestao-financeira" className="scroll-mt-[100px]"><SectionGestaoFinanceira /></div>
       <SectionDivider />
-      <div id="convenio-particular"><SectionConvenioParticular /></div>
+      <div id="convenio-particular" className="scroll-mt-[100px]"><SectionConvenioParticular /></div>
       <SectionDivider />
-      <div id="autoridade"><SectionAutoridade /></div>
+      <div id="autoridade" className="scroll-mt-[100px]"><SectionAutoridade /></div>
       <SectionDivider />
-      <div id="impressao-3d"><SectionImpressao3D /></div>
+      <div id="impressao-3d" className="scroll-mt-[100px]"><SectionImpressao3D /></div>
       <SectionDivider />
-      <div id="treinar-secretaria"><SectionTreinarSecretaria /></div>
+      <div id="treinar-secretaria" className="scroll-mt-[100px]"><SectionTreinarSecretaria /></div>
       <SectionDivider />
-      <div id="planejamento-tributario"><SectionPlanejamentoTributario /></div>
+      <div id="planejamento-tributario" className="scroll-mt-[100px]"><SectionPlanejamentoTributario /></div>
       <SectionDivider />
-      <div id="sucessao"><SectionSucessao /></div>
+      <div id="sucessao" className="scroll-mt-[100px]"><SectionSucessao /></div>
       <SectionDivider />
-      <div id="sedacao"><SectionSedacao /></div>
+      <div id="sedacao" className="scroll-mt-[100px]"><SectionSedacao /></div>
       <SectionDivider />
-      <div id="materiais"><SectionMateriais /></div>
+      <div id="materiais" className="scroll-mt-[100px]"><SectionMateriais /></div>
       <SectionDivider />
-      <div id="primeiros-pacientes"><SectionPrimeirosPacientes /></div>
+      <div id="primeiros-pacientes" className="scroll-mt-[100px]"><SectionPrimeirosPacientes /></div>
       <SectionDivider />
-      <div id="precificacao"><SectionPrecificacao /></div>
+      <div id="precificacao" className="scroll-mt-[100px]"><SectionPrecificacao /></div>
       <SectionDivider />
-      <div id="franquias"><SectionFranquias /></div>
+      <div id="franquias" className="scroll-mt-[100px]"><SectionFranquias /></div>
       <SectionDivider />
-      <div id="pos-hof"><SectionPosHOF /></div>
+      <div id="pos-hof" className="scroll-mt-[100px]"><SectionPosHOF /></div>
       <SectionDivider />
-      <div id="prescricao"><SectionPrescricao /></div>
+      <div id="prescricao" className="scroll-mt-[100px]"><SectionPrescricao /></div>
       <SectionDivider />
-      <div id="contabilidade"><SectionContabilidade /></div>
+      <div id="contabilidade" className="scroll-mt-[100px]"><SectionContabilidade /></div>
       <SectionDivider />
-      <div id="software-agenda"><SectionSoftwareAgenda /></div>
+      <div id="software-agenda" className="scroll-mt-[100px]"><SectionSoftwareAgenda /></div>
 
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
