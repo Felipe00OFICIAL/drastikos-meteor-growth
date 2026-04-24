@@ -11,6 +11,9 @@ const ANCHOR_BASE_PATHS = [
   "/mei",
 ];
 
+const HIDDEN_ANIMATION_CLASSES = ["opacity-0", "translate-y-10", "translate-y-5", "translate-y-20"];
+const VISIBLE_ANIMATION_CLASSES = ["opacity-100", "translate-y-0"];
+
 const getPathAnchor = (pathname: string) => {
   const matchedBasePath = ANCHOR_BASE_PATHS.find(
     (basePath) => pathname.startsWith(`${basePath}/`) && pathname.length > basePath.length + 1,
@@ -43,17 +46,32 @@ const ScrollToTop = () => {
     const settleTimeouts: number[] = [];
     let attempts = 0;
 
-    const revealAnimatedAncestors = (element: HTMLElement) => {
-      // Force-reveal any AnimatedSection ancestors so getBoundingClientRect is accurate
+    const revealAnimatedState = (element: HTMLElement) => {
+      const revealNode = (node: HTMLElement) => {
+        const cls = node.className;
+        if (typeof cls !== "string") {
+          return;
+        }
+
+        if (HIDDEN_ANIMATION_CLASSES.some((className) => cls.includes(className))) {
+          node.classList.remove(...HIDDEN_ANIMATION_CLASSES);
+          node.classList.add(...VISIBLE_ANIMATION_CLASSES);
+        }
+      };
+
+      // Force-reveal animated ancestors so getBoundingClientRect is accurate
       let node: HTMLElement | null = element;
       while (node && node !== document.body) {
-        const cls = node.className;
-        if (typeof cls === "string" && cls.includes("opacity-0")) {
-          node.classList.remove("opacity-0", "translate-y-10", "translate-y-5", "translate-y-20");
-          node.classList.add("opacity-100", "translate-y-0");
-        }
+        revealNode(node);
         node = node.parentElement;
       }
+
+      // /medicos uses AnimatedSection *inside* each anchor wrapper, so reveal descendants too
+      element
+        .querySelectorAll<HTMLElement>(
+          '[class*="opacity-0"], [class*="translate-y-10"], [class*="translate-y-5"], [class*="translate-y-20"]',
+        )
+        .forEach(revealNode);
     };
 
     const scrollToElement = (behavior: ScrollBehavior = prefersReducedMotion ? "auto" : "smooth") => {
@@ -62,7 +80,7 @@ const ScrollToTop = () => {
         return false;
       }
 
-      revealAnimatedAncestors(element);
+      revealAnimatedState(element);
 
       element.scrollIntoView({
         behavior,
