@@ -13,6 +13,7 @@ const ANCHOR_BASE_PATHS = [
 
 const HIDDEN_ANIMATION_CLASSES = ["opacity-0", "translate-y-10", "translate-y-5", "translate-y-20"];
 const VISIBLE_ANIMATION_CLASSES = ["opacity-100", "translate-y-0"];
+const SETTLE_DELAYS = [120, 320, 700];
 
 const getPathAnchor = (pathname: string) => {
   const matchedBasePath = ANCHOR_BASE_PATHS.find(
@@ -40,8 +41,6 @@ const ScrollToTop = () => {
       return;
     }
 
-    let observer: MutationObserver | null = null;
-    let resizeObserver: ResizeObserver | null = null;
     let retryTimeout: number | null = null;
     const settleTimeouts: number[] = [];
     let attempts = 0;
@@ -96,24 +95,14 @@ const ScrollToTop = () => {
       const found = scrollToElement();
 
       if (found) {
-        if (observer) {
-          observer.disconnect();
-          observer = null;
-        }
-
-        if (resizeObserver) {
-          resizeObserver.disconnect();
-          resizeObserver = null;
-        }
-
         if (retryTimeout) {
           window.clearTimeout(retryTimeout);
           retryTimeout = null;
         }
 
-        [150, 400, 900, 1400].forEach((delay) => {
+        SETTLE_DELAYS.forEach((delay) => {
           const timeout = window.setTimeout(() => {
-            scrollToElement(prefersReducedMotion ? "auto" : "smooth");
+            scrollToElement("auto");
           }, delay);
 
           settleTimeouts.push(timeout);
@@ -127,22 +116,6 @@ const ScrollToTop = () => {
       }
     };
 
-    observer = new MutationObserver(() => {
-      scrollToElement("auto");
-    });
-
-    observer.observe(document.body, {
-      childList: true,
-      subtree: true,
-      attributes: true,
-    });
-
-    resizeObserver = new ResizeObserver(() => {
-      scrollToElement("auto");
-    });
-
-    resizeObserver.observe(document.body);
-
     const onLoad = () => {
       scrollToElement(prefersReducedMotion ? "auto" : "smooth");
       window.setTimeout(() => scrollToElement("auto"), 300);
@@ -154,8 +127,6 @@ const ScrollToTop = () => {
     });
 
     return () => {
-      observer?.disconnect();
-      resizeObserver?.disconnect();
       window.removeEventListener("load", onLoad);
       if (retryTimeout) {
         window.clearTimeout(retryTimeout);
