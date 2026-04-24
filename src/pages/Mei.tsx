@@ -76,7 +76,7 @@ const Mei = () => {
       </section>
 
       {/* Services Grid */}
-      <section className="py-24 relative bg-background">
+      <section id="servicos" className="py-24 relative bg-background scroll-mt-[100px]">
         <div className="absolute inset-0 bg-gradient-to-b from-black via-zinc-900 to-black" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
@@ -101,7 +101,7 @@ const Mei = () => {
       </section>
 
       {/* Segments Section */}
-      <section className="py-24 relative gradient-space">
+      <section id="segmentos" className="py-24 relative gradient-space scroll-mt-[100px]">
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
             <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/80 text-sm mb-4">Segmentos</span>
@@ -134,7 +134,7 @@ const Mei = () => {
       </section>
 
       {/* Diferencial */}
-      <section className="py-24 relative bg-background">
+      <section id="diferencial" className="py-24 relative bg-background scroll-mt-[100px]">
         <div className="absolute inset-0 bg-gradient-to-b from-black via-zinc-900 to-black" />
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-[600px] aspect-square bg-accent/5 rounded-full blur-3xl" />
         <div className="container mx-auto px-4 relative z-10">
