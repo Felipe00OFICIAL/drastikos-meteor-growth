@@ -77,41 +77,41 @@ const Dentistas = () => {
       </section>
 
       {/* ===== CONTENT SECTIONS ===== */}
-      <SectionProtocolos />
+      <div id="protocolos"><SectionProtocolos /></div>
       <SectionDivider />
-      <SectionScanner />
+      <div id="scanner"><SectionScanner /></div>
       <SectionDivider />
-      <SectionGestaoFinanceira />
+      <div id="gestao-financeira"><SectionGestaoFinanceira /></div>
       <SectionDivider />
-      <SectionConvenioParticular />
+      <div id="convenio-particular"><SectionConvenioParticular /></div>
       <SectionDivider />
-      <SectionAutoridade />
+      <div id="autoridade"><SectionAutoridade /></div>
       <SectionDivider />
-      <SectionImpressao3D />
+      <div id="impressao-3d"><SectionImpressao3D /></div>
       <SectionDivider />
-      <SectionTreinarSecretaria />
+      <div id="treinar-secretaria"><SectionTreinarSecretaria /></div>
       <SectionDivider />
-      <SectionPlanejamentoTributario />
+      <div id="planejamento-tributario"><SectionPlanejamentoTributario /></div>
       <SectionDivider />
-      <SectionSucessao />
+      <div id="sucessao"><SectionSucessao /></div>
       <SectionDivider />
-      <SectionSedacao />
+      <div id="sedacao"><SectionSedacao /></div>
       <SectionDivider />
-      <SectionMateriais />
+      <div id="materiais"><SectionMateriais /></div>
       <SectionDivider />
-      <SectionPrimeirosPacientes />
+      <div id="primeiros-pacientes"><SectionPrimeirosPacientes /></div>
       <SectionDivider />
-      <SectionPrecificacao />
+      <div id="precificacao"><SectionPrecificacao /></div>
       <SectionDivider />
-      <SectionFranquias />
+      <div id="franquias"><SectionFranquias /></div>
       <SectionDivider />
-      <SectionPosHOF />
+      <div id="pos-hof"><SectionPosHOF /></div>
       <SectionDivider />
-      <SectionPrescricao />
+      <div id="prescricao"><SectionPrescricao /></div>
       <SectionDivider />
-      <SectionContabilidade />
+      <div id="contabilidade"><SectionContabilidade /></div>
       <SectionDivider />
-      <SectionSoftwareAgenda />
+      <div id="software-agenda"><SectionSoftwareAgenda /></div>
 
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
