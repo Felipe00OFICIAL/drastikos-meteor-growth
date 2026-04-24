@@ -37,9 +37,14 @@ const Portfolio = () => {
             <p className="text-muted-foreground text-center mb-12 max-w-2xl mx-auto">Expertise especializada para cada segmento do mercado</p>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-3">
               {sectors.map((sector, index) => (
-                <div key={index} className="bg-background/80 backdrop-blur-sm rounded-xl border border-border overflow-hidden">
+                <Link
+                  to={sector.href}
+                  key={index}
+                  className="bg-background/80 backdrop-blur-sm rounded-xl border border-border overflow-hidden block transition-all duration-300 hover:border-accent hover:shadow-lg hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-accent"
+                  aria-label={`Ver página ${sector.title}`}
+                >
                   <div className="aspect-[3/2] overflow-hidden">
-                    <img src={sector.image} alt={sector.title} loading="lazy" className="w-full h-full object-cover" />
+                    <img src={sector.image} alt={sector.title} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
                   </div>
                   <div className="p-4">
                     <div className="flex items-center gap-2 mb-2">
@@ -58,7 +63,7 @@ const Portfolio = () => {
                       <Progress value={sector.potential} className="h-1.5 bg-foreground/10" />
                     </div>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
           </section>
