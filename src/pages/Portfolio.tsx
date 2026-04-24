@@ -2,17 +2,18 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Progress } from "@/components/ui/progress";
 import { Cross, Scale, Smile, Compass, Leaf, User, Briefcase } from "lucide-react";
+import { Link } from "react-router-dom";
 
 import { AuroraBackground } from "@/components/ui/aurora-background";
 
 const sectors = [
-  { icon: Cross, title: "Especialidades Médicas", subtitle: "Oportunidade de Mercado: Alta", description: "Design focado em agendamento e autoridade técnica, respeitando as normas do CFM.", potential: 85, image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=400&fit=crop" },
-  { icon: Scale, title: "Direito & Advocacia", subtitle: "Foco: Credibilidade Jurídica", description: "Sites institucionais sóbrios e identidades visuais que transmitem segurança e ética.", potential: 80, image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=400&fit=crop" },
-  { icon: Smile, title: "Dentistas", subtitle: "Demanda Crescente: Muito Alta", description: "Estudos mostram um tráfego visual em redes sociais para aumentar sua demanda.", potential: 92, image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&h=400&fit=crop" },
-  { icon: Compass, title: "Arquitetos", subtitle: "Portfólio Visual: Essencial", description: "Comunicação visual que eleve seu design e o diferencie no mercado.", potential: 78, image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600&h=400&fit=crop" },
-  { icon: Leaf, title: "Nutricionistas", subtitle: "Saúde e Bem-Estar", description: "Plataforma que promove saúde, com agendamentos fáceis e clientes fiéis.", potential: 75, image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&h=400&fit=crop" },
-  { icon: User, title: "Clínicas de Estética", subtitle: "Saúde e Bem-Estar: Em Alta", description: "Aumento do marketing digital para procedimentos e fidelização de clientes.", potential: 90, image: "https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=600&h=400&fit=crop" },
-  { icon: Briefcase, title: "MEIs no Geral", subtitle: "Empreendedorismo: Em Expansão", description: "Soluções acessíveis de marketing digital para microempreendedores de todos os setores.", potential: 82, image: "https://images.unsplash.com/photo-1556761175-4b46a572b786?w=600&h=400&fit=crop" },
+  { icon: Cross, title: "Especialidades Médicas", subtitle: "Oportunidade de Mercado: Alta", description: "Design focado em agendamento e autoridade técnica, respeitando as normas do CFM.", potential: 85, image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=400&fit=crop", href: "/medicos" },
+  { icon: Scale, title: "Direito & Advocacia", subtitle: "Foco: Credibilidade Jurídica", description: "Sites institucionais sóbrios e identidades visuais que transmitem segurança e ética.", potential: 80, image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=400&fit=crop", href: "/advogados" },
+  { icon: Smile, title: "Dentistas", subtitle: "Demanda Crescente: Muito Alta", description: "Estudos mostram um tráfego visual em redes sociais para aumentar sua demanda.", potential: 92, image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&h=400&fit=crop", href: "/dentistas" },
+  { icon: Compass, title: "Arquitetos", subtitle: "Portfólio Visual: Essencial", description: "Comunicação visual que eleve seu design e o diferencie no mercado.", potential: 78, image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600&h=400&fit=crop", href: "/servicos" },
+  { icon: Leaf, title: "Nutricionistas", subtitle: "Saúde e Bem-Estar", description: "Plataforma que promove saúde, com agendamentos fáceis e clientes fiéis.", potential: 75, image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&h=400&fit=crop", href: "/nutricionistas" },
+  { icon: User, title: "Clínicas de Estética", subtitle: "Saúde e Bem-Estar: Em Alta", description: "Aumento do marketing digital para procedimentos e fidelização de clientes.", potential: 90, image: "https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=600&h=400&fit=crop", href: "/estetica" },
+  { icon: Briefcase, title: "MEIs no Geral", subtitle: "Empreendedorismo: Em Expansão", description: "Soluções acessíveis de marketing digital para microempreendedores de todos os setores.", potential: 82, image: "https://images.unsplash.com/photo-1556761175-4b46a572b786?w=600&h=400&fit=crop", href: "/mei" },
 ];
 
 const Portfolio = () => {
@@ -36,9 +37,14 @@ const Portfolio = () => {
             <p className="text-muted-foreground text-center mb-12 max-w-2xl mx-auto">Expertise especializada para cada segmento do mercado</p>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-3">
               {sectors.map((sector, index) => (
-                <div key={index} className="bg-background/80 backdrop-blur-sm rounded-xl border border-border overflow-hidden">
+                <Link
+                  to={sector.href}
+                  key={index}
+                  className="bg-background/80 backdrop-blur-sm rounded-xl border border-border overflow-hidden block transition-all duration-300 hover:border-accent hover:shadow-lg hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-accent"
+                  aria-label={`Ver página ${sector.title}`}
+                >
                   <div className="aspect-[3/2] overflow-hidden">
-                    <img src={sector.image} alt={sector.title} loading="lazy" className="w-full h-full object-cover" />
+                    <img src={sector.image} alt={sector.title} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
                   </div>
                   <div className="p-4">
                     <div className="flex items-center gap-2 mb-2">
@@ -57,7 +63,7 @@ const Portfolio = () => {
                       <Progress value={sector.potential} className="h-1.5 bg-foreground/10" />
                     </div>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
           </section>
