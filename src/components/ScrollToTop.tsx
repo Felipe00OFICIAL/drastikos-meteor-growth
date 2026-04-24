@@ -45,6 +45,14 @@ const ScrollToTop = () => {
     const settleTimeouts: number[] = [];
     let attempts = 0;
 
+    const getTargetScrollTop = (element: HTMLElement) => {
+      const rect = element.getBoundingClientRect();
+      const { scrollMarginTop } = window.getComputedStyle(element);
+      const offset = Number.parseFloat(scrollMarginTop || "0");
+
+      return Math.max(rect.top + window.scrollY - offset, 0);
+    };
+
     const revealAnimatedState = (element: HTMLElement) => {
       const revealNode = (node: HTMLElement) => {
         const cls = node.className;
@@ -81,10 +89,10 @@ const ScrollToTop = () => {
 
       revealAnimatedState(element);
 
-      element.scrollIntoView({
+      window.scrollTo({
+        top: getTargetScrollTop(element),
+        left: 0,
         behavior,
-        block: "start",
-        inline: "nearest",
       });
 
       return true;
