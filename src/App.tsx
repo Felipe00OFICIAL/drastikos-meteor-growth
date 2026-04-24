@@ -42,6 +42,8 @@ const App = () =>
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/sobre" element={<About />} />
+            <Route path="/medico" element={<Medicos />} />
+            <Route path="/medico/:anchor" element={<Medicos />} />
             <Route path="/medicos" element={<Medicos />} />
             <Route path="/medicos/:anchor" element={<Medicos />} />
             <Route path="/advogados" element={<Advogados />} />

@@ -3,6 +3,7 @@ import { useLocation } from "react-router-dom";
 
 const HEADER_OFFSET = 80;
 const ANCHOR_BASE_PATHS = [
+  "/medico",
   "/medicos",
   "/advogados",
   "/dentistas",
