@@ -11,7 +11,7 @@ export const trackWhatsAppClick = (label?: string) => {
   if (window.gtag) {
     // Google Ads conversion
     window.gtag('event', 'conversion', {
-      send_to: 'AW-1753672568/whatsapp_click',
+      send_to: 'AW-17536725681/whatsapp_click',
       event_category: 'contato',
       event_label: label || 'whatsapp_click',
     });
