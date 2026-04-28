@@ -33,10 +33,41 @@ export const trackWhatsAppClick = (label?: string) => {
   }
 };
 
-export const openWhatsApp = (message: string, label?: string) => {
+// Conversão específica do Google Ads para a página /advogados
+const trackAdvogadosConversion = (): Promise<void> => {
+  return new Promise((resolve) => {
+    if (!window.gtag) {
+      resolve();
+      return;
+    }
+    let resolved = false;
+    const done = () => {
+      if (resolved) return;
+      resolved = true;
+      resolve();
+    };
+    window.gtag('event', 'conversion', {
+      send_to: 'AW-17536725681/UrlGCKvAmqQcELHllKpB',
+      event_callback: done,
+    });
+    // fallback caso o callback não dispare
+    setTimeout(done, 600);
+  });
+};
+
+export const openWhatsApp = async (message: string, label?: string) => {
   trackWhatsAppClick(label);
   const phoneNumber = "5511965439284";
   const encoded = encodeURIComponent(message);
   const url = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${encoded}`;
+
+  const isAdvogados =
+    typeof window !== 'undefined' &&
+    window.location.pathname.toLowerCase().startsWith('/advogados');
+
+  if (isAdvogados) {
+    await trackAdvogadosConversion();
+  }
+
   window.open(url, '_blank');
 };
