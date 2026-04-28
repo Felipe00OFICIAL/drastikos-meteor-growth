@@ -29,21 +29,21 @@ const SectionPrimeirosClientes = () => {
         </div>
 
         {/* Pilares */}
-        <div className="grid sm:grid-cols-2 gap-6 max-w-5xl mx-auto mb-16">
+        <div className="grid grid-cols-2 gap-3 sm:gap-6 max-w-5xl mx-auto mb-16">
           {[
             { icon: Lightbulb, title: "Marketing de Conteúdo Útil", desc: "O cliente não busca um \"advogado\", ele busca a solução para um problema (ex: \"como baixar a pensão\"). Eduque para ser contratado." },
             { icon: Search, title: "Google Ads (O \"Pulo do Gato\")", desc: "O Google é o único lugar onde o cliente busca ativamente por um advogado. Esteja no topo quando ele pesquisar." },
             { icon: MapPin, title: "Google Meu Negócio", desc: "Configure seu escritório no mapa. O fator \"proximidade\" é decisivo para fechar contratos locais." },
             { icon: Handshake, title: "Networking Estratégico", desc: "Mapeie parceiros que não são concorrentes (ex: contadores para tributaristas, corretores para imobiliários)." },
           ].map((item) => (
-            <div key={item.title} className="p-6 rounded-2xl border border-border bg-card hover:shadow-card transition-shadow">
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0">
+            <div key={item.title} className="p-3 sm:p-6 rounded-xl sm:rounded-2xl border border-border bg-card hover:shadow-card transition-shadow">
+              <div className="flex flex-col sm:flex-row items-start gap-2 sm:gap-4">
+                <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0">
                   <item.icon className="w-5 h-5 text-accent" />
                 </div>
                 <div>
-                  <h3 className="font-serif font-bold text-foreground mb-2">{item.title}</h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+                  <h3 className="font-serif font-bold text-sm sm:text-base text-foreground mb-1 sm:mb-2">{item.title}</h3>
+                  <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
                 </div>
               </div>
             </div>
@@ -56,9 +56,9 @@ const SectionPrimeirosClientes = () => {
             <Wrench className="w-5 h-5 text-accent" />
             <h3 className="font-serif text-xl font-bold text-foreground">Ferramentas de Alavancagem Jurídica</h3>
           </div>
-          <div className="grid sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-3 sm:gap-4">
             {["Provimento 205/21 OAB: Guia de Publicidade Permitida", "Google Ads para Advogados: Descobrir o que os clientes buscam", "Calculadora de Honorários: Quanto cobrar na primeira consulta?", "Canva Jurídico: Templates de Posts que passam Autoridade"].map((t) => (
-              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300">
+              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-3 sm:p-4 rounded-xl bg-muted/50 border border-border text-xs sm:text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300">
                 <ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}
               </a>
             ))}
@@ -72,11 +72,11 @@ const SectionPrimeirosClientes = () => {
             <h3 className="font-serif text-xl font-bold text-foreground">Advogado "Porta de Cadeia" vs. Autoridade Digital</h3>
           </div>
           <div className="overflow-x-auto">
-            <table className="w-full text-sm border border-border rounded-xl overflow-hidden">
+            <table className="w-full text-xs sm:text-sm border border-border rounded-xl overflow-hidden">
               <thead><tr className="bg-accent/10">
-                <th className="p-3 text-left font-semibold text-foreground">Critério</th>
-                <th className="p-3 text-left font-semibold text-foreground">Advocacia Reativa</th>
-                <th className="p-3 text-left font-semibold text-accent">Estratégia Drastikos</th>
+                <th className="p-2 sm:p-3 text-left font-semibold text-foreground">Critério</th>
+                <th className="p-2 sm:p-3 text-left font-semibold text-foreground">Advocacia Reativa</th>
+                <th className="p-2 sm:p-3 text-left font-semibold text-accent">Estratégia Drastikos</th>
               </tr></thead>
               <tbody className="divide-y divide-border">
                 {[
@@ -85,7 +85,7 @@ const SectionPrimeirosClientes = () => {
                   ["Honorários", "Ad exitum (só no final)", "Pro-labore + Êxito (Fluxo de Caixa)"],
                   ["Controle de Agenda", "Depende da sorte", "Previsibilidade de novos leads mensais"],
                 ].map(([c, a, b]) => (
-                  <tr key={c} className="hover:bg-muted/30"><td className="p-3 text-muted-foreground">{c}</td><td className="p-3 text-muted-foreground">{a}</td><td className="p-3 text-foreground font-medium">{b}</td></tr>
+                  <tr key={c} className="hover:bg-muted/30"><td className="p-2 sm:p-3 text-muted-foreground">{c}</td><td className="p-2 sm:p-3 text-muted-foreground">{a}</td><td className="p-2 sm:p-3 text-foreground font-medium">{b}</td></tr>
                 ))}
               </tbody>
             </table>

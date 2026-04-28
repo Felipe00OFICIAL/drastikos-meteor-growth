@@ -25,17 +25,17 @@ const SectionDanoMoral = () => {
           </div>
         </div>
 
-        <div className="grid sm:grid-cols-2 gap-6 max-w-5xl mx-auto mb-16">
+        <div className="grid grid-cols-2 gap-3 sm:gap-6 max-w-5xl mx-auto mb-16">
           {[
             { icon: ShieldCheck, title: "Dano Moral In Re Ipsa", desc: "Jurisprudência do STJ dispensa a prova do sofrimento; o fato da negativação injusta já gera o dever de indenizar." },
             { icon: AlertTriangle, title: "Tutela de Urgência", desc: "Peça a baixa imediata nos órgãos de proteção ao crédito sob pena de multa diária (astreintes)." },
             { icon: RotateCcw, title: "Inversão do Ônus da Prova", desc: "Art. 6º, VIII do CDC. Cabe à empresa provar que a dívida existe e é legítima." },
             { icon: BookOpen, title: "Súmula 385 do STJ", desc: "Se o cliente já tiver outras negativações legítimas, perde o direito ao dano moral." },
           ].map((item) => (
-            <div key={item.title} className="p-6 rounded-2xl border border-border bg-card hover:shadow-card transition-shadow">
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0"><item.icon className="w-5 h-5 text-accent" /></div>
-                <div><h3 className="font-serif font-bold text-foreground mb-2">{item.title}</h3><p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p></div>
+            <div key={item.title} className="p-3 sm:p-6 rounded-xl sm:rounded-2xl border border-border bg-card hover:shadow-card transition-shadow">
+              <div className="flex flex-col sm:flex-row items-start gap-2 sm:gap-4">
+                <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0"><item.icon className="w-5 h-5 text-accent" /></div>
+                <div><h3 className="font-serif font-bold text-sm sm:text-base text-foreground mb-1 sm:mb-2">{item.title}</h3><p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">{item.desc}</p></div>
               </div>
             </div>
           ))}
@@ -43,9 +43,9 @@ const SectionDanoMoral = () => {
 
         <div className="max-w-5xl mx-auto mb-16">
           <div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Modelos e Ferramentas de Apoio</h3></div>
-          <div className="grid sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-3 sm:gap-4">
             {["Consulta Serasa/SPC: Extrato do Consumidor", "Jurisprudência STJ: Decisões sobre Dano Moral", "Consumidor.gov: Provar tentativa de solução amigável", "Calculadora de Indenização: Média dos Tribunais"].map((t) => (
-              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
+              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-3 sm:p-4 rounded-xl bg-muted/50 border border-border text-xs sm:text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
             ))}
           </div>
         </div>
@@ -53,11 +53,11 @@ const SectionDanoMoral = () => {
         <div className="max-w-5xl mx-auto mb-16">
           <div className="flex items-center gap-2 mb-6"><BarChart3 className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">"Advogado do Nome Sujo" vs. Especialista</h3></div>
           <div className="overflow-x-auto">
-            <table className="w-full text-sm border border-border rounded-xl overflow-hidden">
-              <thead><tr className="bg-accent/10"><th className="p-3 text-left font-semibold text-foreground">Critério</th><th className="p-3 text-left font-semibold text-foreground">Volume (Panfletagem)</th><th className="p-3 text-left font-semibold text-accent">Estratégia Drastikos</th></tr></thead>
+            <table className="w-full text-xs sm:text-sm border border-border rounded-xl overflow-hidden">
+              <thead><tr className="bg-accent/10"><th className="p-2 sm:p-3 text-left font-semibold text-foreground">Critério</th><th className="p-2 sm:p-3 text-left font-semibold text-foreground">Volume (Panfletagem)</th><th className="p-2 sm:p-3 text-left font-semibold text-accent">Estratégia Drastikos</th></tr></thead>
               <tbody className="divide-y divide-border">
                 {[["Atração de Cliente", "Espera o cliente aparecer", "Google Ads focado em 'Nome sujo indevidamente'"], ["Ticket Médio", "Aceita qualquer caso", "Filtra casos de alto potencial"], ["Atendimento", "Manual e demorado", "Landing Page com triagem automática"], ["Percepção", "\"Aquele que limpa o nome\"", "\"O especialista que protege seu crédito\""]].map(([c, a, b]) => (
-                  <tr key={c} className="hover:bg-muted/30"><td className="p-3 text-muted-foreground">{c}</td><td className="p-3 text-muted-foreground">{a}</td><td className="p-3 text-foreground font-medium">{b}</td></tr>
+                  <tr key={c} className="hover:bg-muted/30"><td className="p-2 sm:p-3 text-muted-foreground">{c}</td><td className="p-2 sm:p-3 text-muted-foreground">{a}</td><td className="p-2 sm:p-3 text-foreground font-medium">{b}</td></tr>
                 ))}
               </tbody>
             </table>

@@ -25,17 +25,17 @@ const SectionIAProcessos = () => {
           </div>
         </div>
 
-        <div className="grid sm:grid-cols-2 gap-6 max-w-5xl mx-auto mb-16">
+        <div className="grid grid-cols-2 gap-3 sm:gap-6 max-w-5xl mx-auto mb-16">
           {[
             { icon: TrendingUp, title: "Jurimetria", desc: "Analise chances de êxito baseando-se no histórico de decisões do juiz ou tribunal específico." },
             { icon: FileSearch, title: "Resumo de Autos Complexos", desc: "IAs que leem centenas de páginas em segundos, extraindo datas, valores e contradições." },
             { icon: Search, title: "Triagem de Petições Adversárias", desc: "Identifique automaticamente quais teses a outra parte está usando." },
             { icon: Brain, title: "Predição de Acordos", desc: "Algoritmos que sugerem o valor ideal para acordo, baseando-se na probabilidade de condenação." },
           ].map((item) => (
-            <div key={item.title} className="p-6 rounded-2xl border border-border bg-card hover:shadow-card transition-shadow">
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0"><item.icon className="w-5 h-5 text-accent" /></div>
-                <div><h3 className="font-serif font-bold text-foreground mb-2">{item.title}</h3><p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p></div>
+            <div key={item.title} className="p-3 sm:p-6 rounded-xl sm:rounded-2xl border border-border bg-card hover:shadow-card transition-shadow">
+              <div className="flex flex-col sm:flex-row items-start gap-2 sm:gap-4">
+                <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0"><item.icon className="w-5 h-5 text-accent" /></div>
+                <div><h3 className="font-serif font-bold text-sm sm:text-base text-foreground mb-1 sm:mb-2">{item.title}</h3><p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">{item.desc}</p></div>
               </div>
             </div>
           ))}
@@ -43,9 +43,9 @@ const SectionIAProcessos = () => {
 
         <div className="max-w-5xl mx-auto mb-16">
           <div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Ferramentas de IA Jurídica</h3></div>
-          <div className="grid sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-3 sm:gap-4">
             {["Jusbrasil: Busca Jurídica com Inteligência", "DeepLegal / Digesto: Jurimetria e Dados", "Astrea/LegalCloud: Automação de Prazos e Leitura", "ChatGPT/Claude: Uso Ético para Minutar Peças"].map((t) => (
-              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
+              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-3 sm:p-4 rounded-xl bg-muted/50 border border-border text-xs sm:text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
             ))}
           </div>
         </div>
@@ -53,11 +53,11 @@ const SectionIAProcessos = () => {
         <div className="max-w-5xl mx-auto mb-16">
           <div className="flex items-center gap-2 mb-6"><BarChart3 className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Análise Manual vs. IA</h3></div>
           <div className="overflow-x-auto">
-            <table className="w-full text-sm border border-border rounded-xl overflow-hidden">
-              <thead><tr className="bg-accent/10"><th className="p-3 text-left font-semibold text-foreground">Critério</th><th className="p-3 text-left font-semibold text-foreground">Manual</th><th className="p-3 text-left font-semibold text-accent">IA + Humano (Drastikos)</th></tr></thead>
+            <table className="w-full text-xs sm:text-sm border border-border rounded-xl overflow-hidden">
+              <thead><tr className="bg-accent/10"><th className="p-2 sm:p-3 text-left font-semibold text-foreground">Critério</th><th className="p-2 sm:p-3 text-left font-semibold text-foreground">Manual</th><th className="p-2 sm:p-3 text-left font-semibold text-accent">IA + Humano (Drastikos)</th></tr></thead>
               <tbody className="divide-y divide-border">
                 {[["Tempo de Leitura", "Horas por processo", "Segundos (Extração automática)"], ["Precisão", "Sujeito a erro humano", "Padronização e alertas"], ["Visão Estratégica", "Baseada em \"feeling\"", "Baseada em dados reais"], ["Marketing", "\"Advogado esforçado\"", "Advogado de Alta Performance"]].map(([c, a, b]) => (
-                  <tr key={c} className="hover:bg-muted/30"><td className="p-3 text-muted-foreground">{c}</td><td className="p-3 text-muted-foreground">{a}</td><td className="p-3 text-foreground font-medium">{b}</td></tr>
+                  <tr key={c} className="hover:bg-muted/30"><td className="p-2 sm:p-3 text-muted-foreground">{c}</td><td className="p-2 sm:p-3 text-muted-foreground">{a}</td><td className="p-2 sm:p-3 text-foreground font-medium">{b}</td></tr>
                 ))}
               </tbody>
             </table>
