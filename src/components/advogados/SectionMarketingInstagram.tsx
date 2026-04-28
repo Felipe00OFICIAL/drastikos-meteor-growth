@@ -13,7 +13,7 @@ const SectionMarketingInstagram = () => {
           <div className="lg:w-[45%] rounded-2xl overflow-hidden flex-shrink-0 p-4 bg-card/40">
             <img src={img} alt="Marketing jurídico no Instagram" className="w-full h-full object-contain" />
           </div>
-          <div className="flex-1 text-left">
+          <div className="flex-1 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest">
               <Instagram className="w-4 h-4" /> Instagram
             </div>

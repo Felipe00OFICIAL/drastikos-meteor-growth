@@ -10,7 +10,7 @@ const SectionLGPD = () => {
     <section className="py-20 sm:py-28 bg-background">
       <div className="container mx-auto px-6 sm:px-8">
         <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
-          <div className="flex-1 text-left">
+          <div className="flex-1 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest"><Shield className="w-4 h-4"/> LGPD</div>
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 leading-tight">LGPD para escritórios de <span className="gradient-text">advocacia</span></h2>
             <p className="text-muted-foreground leading-relaxed">Para estar em conformidade com a Lei Geral de Proteção de Dados, siga este protocolo.</p>

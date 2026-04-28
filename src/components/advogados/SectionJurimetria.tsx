@@ -11,7 +11,7 @@ const SectionJurimetria = () => {
       <div className="container mx-auto px-6 sm:px-8">
         <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
           <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl flex-shrink-0"><img src={img} alt="Jurimetria" className="w-full h-full object-cover" loading="lazy" /></div>
-          <div className="flex-1 text-left">
+          <div className="flex-1 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest"><BarChart3 className="w-4 h-4" /> Dados</div>
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 leading-tight">Jurimetria: como usar dados para <span className="gradient-text">prever resultados</span></h2>
             <p className="text-muted-foreground leading-relaxed">Para transformar números em vitórias judiciais, sua análise deve cobrir quatro frentes.</p>

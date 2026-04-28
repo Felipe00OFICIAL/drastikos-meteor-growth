@@ -15,7 +15,7 @@ const SectionPrimeirosClientes = () => {
           <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl flex-shrink-0">
             <img src={img} alt="Primeiros clientes na advocacia" className="w-full h-full object-cover" loading="lazy" />
           </div>
-          <div className="flex-1 text-left">
+          <div className="flex-1 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest">
               <Lightbulb className="w-4 h-4" /> Prospecção
             </div>

@@ -10,7 +10,7 @@ const SectionFidelizacaoCRM = () => {
     <section className="py-20 sm:py-28 bg-background">
       <div className="container mx-auto px-6 sm:px-8">
         <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
-          <div className="flex-1 text-left">
+          <div className="flex-1 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest"><Heart className="w-4 h-4"/> Fidelização</div>
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 leading-tight">Fidelização de clientes e <span className="gradient-text">CRM jurídico</span></h2>
             <p className="text-muted-foreground leading-relaxed">Use a tecnologia para criar uma experiência de cuidado e autoridade.</p>
