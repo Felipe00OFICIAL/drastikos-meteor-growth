@@ -41,7 +41,7 @@ const SectionAltoTicket = () => {
 
         <div className="max-w-5xl mx-auto mb-16">
           <div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Ferramentas de Posicionamento Drastikos</h3></div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-3 sm:gap-4">
             {["Google Ads: Palavras-Chave de Intenção", "Branding de Luxo: Identidade Visual Minimalista", "Análise de Funil de Elite: Qualificar o lead", "Script de Venda Consultiva: Valor antes do preço"].map((t) => (
               <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
             ))}

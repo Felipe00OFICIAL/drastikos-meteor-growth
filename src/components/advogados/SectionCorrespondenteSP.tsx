@@ -25,7 +25,7 @@ const SectionCorrespondenteSP = () => {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-5xl mx-auto mb-16">
+        <div className="grid grid-cols-2 gap-3 sm:gap-6 max-w-5xl mx-auto mb-16">
           {[
             { icon: MapPin, title: "Mapeamento de Fóruns", desc: "Identifique se a diligência é na Capital (João Mendes, Barra Funda, Santana) ou na Região Metropolitana." },
             { icon: Monitor, title: "Domínio dos Sistemas", desc: "Tenha instalado o PJe, e-SAJ e Projudi. Em SP, cada justiça utiliza uma plataforma diferente." },
@@ -43,7 +43,7 @@ const SectionCorrespondenteSP = () => {
 
         <div className="max-w-5xl mx-auto mb-16">
           <div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Plataformas de Correspondência</h3></div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-3 sm:gap-4">
             {["Migalhas Correspondentes: Diretório de Advogados em SP", "Jurídico Certo: Procurar Diligências por Comarca", "Dubbio: Conectar com Advogados de Apoio", "Consulta de Processos TJSP: Portal e-SAJ"].map((t) => (
               <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
             ))}

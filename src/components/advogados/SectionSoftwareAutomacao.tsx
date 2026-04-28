@@ -25,7 +25,7 @@ const SectionSoftwareAutomacao = () => {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-5xl mx-auto mb-16">
+        <div className="grid grid-cols-2 gap-3 sm:gap-6 max-w-5xl mx-auto mb-16">
           {[
             { icon: Bell, title: "Captura de Publicações (Push)", desc: "O sistema varre todos os DJEs e Tribunais Superiores pelo seu nome ou OAB." },
             { icon: ClipboardList, title: "Cálculo Automático de Prazos", desc: "Identifica se é em dias úteis ou corridos, considerando feriados nacionais e locais." },
@@ -43,7 +43,7 @@ const SectionSoftwareAutomacao = () => {
 
         <div className="max-w-5xl mx-auto mb-16">
           <div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Softwares Líderes em Automação</h3></div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-3 sm:gap-4">
             {["LegalCloud: Referência em calculadora de prazos", "Astrea: IA para leitura de intimações", "Projuris: Workflows para escritórios médios/grandes", "Advise: Motor de captura de diários"].map((t) => (
               <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
             ))}
