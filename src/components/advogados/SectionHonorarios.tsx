@@ -14,7 +14,7 @@ const SectionHonorarios = () => {
           <div className="lg:w-[45%] rounded-2xl overflow-hidden shadow-2xl flex-shrink-0">
             <img src={img} alt="Cálculo de honorários advocatícios" className="w-full h-full object-cover" loading="lazy" />
           </div>
-          <div className="flex-1 text-center lg:text-left">
+          <div className="flex-1 text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-medium mb-4 uppercase tracking-widest">
               <DollarSign className="w-4 h-4" /> Honorários
             </div>
@@ -25,7 +25,7 @@ const SectionHonorarios = () => {
           </div>
         </div>
 
-        <div className="grid sm:grid-cols-2 gap-6 max-w-5xl mx-auto mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-5xl mx-auto mb-16">
           {[
             { icon: BookOpen, title: "Consulte a Seccional Correta", desc: "Os valores variam por estado. Verifique a tabela da OAB onde o serviço será prestado." },
             { icon: Calculator, title: "Quota Litis vs. Pró-Labore", desc: "Diferencie o valor para iniciar o trabalho da percentagem sobre o êxito final." },
@@ -43,7 +43,7 @@ const SectionHonorarios = () => {
 
         <div className="max-w-5xl mx-auto mb-16">
           <div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Links e Ferramentas de Precificação</h3></div>
-          <div className="grid sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {["Tabela de Honorários OAB-SP: Consultar Valores Atualizados", "Portal de Tabelas OAB: Buscar Outras Seccionais", "Calculadora de Valor de Hora Jurídica", "Modelos de Contrato de Honorários: Cláusulas de Reajuste"].map((t) => (
               <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
             ))}
