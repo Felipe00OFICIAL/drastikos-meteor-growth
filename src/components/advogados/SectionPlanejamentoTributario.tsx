@@ -32,10 +32,10 @@ const SectionPlanejamentoTributario = () => {
             { icon: Building, title: "Sociedade Unipessoal (SUA)", desc: "Saia do CPF (até 27,5% de IR) e formalize seu CNPJ para alíquotas reduzidas." },
             { icon: Landmark, title: "ISS Fixo", desc: "Verifique se sua prefeitura permite ISS por valor fixo anual por profissional." },
           ].map((item) => (
-            <div key={item.title} className="p-6 rounded-2xl border border-border bg-card hover:shadow-card transition-shadow">
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0"><item.icon className="w-5 h-5 text-accent" /></div>
-                <div><h3 className="font-serif font-bold text-foreground mb-2">{item.title}</h3><p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p></div>
+            <div key={item.title} className="p-3 sm:p-6 rounded-xl sm:rounded-2xl border border-border bg-card hover:shadow-card transition-shadow">
+              <div className="flex flex-col sm:flex-row items-start gap-2 sm:gap-4">
+                <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0"><item.icon className="w-5 h-5 text-accent" /></div>
+                <div><h3 className="font-serif font-bold text-sm sm:text-base text-foreground mb-1 sm:mb-2">{item.title}</h3><p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">{item.desc}</p></div>
               </div>
             </div>
           ))}
@@ -45,7 +45,7 @@ const SectionPlanejamentoTributario = () => {
           <div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Ferramentas Tributárias</h3></div>
           <div className="grid grid-cols-2 gap-3 sm:gap-4">
             {["Calculadora Simples Nacional: Simular Alíquota", "Estatuto da Advocacia: Regras de Sociedades", "Simulador PF vs. PJ: Quanto você economiza", "Modelos de Livro Caixa e Gestão"].map((t) => (
-              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
+              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-3 sm:p-4 rounded-xl bg-muted/50 border border-border text-xs sm:text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
             ))}
           </div>
         </div>
@@ -53,11 +53,11 @@ const SectionPlanejamentoTributario = () => {
         <div className="max-w-5xl mx-auto mb-16">
           <div className="flex items-center gap-2 mb-6"><BarChart3 className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Autônomo vs. Sociedade de Advogados</h3></div>
           <div className="overflow-x-auto">
-            <table className="w-full text-sm border border-border rounded-xl overflow-hidden">
-              <thead><tr className="bg-accent/10"><th className="p-3 text-left font-semibold text-foreground">Critério</th><th className="p-3 text-left font-semibold text-foreground">PF (CPF)</th><th className="p-3 text-left font-semibold text-accent">PJ (CNPJ)</th></tr></thead>
+            <table className="w-full text-xs sm:text-sm border border-border rounded-xl overflow-hidden">
+              <thead><tr className="bg-accent/10"><th className="p-2 sm:p-3 text-left font-semibold text-foreground">Critério</th><th className="p-2 sm:p-3 text-left font-semibold text-foreground">PF (CPF)</th><th className="p-2 sm:p-3 text-left font-semibold text-accent">PJ (CNPJ)</th></tr></thead>
               <tbody className="divide-y divide-border">
                 {[["Carga Tributária", "Até 27,5%", "A partir de 4,5%"], ["Contribuição Previdenciária", "20% sobre rendimento", "11% sobre o Pró-labore"], ["Emissão de Notas", "Recibo de Profissional Liberal", "Nota Fiscal Eletrônica"], ["Percepção de Mercado", "Profissional Individual", "Instituição/Banca"]].map(([c, a, b]) => (
-                  <tr key={c} className="hover:bg-muted/30"><td className="p-3 text-muted-foreground">{c}</td><td className="p-3 text-muted-foreground">{a}</td><td className="p-3 text-foreground font-medium">{b}</td></tr>
+                  <tr key={c} className="hover:bg-muted/30"><td className="p-2 sm:p-3 text-muted-foreground">{c}</td><td className="p-2 sm:p-3 text-muted-foreground">{a}</td><td className="p-2 sm:p-3 text-foreground font-medium">{b}</td></tr>
                 ))}
               </tbody>
             </table>

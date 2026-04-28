@@ -31,10 +31,10 @@ const SectionAltoTicket = () => {
             { icon: Sparkles, title: "Autoridade Visual e Narrativa", desc: "Seu Instagram e site devem transparecer o rigor técnico que seu cliente frequenta." },
             { icon: UserCheck, title: "Experiência Concierge", desc: "O cliente de alto ticket compra tempo, conveniência e acesso. Atendimento impecável e personalizado." },
           ].map((item) => (
-            <div key={item.title} className="p-6 rounded-2xl border border-border bg-card hover:shadow-card transition-shadow text-center">
+            <div key={item.title} className="p-3 sm:p-6 rounded-xl sm:rounded-2xl border border-border bg-card hover:shadow-card transition-shadow text-center">
               <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mx-auto mb-4"><item.icon className="w-6 h-6 text-accent" /></div>
-              <h3 className="font-serif font-bold text-foreground mb-2">{item.title}</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+              <h3 className="font-serif font-bold text-sm sm:text-base text-foreground mb-1 sm:mb-2">{item.title}</h3>
+              <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -43,7 +43,7 @@ const SectionAltoTicket = () => {
           <div className="flex items-center gap-2 mb-6"><Wrench className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Ferramentas de Posicionamento Drastikos</h3></div>
           <div className="grid grid-cols-2 gap-3 sm:gap-4">
             {["Google Ads: Palavras-Chave de Intenção", "Branding de Luxo: Identidade Visual Minimalista", "Análise de Funil de Elite: Qualificar o lead", "Script de Venda Consultiva: Valor antes do preço"].map((t) => (
-              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-4 rounded-xl bg-muted/50 border border-border text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
+              <a key={t} href={googleSearchUrl(t)} target="_blank" rel="noopener noreferrer" className="p-3 sm:p-4 rounded-xl bg-muted/50 border border-border text-xs sm:text-sm text-muted-foreground flex items-center gap-2 hover:border-accent/50 hover:text-accent transition-all duration-300"><ArrowRight className="w-4 h-4 text-accent flex-shrink-0" /> {t}</a>
             ))}
           </div>
         </div>
@@ -51,11 +51,11 @@ const SectionAltoTicket = () => {
         <div className="max-w-5xl mx-auto mb-16">
           <div className="flex items-center gap-2 mb-6"><BarChart3 className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">Volume de Massa vs. Alto Ticket</h3></div>
           <div className="overflow-x-auto">
-            <table className="w-full text-sm border border-border rounded-xl overflow-hidden">
-              <thead><tr className="bg-accent/10"><th className="p-3 text-left font-semibold text-foreground">Critério</th><th className="p-3 text-left font-semibold text-foreground">Massa</th><th className="p-3 text-left font-semibold text-accent">Elite (Particular)</th></tr></thead>
+            <table className="w-full text-xs sm:text-sm border border-border rounded-xl overflow-hidden">
+              <thead><tr className="bg-accent/10"><th className="p-2 sm:p-3 text-left font-semibold text-foreground">Critério</th><th className="p-2 sm:p-3 text-left font-semibold text-foreground">Massa</th><th className="p-2 sm:p-3 text-left font-semibold text-accent">Elite (Particular)</th></tr></thead>
               <tbody className="divide-y divide-border">
                 {[["Público", "Busca o mais barato", "Busca o melhor resultado"], ["Tempo", "Escravo da agenda", "Dono da agenda"], ["Marketing", "Focado em dicas genéricas", "Focado em Insights Estratégicos"], ["Margem de Lucro", "Baixa (Gera cansaço)", "Alta (Gera liberdade)"]].map(([c, a, b]) => (
-                  <tr key={c} className="hover:bg-muted/30"><td className="p-3 text-muted-foreground">{c}</td><td className="p-3 text-muted-foreground">{a}</td><td className="p-3 text-foreground font-medium">{b}</td></tr>
+                  <tr key={c} className="hover:bg-muted/30"><td className="p-2 sm:p-3 text-muted-foreground">{c}</td><td className="p-2 sm:p-3 text-muted-foreground">{a}</td><td className="p-2 sm:p-3 text-foreground font-medium">{b}</td></tr>
                 ))}
               </tbody>
             </table>
