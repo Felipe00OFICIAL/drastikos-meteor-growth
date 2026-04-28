@@ -101,9 +101,9 @@ const SectionPrimeirosClientes = () => {
           <p className="text-muted-foreground mb-8 leading-relaxed">
             O mercado jurídico está saturado de advogados, mas carente de especialistas que saibam se comunicar. Enquanto você estuda o processo, a Drastikos estuda o seu cliente.
           </p>
-          <Button size="lg" onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-8 py-6 font-semibold group rounded-full">
+          <Button size="lg" onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-4 sm:px-8 py-4 sm:py-6 text-xs sm:text-base font-semibold group rounded-full max-w-full whitespace-normal h-auto leading-tight">
             Quero fechar meus primeiros contratos
-            <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0 group-hover:translate-x-1 transition-transform" />
           </Button>
         </div>
       </div>

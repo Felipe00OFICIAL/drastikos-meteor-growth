@@ -67,9 +67,9 @@ const SectionCorrespondenteSP = () => {
         <div className="max-w-3xl mx-auto text-center">
           <div className="flex items-center gap-2 justify-center mb-4"><Rocket className="w-5 h-5 text-accent" /><h3 className="font-serif text-xl font-bold text-foreground">De Correspondente a Referência na Capital</h3></div>
           <p className="text-muted-foreground mb-8 leading-relaxed">Enquanto você cumpre prazos, a Drastikos garante que seu nome seja o primeiro quando um colega de outro estado precisar de apoio em SP.</p>
-          <Button size="lg" onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-8 py-6 font-semibold group rounded-full">
+          <Button size="lg" onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-4 sm:px-8 py-4 sm:py-6 text-xs sm:text-base font-semibold group rounded-full max-w-full whitespace-normal h-auto leading-tight">
             Quero ser referência em São Paulo
-            <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0 group-hover:translate-x-1 transition-transform" />
           </Button>
         </div>
       </div>
