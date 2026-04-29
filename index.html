@@ -10,15 +10,16 @@
       <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     </noscript>
 
-    <!-- Google tag (gtag.js) - GA4 + Google Ads (defer para não bloquear render) -->
-    <script defer src="https://www.googletagmanager.com/gtag/js?id=G-VW0TD1TTTK"></script>
+    <!-- Google tag (gtag.js) - GA4 + Google Ads unificado -->
+    <script defer src="https://www.googletagmanager.com/gtag/js?id=AW-17536725681"></script>
     <script defer>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
 
-      gtag('config', 'G-VW0TD1TTTK');
+      // Configuração única que carrega tanto o Ads quanto o Analytics
       gtag('config', 'AW-17536725681');
+      gtag('config', 'G-VW0TD1TTTK');
 
       // Função global de conversão para cliques de contato
       window.trackWhatsAppConversion = function() {
