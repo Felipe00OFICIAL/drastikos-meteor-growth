@@ -1,7 +1,7 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Progress } from "@/components/ui/progress";
-import { Cross, Scale, Smile, Compass, Leaf, User, Briefcase } from "lucide-react";
+import { Cross, Scale, Smile, Compass, Leaf, User, Briefcase, Instagram } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import { AuroraBackground } from "@/components/ui/aurora-background";
@@ -28,7 +28,18 @@ const Portfolio = () => {
           <section className="container mx-auto px-4 mb-20">
             <div className="text-center max-w-4xl mx-auto">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 font-display">Portfólio</h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">Confira nosso portfólio completo no nosso Instagram.</p>
+              <p className="text-lg md:text-xl text-muted-foreground leading-relaxed inline-flex items-center gap-2 flex-wrap justify-center">
+                Confira nosso portfólio completo no nosso Instagram.
+                <a
+                  href="https://www.instagram.com/drastikos/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram da Drastikos"
+                  className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-accent/10 text-accent hover:bg-accent hover:text-accent-foreground transition-colors"
+                >
+                  <Instagram className="w-5 h-5" />
+                </a>
+              </p>
             </div>
           </section>
 
