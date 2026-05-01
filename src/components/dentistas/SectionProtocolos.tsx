@@ -1,7 +1,7 @@
 import { ArrowRight, Gem, Eye, Camera, CreditCard, Wrench, BarChart3, Rocket, Bookmark } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
-import img from "@/assets/dentistas/protocolos.jpg";
+import img from "@/assets/dentistas/protocolos-v2.png";
 import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionProtocolos = () => {
