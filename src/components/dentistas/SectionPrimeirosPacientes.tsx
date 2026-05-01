@@ -1,7 +1,7 @@
 import { ArrowRight, MapPin, Handshake, Video, Megaphone, Wrench, BarChart3, Rocket, Bookmark } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
-import img from "@/assets/dentistas/primeiros-pacientes.jpg";
+import img from "@/assets/dentistas/primeiros-pacientes-v2.png";
 import { googleSearchUrl } from "@/lib/google-search";
 
 const SectionPrimeirosPacientes = () => {
