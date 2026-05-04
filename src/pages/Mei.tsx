@@ -1,4 +1,5 @@
 import { MessageCircle, Palette, Globe, Megaphone, Video, Compass, ArrowRight, ChevronRight } from "lucide-react";
+import PromoPopup from "@/components/PromoPopup";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import { Link } from "react-router-dom";
