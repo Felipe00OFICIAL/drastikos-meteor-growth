@@ -2,6 +2,7 @@ import { ArrowRight, ShieldCheck, Users, Filter, Search, GitBranch, BarChart3, S
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import PromoPopup from "@/components/PromoPopup";
 import logoWhite from "@/assets/logo-white.png";
 import imgEscritorio from "@/assets/advogados/escritorio.webp";
 import imgBiblioteca from "@/assets/advogados/biblioteca.webp";
@@ -143,6 +144,7 @@ const Advogados = () => {
       </section>
 
       <WhatsAppButton />
+      <PromoPopup />
     </div>
   );
 };
