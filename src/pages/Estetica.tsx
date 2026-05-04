@@ -2,6 +2,7 @@ import { ArrowRight, Gem } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import PromoPopup from "@/components/PromoPopup";
 import logoWhite from "@/assets/logo-white.png";
 import imgClinica from "@/assets/estetica/clinica.webp";
 import OptimizedImage from "@/components/OptimizedImage";
@@ -129,6 +130,7 @@ const Estetica = () => {
       </section>
 
       <WhatsAppButton />
+      <PromoPopup />
     </div>
   );
 };

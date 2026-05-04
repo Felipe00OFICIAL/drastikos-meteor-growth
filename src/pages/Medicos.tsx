@@ -2,6 +2,7 @@ import { ArrowRight, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import PromoPopup from "@/components/PromoPopup";
 import logoWhite from "@/assets/logo-white.png";
 import imgConsultorio from "@/assets/medicos/consultorio.webp";
 import OptimizedImage from "@/components/OptimizedImage";
@@ -154,6 +155,7 @@ const Medicos = () => {
       </section>
 
       <WhatsAppButton />
+      <PromoPopup />
     </div>
   );
 };
