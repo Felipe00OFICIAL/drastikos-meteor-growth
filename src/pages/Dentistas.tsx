@@ -58,7 +58,7 @@ const Dentistas = () => {
             </div>
 
             <h1 className="text-base sm:text-lg font-semibold text-white/70 mb-3 tracking-wide uppercase">Marketing Digital para Dentistas</h1>
-            <h2 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 tracking-tight">
+            <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 tracking-tight">
               Transforme cliques em consultas de{" "}
               <span className="gradient-text-gold">alto valor.</span>
             </h2>
@@ -117,7 +117,7 @@ const Dentistas = () => {
       {/* ===== CTA FINAL ===== */}
       <section className="py-20 sm:py-28 pb-32 sm:pb-28 bg-background">
         <div className="container mx-auto px-6 sm:px-8 text-center max-w-2xl">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4">
+          <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4">
             Pronto para lotar sua agenda com{" "}
             <span className="gradient-text">pacientes de alto valor?</span>
           </h2>
