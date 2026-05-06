@@ -12,7 +12,7 @@ const SectionCRM = () => {
   };
 
   return (
-    <section className="py-20 sm:py-28 bg-muted/30">
+    <section className="py-12 sm:py-20 bg-muted/30">
       <div className="container mx-auto px-6 sm:px-8">
         <AnimatedSection>
           <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
@@ -24,7 +24,7 @@ const SectionCRM = () => {
                 <FileCheck className="w-4 h-4" />
                 Registro Profissional
               </div>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display font-serif">
                 Inscrição definitiva <span className="gradient-text">CRM [Estado]</span> documentos
               </h2>
             </div>
@@ -34,7 +34,7 @@ const SectionCRM = () => {
         {/* Checklist */}
         <AnimatedSection delay={100}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Checklist Geral</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display font-serif"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Checklist Geral</h3>
             <p className="text-muted-foreground mb-6">Embora cada estado tenha pequenas variações, estes são os documentos essenciais:</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
@@ -62,8 +62,8 @@ const SectionCRM = () => {
         {/* Links por região */}
         <AnimatedSection delay={150}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">🛠️ Links Diretos por Região (Fontes Oficiais)</h3>
-            <div className="grid sm:grid-cols-2 gap-4">
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display font-serif">🛠️ Links Diretos por Região (Fontes Oficiais)</h3>
+            <div className="grid grid-cols-2 gap-3 sm:gap-4">
               {[
                 { label: "CRM-SP (Cremesp)", desc: "Agendamento e Pré-Inscrição", url: googleSearchUrl("CRM-SP (Cremesp) Agendamento e Pré-Inscrição") },
                 { label: "CRM-RJ (Cremerj)", desc: "Portal do Médico", url: googleSearchUrl("CRM-RJ (Cremerj) Portal do Médico") },
@@ -73,7 +73,7 @@ const SectionCRM = () => {
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-card transition-all duration-300 group">
                   <div>
                     <p className="font-semibold text-foreground group-hover:text-accent transition-colors">{link.label}</p>
-                    <p className="text-sm text-muted-foreground">{link.desc}</p>
+                    <p className="text-xs sm:text-sm text-muted-foreground">{link.desc}</p>
                   </div>
                   <ExternalLink className="w-4 h-4 text-muted-foreground group-hover:text-accent transition-colors flex-shrink-0" />
                 </a>
@@ -85,7 +85,7 @@ const SectionCRM = () => {
         {/* Tabela */}
         <AnimatedSection delay={200}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📊 Prazos e Taxas (O que esperar)</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display font-serif">📊 Prazos e Taxas (O que esperar)</h3>
             <div className="overflow-x-auto rounded-xl border border-border">
               <table className="w-full text-sm">
                 <thead>
@@ -107,14 +107,14 @@ const SectionCRM = () => {
 
         {/* CTA */}
         <AnimatedSection delay={300}>
-          <div className="max-w-4xl mx-auto mb-16 p-8 rounded-2xl gradient-space relative overflow-hidden">
+          <div className="max-w-4xl mx-auto mb-16 p-4 sm:p-8 rounded-xl sm:rounded-2xl gradient-space relative overflow-hidden">
             <div className="absolute inset-0 bg-grid-dark opacity-20" />
             <div className="relative z-10">
-              <h3 className="text-xl font-bold text-white mb-4 font-display">🚀 Do Registro à Referência</h3>
+              <h3 className="text-xl font-bold text-white mb-4 font-display font-serif">🚀 Do Registro à Referência</h3>
               <p className="text-white/70 mb-6 leading-relaxed">
                 Ter o número do CRM é o requisito legal. Ser a primeira escolha dos pacientes é o requisito do sucesso. Não espere meses para ser conhecido; comece seu marketing junto com o seu registro.
               </p>
-              <Button onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 py-5 font-semibold group rounded-full">
+              <Button onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-4 sm:px-6 py-4 sm:py-5 text-xs sm:text-base font-semibold whitespace-normal h-auto leading-tight group rounded-full">
                 Prepare seu marketing com a Drastikos 💬
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
@@ -125,7 +125,7 @@ const SectionCRM = () => {
         {/* Atalhos */}
         <AnimatedSection delay={400}>
           <div className="max-w-4xl mx-auto">
-            <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos Úteis</h3>
+            <h3 className="text-lg font-bold text-foreground mb-4 font-display font-serif">📌 Atalhos Úteis</h3>
             <div className="flex flex-wrap gap-3">
               {[
                 { label: "Consulta de Situação Cadastral: Portal CFM", url: googleSearchUrl("Consulta de Situação Cadastral: Portal CFM") },

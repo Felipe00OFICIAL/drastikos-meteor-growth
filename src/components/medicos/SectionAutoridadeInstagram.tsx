@@ -12,7 +12,7 @@ const SectionAutoridadeInstagram = () => {
   };
 
   return (
-    <section className="py-20 sm:py-28 bg-background">
+    <section className="py-12 sm:py-20 bg-background">
       <div className="container mx-auto px-6 sm:px-8">
         <AnimatedSection>
           <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
@@ -21,7 +21,7 @@ const SectionAutoridadeInstagram = () => {
                 <Instagram className="w-4 h-4" />
                 Autoridade Digital
               </div>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display font-serif">
                 Como ser autoridade no <span className="gradient-text">Instagram/TikTok</span>
               </h2>
               <p className="text-muted-foreground leading-relaxed">
@@ -37,20 +37,20 @@ const SectionAutoridadeInstagram = () => {
         {/* 3 Pilares */}
         <AnimatedSection delay={100}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 Os 3 Pilares da Autoridade</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display font-serif">📍 Os 3 Pilares da Autoridade</h3>
             <div className="grid sm:grid-cols-3 gap-4">
               {[
                 { num: "1", title: "Diferenciação (Nicho)", desc: "Pare de ser \"mais um clínico\". Seja o especialista que resolve o problema X para o público Y." },
                 { num: "2", title: "Conteúdo de Valor", desc: "Ensine algo que o paciente possa aplicar hoje. Quem ensina, vira autoridade; quem só vende, vira SPAM." },
                 { num: "3", title: "Consistência e Humanização", desc: "As pessoas se conectam com o CRM, mas agendam com o ser humano. Mostre os bastidores." },
               ].map((item) => (
-                <div key={item.num} className="flex gap-4 p-4 rounded-xl border border-border bg-card">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center">
+                <div key={item.num} className="flex flex-col sm:flex-row gap-2 sm:gap-4 p-3 sm:p-4 rounded-xl border border-border bg-card">
+                  <div className="flex-shrink-0 w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-accent/10 flex items-center justify-center">
                     <span className="text-accent font-bold">{item.num}</span>
                   </div>
                   <div>
-                    <p className="font-semibold text-foreground">{item.title}</p>
-                    <p className="text-sm text-muted-foreground">{item.desc}</p>
+                    <p className="text-sm sm:text-base font-semibold text-foreground">{item.title}</p>
+                    <p className="text-xs sm:text-sm text-muted-foreground">{item.desc}</p>
                   </div>
                 </div>
               ))}
@@ -61,8 +61,8 @@ const SectionAutoridadeInstagram = () => {
         {/* Ferramentas */}
         <AnimatedSection delay={150}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Ferramentas de Produção Drastikos</h3>
-            <div className="grid sm:grid-cols-2 gap-4">
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display font-serif"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Ferramentas de Produção Drastikos</h3>
+            <div className="grid grid-cols-2 gap-3 sm:gap-4">
               {[
                 { label: "Manual do CODAME/CFM", desc: "O que pode e o que não pode", url: googleSearchUrl("CODAME CFM publicidade médica manual regras") },
                 { label: "CapCut & InShot", desc: "Melhores Apps para Edição Rápida", url: googleSearchUrl("CapCut InShot melhores apps edição vídeo médico") },
@@ -72,7 +72,7 @@ const SectionAutoridadeInstagram = () => {
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-card transition-all duration-300 group">
                   <div>
                     <p className="font-semibold text-foreground group-hover:text-accent transition-colors">{link.label}</p>
-                    <p className="text-sm text-muted-foreground">{link.desc}</p>
+                    <p className="text-xs sm:text-sm text-muted-foreground">{link.desc}</p>
                   </div>
                   <ExternalLink className="w-4 h-4 text-muted-foreground group-hover:text-accent transition-colors flex-shrink-0" />
                 </a>
@@ -84,7 +84,7 @@ const SectionAutoridadeInstagram = () => {
         {/* Tabela */}
         <AnimatedSection delay={200}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📊 Instagram vs. TikTok: Onde focar?</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display font-serif">📊 Instagram vs. TikTok: Onde focar?</h3>
             <div className="overflow-x-auto rounded-xl border border-border">
               <table className="w-full text-sm">
                 <thead>
@@ -106,14 +106,14 @@ const SectionAutoridadeInstagram = () => {
 
         {/* CTA */}
         <AnimatedSection delay={250}>
-          <div className="max-w-4xl mx-auto mb-16 p-8 rounded-2xl gradient-space relative overflow-hidden">
+          <div className="max-w-4xl mx-auto mb-16 p-4 sm:p-8 rounded-xl sm:rounded-2xl gradient-space relative overflow-hidden">
             <div className="absolute inset-0 bg-grid-dark opacity-20" />
             <div className="relative z-10">
-              <h3 className="text-xl font-bold text-white mb-4 font-display">🚀 Do "Médico Blogueiro" à Autoridade Médica</h3>
+              <h3 className="text-xl font-bold text-white mb-4 font-display font-serif">🚀 Do "Médico Blogueiro" à Autoridade Médica</h3>
               <p className="text-white/70 mb-6 leading-relaxed">
                 O mercado está cheio de "médicos blogueiros" que divertem, mas não vendem. A Drastikos cria Autoridades Médicas que educam e lotam agendas. Enquanto você foca na medicina, nós cuidamos da narrativa, da estética e da estratégia.
               </p>
-              <Button onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 py-5 font-semibold group rounded-full">
+              <Button onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-4 sm:px-6 py-4 sm:py-5 text-xs sm:text-base font-semibold whitespace-normal h-auto leading-tight group rounded-full">
                 Falar com Estrategista via WhatsApp 💬
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
@@ -124,7 +124,7 @@ const SectionAutoridadeInstagram = () => {
         {/* Atalhos */}
         <AnimatedSection delay={300}>
           <div className="max-w-4xl mx-auto">
-            <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Links para o Próximo Nível</h3>
+            <h3 className="text-lg font-bold text-foreground mb-4 font-display font-serif">📌 Links para o Próximo Nível</h3>
             <div className="flex flex-wrap gap-3">
               {[
                 { label: "Guia: Como Gravar Vídeos sem Vergonha: Checklist de Oratória", url: googleSearchUrl("Como gravar vídeos sem vergonha checklist oratória médico") },

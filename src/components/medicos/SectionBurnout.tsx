@@ -12,7 +12,7 @@ const SectionBurnout = () => {
   };
 
   return (
-    <section className="py-20 sm:py-28 bg-muted/30">
+    <section className="py-12 sm:py-20 bg-muted/30">
       <div className="container mx-auto px-6 sm:px-8">
         <AnimatedSection>
           <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
@@ -24,7 +24,7 @@ const SectionBurnout = () => {
                 <Battery className="w-4 h-4" />
                 Saúde do Médico
               </div>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display font-serif">
                 Burnout médico: como <span className="gradient-text">reduzir carga horária</span>
               </h2>
               <p className="text-muted-foreground leading-relaxed">
@@ -37,21 +37,21 @@ const SectionBurnout = () => {
         {/* Como Iniciar */}
         <AnimatedSection delay={100}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 Como Iniciar a Transição</h3>
-            <div className="grid sm:grid-cols-2 gap-4">
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display font-serif">📍 Como Iniciar a Transição</h3>
+            <div className="grid grid-cols-2 gap-3 sm:gap-4">
               {[
                 { num: "1", title: "Cálculo da Hora-Médica", desc: "Descubra quanto você ganha \"limpo\" no plantão vs. no particular. Muitas vezes, 2 consultas equivalem a 12h de plantão." },
                 { num: "2", title: "Seleção de Convênios", desc: "Identifique quais convênios pagam menos e tomam mais tempo. Comece o descredenciamento gradual." },
                 { num: "3", title: "Terceirização de Processos", desc: "Pare de carregar a clínica nas costas. Use softwares e automações para focar na medicina." },
                 { num: "4", title: "Investimento em Autoridade", desc: "Quanto maior sua autoridade percebida, maior pode ser seu ticket médio. Trabalhe menos, mantenha o faturamento." },
               ].map((item) => (
-                <div key={item.num} className="flex gap-4 p-4 rounded-xl border border-border bg-card">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center">
+                <div key={item.num} className="flex flex-col sm:flex-row gap-2 sm:gap-4 p-3 sm:p-4 rounded-xl border border-border bg-card">
+                  <div className="flex-shrink-0 w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-accent/10 flex items-center justify-center">
                     <span className="text-accent font-bold">{item.num}</span>
                   </div>
                   <div>
-                    <p className="font-semibold text-foreground">{item.title}</p>
-                    <p className="text-sm text-muted-foreground">{item.desc}</p>
+                    <p className="text-sm sm:text-base font-semibold text-foreground">{item.title}</p>
+                    <p className="text-xs sm:text-sm text-muted-foreground">{item.desc}</p>
                   </div>
                 </div>
               ))}
@@ -62,8 +62,8 @@ const SectionBurnout = () => {
         {/* Ferramentas */}
         <AnimatedSection delay={150}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Ferramentas de Apoio e Saúde Mental</h3>
-            <div className="grid sm:grid-cols-2 gap-4">
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display font-serif"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Ferramentas de Apoio e Saúde Mental</h3>
+            <div className="grid grid-cols-2 gap-3 sm:gap-4">
               {[
                 { label: "Inventário de Burnout (Maslach)", desc: "Fazer Teste de Autoavaliação", url: googleSearchUrl("Inventário de Burnout Maslach teste autoavaliação médico") },
                 { label: "Guia de Saúde Mental (CFM)", desc: "Cartilha de Prevenção ao Burnout", url: googleSearchUrl("CFM guia saúde mental médico prevenção burnout cartilha") },
@@ -73,7 +73,7 @@ const SectionBurnout = () => {
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-card transition-all duration-300 group">
                   <div>
                     <p className="font-semibold text-foreground group-hover:text-accent transition-colors">{link.label}</p>
-                    <p className="text-sm text-muted-foreground">{link.desc}</p>
+                    <p className="text-xs sm:text-sm text-muted-foreground">{link.desc}</p>
                   </div>
                   <ExternalLink className="w-4 h-4 text-muted-foreground group-hover:text-accent transition-colors flex-shrink-0" />
                 </a>
@@ -85,7 +85,7 @@ const SectionBurnout = () => {
         {/* Tabela */}
         <AnimatedSection delay={200}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📊 O Ciclo do Burnout vs. O Ciclo da Liberdade</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display font-serif">📊 O Ciclo do Burnout vs. O Ciclo da Liberdade</h3>
             <div className="overflow-x-auto rounded-xl border border-border">
               <table className="w-full text-sm">
                 <thead>
@@ -108,14 +108,14 @@ const SectionBurnout = () => {
 
         {/* CTA */}
         <AnimatedSection delay={250}>
-          <div className="max-w-4xl mx-auto mb-16 p-8 rounded-2xl gradient-space relative overflow-hidden">
+          <div className="max-w-4xl mx-auto mb-16 p-4 sm:p-8 rounded-xl sm:rounded-2xl gradient-space relative overflow-hidden">
             <div className="absolute inset-0 bg-grid-dark opacity-20" />
             <div className="relative z-10">
-              <h3 className="text-xl font-bold text-white mb-4 font-display">🚀 Do Esgotamento à Excelência Clínica</h3>
+              <h3 className="text-xl font-bold text-white mb-4 font-display font-serif">🚀 Do Esgotamento à Excelência Clínica</h3>
               <p className="text-white/70 mb-6 leading-relaxed">
                 O Burnout rouba a sua capacidade de ser um médico brilhante. Enquanto você foca em se recuperar, a Drastikos constrói a sua "máquina de atração de pacientes" para que o seu retorno ao consultório seja focado em prazer, lucro e saúde.
               </p>
-              <Button onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 py-5 font-semibold group rounded-full">
+              <Button onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-4 sm:px-6 py-4 sm:py-5 text-xs sm:text-base font-semibold whitespace-normal h-auto leading-tight group rounded-full">
                 Falar com Estrategista Drastikos 💬
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
@@ -126,7 +126,7 @@ const SectionBurnout = () => {
         {/* Atalhos */}
         <AnimatedSection delay={300}>
           <div className="max-w-4xl mx-auto">
-            <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos Úteis para sua Recuperação</h3>
+            <h3 className="text-lg font-bold text-foreground mb-4 font-display font-serif">📌 Atalhos Úteis para sua Recuperação</h3>
             <div className="flex flex-wrap gap-3">
               {[
                 { label: "Podcast: Gestão de Tempo para Médicos: Ouvir Dicas", url: googleSearchUrl("Podcast gestão de tempo para médicos dicas") },

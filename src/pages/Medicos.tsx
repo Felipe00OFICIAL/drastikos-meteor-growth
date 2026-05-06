@@ -67,10 +67,10 @@ const Medicos = () => {
                 Marketing Médico Ético
               </div>
 
-              <h1 className="text-base sm:text-lg font-semibold text-white/70 mb-3 font-display tracking-wide uppercase">
+              <h1 className="text-base sm:text-lg font-semibold text-white/70 mb-3 font-display font-serif tracking-wide uppercase">
                 Marketing Digital para Médicos
               </h1>
-              <h2 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 font-display tracking-tight">
+              <h2 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-[1.15] mb-5 font-display font-serif tracking-tight">
                 Sua autoridade médica convertida em{" "}
                 <span className="gradient-text-gold">pacientes particulares.</span>
               </h2>
