@@ -12,7 +12,7 @@ const SectionIAMedicina = () => {
   };
 
   return (
-    <section className="py-20 sm:py-28 bg-muted/30">
+    <section className="py-12 sm:py-20 bg-muted/30">
       <div className="container mx-auto px-6 sm:px-8">
         <AnimatedSection>
           <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto mb-16">
@@ -24,7 +24,7 @@ const SectionIAMedicina = () => {
                 <Cpu className="w-4 h-4" />
                 IA na Medicina
               </div>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4 font-display font-serif">
                 Curso de atualização em <span className="gradient-text">IA na Medicina</span>
               </h2>
               <p className="text-muted-foreground leading-relaxed">
@@ -37,21 +37,21 @@ const SectionIAMedicina = () => {
         {/* O que aprender */}
         <AnimatedSection delay={100}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📍 O que um Médico deve aprender</h3>
-            <div className="grid sm:grid-cols-2 gap-4">
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display font-serif">📍 O que um Médico deve aprender</h3>
+            <div className="grid grid-cols-2 gap-3 sm:gap-4">
               {[
                 { num: "1", title: "IA Generativa na Prática Clínica", desc: "Como usar LLMs (como Gemini e ChatGPT) para suporte à decisão e resumos de prontuários." },
                 { num: "2", title: "IA em Diagnóstico por Imagem", desc: "Entenda como algoritmos auxiliam na triagem de exames e detecção precoce." },
                 { num: "3", title: "Prompt Engineering para Médicos", desc: "Como \"falar\" com a IA para obter respostas técnicas precisas e seguras." },
                 { num: "4", title: "Ética e LGPD na Era da IA", desc: "Onde os dados do paciente podem (e onde NÃO podem) ser processados por IAs." },
               ].map((item) => (
-                <div key={item.num} className="flex gap-4 p-4 rounded-xl border border-border bg-card">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center">
+                <div key={item.num} className="flex flex-col sm:flex-row gap-2 sm:gap-4 p-3 sm:p-4 rounded-xl border border-border bg-card">
+                  <div className="flex-shrink-0 w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-accent/10 flex items-center justify-center">
                     <span className="text-accent font-bold">{item.num}</span>
                   </div>
                   <div>
-                    <p className="font-semibold text-foreground">{item.title}</p>
-                    <p className="text-sm text-muted-foreground">{item.desc}</p>
+                    <p className="text-sm sm:text-base font-semibold text-foreground">{item.title}</p>
+                    <p className="text-xs sm:text-sm text-muted-foreground">{item.desc}</p>
                   </div>
                 </div>
               ))}
@@ -62,8 +62,8 @@ const SectionIAMedicina = () => {
         {/* Onde Estudar */}
         <AnimatedSection delay={150}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Onde Estudar (Fontes de Referência)</h3>
-            <div className="grid sm:grid-cols-2 gap-4">
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display font-serif"><img src={meteoroIcon} alt="" className="inline-block w-5 h-5 mr-1 align-middle" /> Onde Estudar (Fontes de Referência)</h3>
+            <div className="grid grid-cols-2 gap-3 sm:gap-4">
               {[
                 { label: "Einstein Educação (Israelita)", desc: "Pós e Cursos de IA na Saúde", url: googleSearchUrl("Einstein educação IA na saúde pós-graduação") },
                 { label: "PUC / FGV (Educação Executiva)", desc: "Cursos de Tecnologia e Gestão em Saúde", url: googleSearchUrl("PUC FGV cursos tecnologia gestão saúde") },
@@ -73,7 +73,7 @@ const SectionIAMedicina = () => {
                 <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-card transition-all duration-300 group">
                   <div>
                     <p className="font-semibold text-foreground group-hover:text-accent transition-colors">{link.label}</p>
-                    <p className="text-sm text-muted-foreground">{link.desc}</p>
+                    <p className="text-xs sm:text-sm text-muted-foreground">{link.desc}</p>
                   </div>
                   <ExternalLink className="w-4 h-4 text-muted-foreground group-hover:text-accent transition-colors flex-shrink-0" />
                 </a>
@@ -85,7 +85,7 @@ const SectionIAMedicina = () => {
         {/* Tabela */}
         <AnimatedSection delay={200}>
           <div className="max-w-4xl mx-auto mb-16">
-            <h3 className="text-xl font-bold text-foreground mb-6 font-display">📊 IA no Consultório: Antes vs. Depois</h3>
+            <h3 className="text-xl font-bold text-foreground mb-6 font-display font-serif">📊 IA no Consultório: Antes vs. Depois</h3>
             <div className="overflow-x-auto rounded-xl border border-border">
               <table className="w-full text-sm">
                 <thead>
@@ -108,14 +108,14 @@ const SectionIAMedicina = () => {
 
         {/* CTA */}
         <AnimatedSection delay={250}>
-          <div className="max-w-4xl mx-auto mb-16 p-8 rounded-2xl gradient-space relative overflow-hidden">
+          <div className="max-w-4xl mx-auto mb-16 p-4 sm:p-8 rounded-xl sm:rounded-2xl gradient-space relative overflow-hidden">
             <div className="absolute inset-0 bg-grid-dark opacity-20" />
             <div className="relative z-10">
-              <h3 className="text-xl font-bold text-white mb-4 font-display">🚀 Do Consultório Analógico à Referência Digital</h3>
+              <h3 className="text-xl font-bold text-white mb-4 font-display font-serif">🚀 Do Consultório Analógico à Referência Digital</h3>
               <p className="text-white/70 mb-6 leading-relaxed">
                 O médico atualizado em IA transmite muito mais confiança e modernidade. Enquanto você implementa IAs na sua prática clínica, a Drastikos implementa IA no seu funil de vendas, garantindo que você seja visto como o profissional de vanguarda que realmente é.
               </p>
-              <Button onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-6 py-5 font-semibold group rounded-full">
+              <Button onClick={handleCTA} className="gradient-cta text-white border-0 shadow-ignition hover:shadow-glow transition-all duration-300 px-4 sm:px-6 py-4 sm:py-5 text-xs sm:text-base font-semibold whitespace-normal h-auto leading-tight group rounded-full">
                 Falar com Estrategista Drastikos 💬
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
@@ -126,7 +126,7 @@ const SectionIAMedicina = () => {
         {/* Atalhos */}
         <AnimatedSection delay={300}>
           <div className="max-w-4xl mx-auto">
-            <h3 className="text-lg font-bold text-foreground mb-4 font-display">📌 Atalhos Úteis</h3>
+            <h3 className="text-lg font-bold text-foreground mb-4 font-display font-serif">📌 Atalhos Úteis</h3>
             <div className="flex flex-wrap gap-3">
               {[
                 { label: "Top 10 Ferramentas de IA para Médicos: Ver Lista Curada", url: googleSearchUrl("Top 10 ferramentas de IA para médicos lista") },
