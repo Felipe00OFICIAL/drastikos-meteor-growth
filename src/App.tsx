@@ -21,6 +21,7 @@ const Advogados = lazy(() => import("./pages/Advogados"));
 const Dentistas = lazy(() => import("./pages/Dentistas"));
 const Nutricionistas = lazy(() => import("./pages/Nutricionistas"));
 const Estetica = lazy(() => import("./pages/Estetica"));
+const Arquitetos = lazy(() => import("./pages/Arquitetos"));
 const Mei = lazy(() => import("./pages/Mei"));
 const Privacidade = lazy(() => import("./pages/Privacidade"));
 
@@ -54,6 +55,8 @@ const App = () =>
             <Route path="/nutricionistas/:anchor" element={<Nutricionistas />} />
             <Route path="/estetica" element={<Estetica />} />
             <Route path="/estetica/:anchor" element={<Estetica />} />
+            <Route path="/arquitetos" element={<Arquitetos />} />
+            <Route path="/arquitetos/:anchor" element={<Arquitetos />} />
             <Route path="/mei" element={<Mei />} />
             <Route path="/mei/:anchor" element={<Mei />} />
             <Route path="/servicos" element={<Services />} />
