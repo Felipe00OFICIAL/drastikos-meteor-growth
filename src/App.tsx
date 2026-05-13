@@ -55,6 +55,8 @@ const App = () =>
             <Route path="/nutricionistas/:anchor" element={<Nutricionistas />} />
             <Route path="/estetica" element={<Estetica />} />
             <Route path="/estetica/:anchor" element={<Estetica />} />
+            <Route path="/arquitetos" element={<Arquitetos />} />
+            <Route path="/arquitetos/:anchor" element={<Arquitetos />} />
             <Route path="/mei" element={<Mei />} />
             <Route path="/mei/:anchor" element={<Mei />} />
             <Route path="/servicos" element={<Services />} />
