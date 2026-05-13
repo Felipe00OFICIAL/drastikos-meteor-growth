@@ -20,7 +20,8 @@ const C = {
   tealSoft: "rgba(13,158,138,0.10)",
 };
 
-const HERO_IMG = "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1400&q=80";
+import heroTeam from "@/assets/mei/hero-team.jpg";
+const HERO_IMG = heroTeam;
 const TRANSF_IMG = "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=80";
 const CTA_IMG = "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1600&q=80";
 
