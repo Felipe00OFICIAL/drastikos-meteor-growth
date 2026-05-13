@@ -21,6 +21,7 @@ const Advogados = lazy(() => import("./pages/Advogados"));
 const Dentistas = lazy(() => import("./pages/Dentistas"));
 const Nutricionistas = lazy(() => import("./pages/Nutricionistas"));
 const Estetica = lazy(() => import("./pages/Estetica"));
+const Arquitetos = lazy(() => import("./pages/Arquitetos"));
 const Mei = lazy(() => import("./pages/Mei"));
 const Privacidade = lazy(() => import("./pages/Privacidade"));
 
