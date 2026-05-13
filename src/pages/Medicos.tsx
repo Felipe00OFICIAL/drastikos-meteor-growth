@@ -37,7 +37,7 @@ const Medicos = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <main className="min-h-screen bg-background">
       <SEO title="Marketing Digital para Médicos | Drastikos" description="Atraia pacientes particulares e construa autoridade médica no Instagram com estratégias de marketing dentro das normas do CFM." path="/medicos" />
       {/* Logo top bar */}
       <div className="absolute top-0 left-0 right-0 z-20 py-6 px-6 sm:px-12">
@@ -158,7 +158,7 @@ const Medicos = () => {
 
       <WhatsAppButton />
       <PromoPopup />
-    </div>
+    </main>
   );
 };
 

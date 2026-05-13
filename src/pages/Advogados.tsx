@@ -41,7 +41,7 @@ const Advogados = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <main className="min-h-screen bg-background">
       <SEO title="Marketing Digital para Advogados | Drastikos" description="Capte clientes qualificados para o seu escritório de advocacia com tráfego pago, branding jurídico e estratégias éticas alinhadas à OAB." path="/advogados" />
       <div className="absolute top-0 left-0 right-0 z-20 py-6 px-6 sm:px-12">
         <a href="https://www.drastikos.com.br" target="_blank" rel="noopener noreferrer">
@@ -147,7 +147,7 @@ const Advogados = () => {
 
       <WhatsAppButton />
       <PromoPopup />
-    </div>
+    </main>
   );
 };
 
