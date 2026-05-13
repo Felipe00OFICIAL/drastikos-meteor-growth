@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import SEO from "@/components/SEO";
 import HeroSection from "@/components/HeroSection";
 import SocialProofSection from "@/components/SocialProofSection";
 import WhatYouLookingFor from "@/components/WhatYouLookingFor";
@@ -10,6 +11,7 @@ import { AuroraBackground } from "@/components/ui/aurora-background";
 const Index = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
+      <SEO title="Drastikos | Agência de Marketing Digital com time completo por R$199/mês" description="Drastikos é a agência de marketing digital em São Paulo que entrega site, tráfego pago, social media e branding com um time completo a partir de R$199/mês." path="/" />
       <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
         <div />
       </AuroraBackground>

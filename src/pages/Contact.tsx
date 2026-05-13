@@ -1,4 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
+import SEO from "@/components/SEO";
 import { MessageCircle, Mail, Clock, Building2, Instagram, Facebook, Linkedin } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -9,6 +10,7 @@ import { AuroraBackground } from "@/components/ui/aurora-background";
 const Contact = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
+      <SEO title="Contato Drastikos | Fale com Nossa Agência de Marketing" description="Fale com a Drastikos pelo WhatsApp ou e-mail e receba uma consultoria estratégica gratuita para o seu negócio." path="/contato" />
       <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
         <div />
       </AuroraBackground>

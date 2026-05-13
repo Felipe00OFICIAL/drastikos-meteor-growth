@@ -1,4 +1,5 @@
 import { MessageCircle, Palette, Globe, Megaphone, Video, Compass, ArrowRight, ChevronRight } from "lucide-react";
+import SEO from "@/components/SEO";
 import PromoPopup from "@/components/PromoPopup";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
@@ -34,6 +35,7 @@ const Mei = () => {
 
   return (
     <div className="min-h-screen bg-background text-foreground overflow-hidden">
+      <SEO title="Marketing Digital para MEI e Pequenos Negócios | Drastikos" description="Pacotes de marketing digital sob medida para MEI: site, redes sociais e tráfego pago para vender mais sem complicação." path="/mei" />
       <header className="absolute top-0 left-0 right-0 z-50 py-6">
         <div className="container mx-auto px-4 flex justify-center">
           <Link to="/"><img src={logoWhite} alt="Drastikos" loading="eager" decoding="async" className="h-8" /></Link>
