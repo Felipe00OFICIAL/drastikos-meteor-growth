@@ -36,7 +36,7 @@ const About = () => {
             {/* Desktop: cards sobrepostos */}
             <div className="hidden md:flex absolute inset-0 items-center justify-center">
               <div className="container mx-auto px-4">
-                <div className="grid grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div className="grid grid-cols-3 gap-6 max-w-5xl xl:max-w-6xl 2xl:max-w-7xl mx-auto">
                   {[
                     { title: "Missão", text: "Democratizar o marketing digital de alta qualidade para empresas de todos os tamanhos" },
                     { title: "Visão", text: "Ser a maior e mais respeitada startup de marketing da América Latina até 2025" },

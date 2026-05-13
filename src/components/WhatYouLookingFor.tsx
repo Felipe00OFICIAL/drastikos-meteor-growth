@@ -18,7 +18,7 @@ interface BannerProps {
 }
 
 const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, imageLeft = false }: BannerProps) => (
-  <div className="relative rounded-2xl overflow-hidden mb-6 max-w-6xl mx-auto border border-foreground/10">
+  <div className="relative rounded-2xl overflow-hidden mb-6 max-w-6xl xl:max-w-7xl 2xl:max-w-[1400px] mx-auto border border-foreground/10">
     <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-0">
       <div className={`relative w-full aspect-[4/3] md:aspect-auto md:h-full ${imageLeft ? "md:order-1" : "md:order-2"}`}>
         <OptimizedImage

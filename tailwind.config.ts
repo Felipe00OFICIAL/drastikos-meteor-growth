@@ -14,10 +14,14 @@ export default {
 			center: true,
 			padding: '2rem',
 			screens: {
-				'2xl': '1400px'
+				'2xl': '1536px',
+				'3xl': '1720px'
 			}
 		},
 		extend: {
+			screens: {
+				'3xl': '1700px'
+			},
 			fontFamily: {
 				sans: ['Montserrat', 'Inter', 'system-ui', 'sans-serif'],
 				display: ['Montserrat', 'Inter', 'sans-serif'],

@@ -52,7 +52,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
           className={slideClass(statsAnim.isVisible)}
           style={{ transitionDelay: "150ms" }}
         >
-          <div className="grid grid-cols-3 gap-2 sm:gap-8 lg:gap-16 max-w-4xl mx-auto">
+          <div className="grid grid-cols-3 gap-2 sm:gap-8 lg:gap-16 max-w-4xl xl:max-w-5xl 2xl:max-w-6xl mx-auto">
             {stats.map((stat, index) => (
               <div key={index} className="text-center">
                 <div className="text-2xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-1 sm:mb-2 font-display tracking-tight">
@@ -75,7 +75,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
             className={slideClass(nichesGrid.isVisible)}
             style={{ transitionDelay: "150ms" }}
           >
-            <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:justify-center gap-2 sm:gap-4 max-w-xs sm:max-w-3xl mx-auto">
+            <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:justify-center gap-2 sm:gap-4 max-w-xs sm:max-w-3xl xl:max-w-5xl mx-auto">
               {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas", "MEIs no Geral"].map((item) => (
                 <div key={item} className="px-2 py-1.5 sm:px-6 sm:py-3 rounded-lg bg-foreground/5 border border-foreground/10 flex items-center justify-center">
                   <span className="font-semibold text-[0.7rem] sm:text-base text-accent">{item}</span>
