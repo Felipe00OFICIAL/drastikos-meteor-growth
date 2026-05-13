@@ -52,7 +52,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
           className={slideClass(statsAnim.isVisible)}
           style={{ transitionDelay: "150ms" }}
         >
-          <div className="grid grid-cols-3 gap-2 sm:gap-8 lg:gap-16 max-w-4xl mx-auto">
+          <div className="grid grid-cols-3 gap-2 sm:gap-8 lg:gap-16 max-w-4xl xl:max-w-5xl 2xl:max-w-6xl mx-auto">
             {stats.map((stat, index) => (
               <div key={index} className="text-center">
                 <div className="text-2xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-1 sm:mb-2 font-display tracking-tight">
