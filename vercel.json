@@ -5,6 +5,7 @@
     { "source": "/dentistas", "destination": "https://lp.drastikos.com.br/dentistas", "permanent": false },
     { "source": "/nutricionistas", "destination": "https://lp.drastikos.com.br/nutricionistas", "permanent": false },
     { "source": "/estetica", "destination": "https://lp.drastikos.com.br/estetica", "permanent": false },
+    { "source": "/arquitetos", "destination": "https://lp.drastikos.com.br/arquitetos", "permanent": false },
     { "source": "/mei", "destination": "https://lp.drastikos.com.br/mei", "permanent": false }
   ]
 }
