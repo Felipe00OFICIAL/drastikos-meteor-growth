@@ -1,0 +1,27 @@
+# Drastikos
+
+> Agência de marketing digital em São Paulo: tráfego pago, social media, branding e sites com time completo a partir de R$199/mês.
+
+A Drastikos é uma agência premium especializada em impulsionar negócios com estratégias de marketing digital, criação de sites, gestão de redes sociais, branding e tráfego pago. Atendemos nichos como médicos, advogados, dentistas, nutricionistas, clínicas de estética e MEIs.
+
+## Pages
+
+- [Home](/): Visão geral da agência, planos e diferenciais.
+- [Sobre](/sobre): Quem somos, missão e abordagem da Drastikos.
+- [Serviços](/servicos): Site personalizado, branding, gestão de redes sociais e tráfego pago.
+- [Planos e Preços](/precos): Pacotes Gold, Diamante e Safira a partir de R$199/mês.
+- [Portfólio](/portfolio): Cases e setores atendidos.
+- [Contato](/contato): Fale com a equipe via WhatsApp e e-mail.
+
+## Niche Landing Pages
+
+- [Médicos](/medicos): Marketing digital para médicos dentro das normas do CFM.
+- [Advogados](/advogados): Captação ética de clientes para escritórios de advocacia.
+- [Dentistas](/dentistas): Estratégias para lotar a agenda de consultórios odontológicos.
+- [Nutricionistas](/nutricionistas): Pacientes particulares de alto ticket para nutricionistas.
+- [Clínicas de Estética](/estetica): Pacientes premium para harmonização e procedimentos estéticos.
+- [MEI](/mei): Marketing digital sob medida para microempreendedores.
+
+## Optional
+
+- [Política de Privacidade](/privacidade): Tratamento de dados em conformidade com a LGPD.
