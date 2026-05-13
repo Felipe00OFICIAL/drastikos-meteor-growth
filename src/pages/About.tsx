@@ -22,6 +22,7 @@ const About = () => {
       </AuroraBackground>
       <div className="relative z-10">
         <Header />
+        <main>
 
         <section className="pt-16 pb-4">
           <div className="container mx-auto px-4">
@@ -85,6 +86,7 @@ const About = () => {
             </div>
           </div>
         </section>
+        </main>
 
         <Footer />
       </div>
