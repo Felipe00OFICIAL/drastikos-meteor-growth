@@ -133,8 +133,12 @@ const HeroSection = () => {
                 <img
                   src={slide.src}
                   alt={`Serviço Drastikos ${i}`}
+                  width={1920}
+                  height={1080}
                   className="max-w-full max-h-full w-auto h-auto object-contain"
-                  loading={i <= 1 ? "eager" : "lazy"}
+                  loading={i === 0 ? "eager" : "lazy"}
+                  fetchPriority={i === 0 ? "high" : "auto"}
+                  decoding={i === 0 ? "sync" : "async"}
                   onError={(e) => console.error("Hero img falhou:", slide.src, e)}
                 />
               </div>
