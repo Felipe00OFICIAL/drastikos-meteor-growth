@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
 import { Progress } from "@/components/ui/progress";
 import { Cross, Scale, Smile, Compass, Leaf, User, Briefcase, Instagram } from "lucide-react";
@@ -19,6 +20,7 @@ const sectors = [
 const Portfolio = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
+      <SEO title="Portfólio Drastikos | Cases de Marketing Digital" description="Veja cases reais de clientes Drastikos em saúde, jurídico, estética e mais — resultados concretos em tráfego pago e branding." path="/portfolio" />
       <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
         <div />
       </AuroraBackground>

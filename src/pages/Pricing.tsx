@@ -1,4 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Check } from "lucide-react";
@@ -14,6 +15,7 @@ const Pricing = () => {
 
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
+      <SEO title="Planos e Preços | Drastikos Marketing Digital" description="Planos de marketing digital a partir de R$199/mês com time completo: gestão de redes sociais, tráfego pago, branding e site." path="/precos" />
       <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
         <div />
       </AuroraBackground>

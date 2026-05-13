@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -25,6 +26,7 @@ const Privacidade = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO title="Política de Privacidade | Drastikos" description="Política de privacidade da Drastikos: como coletamos, tratamos e protegemos seus dados em conformidade com a LGPD." path="/privacidade" />
       <Header />
 
       <main className="pt-24 pb-16">

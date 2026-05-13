@@ -1,4 +1,5 @@
 import { ArrowRight, ShieldCheck, Users, Filter, Search, GitBranch, BarChart3, Scale } from "lucide-react";
+import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -41,6 +42,7 @@ const Advogados = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO title="Marketing Digital para Advogados | Drastikos" description="Capte clientes qualificados para o seu escritório de advocacia com tráfego pago, branding jurídico e estratégias éticas alinhadas à OAB." path="/advogados" />
       <div className="absolute top-0 left-0 right-0 z-20 py-6 px-6 sm:px-12">
         <a href="https://www.drastikos.com.br" target="_blank" rel="noopener noreferrer">
           <img src={logoWhite} alt="Drastikos" loading="eager" decoding="async" className="h-8 hover:opacity-80 transition-opacity" />
