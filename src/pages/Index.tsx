@@ -17,17 +17,19 @@ const Index = () => {
       </AuroraBackground>
       <div className="relative z-10">
         <Header />
-        <HeroSection />
-        <div className="py-4 px-0">
-          <SocialProofSection className="mx-[54px]" />
-        </div>
-        <div className="py-4">
-          <WhatYouLookingFor />
-        </div>
-        <div className="py-4">
-          <SolutionsGrid />
-        </div>
-        <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
+        <main>
+          <HeroSection />
+          <div className="py-4 px-0">
+            <SocialProofSection className="mx-[54px]" />
+          </div>
+          <div className="py-4">
+            <WhatYouLookingFor />
+          </div>
+          <div className="py-4">
+            <SolutionsGrid />
+          </div>
+          <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
+        </main>
         <Footer />
       </div>
     </div>
