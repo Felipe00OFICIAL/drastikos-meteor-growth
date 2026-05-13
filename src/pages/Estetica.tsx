@@ -142,22 +142,7 @@ const Estetica = () => {
         .radial-cta{background: radial-gradient(80% 60% at 50% 40%, rgba(45,212,191,.18), transparent 60%), ${C.cream};}
       `}</style>
 
-      {/* NAVBAR */}
-      <nav className="fixed top-0 left-0 right-0 z-40 backdrop-blur-md" style={{ background: "rgba(250,248,244,0.72)", borderBottom: `1px solid ${C.border}` }}>
-        <div className="container mx-auto px-6 sm:px-8 h-16 flex items-center justify-between">
-          <a href="https://www.drastikos.com.br" target="_blank" rel="noopener noreferrer" className="font-display text-xl tracking-wide" style={{ color: C.ink }}>
-            DRASTIKOS
-          </a>
-          <a href={waLink("Olá! Quero o diagnóstico gratuito da minha clínica de estética.")} target="_blank" rel="noopener noreferrer"
-            className="px-5 py-2.5 rounded-full text-sm font-medium transition-colors"
-            style={{ background: C.ink, color: C.cream }}
-            onMouseEnter={(e) => { (e.currentTarget.style.background = C.tealDark); }}
-            onMouseLeave={(e) => { (e.currentTarget.style.background = C.ink); }}
-          >
-            Diagnóstico gratuito →
-          </a>
-        </div>
-      </nav>
+      <Header />
 
       {/* HERO */}
       <section className="pt-28 pb-20 sm:pt-36 sm:pb-28">
