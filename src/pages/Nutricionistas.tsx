@@ -39,7 +39,7 @@ const Nutricionistas = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <main className="min-h-screen bg-background">
       <SEO title="Marketing Digital para Nutricionistas | Drastikos" description="Conquiste pacientes particulares de alto ticket e posicione sua autoridade como nutricionista com tráfego pago e branding profissional." path="/nutricionistas" />
       <div className="absolute top-0 left-0 right-0 z-20 py-6 px-6 sm:px-12">
         <a href="https://www.drastikos.com.br" target="_blank" rel="noopener noreferrer">
@@ -140,7 +140,7 @@ const Nutricionistas = () => {
 
       <WhatsAppButton />
       <PromoPopup />
-    </div>
+    </main>
   );
 };
 

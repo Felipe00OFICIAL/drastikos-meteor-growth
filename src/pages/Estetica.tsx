@@ -36,7 +36,7 @@ const Estetica = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <main className="min-h-screen bg-background">
       <SEO title="Marketing Digital para Clínicas de Estética | Drastikos" description="Encha sua clínica de estética com pacientes de alto padrão para harmonização, bioestimuladores e procedimentos premium." path="/estetica" />
       <div className="absolute top-0 left-0 right-0 z-20 py-6 px-6 sm:px-12">
         <a href="https://www.drastikos.com.br" target="_blank" rel="noopener noreferrer">
@@ -133,7 +133,7 @@ const Estetica = () => {
 
       <WhatsAppButton />
       <PromoPopup />
-    </div>
+    </main>
   );
 };
 

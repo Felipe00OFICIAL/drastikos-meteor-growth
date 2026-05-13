@@ -36,7 +36,7 @@ const Dentistas = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <main className="min-h-screen bg-background">
       <SEO title="Marketing Digital para Dentistas | Drastikos" description="Lote a agenda do seu consultório odontológico com tráfego pago, branding e estratégias para vender protocolos, facetas e implantes." path="/dentistas" />
       <div className="absolute top-0 left-0 right-0 z-20 py-6 px-6 sm:px-12">
         <a href="https://www.drastikos.com.br" target="_blank" rel="noopener noreferrer">
@@ -133,7 +133,7 @@ const Dentistas = () => {
 
       <WhatsAppButton />
       <PromoPopup />
-    </div>
+    </main>
   );
 };
 
