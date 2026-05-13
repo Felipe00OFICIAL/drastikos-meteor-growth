@@ -27,7 +27,7 @@ const Pricing = () => {
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">Soluções personalizadas para cada necessidade da sua empresa</p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6 max-w-7xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-6 max-w-7xl 2xl:max-w-[1500px] mx-auto">
             <Card className="relative border-2 bg-background/80 backdrop-blur-sm">
               <Badge className="absolute -top-3 left-6 bg-red-600 hover:bg-red-700">Promoção</Badge>
               <CardHeader className="text-center pb-8">
