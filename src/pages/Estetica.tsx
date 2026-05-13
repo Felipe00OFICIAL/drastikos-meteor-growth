@@ -1,10 +1,10 @@
 import { useEffect, useRef } from "react";
 import { ArrowRight, Check, MessageCircle, ChevronDown, Sparkles, X } from "lucide-react";
 import SEO from "@/components/SEO";
+import Header from "@/components/Header";
 import { Button } from "@/components/ui/button";
 import PromoPopup from "@/components/PromoPopup";
 import WhatsAppButton from "@/components/WhatsAppButton";
-import logoWhite from "@/assets/logo-white.png";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
