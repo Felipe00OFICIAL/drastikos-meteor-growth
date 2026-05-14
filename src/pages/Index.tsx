@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import SEO from "@/components/SEO";
 import HeroSection from "@/components/HeroSection";
 import SocialProofSection from "@/components/SocialProofSection";
+import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import WhatYouLookingFor from "@/components/WhatYouLookingFor";
 import SolutionsGrid from "@/components/SolutionsGrid";
 import CTASection from "@/components/CTASection";
@@ -25,6 +26,7 @@ const Index = () => {
           <div className="py-4">
             <WhatYouLookingFor />
           </div>
+          <TestimonialsCarousel />
           <div className="py-4">
             <SolutionsGrid />
           </div>
