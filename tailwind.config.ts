@@ -186,7 +186,7 @@ export default {
 				'glow-pulse': 'glow-pulse 3s ease-in-out infinite',
 				'ignition': 'ignition 2s ease-in-out infinite',
 				'aurora': 'aurora 60s linear infinite',
-				'marquee': 'marquee 60s linear infinite'
+				'marquee': 'marquee 120s linear infinite'
 			}
 		}
 	},
