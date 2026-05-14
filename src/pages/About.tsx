@@ -3,7 +3,7 @@ import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
 import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
-import ImpactTimeline from "@/components/ImpactTimeline";
+
 import { AuroraBackground } from "@/components/ui/aurora-background";
 
 const About = () => {
@@ -56,8 +56,6 @@ const About = () => {
             </div>
           </div>
         </section>
-
-        <ImpactTimeline />
 
         <section className="py-8 sm:py-16">
           <div className="container mx-auto px-4">
