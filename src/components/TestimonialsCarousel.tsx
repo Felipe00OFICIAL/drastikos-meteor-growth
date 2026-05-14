@@ -78,7 +78,7 @@ const TestimonialsCarousel = () => {
         <div className="text-center">
           <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground font-display flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-3">
             <span>O que dizem nossos</span>
-            <span className="text-accent">Clientes</span>
+            <span className="text-accent">Clientes ou Pacientes</span>
           </h2>
         </div>
       </div>
