@@ -39,7 +39,7 @@ const About = () => {
                 <div className="grid grid-cols-3 gap-6 max-w-5xl xl:max-w-6xl 2xl:max-w-7xl mx-auto">
                   {[
                     { title: "Missão", text: "Democratizar o Marketing Digital de Alta Qualidade para Todos." },
-                    { title: "Visão", text: "Ser a maior e mais respeitada startup de marketing da América Latina até 2025" },
+                    { title: "Visão", text: "Ser a Maior Startup de Marketing Digital da América Latina até 2030." },
                     { title: "Compromissos", text: "Resultados mensuráveis, transparência total e relacionamento duradouro com nossos clientes" },
                   ].map((item, index) => (
                     <div key={index} className="text-center p-8 rounded-2xl bg-background/80 border border-border">
