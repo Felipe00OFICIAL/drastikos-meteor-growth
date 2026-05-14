@@ -23,10 +23,10 @@ const Index = () => {
           <div className="py-4 px-0">
             <SocialProofSection className="mx-[54px]" />
           </div>
-          <TestimonialsCarousel />
           <div className="py-4">
             <WhatYouLookingFor />
           </div>
+          <TestimonialsCarousel />
           <div className="py-4">
             <SolutionsGrid />
           </div>
