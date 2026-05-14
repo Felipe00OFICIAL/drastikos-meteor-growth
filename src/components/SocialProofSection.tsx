@@ -67,7 +67,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
         <div className="mt-6 sm:mt-8 text-center">
           <div ref={nichesHeading.ref} className={slideClass(nichesHeading.isVisible)}>
             <h2 className="text-sm sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-8 font-display">
-              Especialista em marketing digital para:
+              Equipe de especialistas segmentada para:
             </h2>
           </div>
           <div
