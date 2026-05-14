@@ -169,6 +169,10 @@ export default {
 		'aurora': {
 			from: { backgroundPosition: '50% 50%, 50% 50%' },
 			to: { backgroundPosition: '350% 50%, 350% 50%' }
+		},
+		'marquee': {
+			'0%': { transform: 'translateX(0)' },
+			'100%': { transform: 'translateX(-50%)' }
 		}
 			},
 			animation: {
@@ -181,7 +185,8 @@ export default {
 				'float': 'float 6s ease-in-out infinite',
 				'glow-pulse': 'glow-pulse 3s ease-in-out infinite',
 				'ignition': 'ignition 2s ease-in-out infinite',
-				'aurora': 'aurora 60s linear infinite'
+				'aurora': 'aurora 60s linear infinite',
+				'marquee': 'marquee 60s linear infinite'
 			}
 		}
 	},
