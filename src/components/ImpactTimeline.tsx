@@ -42,10 +42,6 @@ const ImpactTimeline = () => {
   return (
     <section className="pt-4 pb-16 md:pt-6 md:pb-20 bg-white">
       <div className="container mx-auto px-4">
-        <h2 className="text-2xl md:text-3xl font-bold text-center text-foreground mb-12">
-          Marcos de Impacto
-        </h2>
-
         {/* Vertical timeline */}
         <div className="relative max-w-md mx-auto">
           {/* Vertical line */}
