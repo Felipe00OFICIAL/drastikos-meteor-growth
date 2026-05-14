@@ -11,7 +11,7 @@ const SolutionsGrid = () => {
   const solutions = [
     {
       id: 1,
-      title: "Atraia mais Clientes",
+      title: "Atraia mais Clientes ou Pacientes",
       imageUrl: geracaoLeadsBg,
       description: "Capture leads qualificados com landing pages otimizadas, Campanhas de captação e automação de marketing.",
     },

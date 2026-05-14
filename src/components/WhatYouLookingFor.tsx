@@ -61,7 +61,7 @@ const WhatYouLookingFor = () => {
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-3">
             <span>Você procura mais</span>
-            <span className="text-accent">Clientes</span>
+            <span className="text-accent">Clientes ou Pacientes</span>
             <span>?</span>
           </h2>
         </div>
