@@ -39,7 +39,7 @@ const checklist = [
 ];
 
 const depoimentos = [
-  { quote: "Em 45 dias com a Drastikos, meu Google Meu Negócio começou a gerar em média 3 consultas novas por semana. Só de clientes que nunca me conheciam antes.", name: "Dr. Rafael M.", area: "Direito Trabalhista · SP", initial: "R" },
+  { quote: "Em 45 dias com a Drastikos, começou a gerar em média 3 novos clientes por semana. E só de clientes que nunca me conheciam antes.", name: "Dr. Rafael M.", area: "Direito Trabalhista · SP", initial: "R" },
   { quote: "Tinha medo de fazer marketing e infringir a OAB. A Drastikos cuidou de tudo dentro do Provimento 205/21. Hoje tenho Instagram ativo e clientes chegando.", name: "Dra. Ana L.", area: "Direito de Família · SP", initial: "A" },
   { quote: "Dobrei meus honorários médios porque agora o cliente já chega me vendo como especialista. A qualidade dos casos mudou completamente.", name: "Dr. Carlos V.", area: "Direito Tributário · SP", initial: "C" },
 ];
