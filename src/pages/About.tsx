@@ -25,33 +25,22 @@ const About = () => {
         <main>
 
         <section className="pt-16 pb-4">
-          <div className="container mx-auto px-4">
-            <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 flex flex-wrap items-baseline justify-center gap-x-3">
-              <span className="text-foreground">Nossa</span>
-              <span className="text-accent">Jornada</span>
-            </h2>
-          </div>
-          <div className="relative w-full">
-            <OptimizedImage src={nossaJornadaBg} alt="Nossa Jornada Drastikos" placeholderColor="hsl(0 0% 95%)" className="w-full object-contain" containerClassName="w-full" />
-            {/* Desktop: cards sobrepostos */}
-            <div className="hidden md:flex absolute inset-0 items-center justify-center">
-              <div className="container mx-auto px-4">
-                <div className="grid grid-cols-3 gap-6 max-w-5xl xl:max-w-6xl 2xl:max-w-7xl mx-auto">
-                  {[
-                    { title: "Missão", text: "Democratizar o Marketing Digital de Alta Qualidade para Todos." },
-                    { title: "Visão", text: "Ser a Maior Startup de Marketing Digital da América Latina até 2030." },
-                    { title: "Compromissos", text: "Resultados Mensuráveis, Transparência Total e Relacionamento Duradouro com Nossos Clientes" },
-                  ].map((item, index) => (
-                    <div key={index} className="text-center p-8 rounded-2xl bg-background/80 border border-border">
-                      <h3 className="text-2xl font-bold text-accent mb-3">{item.title}</h3>
-                      <p className="text-base leading-relaxed text-foreground">{item.text}</p>
-                    </div>
-                  ))}
+          {/* Desktop: cards */}
+          <div className="hidden md:block container mx-auto px-4">
+            <div className="grid grid-cols-3 gap-6 max-w-5xl xl:max-w-6xl 2xl:max-w-7xl mx-auto">
+              {[
+                { title: "Missão", text: "Democratizar o Marketing Digital de Alta Qualidade para Todos." },
+                { title: "Visão", text: "Ser a Maior Startup de Marketing Digital da América Latina até 2030." },
+                { title: "Compromissos", text: "Resultados Mensuráveis, Transparência Total e Relacionamento Duradouro com Nossos Clientes" },
+              ].map((item, index) => (
+                <div key={index} className="text-center p-8 rounded-2xl bg-background/80 border border-border">
+                  <h3 className="text-2xl font-bold text-accent mb-3">{item.title}</h3>
+                  <p className="text-base leading-relaxed text-foreground">{item.text}</p>
                 </div>
-              </div>
+              ))}
             </div>
           </div>
-          {/* Mobile: cards abaixo da foto, lado a lado */}
+          {/* Mobile: cards lado a lado */}
           <div className="md:hidden container mx-auto px-3 mt-4">
             <div className="grid grid-cols-3 gap-2">
               {[
