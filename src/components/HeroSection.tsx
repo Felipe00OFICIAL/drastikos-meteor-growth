@@ -122,7 +122,7 @@ const HeroSection = () => {
                       <div className="flex flex-wrap gap-x-4 gap-y-1 text-white/60 text-xs">
                         <span className="whitespace-nowrap">✓ Sem compromisso</span>
                         <span className="whitespace-nowrap">✓ Resposta em 24h</span>
-                        <span className="whitespace-nowrap">✓ +150 clientes</span>
+                        <span className="whitespace-nowrap">✓ +150 clientes ou pacientes</span>
                       </div>
                     </div>
                   </div>
