@@ -1,13 +1,4 @@
-import { useRef } from "react";
-import Autoplay from "embla-carousel-autoplay";
 import { Star, Quote } from "lucide-react";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "@/components/ui/carousel";
 
 interface Testimonial {
   quote: string;
@@ -55,55 +46,57 @@ const testimonials: Testimonial[] = [
   },
 ];
 
+const TestimonialCard = ({ t }: { t: Testimonial }) => (
+  <div className="w-[320px] sm:w-[380px] shrink-0 bg-card border border-border rounded-2xl p-6 flex flex-col shadow-sm mx-3">
+    <Quote className="w-7 h-7 text-accent mb-4" />
+    <div className="flex gap-1 mb-3">
+      {Array.from({ length: 5 }).map((_, idx) => (
+        <Star key={idx} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
+      ))}
+    </div>
+    <p className="text-foreground/90 italic text-sm sm:text-base leading-relaxed flex-1">
+      {t.quote}
+    </p>
+    <div className="border-t border-border mt-5 pt-4 flex items-center gap-3">
+      <div className="w-10 h-10 rounded-full bg-gradient-to-br from-accent to-primary flex items-center justify-center text-white font-bold">
+        {t.initial}
+      </div>
+      <div>
+        <div className="font-semibold text-foreground text-sm">{t.name}</div>
+        <div className="text-muted-foreground text-xs">{t.area}</div>
+      </div>
+    </div>
+  </div>
+);
+
 const TestimonialsCarousel = () => {
-  const autoplay = useRef(
-    Autoplay({ delay: 4000, stopOnInteraction: false, stopOnMouseEnter: true })
-  );
+  const loop = [...testimonials, ...testimonials];
 
   return (
-    <section className="py-8 sm:py-12 relative">
-      <div className="container mx-auto px-4 sm:px-6">
-        <div className="text-center mb-8">
+    <section className="py-8 sm:py-12 relative overflow-hidden">
+      <div className="container mx-auto px-4 sm:px-6 mb-8">
+        <div className="text-center">
           <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground font-display flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-3">
             <span>O que dizem nossos</span>
             <span className="text-accent">Clientes</span>
           </h2>
         </div>
+      </div>
 
-        <Carousel
-          opts={{ align: "start", loop: true }}
-          plugins={[autoplay.current]}
-          className="max-w-6xl mx-auto px-10 sm:px-14"
-        >
-          <CarouselContent>
-            {testimonials.map((t, i) => (
-              <CarouselItem key={i} className="sm:basis-1/2 lg:basis-1/3">
-                <div className="h-full bg-card border border-border rounded-2xl p-6 flex flex-col shadow-sm">
-                  <Quote className="w-7 h-7 text-accent mb-4" />
-                  <div className="flex gap-1 mb-3">
-                    {Array.from({ length: 5 }).map((_, idx) => (
-                      <Star key={idx} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-                    ))}
-                  </div>
-                  <p className="text-foreground/90 italic text-sm sm:text-base leading-relaxed flex-1">
-                    {t.quote}
-                  </p>
-                  <div className="border-t border-border mt-5 pt-4 flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-full bg-gradient-to-br from-accent to-primary flex items-center justify-center text-white font-bold">
-                      {t.initial}
-                    </div>
-                    <div>
-                      <div className="font-semibold text-foreground text-sm">{t.name}</div>
-                      <div className="text-muted-foreground text-xs">{t.area}</div>
-                    </div>
-                  </div>
-                </div>
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <CarouselPrevious className="left-0 sm:left-2" />
-          <CarouselNext className="right-0 sm:right-2" />
-        </Carousel>
+      <div
+        className="relative group"
+        style={{
+          maskImage:
+            "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
+          WebkitMaskImage:
+            "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
+        }}
+      >
+        <div className="flex w-max animate-marquee group-hover:[animation-play-state:paused]">
+          {loop.map((t, i) => (
+            <TestimonialCard key={i} t={t} />
+          ))}
+        </div>
       </div>
     </section>
   );
