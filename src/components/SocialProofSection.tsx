@@ -21,7 +21,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
   const stats = [
     { value: 10, label: "Estados Atendidos" },
     { value: 300, label: "Projetos Entregues" },
-    { value: 150, label: "Clientes Satisfeitos" },
+    { value: 150, label: "Clientes ou Pacientes Satisfeitos" },
   ];
 
   const heading = useScrollAnimation(0.15);
