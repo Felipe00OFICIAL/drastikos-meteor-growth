@@ -28,7 +28,7 @@ const solucoes = [
   { n: "02", title: "Instagram de Autoridade Clínica", text: "Conteúdo que mostra resultado, tecnologia e cuidado — posicionando você como referência antes da consulta." },
   { n: "03", title: "Google Meu Negócio Otimizado", text: "Apareça no Maps para quem busca dentista perto de você. Avaliações, fotos e perfil que converte visita em agendamento." },
   { n: "04", title: "Landing Page de Alta Conversão", text: "Página focada em implante e estética que qualifica o lead — chegando na cadeira já decidido a fechar." },
-  { n: "05", title: "Script de Vendas para Secretária", text: "Sua recepção aprende a responder o WhatsApp, contornar objeções de preço e agendar pacientes de alto valor." },
+  { n: "05", title: "Script de Clientes para Secretária", text: "Sua recepção aprende a responder o WhatsApp, contornar objeções de preço e agendar pacientes de alto valor." },
 ];
 
 const checklist = [
