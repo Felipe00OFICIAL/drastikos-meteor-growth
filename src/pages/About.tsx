@@ -24,7 +24,23 @@ const About = () => {
         <Header />
         <main>
 
-        <section className="pt-16 pb-4">
+        <section className="pt-16 pb-8">
+          <div className="container mx-auto px-4">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-6 sm:mb-10 text-foreground">
+              Nossa História
+            </h2>
+            <div className="max-w-5xl mx-auto rounded-2xl overflow-hidden border border-border bg-white">
+              <img
+                src={nossaHistoria}
+                alt="Linha do tempo da Drastikos: marcos de 2019 a 2026"
+                className="w-full h-auto"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </section>
+
+        <section className="pt-8 pb-4">
           <div className="container mx-auto px-4">
             <h2 className="text-[clamp(0.95rem,4.8vw,1.5rem)] sm:text-3xl md:text-4xl font-bold text-center mb-6 sm:mb-16 flex flex-nowrap items-baseline justify-center gap-x-1.5 sm:gap-x-3 whitespace-nowrap">
               <span className="text-foreground">Autoridade de Quem</span>
