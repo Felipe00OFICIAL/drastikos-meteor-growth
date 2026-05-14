@@ -1,8 +1,8 @@
 import Header from "@/components/Header";
 import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
-import nossaJornadaBg from "@/assets/nossa-jornada-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
+import nossaHistoria from "@/assets/nossa-historia.jpg";
 
 import { AuroraBackground } from "@/components/ui/aurora-background";
 
