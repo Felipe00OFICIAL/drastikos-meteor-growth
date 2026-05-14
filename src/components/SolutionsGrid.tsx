@@ -32,7 +32,7 @@ const SolutionsGrid = () => {
       id: 4,
       title: "Tecnologia & Web",
       imageUrl: tecnologiaWebBg,
-      description: "Sites responsivos, E-commerces completos, aplicativos web e integrações com APIs modernas.",
+      description: "Sites responsivos, E-commerces completos, Aplicativos web e integrações com APIs modernas.",
     },
   ];
 
