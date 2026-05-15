@@ -10,7 +10,7 @@ import imgEscritorio from "@/assets/advogados/escritorio.webp";
 import imgBiblioteca from "@/assets/advogados/biblioteca.webp";
 import imgReuniao from "@/assets/advogados/reuniao.webp";
 
-const WHATSAPP_BASE = "https://wa.me/5511941651483";
+const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
 
 const dores = [

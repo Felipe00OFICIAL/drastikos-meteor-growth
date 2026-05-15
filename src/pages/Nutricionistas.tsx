@@ -7,7 +7,7 @@ import PromoPopup from "@/components/PromoPopup";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import logoWhite from "@/assets/logo-white.png";
 
-const WHATSAPP_BASE = "https://wa.me/5511941651483";
+const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
 
 // Palette (page-scoped warm cream)
