@@ -7,6 +7,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { openWhatsApp } from "@/lib/tracking";
 import { AuroraBackground } from "@/components/ui/aurora-background";
+import precosAvulsos from "@/assets/precos-avulsos.png";
 
 const Pricing = () => {
   const goldFeatures = ["BRANDING COMPLETO: Identidade visual, posicionamento, arquitetura, gestão de reputação, comunicação, branding digital, experiência do cliente e branding de serviços", "SITE PROFISSIONAL: Responsivo, conectado ao Google, links diretos para WhatsApp e redes sociais, layout personalizado, sem manutenção", "REDES SOCIAIS: Otimização, orientação estratégica de posts, estratégia individualizada e 20 artes para posts e campanhas", "CONSULTORIA ESTRATÉGICA: Planejamento de campanhas, scripts para Facebook e Google, indicação de softwares e prospecção, material em PDF", "NOVIDADE: Orientação para Registro de Marca"];
@@ -75,6 +76,20 @@ const Pricing = () => {
           <div className="text-center mt-16">
             <p className="text-muted-foreground mb-6">Ainda tem dúvidas? Fale com nossos especialistas</p>
             <Button variant="outline" size="lg">Agendar Consultoria Gratuita</Button>
+          </div>
+
+          <div className="text-center mt-20">
+            <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-8 font-display">
+              Investimento <span className="text-accent">personalizado</span>
+            </h2>
+            <div className="max-w-3xl mx-auto">
+              <img
+                src={precosAvulsos}
+                alt="Tabela de preços avulsos da Drastikos: Branding, Site, Artes, Gestão de Redes, Consultoria e mais"
+                className="w-full h-auto rounded-2xl shadow-lg border border-foreground/10"
+                loading="lazy"
+              />
+            </div>
           </div>
         </main>
         <Footer />
