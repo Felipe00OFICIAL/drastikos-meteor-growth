@@ -63,7 +63,7 @@ const Footer = () => {
             </h3>
             <ul className="space-y-4">
               <li className="flex items-center gap-3 text-white/80 dark:text-black/80 text-sm"><Mail className="w-5 h-5 text-accent flex-shrink-0" /><span className="break-all">contato@drastikos.com.br</span></li>
-              <li className="flex items-center gap-3 text-white/80 dark:text-black/80 text-sm"><Phone className="w-5 h-5 text-accent flex-shrink-0" /><span>+55 (11) 9.8543-9284</span></li>
+              <li className="flex items-center gap-3 text-white/80 dark:text-black/80 text-sm"><Phone className="w-5 h-5 text-accent flex-shrink-0" /><span>+55 (11) 9.6543-9284</span></li>
               <li className="flex items-start gap-3 text-white/80 dark:text-black/80 text-sm"><MapPin className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" /><span>Av. Brig. Luís Antônio, 2367 - São Paulo, SP</span></li>
               <li className="flex items-center gap-3 text-white/80 dark:text-black/80 text-sm"><Building2 className="w-5 h-5 text-accent flex-shrink-0" /><span>CNPJ: 62.322.124/0001-40</span></li>
             </ul>
