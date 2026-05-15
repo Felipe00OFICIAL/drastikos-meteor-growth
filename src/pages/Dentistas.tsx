@@ -11,7 +11,7 @@ import imgConsulta from "@/assets/dentistas/consulta.webp";
 import imgTecnologia from "@/assets/dentistas/tecnologia.webp";
 import imgAutoridade from "@/assets/dentistas/autoridade.jpg";
 
-const WHATSAPP_BASE = "https://wa.me/5511941651483";
+const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
 
 const dores = [

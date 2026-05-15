@@ -12,7 +12,7 @@ import imgJaleco from "@/assets/medicos/jaleco.webp";
 import imgPacientes from "@/assets/medicos/pacientes-particulares.jpg";
 import imgBurnout from "@/assets/medicos/burnout-medico.jpg";
 
-const WHATSAPP_BASE = "https://wa.me/5511941651483";
+const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
 
 const dores = [
