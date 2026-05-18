@@ -90,7 +90,7 @@ const EditorialSection = ({
     return () => io.disconnect();
   }, []);
   return (
-    <section className="py-16 sm:py-24 bg-background">
+    <section className="py-8 sm:py-24 bg-background">
       <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
         <div
           ref={ref}
@@ -181,7 +181,7 @@ const Medicos = () => {
           <div className="absolute inset-0" style={{ background: "rgba(10,15,30,0.88)" }} />
         </div>
 
-        <div className="container mx-auto px-6 sm:px-8 relative z-10 py-16 lg:py-24">
+        <div className="container mx-auto px-6 sm:px-8 relative z-10 py-8 lg:py-24">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
             <div className="text-white">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/80 text-xs font-medium mb-6 uppercase tracking-widest">
@@ -242,7 +242,7 @@ const Medicos = () => {
       <WaveDivider />
 
       {/* ===== DORES ===== */}
-      <section className="py-16 sm:py-24 bg-background">
+      <section className="py-8 sm:py-24 bg-background">
         <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
           <div className="text-center mb-12 sm:mb-16">
             <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
@@ -289,7 +289,7 @@ const Medicos = () => {
               Estratégia · Google Ads · Social
             </span>
           </div>
-          <div className="py-16 sm:py-24 px-6 sm:px-12 lg:px-16" style={{ background: "#0a0f1e" }}>
+          <div className="py-8 sm:py-24 px-6 sm:px-12 lg:px-16" style={{ background: "#0a0f1e" }}>
             <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
               A solução Drastikos
             </span>
@@ -326,7 +326,7 @@ const Medicos = () => {
       <WaveDivider color="#111827" />
 
       {/* ===== FAIXA PREÇO ===== */}
-      <section className="py-16 sm:py-24" style={{ background: "#111827" }}>
+      <section className="py-8 sm:py-24" style={{ background: "#111827" }}>
         <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
             <div>
@@ -385,7 +385,7 @@ const Medicos = () => {
 
       {/* ===== PROVA SOCIAL ===== */}
       <section
-        className="py-16 sm:py-24"
+        className="py-8 sm:py-24"
         style={{ background: "linear-gradient(135deg, hsl(220 60% 97%) 0%, hsl(260 50% 96%) 100%)" }}
       >
         <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
@@ -423,7 +423,7 @@ const Medicos = () => {
       </section>
 
       {/* ===== TABELA COMPARATIVA ===== */}
-      <section className="py-16 sm:py-24" style={{ background: "#0a0f1e" }}>
+      <section className="py-8 sm:py-24" style={{ background: "#0a0f1e" }}>
         <div className="container mx-auto px-6 sm:px-8 max-w-5xl">
           <div className="text-center mb-12 sm:mb-16">
             <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
@@ -460,7 +460,7 @@ const Medicos = () => {
       </section>
 
       {/* ===== CTA FINAL — bg image ===== */}
-      <section className="relative py-20 sm:py-28 overflow-hidden">
+      <section className="relative py-10 sm:py-28 overflow-hidden">
         <div className="absolute inset-0">
           <OptimizedImage
             src={imgBurnout}
@@ -495,7 +495,7 @@ const Medicos = () => {
       </section>
 
       {/* ===== FOOTER ===== */}
-      <footer className="bg-foreground text-white py-12 sm:py-16">
+      <footer className="bg-foreground text-white py-6 sm:py-16">
         <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div>

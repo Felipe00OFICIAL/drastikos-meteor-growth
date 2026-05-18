@@ -37,24 +37,24 @@ const SolutionsGrid = () => {
   ];
 
   return (
-    <section className="py-5 sm:py-7 relative">
-      <div className="container mx-auto px-4 sm:px-6 relative z-10">
-        <div className="text-center mb-8">
-          <span className="inline-block px-4 py-2 rounded-full bg-foreground/10 text-foreground text-sm font-medium mb-4">
+    <section className="py-3 sm:py-7 relative">
+      <div className="container mx-auto px-3 sm:px-6 relative z-10">
+        <div className="text-center mb-4 sm:mb-8">
+          <span className="inline-block px-3 py-1 sm:px-4 sm:py-2 rounded-full bg-foreground/10 text-foreground text-[0.65rem] sm:text-sm font-medium mb-2 sm:mb-4">
             Metodologia
           </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-3">
+          <h2 className="text-xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-2 sm:mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-3">
             <span>Como fazemos sua marca</span>
             <span className="text-accent">Decolar</span>
           </h2>
         </div>
 
-        <div className="mb-12">
+        <div className="mb-6 sm:mb-12">
           <InteractiveImageAccordion items={solutions} defaultActiveIndex={0} />
         </div>
 
         <div className="text-center">
-          <Button size="lg" className="gradient-cta text-white border-0 px-8 py-6 text-lg font-semibold" asChild>
+          <Button size="lg" className="gradient-cta text-white border-0 px-6 sm:px-8 py-4 sm:py-6 text-sm sm:text-lg font-semibold" asChild>
             <Link to="/precos">Ver Todos os Planos</Link>
           </Button>
         </div>

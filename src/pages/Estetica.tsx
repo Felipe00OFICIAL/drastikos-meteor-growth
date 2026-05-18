@@ -207,7 +207,7 @@ const Estetica = () => {
       <Wave color={C.ink} />
 
       {/* DOR */}
-      <section className="py-24 sm:py-32" style={{ background: C.ink, color: C.cream }}>
+      <section className="py-10 sm:py-32" style={{ background: C.ink, color: C.cream }}>
         <div className="container mx-auto px-6 sm:px-8">
           <div className="max-w-3xl" data-reveal>
             <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: "rgba(45,212,191,0.12)", color: C.teal }}>
@@ -249,7 +249,7 @@ const Estetica = () => {
       </section>
 
       {/* SOLUÇÃO */}
-      <section id="solucoes" className="py-24 sm:py-32" style={{ background: C.cream2 }}>
+      <section id="solucoes" className="py-10 sm:py-32" style={{ background: C.cream2 }}>
         <div className="container mx-auto px-6 sm:px-8">
           <div className="max-w-3xl mx-auto text-center" data-reveal>
             <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
@@ -285,7 +285,7 @@ const Estetica = () => {
       </section>
 
       {/* ANTES VS DEPOIS */}
-      <section className="py-24 sm:py-32">
+      <section className="py-10 sm:py-32">
         <div className="container mx-auto px-6 sm:px-8">
           <div className="max-w-3xl mx-auto text-center" data-reveal>
             <h2 className="font-display text-3xl sm:text-5xl leading-tight" style={{ color: C.ink }}>
@@ -321,7 +321,7 @@ const Estetica = () => {
       </section>
 
       {/* TRANSFORMAÇÃO IMG + PROVA SOCIAL */}
-      <section className="py-24 sm:py-32" style={{ background: C.cream2 }}>
+      <section className="py-10 sm:py-32" style={{ background: C.cream2 }}>
         <div className="container mx-auto px-6 sm:px-8 grid lg:grid-cols-5 gap-12 items-center">
           <div className="lg:col-span-2" data-reveal>
             <div className="img-soft-wrap shadow-xl" style={{ borderRadius: orgRadius }}>
@@ -347,7 +347,7 @@ const Estetica = () => {
       </section>
 
       {/* OFERTA */}
-      <section className="py-24 sm:py-32" style={{ background: "#fff" }}>
+      <section className="py-10 sm:py-32" style={{ background: "#fff" }}>
         <div className="container mx-auto px-6 sm:px-8">
           <div className="max-w-3xl mx-auto text-center" data-reveal>
             <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
@@ -416,7 +416,7 @@ const Estetica = () => {
       </section>
 
       {/* FOOTER */}
-      <footer className="py-16" style={{ background: C.ink, color: C.cream }}>
+      <footer className="py-8 sm:py-16" style={{ background: C.ink, color: C.cream }}>
         <div className="container mx-auto px-6 sm:px-8 grid md:grid-cols-3 gap-10 items-start">
           <div>
             <div className="font-display text-2xl tracking-wide" style={{ color: C.teal }}>DRASTIKOS</div>

@@ -7,7 +7,7 @@ interface CTASectionProps {
 
 const CTASection = ({ className }: CTASectionProps) => {
   return (
-    <section className={className || "py-16 sm:py-24"}>
+    <section className={className || "py-6 sm:py-24"}>
       <div className="container mx-auto px-4 sm:px-6">
         <div className="flex-row flex items-center justify-center gap-0 px-0 py-[10px] border-0 border-primary-foreground">
           <OptimizedImage

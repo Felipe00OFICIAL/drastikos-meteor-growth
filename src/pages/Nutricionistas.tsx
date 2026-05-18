@@ -150,7 +150,7 @@ const Nutricionistas = () => {
           aria-hidden
         />
 
-        <div className="container mx-auto px-6 sm:px-8 relative z-10 py-16 lg:py-24">
+        <div className="container mx-auto px-6 sm:px-8 relative z-10 py-8 lg:py-24">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <FadeIn>
               <div
@@ -243,7 +243,7 @@ const Nutricionistas = () => {
       </div>
 
       {/* ===== DORES ===== */}
-      <section className="py-16 sm:py-24" style={{ background: C.ink }}>
+      <section className="py-8 sm:py-24" style={{ background: C.ink }}>
         <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
           <FadeIn className="text-center mb-12 sm:mb-16">
             <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
@@ -291,7 +291,7 @@ const Nutricionistas = () => {
       </div>
 
       {/* ===== SOLUÇÃO MASONRY ===== */}
-      <section id="solucao" className="py-16 sm:py-24 scroll-mt-24" style={{ background: C.cream }}>
+      <section id="solucao" className="py-8 sm:py-24 scroll-mt-24" style={{ background: C.cream }}>
         <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
           <FadeIn className="text-center mb-12 sm:mb-16">
             <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
@@ -363,7 +363,7 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== ANTES E DEPOIS ===== */}
-      <section className="py-16 sm:py-24" style={{ background: C.cream2 }}>
+      <section className="py-8 sm:py-24" style={{ background: C.cream2 }}>
         <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
           <FadeIn className="text-center mb-12 sm:mb-16">
             <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
@@ -434,7 +434,7 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== TRANSFORMAÇÃO IMG ===== */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-8 sm:py-24 bg-white">
         <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
             <FadeIn>
@@ -471,7 +471,7 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== PREÇO ===== */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-8 sm:py-24 bg-white">
         <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
             <FadeIn>
@@ -549,7 +549,7 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== PROVA SOCIAL ===== */}
-      <section className="py-16 sm:py-24" style={{ background: C.cream2 }}>
+      <section className="py-8 sm:py-24" style={{ background: C.cream2 }}>
         <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
           <FadeIn className="text-center mb-12 sm:mb-16">
             <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
@@ -609,7 +609,7 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== TABELA COMPARATIVA ===== */}
-      <section className="py-16 sm:py-24" style={{ background: C.ink }}>
+      <section className="py-8 sm:py-24" style={{ background: C.ink }}>
         <div className="container mx-auto px-6 sm:px-8 max-w-5xl">
           <FadeIn className="text-center mb-12 sm:mb-16">
             <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
@@ -660,7 +660,7 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== CTA FINAL ===== */}
-      <section className="relative py-20 sm:py-28 overflow-hidden" style={{ background: C.cream }}>
+      <section className="relative py-10 sm:py-28 overflow-hidden" style={{ background: C.cream }}>
         <div
           className="absolute inset-0 pointer-events-none"
           style={{ background: "radial-gradient(circle at center, rgba(13,158,138,0.18) 0%, transparent 60%)" }}
@@ -695,7 +695,7 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== FOOTER ===== */}
-      <footer className="py-12 sm:py-16" style={{ background: C.ink2 }}>
+      <footer className="py-6 sm:py-16" style={{ background: C.ink2 }}>
         <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div>

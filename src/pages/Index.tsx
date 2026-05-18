@@ -20,14 +20,14 @@ const Index = () => {
         <Header />
         <main>
           <HeroSection />
-          <div className="py-4 px-0">
-            <SocialProofSection className="mx-[54px]" />
+          <div className="py-2 sm:py-4 px-0">
+            <SocialProofSection className="mx-3 sm:mx-[54px]" />
           </div>
-          <div className="py-4">
+          <div className="py-2 sm:py-4">
             <WhatYouLookingFor />
           </div>
           <TestimonialsCarousel />
-          <div className="py-4">
+          <div className="py-2 sm:py-4">
             <SolutionsGrid />
           </div>
           <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
