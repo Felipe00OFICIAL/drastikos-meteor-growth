@@ -466,6 +466,16 @@ const Estetica = () => {
         </div>
       </footer>
 
+      {/* Sticky mobile CTA */}
+      <div className="lg:hidden fixed bottom-0 inset-x-0 z-40 px-4 pb-3 pt-3" style={{ background: "rgba(250,248,244,0.85)", backdropFilter: "blur(12px)", borderTop: `1px solid ${C.border}` }}>
+        <a href={waLink("Olá! Quero falar com um especialista da Drastikos sobre minha clínica de estética.")} target="_blank" rel="noopener noreferrer"
+          className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-full text-sm font-semibold"
+          style={{ background: C.tealDark, color: "#fff", boxShadow: "0 14px 30px -12px rgba(13,158,138,.55)" }}>
+          <MessageCircle className="w-4 h-4" /> Falar com Especialista
+        </a>
+      </div>
+      <div className="lg:hidden h-20" aria-hidden />
+
       <WhatsAppButton />
       <PromoPopup />
     </main>
