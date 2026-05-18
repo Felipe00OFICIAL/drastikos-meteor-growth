@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import PromoPopup from "@/components/PromoPopup";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import logoWhite from "@/assets/logo-white.png";
+import transformacaoImg from "@/assets/nutricionistas/transformacao-resultado.png";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
@@ -23,7 +24,7 @@ const C = {
 };
 
 const HERO_IMG = "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1400&q=80";
-const TRANSF_IMG = "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1400&q=80";
+const TRANSF_IMG = transformacaoImg;
 const CTA_IMG = "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1600&q=80";
 
 const dores = [
