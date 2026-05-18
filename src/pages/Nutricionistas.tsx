@@ -383,14 +383,14 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== ANTES E DEPOIS ===== */}
-      <section className="py-8 sm:py-24" style={{ background: C.cream2 }}>
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <FadeIn className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+      <section className="py-10 sm:py-24" style={{ background: C.cream2 }}>
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <FadeIn className="text-center mb-7 sm:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
               A virada
             </span>
             <h2
-              className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight max-w-3xl mx-auto"
+              className="text-[22px] sm:text-4xl lg:text-5xl font-bold leading-[1.2] sm:leading-tight max-w-3xl mx-auto"
               style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}
             >
               Consulta avulsa vs.{" "}
@@ -400,19 +400,19 @@ const Nutricionistas = () => {
             </h2>
           </FadeIn>
 
-          <div className="relative grid md:grid-cols-2 gap-5 sm:gap-8">
+          <div className="relative grid md:grid-cols-2 gap-4 sm:gap-8">
             {/* Antes */}
             <div className="bg-white overflow-hidden" style={{ border: `1px solid ${C.border}`, borderRadius: "24px 4px 24px 4px" }}>
-              <div className="p-5 text-center font-bold" style={{ background: "rgba(220,80,80,0.08)", color: "#b94b4b" }}>
+              <div className="p-3 sm:p-5 text-center font-bold text-sm sm:text-base" style={{ background: "rgba(220,80,80,0.08)", color: "#b94b4b" }}>
                 ❌ Sem estratégia
               </div>
               <div className="divide-y" style={{ borderColor: C.border }}>
                 {antes.map(([k, v]) => (
-                  <div key={k} className="p-5 flex flex-col gap-1">
-                    <span className="text-xs uppercase tracking-widest font-semibold" style={{ color: C.mute }}>
+                  <div key={k} className="px-4 py-3 sm:p-5 flex flex-col gap-0.5 sm:gap-1">
+                    <span className="text-[10px] sm:text-xs uppercase tracking-widest font-semibold" style={{ color: C.mute }}>
                       {k}
                     </span>
-                    <span className="font-medium" style={{ color: "#b94b4b" }}>
+                    <span className="text-[13px] sm:text-base font-medium" style={{ color: "#b94b4b" }}>
                       {v}
                     </span>
                   </div>
@@ -425,16 +425,16 @@ const Nutricionistas = () => {
               className="bg-white overflow-hidden md:order-last"
               style={{ border: `2px solid ${C.teal}`, borderRadius: "4px 24px 4px 24px" }}
             >
-              <div className="p-5 text-center font-bold" style={{ background: C.tealLight, color: C.teal }}>
+              <div className="p-3 sm:p-5 text-center font-bold text-sm sm:text-base" style={{ background: C.tealLight, color: C.teal }}>
                 ✅ Com Drastikos
               </div>
               <div className="divide-y" style={{ borderColor: C.border }}>
                 {depois.map(([k, v]) => (
-                  <div key={k} className="p-5 flex flex-col gap-1">
-                    <span className="text-xs uppercase tracking-widest font-semibold" style={{ color: C.mute }}>
+                  <div key={k} className="px-4 py-3 sm:p-5 flex flex-col gap-0.5 sm:gap-1">
+                    <span className="text-[10px] sm:text-xs uppercase tracking-widest font-semibold" style={{ color: C.mute }}>
                       {k}
                     </span>
-                    <span className="font-semibold" style={{ color: C.teal }}>
+                    <span className="text-[13px] sm:text-base font-semibold" style={{ color: C.teal }}>
                       {v}
                     </span>
                   </div>
@@ -449,6 +449,43 @@ const Nutricionistas = () => {
             >
               VS
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== TRANSFORMAÇÃO IMG ===== */}
+      <section className="py-10 sm:py-24 bg-white">
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-16 items-center">
+            <FadeIn>
+              <OrganicImg src={TRANSF_IMG} alt="Nutricionista com resultado: paciente mostrando perda de medidas" className="w-full aspect-[5/4] sm:aspect-[4/3] shadow-xl" />
+            </FadeIn>
+            <FadeIn>
+              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
+                Posicionamento
+              </span>
+              <h3 className="text-[22px] sm:text-4xl font-bold mb-3 sm:mb-5 leading-[1.2] sm:leading-tight" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
+                A nutricionista referência não disputa preço.{" "}
+                <em className="italic font-medium" style={{ color: C.teal }}>
+                  Ela é escolhida.
+                </em>
+              </h3>
+              <p className="text-[15px] sm:text-lg mb-5 sm:mb-6 leading-snug sm:leading-relaxed" style={{ color: C.mute }}>
+                Quando seu posicionamento é sólido, o paciente não compara — ele te procura. A Drastikos transforma sua expertise clínica em uma marca pessoal que vende programas de transformação.
+              </p>
+              <ul className="space-y-2 sm:space-y-3">
+                {[
+                  "Posicionamento de autoridade no seu nicho",
+                  "Funil de conteúdo que educa e converte",
+                  "Estratégia 100% validada pelo CFN",
+                ].map((b) => (
+                  <li key={b} className="flex items-start gap-2.5 sm:gap-3">
+                    <Check className="w-4 h-4 sm:w-5 sm:h-5 mt-0.5 shrink-0" style={{ color: C.teal }} />
+                    <span className="text-[14px] sm:text-base" style={{ color: C.ink }}>{b}</span>
+                  </li>
+                ))}
+              </ul>
+            </FadeIn>
           </div>
         </div>
       </section>
