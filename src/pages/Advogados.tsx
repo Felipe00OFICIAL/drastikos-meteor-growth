@@ -7,8 +7,8 @@ import OptimizedImage from "@/components/OptimizedImage";
 import PromoPopup from "@/components/PromoPopup";
 import logoWhite from "@/assets/logo-white.png";
 import imgEscritorio from "@/assets/advogados/escritorio.webp";
-import imgBiblioteca from "@/assets/advogados/biblioteca.webp";
-import imgReuniao from "@/assets/advogados/reuniao.webp";
+import imgBiblioteca from "@/assets/advogados/cubos-juridico.png";
+import imgReuniao from "@/assets/advogados/estatua-justica.png";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
