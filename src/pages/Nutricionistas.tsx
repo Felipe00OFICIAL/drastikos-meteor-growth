@@ -722,7 +722,7 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== CTA FINAL ===== */}
-      <section className="relative py-10 sm:py-28 overflow-hidden" style={{ background: C.cream }}>
+      <section className="relative py-12 sm:py-28 overflow-hidden pb-28 sm:pb-28" style={{ background: C.cream }}>
         <div
           className="absolute inset-0 pointer-events-none"
           style={{ background: "radial-gradient(circle at center, rgba(13,158,138,0.18) 0%, transparent 60%)" }}
@@ -731,26 +731,26 @@ const Nutricionistas = () => {
         <div className="absolute inset-0 opacity-20">
           <img src={CTA_IMG} alt="" className="w-full h-full object-cover" style={{ filter: "saturate(0.7)" }} />
         </div>
-        <div className="container mx-auto px-6 sm:px-8 relative z-10 text-center max-w-3xl">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-5" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
+        <div className="container mx-auto px-5 sm:px-8 relative z-10 text-center max-w-3xl">
+          <h2 className="text-[24px] sm:text-4xl lg:text-5xl font-bold leading-[1.2] sm:leading-tight mb-3 sm:mb-5" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
             Pronta para lotar a agenda com pacientes que{" "}
             <em className="italic font-medium" style={{ color: C.teal }}>
               investem em transformação?
             </em>
           </h2>
-          <p className="text-base sm:text-lg mb-10 max-w-2xl mx-auto" style={{ color: C.mute }}>
+          <p className="text-[15px] sm:text-lg mb-6 sm:mb-10 max-w-2xl mx-auto leading-snug sm:leading-normal" style={{ color: C.mute }}>
             Fale agora com um estrategista Drastikos e receba um diagnóstico gratuito do seu consultório.
           </p>
           <Button
             size="lg"
             onClick={finalCTA}
-            className="bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 px-8 sm:px-10 py-6 sm:py-7 text-base sm:text-lg font-semibold rounded-full shadow-xl group"
+            className="bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 px-7 sm:px-10 py-5 sm:py-7 text-[15px] sm:text-lg font-semibold rounded-full shadow-xl group"
           >
-            <MessageCircle className="w-6 h-6 mr-2" />
+            <MessageCircle className="w-5 h-5 sm:w-6 sm:h-6 mr-2" />
             Falar com estrategista agora
             <ArrowRight className="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform" />
           </Button>
-          <p className="text-sm mt-6" style={{ color: C.mute }}>
+          <p className="text-[12.5px] sm:text-sm mt-4 sm:mt-6" style={{ color: C.mute }}>
             Sem compromisso · Diagnóstico 100% gratuito · Resposta em minutos
           </p>
         </div>
