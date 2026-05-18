@@ -377,21 +377,21 @@ const Estetica = () => {
       </section>
 
       {/* OFERTA */}
-      <section className="py-10 sm:py-32" style={{ background: "#fff" }}>
-        <div className="container mx-auto px-6 sm:px-8">
+      <section className="py-12 sm:py-32" style={{ background: "#fff" }}>
+        <div className="container mx-auto px-5 sm:px-8">
           <div className="max-w-3xl mx-auto text-center" data-reveal>
-            <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
+            <span className="inline-block text-[10px] sm:text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
               Plano Estética
             </span>
-            <h2 className="font-display text-3xl sm:text-5xl leading-tight mt-5" style={{ color: C.ink }}>
+            <h2 className="font-display text-[26px] sm:text-5xl leading-tight mt-4 sm:mt-5" style={{ color: C.ink }}>
               Um time inteiro de marketing pelo preço de uma funcionária.
             </h2>
-            <p className="mt-5 text-base sm:text-lg" style={{ color: C.mute }}>
-              Enquanto você realiza procedimentos, a Drastikos trabalha diariamente no crescimento da sua clínica.
+            <p className="mt-4 sm:mt-5 text-sm sm:text-lg" style={{ color: C.mute }}>
+              Enquanto você realiza procedimentos, a Drastikos cresce sua clínica.
             </p>
           </div>
 
-          <div data-reveal className="mt-14 max-w-xl mx-auto p-8 sm:p-10 relative"
+          <div data-reveal className="mt-8 sm:mt-14 max-w-xl mx-auto p-6 sm:p-10 relative"
             style={{ borderRadius: orgRadius, background: C.cream, border: `1px solid ${C.teal}`, boxShadow: "0 40px 80px -40px rgba(13,158,138,.45)" }}>
             <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1.5 rounded-full text-[10px] font-semibold uppercase tracking-[0.18em]"
               style={{ background: C.tealDark, color: "#fff" }}>Mais escolhido</div>
