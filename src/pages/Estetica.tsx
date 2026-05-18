@@ -145,43 +145,60 @@ const Estetica = () => {
       <Header />
 
       {/* HERO */}
-      <section className="pt-28 pb-20 sm:pt-36 sm:pb-28">
-        <div className="container mx-auto px-6 sm:px-8 grid lg:grid-cols-2 gap-12 items-center">
+      <section className="pt-20 pb-10 sm:pt-36 sm:pb-28">
+        <div className="container mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-8 sm:gap-12 items-center">
           <div data-reveal>
-            <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
-              Marketing para Estética • Público Premium • Alta Conversão
+            <span className="inline-block text-[10px] sm:text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
+              Estética • Premium • Alta Conversão
             </span>
-            <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] mt-6" style={{ color: C.ink }}>
+            <h1 className="font-display text-[30px] sm:text-5xl lg:text-6xl leading-[1.08] mt-4 sm:mt-6" style={{ color: C.ink }}>
               Sua clínica não precisa de mais seguidores.
               <span className="block italic mt-2" style={{ color: C.tealDark }}>Precisa de pacientes dispostos a pagar por transformação.</span>
             </h1>
-            <p className="mt-6 text-base sm:text-lg leading-relaxed max-w-xl" style={{ color: C.mute }}>
-              A maioria das clínicas de estética vive presa em promoções, permutas e pacientes que só perguntam preço.
-              A Drastikos cria posicionamento, tráfego e autoridade para transformar sua clínica em referência no seu bairro ou cidade.
+            <p className="mt-4 sm:mt-6 text-[15px] sm:text-lg leading-relaxed max-w-xl" style={{ color: C.mute }}>
+              A maioria das clínicas vive presa em promoções e pacientes que só perguntam preço.
+              <span className="hidden sm:inline"> A Drastikos cria posicionamento, tráfego e autoridade para transformar sua clínica em referência no seu bairro ou cidade.</span>
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-5 sm:mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
               <a href={waLink("Olá! Quero lotar minha clínica de estética com pacientes premium.")} target="_blank" rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-7 py-4 rounded-full text-sm font-semibold shadow-lg"
+                className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 rounded-full text-sm font-semibold shadow-lg"
                 style={{ background: C.tealDark, color: "#fff", boxShadow: "0 14px 30px -12px rgba(13,158,138,.55)" }}>
                 <MessageCircle className="w-4 h-4" /> Quero lotar minha clínica
               </a>
-              <a href="#solucoes" className="inline-flex items-center gap-2 px-7 py-4 rounded-full text-sm font-medium border"
+              <a href="#solucoes" className="hidden sm:inline-flex items-center gap-2 px-7 py-4 rounded-full text-sm font-medium border"
                 style={{ borderColor: C.border, color: C.ink }}>
                 Como funciona <ChevronDown className="w-4 h-4" />
               </a>
             </div>
-            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-xs uppercase tracking-wider" style={{ color: C.mute }}>
+
+            {/* Inline stats mobile */}
+            <div className="lg:hidden grid grid-cols-3 gap-2 mt-6 p-4 rounded-2xl bg-white" style={{ border: `1px solid ${C.border}` }}>
+              <div className="text-center">
+                <div className="font-display text-lg leading-none" style={{ color: C.ink }}>+412%</div>
+                <div className="text-[10px] mt-1 leading-tight" style={{ color: C.mute }}>Leads qualif.</div>
+              </div>
+              <div className="text-center border-x" style={{ borderColor: C.border }}>
+                <div className="font-display text-lg leading-none" style={{ color: C.ink }}>R$5–20k</div>
+                <div className="text-[10px] mt-1 leading-tight" style={{ color: C.mute }}>Protocolos</div>
+              </div>
+              <div className="text-center">
+                <div className="font-display text-lg leading-none" style={{ color: C.ink }}>30d</div>
+                <div className="text-[10px] mt-1 leading-tight" style={{ color: C.mute }}>1º agend.</div>
+              </div>
+            </div>
+
+            <div className="hidden sm:flex mt-8 flex-wrap gap-x-6 gap-y-2 text-xs uppercase tracking-wider" style={{ color: C.mute }}>
               <span>• Sem fidelidade</span>
               <span>• Estratégia premium</span>
               <span>• Leads em até 30 dias</span>
             </div>
           </div>
 
-          <div data-reveal className="relative">
+          <div data-reveal className="relative mt-2 lg:mt-0">
             <div className="img-soft-wrap shadow-2xl" style={{ borderRadius: orgRadius }}>
-              <img src={HERO_IMG} alt="Clínica de estética premium" className="img-soft w-full h-[460px] sm:h-[560px] object-cover" loading="eager" />
+              <img src={HERO_IMG} alt="Clínica de estética premium" className="img-soft w-full h-[260px] sm:h-[460px] lg:h-[560px] object-cover" loading="eager" />
             </div>
-            <div className="absolute -bottom-8 -left-4 sm:-left-10 max-w-[280px] p-5 shadow-xl bg-white" style={{ borderRadius: "16px 4px 16px 4px", border: `1px solid ${C.border}` }}>
+            <div className="hidden lg:block absolute -bottom-8 -left-4 sm:-left-10 max-w-[280px] p-5 shadow-xl bg-white" style={{ borderRadius: "16px 4px 16px 4px", border: `1px solid ${C.border}` }}>
               <div className="text-[10px] tracking-[0.2em] uppercase font-semibold mb-3" style={{ color: C.tealDark }}>Resultados Drastikos</div>
               <div className="space-y-3">
                 <div>
@@ -207,23 +224,23 @@ const Estetica = () => {
       <Wave color={C.ink} />
 
       {/* DOR */}
-      <section className="py-10 sm:py-32" style={{ background: C.ink, color: C.cream }}>
-        <div className="container mx-auto px-6 sm:px-8">
+      <section className="py-12 sm:py-32" style={{ background: C.ink, color: C.cream }}>
+        <div className="container mx-auto px-5 sm:px-8">
           <div className="max-w-3xl" data-reveal>
-            <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: "rgba(45,212,191,0.12)", color: C.teal }}>
+            <span className="inline-block text-[10px] sm:text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: "rgba(45,212,191,0.12)", color: C.teal }}>
               O diagnóstico
             </span>
-            <h2 className="font-display text-3xl sm:text-5xl leading-tight mt-5">
+            <h2 className="font-display text-[26px] sm:text-5xl leading-tight mt-4 sm:mt-5">
               O problema não é seu procedimento.
             </h2>
-            <p className="mt-3 text-lg sm:text-xl italic" style={{ color: C.teal }}>
+            <p className="mt-3 text-base sm:text-xl italic" style={{ color: C.teal }}>
               O problema é que sua clínica parece igual a todas as outras.
             </p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-14">
+          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5 mt-8 sm:mt-14">
             {dores.map((d, i) => (
-              <div key={i} data-reveal className="p-7 card-lift" style={{ borderRadius: orgRadius, background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)" }}>
-                <div className="font-display text-lg leading-snug" style={{ color: C.cream }}>{d}</div>
+              <div key={i} data-reveal className="p-4 sm:p-7 card-lift" style={{ borderRadius: orgRadius, background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)" }}>
+                <div className="font-display text-[13px] sm:text-lg leading-snug" style={{ color: C.cream }}>{d}</div>
               </div>
             ))}
           </div>
@@ -233,48 +250,48 @@ const Estetica = () => {
       <Wave flip color={C.ink} />
 
       {/* QUEBRA DE PADRÃO */}
-      <section className="py-28 sm:py-36">
-        <div className="container mx-auto px-6 sm:px-8 text-center max-w-3xl" data-reveal>
-          <Sparkles className="w-6 h-6 mx-auto mb-6" style={{ color: C.tealDark }} />
-          <h2 className="font-display text-4xl sm:text-6xl leading-[1.05]" style={{ color: C.ink }}>
+      <section className="py-14 sm:py-36">
+        <div className="container mx-auto px-5 sm:px-8 text-center max-w-3xl" data-reveal>
+          <Sparkles className="w-6 h-6 mx-auto mb-4 sm:mb-6" style={{ color: C.tealDark }} />
+          <h2 className="font-display text-[28px] sm:text-6xl leading-[1.08]" style={{ color: C.ink }}>
             Clínicas premium não vendem sessões.
           </h2>
-          <p className="font-display italic text-2xl sm:text-3xl mt-4" style={{ color: C.tealDark }}>
+          <p className="font-display italic text-lg sm:text-3xl mt-3 sm:mt-4" style={{ color: C.tealDark }}>
             Elas vendem desejo, transformação e status.
           </p>
-          <p className="mt-8 text-base" style={{ color: C.mute }}>
+          <p className="mt-5 sm:mt-8 text-sm sm:text-base" style={{ color: C.mute }}>
             A Drastikos transforma clínicas invisíveis em referências locais.
           </p>
         </div>
       </section>
 
       {/* SOLUÇÃO */}
-      <section id="solucoes" className="py-10 sm:py-32" style={{ background: C.cream2 }}>
-        <div className="container mx-auto px-6 sm:px-8">
+      <section id="solucoes" className="py-12 sm:py-32" style={{ background: C.cream2 }}>
+        <div className="container mx-auto px-5 sm:px-8">
           <div className="max-w-3xl mx-auto text-center" data-reveal>
-            <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
+            <span className="inline-block text-[10px] sm:text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
               Sistema completo
             </span>
-            <h2 className="font-display text-3xl sm:text-5xl leading-tight mt-5" style={{ color: C.ink }}>
+            <h2 className="font-display text-[26px] sm:text-5xl leading-tight mt-4 sm:mt-5" style={{ color: C.ink }}>
               O que a Drastikos faz pela sua clínica
             </h2>
-            <p className="mt-4 text-base sm:text-lg" style={{ color: C.mute }}>
+            <p className="mt-3 sm:mt-4 text-sm sm:text-lg" style={{ color: C.mute }}>
               Um sistema completo de crescimento para estética premium.
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-14">
+          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 mt-8 sm:mt-14">
             {solucoes.map((s, i) => (
-              <div key={i} data-reveal className="p-7 bg-white card-lift top-line"
-                style={{ borderRadius: i % 2 === 0 ? "24px 4px 24px 4px" : "4px 24px 4px 24px", border: `1px solid ${C.border}` }}>
-                <div className="font-display text-lg" style={{ color: C.ink }}>{s.t}</div>
-                <p className="mt-3 text-sm leading-relaxed" style={{ color: C.mute }}>{s.d}</p>
+              <div key={i} data-reveal className="p-4 sm:p-7 bg-white card-lift top-line"
+                style={{ borderRadius: i % 2 === 0 ? "20px 4px 20px 4px" : "4px 20px 4px 20px", border: `1px solid ${C.border}` }}>
+                <div className="font-display text-[14px] sm:text-lg leading-snug" style={{ color: C.ink }}>{s.t}</div>
+                <p className="mt-2 sm:mt-3 text-[12px] sm:text-sm leading-relaxed" style={{ color: C.mute }}>{s.d}</p>
               </div>
             ))}
           </div>
 
-          <div data-reveal className="mt-10 p-10 sm:p-14 text-center" style={{ borderRadius: orgRadius, background: C.ink, color: C.cream }}>
-            <p className="font-display text-2xl sm:text-3xl leading-snug max-w-3xl mx-auto">
+          <div data-reveal className="mt-8 sm:mt-10 p-6 sm:p-14 text-center" style={{ borderRadius: orgRadius, background: C.ink, color: C.cream }}>
+            <p className="font-display text-lg sm:text-3xl leading-snug max-w-3xl mx-auto">
               Você não precisa viralizar.
               <span className="block italic mt-2" style={{ color: C.teal }}>
                 Você precisa aparecer para quem já está procurando o seu procedimento.
@@ -285,32 +302,32 @@ const Estetica = () => {
       </section>
 
       {/* ANTES VS DEPOIS */}
-      <section className="py-10 sm:py-32">
-        <div className="container mx-auto px-6 sm:px-8">
+      <section className="py-12 sm:py-32">
+        <div className="container mx-auto px-5 sm:px-8">
           <div className="max-w-3xl mx-auto text-center" data-reveal>
-            <h2 className="font-display text-3xl sm:text-5xl leading-tight" style={{ color: C.ink }}>
-              Antes da Drastikos <span className="italic" style={{ color: C.tealDark }}>vs.</span> Depois da Drastikos
+            <h2 className="font-display text-[26px] sm:text-5xl leading-tight" style={{ color: C.ink }}>
+              Antes da Drastikos <span className="italic" style={{ color: C.tealDark }}>vs.</span> Depois
             </h2>
           </div>
 
-          <div className="relative grid md:grid-cols-2 gap-6 mt-14 max-w-5xl mx-auto">
-            <div data-reveal className="p-8 sm:p-10" style={{ borderRadius: orgRadius, background: C.cream2, border: `1px solid ${C.border}` }}>
-              <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-5" style={{ color: C.mute }}>Clínica comum</div>
-              <ul className="space-y-3">
+          <div className="relative grid grid-cols-2 md:grid-cols-2 gap-3 sm:gap-6 mt-8 sm:mt-14 max-w-5xl mx-auto">
+            <div data-reveal className="p-4 sm:p-10" style={{ borderRadius: orgRadius, background: C.cream2, border: `1px solid ${C.border}` }}>
+              <div className="text-[10px] sm:text-xs uppercase tracking-[0.18em] font-semibold mb-3 sm:mb-5" style={{ color: C.mute }}>Clínica comum</div>
+              <ul className="space-y-2 sm:space-y-3">
                 {antes.map((a) => (
-                  <li key={a} className="flex items-start gap-3 text-base" style={{ color: C.ink2 }}>
-                    <X className="w-5 h-5 mt-0.5 shrink-0" style={{ color: "#b85a4a" }} />
+                  <li key={a} className="flex items-start gap-2 sm:gap-3 text-[13px] sm:text-base" style={{ color: C.ink2 }}>
+                    <X className="w-4 h-4 sm:w-5 sm:h-5 mt-0.5 shrink-0" style={{ color: "#b85a4a" }} />
                     <span>{a}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <div data-reveal className="p-8 sm:p-10" style={{ borderRadius: orgRadius, background: "#fff", border: `1px solid ${C.teal}`, boxShadow: "0 30px 60px -30px rgba(13,158,138,.35)" }}>
-              <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-5" style={{ color: C.tealDark }}>Clínica posicionada</div>
-              <ul className="space-y-3">
+            <div data-reveal className="p-4 sm:p-10" style={{ borderRadius: orgRadius, background: "#fff", border: `1px solid ${C.teal}`, boxShadow: "0 30px 60px -30px rgba(13,158,138,.35)" }}>
+              <div className="text-[10px] sm:text-xs uppercase tracking-[0.18em] font-semibold mb-3 sm:mb-5" style={{ color: C.tealDark }}>Posicionada</div>
+              <ul className="space-y-2 sm:space-y-3">
                 {depois.map((a) => (
-                  <li key={a} className="flex items-start gap-3 text-base font-medium" style={{ color: C.ink }}>
-                    <Check className="w-5 h-5 mt-0.5 shrink-0" style={{ color: C.tealDark }} />
+                  <li key={a} className="flex items-start gap-2 sm:gap-3 text-[13px] sm:text-base font-medium" style={{ color: C.ink }}>
+                    <Check className="w-4 h-4 sm:w-5 sm:h-5 mt-0.5 shrink-0" style={{ color: C.tealDark }} />
                     <span>{a}</span>
                   </li>
                 ))}
@@ -321,19 +338,32 @@ const Estetica = () => {
       </section>
 
       {/* TRANSFORMAÇÃO IMG + PROVA SOCIAL */}
-      <section className="py-10 sm:py-32" style={{ background: C.cream2 }}>
-        <div className="container mx-auto px-6 sm:px-8 grid lg:grid-cols-5 gap-12 items-center">
-          <div className="lg:col-span-2" data-reveal>
+      <section className="py-12 sm:py-32" style={{ background: C.cream2 }}>
+        <div className="container mx-auto px-5 sm:px-8 grid lg:grid-cols-5 gap-8 lg:gap-12 items-center">
+          <div className="hidden lg:block lg:col-span-2" data-reveal>
             <div className="img-soft-wrap shadow-xl" style={{ borderRadius: orgRadius }}>
               <img src={TRANSF_IMG} alt="Transformação estética premium" className="img-soft w-full h-[480px] object-cover" loading="lazy" />
             </div>
           </div>
-          <div className="lg:col-span-3 space-y-6" data-reveal>
-            <div className="text-xs uppercase tracking-[0.2em] font-semibold" style={{ color: C.tealDark }}>Histórias reais</div>
-            <h2 className="font-display text-3xl sm:text-4xl leading-tight" style={{ color: C.ink }}>
+          <div className="lg:col-span-3 space-y-5 sm:space-y-6" data-reveal>
+            <div className="text-[10px] sm:text-xs uppercase tracking-[0.2em] font-semibold" style={{ color: C.tealDark }}>Histórias reais</div>
+            <h2 className="font-display text-[24px] sm:text-4xl leading-tight" style={{ color: C.ink }}>
               Clínicas que pararam de competir por preço — e passaram a ditar valor.
             </h2>
-            <div className="space-y-5 mt-2">
+
+            {/* Mobile carousel */}
+            <div className="lg:hidden -mx-5 px-5 flex gap-3 overflow-x-auto snap-x snap-mandatory pb-2" style={{ scrollbarWidth: "none" }}>
+              {depoimentos.map((d, i) => (
+                <div key={i} className="snap-center shrink-0 w-[82%] p-5 bg-white" style={{ borderRadius: "16px 4px 16px 4px", border: `1px solid ${C.border}` }}>
+                  <div className="text-xs tracking-widest mb-2" style={{ color: C.teal }}>★★★★★</div>
+                  <p className="text-[14px] leading-relaxed" style={{ color: C.ink2 }}>"{d.quote}"</p>
+                  <div className="mt-3 text-[11px]" style={{ color: C.mute }}>— {d.name} • {d.area}</div>
+                </div>
+              ))}
+            </div>
+
+            {/* Desktop list */}
+            <div className="hidden lg:block space-y-5 mt-2">
               {depoimentos.map((d, i) => (
                 <div key={i} className="p-6 bg-white" style={{ borderRadius: "16px 4px 16px 4px", border: `1px solid ${C.border}` }}>
                   <div className="text-sm tracking-widest mb-2" style={{ color: C.teal }}>★★★★★</div>
@@ -347,21 +377,21 @@ const Estetica = () => {
       </section>
 
       {/* OFERTA */}
-      <section className="py-10 sm:py-32" style={{ background: "#fff" }}>
-        <div className="container mx-auto px-6 sm:px-8">
+      <section className="py-12 sm:py-32" style={{ background: "#fff" }}>
+        <div className="container mx-auto px-5 sm:px-8">
           <div className="max-w-3xl mx-auto text-center" data-reveal>
-            <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
+            <span className="inline-block text-[10px] sm:text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
               Plano Estética
             </span>
-            <h2 className="font-display text-3xl sm:text-5xl leading-tight mt-5" style={{ color: C.ink }}>
+            <h2 className="font-display text-[26px] sm:text-5xl leading-tight mt-4 sm:mt-5" style={{ color: C.ink }}>
               Um time inteiro de marketing pelo preço de uma funcionária.
             </h2>
-            <p className="mt-5 text-base sm:text-lg" style={{ color: C.mute }}>
-              Enquanto você realiza procedimentos, a Drastikos trabalha diariamente no crescimento da sua clínica.
+            <p className="mt-4 sm:mt-5 text-sm sm:text-lg" style={{ color: C.mute }}>
+              Enquanto você realiza procedimentos, a Drastikos cresce sua clínica.
             </p>
           </div>
 
-          <div data-reveal className="mt-14 max-w-xl mx-auto p-8 sm:p-10 relative"
+          <div data-reveal className="mt-8 sm:mt-14 max-w-xl mx-auto p-6 sm:p-10 relative"
             style={{ borderRadius: orgRadius, background: C.cream, border: `1px solid ${C.teal}`, boxShadow: "0 40px 80px -40px rgba(13,158,138,.45)" }}>
             <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1.5 rounded-full text-[10px] font-semibold uppercase tracking-[0.18em]"
               style={{ background: C.tealDark, color: "#fff" }}>Mais escolhido</div>
@@ -388,28 +418,28 @@ const Estetica = () => {
       </section>
 
       {/* CTA FINAL */}
-      <section className="relative py-28 sm:py-36 overflow-hidden">
+      <section className="relative py-16 sm:py-36 overflow-hidden">
         <div className="absolute inset-0">
           <img src={CTA_IMG} alt="" className="w-full h-full object-cover opacity-25" loading="lazy" />
           <div className="absolute inset-0 radial-cta" />
         </div>
-        <div className="container mx-auto px-6 sm:px-8 relative text-center max-w-3xl" data-reveal>
-          <h2 className="font-display text-4xl sm:text-6xl leading-[1.05]" style={{ color: C.ink }}>
+        <div className="container mx-auto px-5 sm:px-8 relative text-center max-w-3xl" data-reveal>
+          <h2 className="font-display text-[30px] sm:text-6xl leading-[1.08]" style={{ color: C.ink }}>
             Sua clínica pode continuar disputando preço…
           </h2>
-          <p className="font-display italic text-2xl sm:text-3xl mt-3" style={{ color: C.tealDark }}>
+          <p className="font-display italic text-lg sm:text-3xl mt-3" style={{ color: C.tealDark }}>
             ou começar a ser desejada.
           </p>
-          <p className="mt-6 text-base sm:text-lg" style={{ color: C.mute }}>
-            Receba um diagnóstico gratuito da sua presença digital e descubra exatamente o que está impedindo sua clínica de crescer.
+          <p className="mt-4 sm:mt-6 text-sm sm:text-lg" style={{ color: C.mute }}>
+            Receba um diagnóstico gratuito da sua presença digital.
           </p>
           <a href={waLink("Olá! Quero o diagnóstico gratuito da minha clínica de estética com um estrategista da Drastikos.")} target="_blank" rel="noopener noreferrer"
-            className="mt-9 inline-flex items-center gap-2 px-8 py-4 rounded-full text-sm font-semibold"
+            className="mt-6 sm:mt-9 inline-flex items-center gap-2 px-7 sm:px-8 py-3.5 sm:py-4 rounded-full text-sm font-semibold"
             style={{ background: C.tealDark, color: "#fff", boxShadow: "0 16px 32px -10px rgba(13,158,138,.55)" }}>
             <MessageCircle className="w-4 h-4" /> Falar com estrategista
             <ArrowRight className="w-4 h-4" />
           </a>
-          <div className="mt-5 text-xs tracking-wider" style={{ color: C.mute }}>
+          <div className="mt-4 sm:mt-5 text-[11px] sm:text-xs tracking-wider" style={{ color: C.mute }}>
             Sem compromisso • Diagnóstico gratuito • Resposta rápida
           </div>
         </div>
@@ -435,6 +465,16 @@ const Estetica = () => {
           </div>
         </div>
       </footer>
+
+      {/* Sticky mobile CTA */}
+      <div className="lg:hidden fixed bottom-0 inset-x-0 z-40 px-4 pb-3 pt-3" style={{ background: "rgba(250,248,244,0.85)", backdropFilter: "blur(12px)", borderTop: `1px solid ${C.border}` }}>
+        <a href={waLink("Olá! Quero falar com um especialista da Drastikos sobre minha clínica de estética.")} target="_blank" rel="noopener noreferrer"
+          className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-full text-sm font-semibold"
+          style={{ background: C.tealDark, color: "#fff", boxShadow: "0 14px 30px -12px rgba(13,158,138,.55)" }}>
+          <MessageCircle className="w-4 h-4" /> Falar com Especialista
+        </a>
+      </div>
+      <div className="lg:hidden h-20" aria-hidden />
 
       <WhatsAppButton />
       <PromoPopup />
