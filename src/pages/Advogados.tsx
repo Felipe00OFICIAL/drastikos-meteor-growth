@@ -99,14 +99,14 @@ const EditorialSection = ({
     return () => io.disconnect();
   }, []);
   return (
-    <section className="py-8 sm:py-24 bg-background">
-      <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
+    <section className="py-6 sm:py-10 lg:py-24 bg-background">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
         <div
           ref={ref}
-          className={`grid lg:grid-cols-2 gap-10 lg:gap-16 items-center opacity-0 translate-y-6 transition-all duration-700 ${reverse ? "lg:[&>*:first-child]:order-2" : ""}`}
+          className={`grid lg:grid-cols-2 gap-5 sm:gap-8 lg:gap-16 items-center opacity-0 translate-y-6 transition-all duration-700 ${reverse ? "lg:[&>*:first-child]:order-2" : ""}`}
         >
-          <div className="group relative rounded-2xl overflow-hidden shadow-card">
-            <div className="aspect-[4/3] relative">
+          <div className="group relative rounded-xl lg:rounded-2xl overflow-hidden shadow-card">
+            <div className="aspect-[16/10] sm:aspect-[16/9] lg:aspect-[4/3] relative">
               <OptimizedImage
                 src={image}
                 alt={alt}
@@ -121,16 +121,16 @@ const EditorialSection = ({
             </div>
           </div>
           <div>
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
               {eyebrow}
             </span>
-            <h3 className="text-3xl sm:text-4xl font-bold text-foreground mb-4 leading-tight">{title}</h3>
-            <p className="text-base sm:text-lg text-muted-foreground mb-6 leading-relaxed">{text}</p>
-            <ul className="space-y-3">
+            <h3 className="text-[22px] leading-snug sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4 lg:leading-tight">{title}</h3>
+            <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground mb-4 sm:mb-6 leading-relaxed">{text}</p>
+            <ul className="space-y-2 sm:space-y-3">
               {bullets.map((b) => (
-                <li key={b} className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-accent mt-0.5 shrink-0" />
-                  <span className="text-foreground/80">{b}</span>
+                <li key={b} className="flex items-start gap-2.5 sm:gap-3">
+                  <Check className="w-4 h-4 sm:w-5 sm:h-5 text-accent mt-0.5 shrink-0" />
+                  <span className="text-[15px] sm:text-base text-foreground/80">{b}</span>
                 </li>
               ))}
             </ul>
