@@ -515,7 +515,7 @@ const Advogados = () => {
       </section>
 
       {/* ===== CTA FINAL — bg image ===== */}
-      <section className="relative py-10 sm:py-28 overflow-hidden">
+      <section className="relative py-10 sm:py-20 lg:py-28 overflow-hidden">
         <div className="absolute inset-0">
           <OptimizedImage
             src={imgReuniao}
@@ -527,48 +527,59 @@ const Advogados = () => {
           <div className="absolute inset-0 bg-gradient-to-br from-foreground/95 via-foreground/85 to-accent/70" />
         </div>
 
-        <div className="container mx-auto px-6 sm:px-8 relative z-10 text-center max-w-3xl">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-5">
+        <div className="container mx-auto px-5 sm:px-6 lg:px-8 relative z-10 text-center max-w-3xl">
+          <h2 className="text-[24px] leading-snug sm:text-3xl lg:text-5xl font-bold text-white lg:leading-tight mb-3 sm:mb-5">
             Pronto para ter <span className="text-accent">causas chegando todo dia?</span>
           </h2>
-          <p className="text-base sm:text-lg text-white/80 mb-10 max-w-2xl mx-auto">
+          <p className="text-[14px] sm:text-base lg:text-lg text-white/80 mb-6 sm:mb-10 max-w-2xl mx-auto">
             Fale agora com um estrategista Drastikos e receba um diagnóstico gratuito do seu escritório.
           </p>
           <Button
             size="lg"
             onClick={handleFinalCTA}
-            className="bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 shadow-ignition px-8 sm:px-10 py-6 sm:py-7 text-base sm:text-lg font-semibold rounded-full group"
+            className="bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 shadow-ignition px-6 sm:px-10 py-5 sm:py-7 text-[15px] sm:text-lg font-semibold rounded-full group"
           >
-            <MessageCircle className="w-6 h-6 mr-2" />
+            <MessageCircle className="w-5 h-5 sm:w-6 sm:h-6 mr-2" />
             Falar com estrategista agora
-            <ArrowRight className="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform" />
+            <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 ml-1 group-hover:translate-x-1 transition-transform" />
           </Button>
-          <p className="text-sm text-white/60 mt-6">
-            Sem compromisso · Diagnóstico 100% gratuito · Resposta em minutos
+          <p className="text-[12px] sm:text-sm text-white/60 mt-4 sm:mt-6">
+            Sem compromisso · Diagnóstico gratuito · Resposta em minutos
           </p>
         </div>
       </section>
 
       {/* ===== FOOTER ===== */}
-      <footer className="bg-foreground text-white py-6 sm:py-16">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="grid md:grid-cols-2 gap-8 items-center">
+      <footer className="bg-foreground text-white py-6 sm:py-16 pb-24 lg:pb-16">
+        <div className="container mx-auto px-5 sm:px-6 lg:px-8 max-w-6xl">
+          <div className="grid md:grid-cols-2 gap-6 sm:gap-8 items-center">
             <div>
-              <img src={logoWhite} alt="Drastikos" className="h-10 mb-4" />
-              <p className="text-sm text-white/60 leading-relaxed">
+              <img src={logoWhite} alt="Drastikos" className="h-9 sm:h-10 mb-3 sm:mb-4" />
+              <p className="text-[12px] sm:text-sm text-white/60 leading-relaxed">
                 Av. Brig. Luís Antônio, 2367 Sala 911 · Jardim Paulista · SP
                 <br />
                 CNPJ: 62.322.124/0001-40
               </p>
             </div>
             <div className="md:text-right">
-              <p className="text-accent font-semibold text-sm sm:text-base">
+              <p className="text-accent font-semibold text-[13px] sm:text-base">
                 Estratégias validadas pelo Provimento 205/21 OAB
               </p>
             </div>
           </div>
         </div>
       </footer>
+
+      {/* ===== STICKY MOBILE CTA ===== */}
+      <div className="lg:hidden fixed bottom-0 left-0 right-0 z-40 px-4 pb-[max(env(safe-area-inset-bottom),12px)] pt-3 bg-gradient-to-t from-background via-background/95 to-transparent pointer-events-none">
+        <Button
+          onClick={handleFinalCTA}
+          className="pointer-events-auto w-full bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 shadow-ignition py-5 text-[15px] font-semibold rounded-full"
+        >
+          <MessageCircle className="w-5 h-5 mr-2" />
+          Falar com Especialista
+        </Button>
+      </div>
 
       <PromoPopup />
     </main>
