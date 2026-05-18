@@ -400,17 +400,38 @@ const Advogados = () => {
       <WaveDivider color="hsl(var(--background))" />
 
       {/* ===== PROVA SOCIAL ===== */}
-      <section className="py-8 sm:py-24 bg-background">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+      <section className="py-8 sm:py-16 lg:py-24 bg-background">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <div className="text-center mb-6 sm:mb-12 lg:mb-16 px-2">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
               Quem já escalonou
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight max-w-3xl mx-auto">
+            <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground max-w-3xl mx-auto lg:leading-tight">
               Advogados que saíram da espera para a estratégia.
             </h2>
           </div>
-          <div className="grid md:grid-cols-3 gap-6 sm:gap-8">
+          {/* Mobile: scroll horizontal — Desktop: grid */}
+          <div className="flex md:hidden gap-3 overflow-x-auto snap-x snap-mandatory pb-4 -mx-4 px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {depoimentos.map((d) => (
+              <div
+                key={d.name}
+                className="bg-card border border-border rounded-xl p-5 flex flex-col shrink-0 w-[82%] snap-center"
+              >
+                <span className="font-serif text-4xl text-accent leading-none mb-1" aria-hidden>“</span>
+                <p className="italic text-foreground/85 text-[14px] leading-relaxed mb-4 flex-1">{d.quote}</p>
+                <div className="flex items-center gap-2.5 pt-3 border-t border-border">
+                  <div className="w-9 h-9 rounded-full gradient-cta text-white font-bold flex items-center justify-center text-sm">
+                    {d.initial}
+                  </div>
+                  <div>
+                    <p className="font-semibold text-foreground text-[13px] leading-tight">{d.name}</p>
+                    <p className="text-[11px] text-muted-foreground">{d.area}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="hidden md:grid md:grid-cols-3 gap-6 sm:gap-8">
             {depoimentos.map((d) => (
               <div
                 key={d.name}
@@ -434,21 +455,41 @@ const Advogados = () => {
       </section>
 
       {/* ===== TABELA COMPARATIVA ===== */}
-      <section className="py-8 sm:py-24 bg-muted">
-        <div className="container mx-auto px-6 sm:px-8 max-w-5xl">
-          <div className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+      <section className="py-8 sm:py-16 lg:py-24 bg-muted">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl">
+          <div className="text-center mb-7 sm:mb-12 lg:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
               Por que a Drastikos?
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight mb-4">
+            <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight mb-3 sm:mb-4">
               Advocacia reativa vs. escritório estratégico.
             </h2>
-            <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-[14px] sm:text-base lg:text-lg text-muted-foreground max-w-2xl mx-auto">
               A diferença entre esperar o telefone tocar e ter clientes chegando todos os dias.
             </p>
           </div>
 
-          <div className="bg-card rounded-2xl border border-border overflow-hidden shadow-card">
+          {/* Mobile: lista de cards comparativos */}
+          <div className="md:hidden space-y-3">
+            {comparativo.map(([crit, sem, com]) => (
+              <div key={crit} className="bg-card rounded-xl border border-border p-4">
+                <p className="text-[13px] font-bold text-foreground mb-2.5">{crit}</p>
+                <div className="grid grid-cols-2 gap-2">
+                  <div className="rounded-lg bg-destructive/5 p-2.5">
+                    <p className="text-[10px] uppercase tracking-wide text-destructive/70 font-semibold mb-0.5">Sem</p>
+                    <p className="text-[12px] text-destructive/90 leading-snug">{sem}</p>
+                  </div>
+                  <div className="rounded-lg bg-accent/5 p-2.5">
+                    <p className="text-[10px] uppercase tracking-wide text-accent/80 font-semibold mb-0.5">Com</p>
+                    <p className="text-[12px] text-accent font-medium leading-snug">{com}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop: tabela */}
+          <div className="hidden md:block bg-card rounded-2xl border border-border overflow-hidden shadow-card">
             <div className="overflow-x-auto">
               <table className="w-full text-sm sm:text-base">
                 <thead>
