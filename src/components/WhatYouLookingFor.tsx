@@ -21,15 +21,12 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
   <div className="relative rounded-xl md:rounded-2xl overflow-hidden mb-3 md:mb-6 max-w-6xl xl:max-w-7xl 2xl:max-w-[1400px] mx-auto border border-foreground/10 bg-card">
     {/* Mobile: compact horizontal card */}
     <div className="flex md:hidden items-stretch gap-0">
-      <div className="relative w-[38%] flex-shrink-0">
-        <OptimizedImage
-          src={image}
-          alt={imageAlt}
-          placeholderColor="hsl(0 0% 90%)"
-          className="w-full h-full object-cover"
-          containerClassName="w-full h-full absolute inset-0"
-        />
-      </div>
+      <div
+        className="w-[38%] flex-shrink-0 bg-cover bg-center"
+        style={{ backgroundImage: `url(${image})` }}
+        role="img"
+        aria-label={imageAlt}
+      />
       <div className="flex-1 p-3.5 min-w-0">
         <div className="flex items-center gap-2 mb-1.5">
           <div className="inline-flex items-center justify-center w-7 h-7 rounded-md bg-accent/15 border border-accent/20 text-accent shrink-0">
