@@ -418,28 +418,28 @@ const Estetica = () => {
       </section>
 
       {/* CTA FINAL */}
-      <section className="relative py-28 sm:py-36 overflow-hidden">
+      <section className="relative py-16 sm:py-36 overflow-hidden">
         <div className="absolute inset-0">
           <img src={CTA_IMG} alt="" className="w-full h-full object-cover opacity-25" loading="lazy" />
           <div className="absolute inset-0 radial-cta" />
         </div>
-        <div className="container mx-auto px-6 sm:px-8 relative text-center max-w-3xl" data-reveal>
-          <h2 className="font-display text-4xl sm:text-6xl leading-[1.05]" style={{ color: C.ink }}>
+        <div className="container mx-auto px-5 sm:px-8 relative text-center max-w-3xl" data-reveal>
+          <h2 className="font-display text-[30px] sm:text-6xl leading-[1.08]" style={{ color: C.ink }}>
             Sua clínica pode continuar disputando preço…
           </h2>
-          <p className="font-display italic text-2xl sm:text-3xl mt-3" style={{ color: C.tealDark }}>
+          <p className="font-display italic text-lg sm:text-3xl mt-3" style={{ color: C.tealDark }}>
             ou começar a ser desejada.
           </p>
-          <p className="mt-6 text-base sm:text-lg" style={{ color: C.mute }}>
-            Receba um diagnóstico gratuito da sua presença digital e descubra exatamente o que está impedindo sua clínica de crescer.
+          <p className="mt-4 sm:mt-6 text-sm sm:text-lg" style={{ color: C.mute }}>
+            Receba um diagnóstico gratuito da sua presença digital.
           </p>
           <a href={waLink("Olá! Quero o diagnóstico gratuito da minha clínica de estética com um estrategista da Drastikos.")} target="_blank" rel="noopener noreferrer"
-            className="mt-9 inline-flex items-center gap-2 px-8 py-4 rounded-full text-sm font-semibold"
+            className="mt-6 sm:mt-9 inline-flex items-center gap-2 px-7 sm:px-8 py-3.5 sm:py-4 rounded-full text-sm font-semibold"
             style={{ background: C.tealDark, color: "#fff", boxShadow: "0 16px 32px -10px rgba(13,158,138,.55)" }}>
             <MessageCircle className="w-4 h-4" /> Falar com estrategista
             <ArrowRight className="w-4 h-4" />
           </a>
-          <div className="mt-5 text-xs tracking-wider" style={{ color: C.mute }}>
+          <div className="mt-4 sm:mt-5 text-[11px] sm:text-xs tracking-wider" style={{ color: C.mute }}>
             Sem compromisso • Diagnóstico gratuito • Resposta rápida
           </div>
         </div>
