@@ -490,42 +490,7 @@ const Nutricionistas = () => {
         </div>
       </section>
 
-      {/* ===== TRANSFORMAÇÃO IMG ===== */}
-      <section className="py-8 sm:py-24 bg-white">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-            <FadeIn>
-              <OrganicImg src={TRANSF_IMG} alt="Salada fresca e colorida" className="w-full aspect-[4/3] shadow-xl" />
-            </FadeIn>
-            <FadeIn>
-              <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
-                Posicionamento
-              </span>
-              <h3 className="text-3xl sm:text-4xl font-bold mb-5 leading-tight" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
-                A nutricionista referência não disputa preço.{" "}
-                <em className="italic font-medium" style={{ color: C.teal }}>
-                  Ela é escolhida.
-                </em>
-              </h3>
-              <p className="text-base sm:text-lg mb-6 leading-relaxed" style={{ color: C.mute }}>
-                Quando seu posicionamento é sólido, o paciente não compara — ele te procura. A Drastikos transforma sua expertise clínica em uma marca pessoal que vende programas de transformação, não consultas avulsas.
-              </p>
-              <ul className="space-y-3">
-                {[
-                  "Posicionamento de autoridade no seu nicho",
-                  "Funil de conteúdo que educa e converte",
-                  "Estratégia 100% validada pelo CFN",
-                ].map((b) => (
-                  <li key={b} className="flex items-start gap-3">
-                    <Check className="w-5 h-5 mt-0.5 shrink-0" style={{ color: C.teal }} />
-                    <span style={{ color: C.ink }}>{b}</span>
-                  </li>
-                ))}
-              </ul>
-            </FadeIn>
-          </div>
-        </div>
-      </section>
+
 
       {/* ===== PREÇO ===== */}
       <section className="py-8 sm:py-24 bg-white">
