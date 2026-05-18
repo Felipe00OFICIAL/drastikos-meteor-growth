@@ -138,7 +138,7 @@ const Nutricionistas = () => {
       <Header />
 
       {/* ===== HERO ===== */}
-      <section className="relative pt-24 lg:pt-28 overflow-hidden" style={{ background: C.cream }}>
+      <section className="relative pt-20 lg:pt-28 overflow-hidden" style={{ background: C.cream }}>
         {/* Decorative radial circles */}
         <div
           className="absolute -top-40 -right-40 w-[600px] h-[600px] rounded-full pointer-events-none"
@@ -151,18 +151,18 @@ const Nutricionistas = () => {
           aria-hidden
         />
 
-        <div className="container mx-auto px-6 sm:px-8 relative z-10 py-8 lg:py-24">
-          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div className="container mx-auto px-5 sm:px-8 relative z-10 py-5 lg:py-24">
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-16 items-center">
             <FadeIn>
               <div
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-widest mb-6"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-4 sm:mb-6"
                 style={{ background: C.tealLight, border: `1px solid ${C.teal}40`, color: C.teal }}
               >
-                <Leaf className="w-4 h-4" />
-                Marketing · CFN Resolução 599 · Ética
+                <Leaf className="w-3 h-3 sm:w-4 sm:h-4" />
+                CFN Res. 599 · Ética
               </div>
               <h1
-                className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] mb-6"
+                className="text-[28px] leading-[1.15] sm:text-5xl lg:text-6xl font-bold sm:leading-[1.1] mb-3 sm:mb-6"
                 style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}
               >
                 Transforme seu conhecimento em{" "}
@@ -170,15 +170,15 @@ const Nutricionistas = () => {
                   agenda lotada.
                 </em>
               </h1>
-              <p className="text-base sm:text-lg leading-relaxed mb-8 max-w-xl" style={{ color: C.mute }}>
-                Enquanto você transforma a saúde dos seus pacientes, a Drastikos constrói sua presença digital para atrair quem quer pagar por transformação — não por consulta avulsa.
+              <p className="text-[15px] sm:text-lg leading-snug sm:leading-relaxed mb-5 sm:mb-8 max-w-xl" style={{ color: C.mute }}>
+                A Drastikos constrói sua presença digital para atrair quem quer pagar por transformação — não por consulta avulsa.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-10">
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-6 sm:mb-10">
                 <Button
                   size="lg"
                   onClick={heroCTA}
-                  className="text-white border-0 px-8 py-6 text-base font-semibold rounded-full shadow-lg hover:shadow-xl transition-all"
+                  className="text-white border-0 px-6 sm:px-8 py-5 sm:py-6 text-[15px] sm:text-base font-semibold rounded-full shadow-lg hover:shadow-xl transition-all"
                   style={{ background: C.teal }}
                 >
                   <MessageCircle className="w-5 h-5 mr-1" />
@@ -188,7 +188,7 @@ const Nutricionistas = () => {
                   size="lg"
                   variant="outline"
                   onClick={scrollToSolution}
-                  className="bg-transparent px-8 py-6 text-base font-semibold rounded-full"
+                  className="hidden sm:inline-flex bg-transparent px-8 py-6 text-base font-semibold rounded-full"
                   style={{ borderColor: C.border, color: C.ink }}
                 >
                   Como funciona
@@ -196,7 +196,7 @@ const Nutricionistas = () => {
                 </Button>
               </div>
 
-              <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm" style={{ color: C.mute }}>
+              <div className="flex flex-wrap gap-x-4 sm:gap-x-6 gap-y-2 sm:gap-y-3 text-[12px] sm:text-sm" style={{ color: C.mute }}>
                 {["Sem fidelidade mínima", "Resultados em 30 dias", "CFN Res. 599 validado"].map((t) => (
                   <span key={t} className="inline-flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full" style={{ background: C.teal }} />
@@ -208,9 +208,30 @@ const Nutricionistas = () => {
 
             <FadeIn>
               <div className="relative">
-                <OrganicImg src={HERO_IMG} alt="Prato colorido com vegetais frescos" className="w-full aspect-[4/5] shadow-2xl" />
+                <OrganicImg src={HERO_IMG} alt="Prato colorido com vegetais frescos" className="w-full aspect-[4/3] sm:aspect-[4/5] shadow-2xl" />
+                {/* Compact inline stats on mobile, floating card on desktop */}
+                <div className="grid grid-cols-3 gap-2 mt-3 sm:hidden">
+                  {[
+                    { stat: "4×", label: "consultas premium" },
+                    { stat: "R$199", label: "time completo/mês" },
+                    { stat: "30d", label: "primeiros leads" },
+                  ].map((s) => (
+                    <div
+                      key={s.stat}
+                      className="bg-white rounded-xl p-2.5 text-center"
+                      style={{ border: `1px solid ${C.border}` }}
+                    >
+                      <div className="text-lg font-bold leading-none mb-1" style={{ fontFamily: "'Playfair Display', serif", color: C.teal }}>
+                        {s.stat}
+                      </div>
+                      <div className="text-[10px] leading-tight" style={{ color: C.mute }}>
+                        {s.label}
+                      </div>
+                    </div>
+                  ))}
+                </div>
                 <div
-                  className="absolute -bottom-8 -left-8 sm:-left-12 bg-white p-5 sm:p-6 max-w-[280px] shadow-2xl"
+                  className="hidden sm:block absolute -bottom-8 -left-8 sm:-left-12 bg-white p-5 sm:p-6 max-w-[280px] shadow-2xl"
                   style={{ borderRadius: "12px 4px 12px 4px" }}
                 >
                   <p className="text-[10px] font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
