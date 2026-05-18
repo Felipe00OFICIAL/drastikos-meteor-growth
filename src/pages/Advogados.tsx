@@ -279,25 +279,25 @@ const Advogados = () => {
       <WaveDivider />
 
       {/* ===== DORES ===== */}
-      <section className="py-8 sm:py-24 bg-background">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+      <section className="py-8 sm:py-16 lg:py-24 bg-background">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <div className="text-center mb-7 sm:mb-12 lg:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
               Você se identifica?
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight max-w-3xl mx-auto">
+            <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground max-w-3xl mx-auto lg:leading-tight">
               O escritório que não aparece no Google, não existe.
             </h2>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5 lg:gap-6">
             {dores.map((d) => (
               <div
                 key={d.title}
-                className="bg-card border border-border rounded-2xl p-6 sm:p-7 hover:border-accent/50 hover:shadow-card transition-all duration-300"
+                className="bg-card border border-border rounded-xl lg:rounded-2xl p-3.5 sm:p-6 lg:p-7 hover:border-accent/50 hover:shadow-card transition-all duration-300"
               >
-                <div className="text-3xl mb-4">{d.icon}</div>
-                <h3 className="text-lg font-bold text-foreground mb-2">{d.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{d.text}</p>
+                <div className="text-2xl sm:text-3xl mb-2 sm:mb-4">{d.icon}</div>
+                <h3 className="text-[14px] sm:text-base lg:text-lg font-bold text-foreground mb-1.5 sm:mb-2 leading-snug">{d.title}</h3>
+                <p className="text-[12.5px] sm:text-sm text-muted-foreground leading-relaxed">{d.text}</p>
               </div>
             ))}
           </div>
