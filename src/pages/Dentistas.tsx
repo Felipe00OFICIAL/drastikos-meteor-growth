@@ -7,9 +7,9 @@ import OptimizedImage from "@/components/OptimizedImage";
 import PromoPopup from "@/components/PromoPopup";
 import logoWhite from "@/assets/logo-white.png";
 import imgClinica from "@/assets/dentistas/clinica.webp";
-import imgConsulta from "@/assets/dentistas/consulta.webp";
-import imgTecnologia from "@/assets/dentistas/tecnologia.webp";
-import imgAutoridade from "@/assets/dentistas/autoridade.jpg";
+import imgConsulta from "@/assets/dentistas/sorriso-perfeito.png";
+import imgTecnologia from "@/assets/dentistas/alinhador-invisivel.png";
+import imgAutoridade from "@/assets/dentistas/sorriso-escala.png";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
@@ -100,38 +100,34 @@ const EditorialSection = ({
     return () => io.disconnect();
   }, []);
   return (
-    <section className="py-8 sm:py-24 bg-background">
+    <section className="py-6 sm:py-10 lg:py-24 bg-background">
       <div className="container mx-auto px-4 sm:px-8 max-w-6xl">
         <div
           ref={ref}
-          className={`grid lg:grid-cols-2 gap-10 lg:gap-16 items-center opacity-0 translate-y-6 transition-all duration-700 ${reverse ? "lg:[&>*:first-child]:order-2" : ""}`}
+          className={`grid lg:grid-cols-2 gap-5 sm:gap-8 lg:gap-16 items-center opacity-0 translate-y-6 transition-all duration-700 ${reverse ? "lg:[&>*:first-child]:order-2" : ""}`}
         >
-          <div className="group relative rounded-2xl overflow-hidden shadow-card">
-            <div className="aspect-[4/3] relative">
+          <div className="relative rounded-xl lg:rounded-2xl overflow-hidden shadow-card">
+            <div className="aspect-[16/10] sm:aspect-[16/9] lg:aspect-[4/3] relative">
               <OptimizedImage
                 src={image}
                 alt={alt}
                 placeholderColor="hsl(0 0% 90%)"
-                className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                className="w-full h-full object-cover"
                 containerClassName="w-full h-full"
-              />
-              <div
-                className="absolute inset-0 mix-blend-multiply opacity-80 group-hover:opacity-0 transition-opacity duration-700"
-                style={{ background: "hsl(174 72% 40%)" }}
               />
             </div>
           </div>
           <div>
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
               {eyebrow}
             </span>
-            <h3 className="text-3xl sm:text-4xl font-bold text-foreground mb-4 leading-tight">{title}</h3>
-            <p className="text-base sm:text-lg text-muted-foreground mb-6 leading-relaxed">{text}</p>
-            <ul className="space-y-3">
+            <h3 className="text-[22px] leading-snug sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4 lg:leading-tight">{title}</h3>
+            <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground mb-4 sm:mb-6 leading-relaxed">{text}</p>
+            <ul className="space-y-2 sm:space-y-3">
               {bullets.map((b) => (
-                <li key={b} className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-accent mt-0.5 shrink-0" />
-                  <span className="text-foreground/80">{b}</span>
+                <li key={b} className="flex items-start gap-2.5 sm:gap-3">
+                  <Check className="w-4 h-4 sm:w-5 sm:h-5 text-accent mt-0.5 shrink-0" />
+                  <span className="text-[15px] sm:text-base text-foreground/80">{b}</span>
                 </li>
               ))}
             </ul>
@@ -167,8 +163,8 @@ const Dentistas = () => {
 
       <Header />
 
-      {/* ===== HERO — Diagonal Split ===== */}
-      <section className="relative pt-24 lg:pt-28 min-h-[90vh] flex items-center overflow-hidden bg-foreground">
+      {/* ===== HERO — Diagonal Split (desktop) / Stack compacto (mobile) ===== */}
+      <section className="relative pt-20 lg:pt-28 min-h-[62vh] sm:min-h-[78vh] lg:min-h-[90vh] flex items-center overflow-hidden bg-foreground">
         <div
           className="absolute inset-0 hidden lg:block"
           style={{ clipPath: "polygon(55% 0, 100% 0, 100% 100%, 45% 100%)" }}
@@ -194,54 +190,70 @@ const Dentistas = () => {
             alt=""
             priority
             placeholderColor="hsl(0 0% 5%)"
-            className="w-full h-full object-cover grayscale"
+            className="w-full h-full object-cover"
             containerClassName="w-full h-full"
           />
-          <div className="absolute inset-0 bg-foreground/85" />
+          <div className="absolute inset-0 bg-gradient-to-b from-foreground/90 via-foreground/75 to-foreground/95" />
         </div>
 
-        <div className="container mx-auto px-6 sm:px-8 relative z-10 py-8 lg:py-24">
-          <div className="grid lg:grid-cols-2 gap-10 items-center">
+        <div className="container mx-auto px-5 sm:px-8 relative z-10 py-5 lg:py-24">
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-10 items-center">
             <div className="text-background">
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/80 text-xs font-medium mb-6 uppercase tracking-widest">
-                <Smile className="w-4 h-4 text-accent" />
-                Marketing Odontológico · CFO + CFM Validado
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 lg:px-4 lg:py-2 rounded-full glass-dark text-white/80 text-[10px] lg:text-xs font-medium mb-4 lg:mb-6 uppercase tracking-widest">
+                <Smile className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" />
+                <span className="hidden sm:inline">Marketing Odontológico · CFO + CFM Validado</span>
+                <span className="sm:hidden">Ético · CFO Validado</span>
               </div>
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] mb-5 text-white">
-                Sua agenda cheia de pacientes que pagam para <span className="text-accent">sorrir</span>.
+              <h1 className="text-[30px] leading-[1.1] sm:text-5xl lg:text-6xl font-bold mb-3 lg:mb-5 text-white">
+                Agenda cheia de pacientes que pagam para <span className="text-accent">sorrir</span>.
               </h1>
-              <p className="text-base sm:text-lg text-white/70 max-w-xl mb-8 leading-relaxed">
-                Enquanto você transforma sorrisos na cadeira, a Drastikos atrai pacientes de implantes, lentes e estética todos os dias — sem depender de convênio ou indicação.
+              <p className="text-[14px] sm:text-base lg:text-lg text-white/75 max-w-xl mb-5 lg:mb-8 leading-relaxed">
+                Atraímos pacientes de implantes, lentes e estética todos os dias — sem depender de convênio ou indicação.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
+              <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-4">
                 <Button
                   size="lg"
                   onClick={handleHeroCTA}
-                  className="gradient-cta text-white border-0 shadow-ignition px-8 py-6 text-base font-semibold rounded-full"
+                  className="gradient-cta text-white border-0 shadow-ignition px-6 py-4 lg:px-8 lg:py-6 text-[15px] lg:text-base font-semibold rounded-full"
                 >
-                  <MessageCircle className="w-5 h-5 mr-1" />
+                  <MessageCircle className="w-4 h-4 lg:w-5 lg:h-5 mr-1" />
                   Quero lotar minha agenda
                 </Button>
                 <Button
                   size="lg"
                   variant="outline"
                   onClick={scrollToSolution}
-                  className="bg-transparent border-white/30 text-white hover:bg-white/10 hover:text-white px-8 py-6 text-base font-semibold rounded-full"
+                  className="bg-transparent border-white/30 text-white hover:bg-white/10 hover:text-white px-6 py-4 lg:px-8 lg:py-6 text-[15px] lg:text-base font-semibold rounded-full"
                 >
                   Como funciona
-                  <ChevronDown className="w-5 h-5 ml-1" />
+                  <ChevronDown className="w-4 h-4 lg:w-5 lg:h-5 ml-1" />
                 </Button>
               </div>
 
-              <div className="flex flex-wrap gap-x-6 gap-y-2 mt-8 text-xs sm:text-sm text-white/60">
-                <span className="flex items-center gap-2"><Check className="w-4 h-4 text-accent" /> Sem permanência mínima</span>
-                <span className="flex items-center gap-2"><Check className="w-4 h-4 text-accent" /> Resultado em 30 dias</span>
-                <span className="flex items-center gap-2"><Check className="w-4 h-4 text-accent" /> 100% ético CFO</span>
+              <div className="flex flex-wrap gap-x-4 gap-y-1.5 mt-4 lg:mt-8 text-[11px] lg:text-sm text-white/60">
+                <span className="flex items-center gap-1.5"><Check className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" /> Sem permanência</span>
+                <span className="flex items-center gap-1.5"><Check className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" /> Resultado em 30d</span>
+                <span className="flex items-center gap-1.5 hidden sm:flex"><Check className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" /> 100% ético CFO</span>
+              </div>
+
+              {/* Stats compactas — apenas mobile */}
+              <div className="lg:hidden mt-5 grid grid-cols-3 gap-2 pt-4 border-t border-white/10">
+                {[
+                  { stat: "4×", label: "+ consultas" },
+                  { stat: "R$199", label: "/mês" },
+                  { stat: "30d", label: "p/ resultado" },
+                ].map((s) => (
+                  <div key={s.stat} className="text-center">
+                    <div className="text-base font-bold gradient-text leading-none">{s.stat}</div>
+                    <div className="text-[10px] text-white/55 mt-1 leading-tight">{s.label}</div>
+                  </div>
+                ))}
               </div>
             </div>
 
-            <div className="lg:justify-self-end w-full max-w-md">
+            {/* Card de stats — apenas desktop */}
+            <div className="hidden lg:block lg:justify-self-end w-full max-w-md">
               <div className="glass-dark rounded-2xl p-6 sm:p-8 border border-white/10 shadow-glow">
                 <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-6">
                   Resultados que entregamos
@@ -267,25 +279,25 @@ const Dentistas = () => {
       <WaveDivider />
 
       {/* ===== DORES ===== */}
-      <section className="py-8 sm:py-24 bg-background">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+      <section className="py-8 sm:py-16 lg:py-24 bg-background">
+        <div className="container mx-auto px-4 sm:px-8 max-w-6xl">
+          <div className="text-center mb-6 sm:mb-12 lg:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
               Você se identifica?
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight max-w-3xl mx-auto">
+            <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight max-w-3xl mx-auto">
               A clínica que não aparece no Google perde para quem aparece.
             </h2>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5 lg:gap-6">
             {dores.map((d) => (
               <div
                 key={d.title}
-                className="group relative bg-card border border-border rounded-2xl p-6 sm:p-7 hover:border-accent/50 hover:shadow-card transition-all duration-300 overflow-hidden"
+                className="group relative bg-card border border-border rounded-xl lg:rounded-2xl p-4 sm:p-6 lg:p-7 hover:border-accent/50 hover:shadow-card transition-all duration-300 overflow-hidden"
               >
-                <div className="text-3xl mb-4">{d.icon}</div>
-                <h3 className="text-lg font-bold text-foreground mb-2">{d.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{d.text}</p>
+                <div className="text-xl sm:text-2xl lg:text-3xl mb-2 sm:mb-4">{d.icon}</div>
+                <h3 className="text-[13px] leading-tight sm:text-base lg:text-lg font-bold text-foreground mb-1 sm:mb-2">{d.title}</h3>
+                <p className="text-[12px] leading-snug sm:text-sm text-muted-foreground sm:leading-relaxed">{d.text}</p>
                 <div className="absolute bottom-0 left-0 h-1 w-0 bg-accent group-hover:w-full transition-all duration-500" />
               </div>
             ))}
@@ -400,7 +412,34 @@ const Dentistas = () => {
               Dentistas que pararam de depender de convênio.
             </h2>
           </div>
-          <div className="grid md:grid-cols-3 gap-6 sm:gap-8">
+          {/* Mobile: carrossel horizontal */}
+          <div className="md:hidden -mx-4 px-4 overflow-x-auto snap-x snap-mandatory scrollbar-hide">
+            <div className="flex gap-3 pb-2">
+              {depoimentos.map((d) => (
+                <div
+                  key={d.name}
+                  className="snap-center shrink-0 w-[82vw] bg-card border border-border rounded-xl p-5 flex flex-col"
+                >
+                  <div className="flex gap-0.5 mb-2 text-yellow-500 text-sm" aria-hidden>
+                    {"★★★★★".split("").map((s, i) => <span key={i}>{s}</span>)}
+                  </div>
+                  <p className="italic text-foreground/85 text-[14px] leading-relaxed mb-4 flex-1">"{d.quote}"</p>
+                  <div className="flex items-center gap-3 pt-3 border-t border-border">
+                    <div className="w-9 h-9 rounded-full gradient-cta text-white text-sm font-bold flex items-center justify-center">
+                      {d.initial}
+                    </div>
+                    <div>
+                      <p className="font-semibold text-foreground text-[13px]">{d.name}</p>
+                      <p className="text-[11px] text-muted-foreground">{d.area}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Desktop/tablet: grid */}
+          <div className="hidden md:grid md:grid-cols-3 gap-6 sm:gap-8">
             {depoimentos.map((d) => (
               <div
                 key={d.name}
@@ -440,7 +479,27 @@ const Dentistas = () => {
             </p>
           </div>
 
-          <div className="bg-card rounded-2xl border border-border overflow-hidden shadow-card">
+          {/* Mobile: lista de cards */}
+          <div className="md:hidden space-y-2.5">
+            {comparativo.map(([crit, sem, com]) => (
+              <div key={crit} className="bg-card rounded-xl border border-border p-4">
+                <p className="text-[11px] font-semibold uppercase tracking-widest text-muted-foreground mb-2">{crit}</p>
+                <div className="grid grid-cols-2 gap-2">
+                  <div className="bg-destructive/5 rounded-lg p-2.5">
+                    <p className="text-[10px] font-semibold uppercase text-destructive mb-1">Sem</p>
+                    <p className="text-[12px] text-destructive/90 leading-snug">{sem}</p>
+                  </div>
+                  <div className="bg-accent/5 rounded-lg p-2.5">
+                    <p className="text-[10px] font-semibold uppercase text-accent mb-1">Drastikos</p>
+                    <p className="text-[12px] text-accent leading-snug font-medium">{com}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop/tablet: tabela */}
+          <div className="hidden md:block bg-card rounded-2xl border border-border overflow-hidden shadow-card">
             <div className="overflow-x-auto">
               <table className="w-full text-sm sm:text-base">
                 <thead>
@@ -520,6 +579,17 @@ const Dentistas = () => {
           </div>
         </div>
       </footer>
+
+      {/* Sticky CTA — apenas mobile */}
+      <div className="lg:hidden fixed bottom-0 inset-x-0 z-40 px-4 pb-4 pt-3 bg-gradient-to-t from-background via-background/95 to-transparent pointer-events-none">
+        <Button
+          onClick={handleFinalCTA}
+          className="w-full pointer-events-auto gradient-cta text-white border-0 shadow-ignition py-5 text-[15px] font-semibold rounded-full"
+        >
+          <MessageCircle className="w-4 h-4 mr-2" />
+          Falar com Especialista
+        </Button>
+      </div>
 
       <PromoPopup />
     </main>
