@@ -302,32 +302,32 @@ const Estetica = () => {
       </section>
 
       {/* ANTES VS DEPOIS */}
-      <section className="py-10 sm:py-32">
-        <div className="container mx-auto px-6 sm:px-8">
+      <section className="py-12 sm:py-32">
+        <div className="container mx-auto px-5 sm:px-8">
           <div className="max-w-3xl mx-auto text-center" data-reveal>
-            <h2 className="font-display text-3xl sm:text-5xl leading-tight" style={{ color: C.ink }}>
-              Antes da Drastikos <span className="italic" style={{ color: C.tealDark }}>vs.</span> Depois da Drastikos
+            <h2 className="font-display text-[26px] sm:text-5xl leading-tight" style={{ color: C.ink }}>
+              Antes da Drastikos <span className="italic" style={{ color: C.tealDark }}>vs.</span> Depois
             </h2>
           </div>
 
-          <div className="relative grid md:grid-cols-2 gap-6 mt-14 max-w-5xl mx-auto">
-            <div data-reveal className="p-8 sm:p-10" style={{ borderRadius: orgRadius, background: C.cream2, border: `1px solid ${C.border}` }}>
-              <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-5" style={{ color: C.mute }}>Clínica comum</div>
-              <ul className="space-y-3">
+          <div className="relative grid grid-cols-2 md:grid-cols-2 gap-3 sm:gap-6 mt-8 sm:mt-14 max-w-5xl mx-auto">
+            <div data-reveal className="p-4 sm:p-10" style={{ borderRadius: orgRadius, background: C.cream2, border: `1px solid ${C.border}` }}>
+              <div className="text-[10px] sm:text-xs uppercase tracking-[0.18em] font-semibold mb-3 sm:mb-5" style={{ color: C.mute }}>Clínica comum</div>
+              <ul className="space-y-2 sm:space-y-3">
                 {antes.map((a) => (
-                  <li key={a} className="flex items-start gap-3 text-base" style={{ color: C.ink2 }}>
-                    <X className="w-5 h-5 mt-0.5 shrink-0" style={{ color: "#b85a4a" }} />
+                  <li key={a} className="flex items-start gap-2 sm:gap-3 text-[13px] sm:text-base" style={{ color: C.ink2 }}>
+                    <X className="w-4 h-4 sm:w-5 sm:h-5 mt-0.5 shrink-0" style={{ color: "#b85a4a" }} />
                     <span>{a}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <div data-reveal className="p-8 sm:p-10" style={{ borderRadius: orgRadius, background: "#fff", border: `1px solid ${C.teal}`, boxShadow: "0 30px 60px -30px rgba(13,158,138,.35)" }}>
-              <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-5" style={{ color: C.tealDark }}>Clínica posicionada</div>
-              <ul className="space-y-3">
+            <div data-reveal className="p-4 sm:p-10" style={{ borderRadius: orgRadius, background: "#fff", border: `1px solid ${C.teal}`, boxShadow: "0 30px 60px -30px rgba(13,158,138,.35)" }}>
+              <div className="text-[10px] sm:text-xs uppercase tracking-[0.18em] font-semibold mb-3 sm:mb-5" style={{ color: C.tealDark }}>Posicionada</div>
+              <ul className="space-y-2 sm:space-y-3">
                 {depois.map((a) => (
-                  <li key={a} className="flex items-start gap-3 text-base font-medium" style={{ color: C.ink }}>
-                    <Check className="w-5 h-5 mt-0.5 shrink-0" style={{ color: C.tealDark }} />
+                  <li key={a} className="flex items-start gap-2 sm:gap-3 text-[13px] sm:text-base font-medium" style={{ color: C.ink }}>
+                    <Check className="w-4 h-4 sm:w-5 sm:h-5 mt-0.5 shrink-0" style={{ color: C.tealDark }} />
                     <span>{a}</span>
                   </li>
                 ))}
@@ -338,19 +338,32 @@ const Estetica = () => {
       </section>
 
       {/* TRANSFORMAÇÃO IMG + PROVA SOCIAL */}
-      <section className="py-10 sm:py-32" style={{ background: C.cream2 }}>
-        <div className="container mx-auto px-6 sm:px-8 grid lg:grid-cols-5 gap-12 items-center">
-          <div className="lg:col-span-2" data-reveal>
+      <section className="py-12 sm:py-32" style={{ background: C.cream2 }}>
+        <div className="container mx-auto px-5 sm:px-8 grid lg:grid-cols-5 gap-8 lg:gap-12 items-center">
+          <div className="hidden lg:block lg:col-span-2" data-reveal>
             <div className="img-soft-wrap shadow-xl" style={{ borderRadius: orgRadius }}>
               <img src={TRANSF_IMG} alt="Transformação estética premium" className="img-soft w-full h-[480px] object-cover" loading="lazy" />
             </div>
           </div>
-          <div className="lg:col-span-3 space-y-6" data-reveal>
-            <div className="text-xs uppercase tracking-[0.2em] font-semibold" style={{ color: C.tealDark }}>Histórias reais</div>
-            <h2 className="font-display text-3xl sm:text-4xl leading-tight" style={{ color: C.ink }}>
+          <div className="lg:col-span-3 space-y-5 sm:space-y-6" data-reveal>
+            <div className="text-[10px] sm:text-xs uppercase tracking-[0.2em] font-semibold" style={{ color: C.tealDark }}>Histórias reais</div>
+            <h2 className="font-display text-[24px] sm:text-4xl leading-tight" style={{ color: C.ink }}>
               Clínicas que pararam de competir por preço — e passaram a ditar valor.
             </h2>
-            <div className="space-y-5 mt-2">
+
+            {/* Mobile carousel */}
+            <div className="lg:hidden -mx-5 px-5 flex gap-3 overflow-x-auto snap-x snap-mandatory pb-2" style={{ scrollbarWidth: "none" }}>
+              {depoimentos.map((d, i) => (
+                <div key={i} className="snap-center shrink-0 w-[82%] p-5 bg-white" style={{ borderRadius: "16px 4px 16px 4px", border: `1px solid ${C.border}` }}>
+                  <div className="text-xs tracking-widest mb-2" style={{ color: C.teal }}>★★★★★</div>
+                  <p className="text-[14px] leading-relaxed" style={{ color: C.ink2 }}>"{d.quote}"</p>
+                  <div className="mt-3 text-[11px]" style={{ color: C.mute }}>— {d.name} • {d.area}</div>
+                </div>
+              ))}
+            </div>
+
+            {/* Desktop list */}
+            <div className="hidden lg:block space-y-5 mt-2">
               {depoimentos.map((d, i) => (
                 <div key={i} className="p-6 bg-white" style={{ borderRadius: "16px 4px 16px 4px", border: `1px solid ${C.border}` }}>
                   <div className="text-sm tracking-widest mb-2" style={{ color: C.teal }}>★★★★★</div>
