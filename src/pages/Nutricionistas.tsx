@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import PromoPopup from "@/components/PromoPopup";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import logoWhite from "@/assets/logo-white.png";
+import transformacaoImg from "@/assets/nutricionistas/transformacao-resultado.png";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
@@ -23,7 +24,7 @@ const C = {
 };
 
 const HERO_IMG = "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1400&q=80";
-const TRANSF_IMG = "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1400&q=80";
+const TRANSF_IMG = transformacaoImg;
 const CTA_IMG = "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1600&q=80";
 
 const dores = [
@@ -137,7 +138,7 @@ const Nutricionistas = () => {
       <Header />
 
       {/* ===== HERO ===== */}
-      <section className="relative pt-24 lg:pt-28 overflow-hidden" style={{ background: C.cream }}>
+      <section className="relative pt-20 lg:pt-28 overflow-hidden" style={{ background: C.cream }}>
         {/* Decorative radial circles */}
         <div
           className="absolute -top-40 -right-40 w-[600px] h-[600px] rounded-full pointer-events-none"
@@ -150,18 +151,18 @@ const Nutricionistas = () => {
           aria-hidden
         />
 
-        <div className="container mx-auto px-6 sm:px-8 relative z-10 py-8 lg:py-24">
-          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div className="container mx-auto px-5 sm:px-8 relative z-10 py-5 lg:py-24">
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-16 items-center">
             <FadeIn>
               <div
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-widest mb-6"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-4 sm:mb-6"
                 style={{ background: C.tealLight, border: `1px solid ${C.teal}40`, color: C.teal }}
               >
-                <Leaf className="w-4 h-4" />
-                Marketing · CFN Resolução 599 · Ética
+                <Leaf className="w-3 h-3 sm:w-4 sm:h-4" />
+                CFN Res. 599 · Ética
               </div>
               <h1
-                className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] mb-6"
+                className="text-[28px] leading-[1.15] sm:text-5xl lg:text-6xl font-bold sm:leading-[1.1] mb-3 sm:mb-6"
                 style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}
               >
                 Transforme seu conhecimento em{" "}
@@ -169,15 +170,15 @@ const Nutricionistas = () => {
                   agenda lotada.
                 </em>
               </h1>
-              <p className="text-base sm:text-lg leading-relaxed mb-8 max-w-xl" style={{ color: C.mute }}>
-                Enquanto você transforma a saúde dos seus pacientes, a Drastikos constrói sua presença digital para atrair quem quer pagar por transformação — não por consulta avulsa.
+              <p className="text-[15px] sm:text-lg leading-snug sm:leading-relaxed mb-5 sm:mb-8 max-w-xl" style={{ color: C.mute }}>
+                A Drastikos constrói sua presença digital para atrair quem quer pagar por transformação — não por consulta avulsa.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-10">
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-6 sm:mb-10">
                 <Button
                   size="lg"
                   onClick={heroCTA}
-                  className="text-white border-0 px-8 py-6 text-base font-semibold rounded-full shadow-lg hover:shadow-xl transition-all"
+                  className="text-white border-0 px-6 sm:px-8 py-5 sm:py-6 text-[15px] sm:text-base font-semibold rounded-full shadow-lg hover:shadow-xl transition-all"
                   style={{ background: C.teal }}
                 >
                   <MessageCircle className="w-5 h-5 mr-1" />
@@ -187,7 +188,7 @@ const Nutricionistas = () => {
                   size="lg"
                   variant="outline"
                   onClick={scrollToSolution}
-                  className="bg-transparent px-8 py-6 text-base font-semibold rounded-full"
+                  className="hidden sm:inline-flex bg-transparent px-8 py-6 text-base font-semibold rounded-full"
                   style={{ borderColor: C.border, color: C.ink }}
                 >
                   Como funciona
@@ -195,7 +196,7 @@ const Nutricionistas = () => {
                 </Button>
               </div>
 
-              <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm" style={{ color: C.mute }}>
+              <div className="flex flex-wrap gap-x-4 sm:gap-x-6 gap-y-2 sm:gap-y-3 text-[12px] sm:text-sm" style={{ color: C.mute }}>
                 {["Sem fidelidade mínima", "Resultados em 30 dias", "CFN Res. 599 validado"].map((t) => (
                   <span key={t} className="inline-flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full" style={{ background: C.teal }} />
@@ -207,9 +208,30 @@ const Nutricionistas = () => {
 
             <FadeIn>
               <div className="relative">
-                <OrganicImg src={HERO_IMG} alt="Prato colorido com vegetais frescos" className="w-full aspect-[4/5] shadow-2xl" />
+                <OrganicImg src={HERO_IMG} alt="Prato colorido com vegetais frescos" className="w-full aspect-[4/3] sm:aspect-[4/5] shadow-2xl" />
+                {/* Compact inline stats on mobile, floating card on desktop */}
+                <div className="grid grid-cols-3 gap-2 mt-3 sm:hidden">
+                  {[
+                    { stat: "4×", label: "consultas premium" },
+                    { stat: "R$199", label: "time completo/mês" },
+                    { stat: "30d", label: "primeiros leads" },
+                  ].map((s) => (
+                    <div
+                      key={s.stat}
+                      className="bg-white rounded-xl p-2.5 text-center"
+                      style={{ border: `1px solid ${C.border}` }}
+                    >
+                      <div className="text-lg font-bold leading-none mb-1" style={{ fontFamily: "'Playfair Display', serif", color: C.teal }}>
+                        {s.stat}
+                      </div>
+                      <div className="text-[10px] leading-tight" style={{ color: C.mute }}>
+                        {s.label}
+                      </div>
+                    </div>
+                  ))}
+                </div>
                 <div
-                  className="absolute -bottom-8 -left-8 sm:-left-12 bg-white p-5 sm:p-6 max-w-[280px] shadow-2xl"
+                  className="hidden sm:block absolute -bottom-8 -left-8 sm:-left-12 bg-white p-5 sm:p-6 max-w-[280px] shadow-2xl"
                   style={{ borderRadius: "12px 4px 12px 4px" }}
                 >
                   <p className="text-[10px] font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
@@ -243,43 +265,41 @@ const Nutricionistas = () => {
       </div>
 
       {/* ===== DORES ===== */}
-      <section className="py-8 sm:py-24" style={{ background: C.ink }}>
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <FadeIn className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+      <section className="py-10 sm:py-24" style={{ background: C.ink }}>
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <FadeIn className="text-center mb-7 sm:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
               Você se identifica?
             </span>
             <h2
-              className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight max-w-3xl mx-auto"
+              className="text-[22px] sm:text-4xl lg:text-5xl font-bold text-white leading-[1.2] sm:leading-tight max-w-3xl mx-auto"
               style={{ fontFamily: "'Playfair Display', serif" }}
             >
-              A nutricionista invisível no Google vende consulta. A visível vende{" "}
+              A nutricionista invisível vende consulta. A visível vende{" "}
               <em className="italic font-medium" style={{ color: C.teal }}>
                 transformação.
               </em>
             </h2>
           </FadeIn>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-6">
             {dores.map((d) => (
               <div
                 key={d.n}
-                className="group p-7 transition-all duration-300 hover:-translate-y-1"
+                className="group p-3.5 sm:p-7 transition-all duration-300 sm:hover:-translate-y-1"
                 style={{
                   background: "rgba(255,255,255,0.03)",
                   border: "1px solid rgba(255,255,255,0.08)",
                   borderRadius: "12px 4px 12px 4px",
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.borderColor = C.teal)}
-                onMouseLeave={(e) => (e.currentTarget.style.borderColor = "rgba(255,255,255,0.08)")}
               >
                 <span
-                  className="block text-3xl font-bold mb-3"
+                  className="block text-xl sm:text-3xl font-bold mb-1.5 sm:mb-3"
                   style={{ fontFamily: "'Playfair Display', serif", color: C.teal }}
                 >
                   {d.n}
                 </span>
-                <h3 className="text-lg font-bold text-white mb-2">{d.title}</h3>
-                <p className="text-sm leading-relaxed text-white/60">{d.text}</p>
+                <h3 className="text-[13px] sm:text-lg font-bold text-white mb-1 sm:mb-2 leading-tight">{d.title}</h3>
+                <p className="text-[11.5px] sm:text-sm leading-snug sm:leading-relaxed text-white/60">{d.text}</p>
               </div>
             ))}
           </div>
@@ -291,14 +311,14 @@ const Nutricionistas = () => {
       </div>
 
       {/* ===== SOLUÇÃO MASONRY ===== */}
-      <section id="solucao" className="py-8 sm:py-24 scroll-mt-24" style={{ background: C.cream }}>
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <FadeIn className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+      <section id="solucao" className="py-10 sm:py-24 scroll-mt-24" style={{ background: C.cream }}>
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <FadeIn className="text-center mb-7 sm:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
               A solução Drastikos
             </span>
             <h2
-              className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight max-w-3xl mx-auto"
+              className="text-[22px] sm:text-4xl lg:text-5xl font-bold leading-[1.2] sm:leading-tight max-w-3xl mx-auto"
               style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}
             >
               Tudo que você precisa para{" "}
@@ -308,10 +328,10 @@ const Nutricionistas = () => {
             </h2>
           </FadeIn>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-6">
             {/* Featured card span 2 */}
             <div
-              className="sm:col-span-2 lg:col-span-2 p-8 sm:p-10 text-white relative overflow-hidden"
+              className="col-span-2 sm:col-span-2 lg:col-span-2 p-5 sm:p-10 text-white relative overflow-hidden"
               style={{ background: C.ink, borderRadius: "24px 4px 24px 4px" }}
             >
               <div
@@ -319,17 +339,17 @@ const Nutricionistas = () => {
                 style={{ background: `radial-gradient(circle, ${C.teal} 0%, transparent 70%)` }}
                 aria-hidden
               />
-              <span className="text-xs font-semibold uppercase tracking-widest mb-3 block" style={{ color: C.teal }}>
+              <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3 block" style={{ color: C.teal }}>
                 Carro-chefe
               </span>
               <h3
-                className="text-2xl sm:text-3xl font-bold mb-4 leading-tight"
+                className="text-lg sm:text-3xl font-bold mb-2 sm:mb-4 leading-tight"
                 style={{ fontFamily: "'Playfair Display', serif" }}
               >
                 Google Ads para Nutricionistas
               </h3>
-              <p className="text-white/70 leading-relaxed max-w-xl">
-                Seus anúncios aparecem exatamente quando o paciente busca "nutricionista especialista em [área] + cidade". Estratégia 100% dentro da Resolução 599 do CFN.
+              <p className="text-[13px] sm:text-base text-white/70 leading-snug sm:leading-relaxed max-w-xl">
+                Seus anúncios aparecem exatamente quando o paciente busca "nutricionista especialista em [área] + cidade". 100% dentro da Resolução 599 do CFN.
               </p>
             </div>
 
@@ -342,18 +362,18 @@ const Nutricionistas = () => {
             ].map((c) => (
               <div
                 key={c.title}
-                className="group relative p-7 bg-white overflow-hidden transition-all hover:-translate-y-1"
+                className="group relative p-3.5 sm:p-7 bg-white overflow-hidden transition-all sm:hover:-translate-y-1"
                 style={{ border: `1px solid ${C.border}`, borderRadius: "12px 4px 12px 4px" }}
               >
                 <span
                   className="absolute top-0 left-0 right-0 h-[3px] scale-x-0 group-hover:scale-x-100 transition-transform origin-left"
                   style={{ background: C.teal }}
                 />
-                <div className="text-3xl mb-3">{c.icon}</div>
-                <h4 className="text-lg font-bold mb-2" style={{ color: C.ink }}>
+                <div className="text-xl sm:text-3xl mb-1.5 sm:mb-3">{c.icon}</div>
+                <h4 className="text-[13px] sm:text-lg font-bold mb-1 sm:mb-2 leading-tight" style={{ color: C.ink }}>
                   {c.title}
                 </h4>
-                <p className="text-sm leading-relaxed" style={{ color: C.mute }}>
+                <p className="text-[11.5px] sm:text-sm leading-snug sm:leading-relaxed" style={{ color: C.mute }}>
                   {c.text}
                 </p>
               </div>
@@ -363,14 +383,14 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== ANTES E DEPOIS ===== */}
-      <section className="py-8 sm:py-24" style={{ background: C.cream2 }}>
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <FadeIn className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+      <section className="py-10 sm:py-24" style={{ background: C.cream2 }}>
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <FadeIn className="text-center mb-7 sm:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
               A virada
             </span>
             <h2
-              className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight max-w-3xl mx-auto"
+              className="text-[22px] sm:text-4xl lg:text-5xl font-bold leading-[1.2] sm:leading-tight max-w-3xl mx-auto"
               style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}
             >
               Consulta avulsa vs.{" "}
@@ -380,19 +400,19 @@ const Nutricionistas = () => {
             </h2>
           </FadeIn>
 
-          <div className="relative grid md:grid-cols-2 gap-5 sm:gap-8">
+          <div className="relative grid md:grid-cols-2 gap-4 sm:gap-8">
             {/* Antes */}
             <div className="bg-white overflow-hidden" style={{ border: `1px solid ${C.border}`, borderRadius: "24px 4px 24px 4px" }}>
-              <div className="p-5 text-center font-bold" style={{ background: "rgba(220,80,80,0.08)", color: "#b94b4b" }}>
+              <div className="p-3 sm:p-5 text-center font-bold text-sm sm:text-base" style={{ background: "rgba(220,80,80,0.08)", color: "#b94b4b" }}>
                 ❌ Sem estratégia
               </div>
               <div className="divide-y" style={{ borderColor: C.border }}>
                 {antes.map(([k, v]) => (
-                  <div key={k} className="p-5 flex flex-col gap-1">
-                    <span className="text-xs uppercase tracking-widest font-semibold" style={{ color: C.mute }}>
+                  <div key={k} className="px-4 py-3 sm:p-5 flex flex-col gap-0.5 sm:gap-1">
+                    <span className="text-[10px] sm:text-xs uppercase tracking-widest font-semibold" style={{ color: C.mute }}>
                       {k}
                     </span>
-                    <span className="font-medium" style={{ color: "#b94b4b" }}>
+                    <span className="text-[13px] sm:text-base font-medium" style={{ color: "#b94b4b" }}>
                       {v}
                     </span>
                   </div>
@@ -405,16 +425,16 @@ const Nutricionistas = () => {
               className="bg-white overflow-hidden md:order-last"
               style={{ border: `2px solid ${C.teal}`, borderRadius: "4px 24px 4px 24px" }}
             >
-              <div className="p-5 text-center font-bold" style={{ background: C.tealLight, color: C.teal }}>
+              <div className="p-3 sm:p-5 text-center font-bold text-sm sm:text-base" style={{ background: C.tealLight, color: C.teal }}>
                 ✅ Com Drastikos
               </div>
               <div className="divide-y" style={{ borderColor: C.border }}>
                 {depois.map(([k, v]) => (
-                  <div key={k} className="p-5 flex flex-col gap-1">
-                    <span className="text-xs uppercase tracking-widest font-semibold" style={{ color: C.mute }}>
+                  <div key={k} className="px-4 py-3 sm:p-5 flex flex-col gap-0.5 sm:gap-1">
+                    <span className="text-[10px] sm:text-xs uppercase tracking-widest font-semibold" style={{ color: C.mute }}>
                       {k}
                     </span>
-                    <span className="font-semibold" style={{ color: C.teal }}>
+                    <span className="text-[13px] sm:text-base font-semibold" style={{ color: C.teal }}>
                       {v}
                     </span>
                   </div>
@@ -434,34 +454,34 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== TRANSFORMAÇÃO IMG ===== */}
-      <section className="py-8 sm:py-24 bg-white">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+      <section className="py-10 sm:py-24 bg-white">
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-16 items-center">
             <FadeIn>
-              <OrganicImg src={TRANSF_IMG} alt="Salada fresca e colorida" className="w-full aspect-[4/3] shadow-xl" />
+              <OrganicImg src={TRANSF_IMG} alt="Nutricionista com resultado: paciente mostrando perda de medidas" className="w-full aspect-[5/4] sm:aspect-[4/3] shadow-xl" />
             </FadeIn>
             <FadeIn>
-              <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
                 Posicionamento
               </span>
-              <h3 className="text-3xl sm:text-4xl font-bold mb-5 leading-tight" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
+              <h3 className="text-[22px] sm:text-4xl font-bold mb-3 sm:mb-5 leading-[1.2] sm:leading-tight" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
                 A nutricionista referência não disputa preço.{" "}
                 <em className="italic font-medium" style={{ color: C.teal }}>
                   Ela é escolhida.
                 </em>
               </h3>
-              <p className="text-base sm:text-lg mb-6 leading-relaxed" style={{ color: C.mute }}>
-                Quando seu posicionamento é sólido, o paciente não compara — ele te procura. A Drastikos transforma sua expertise clínica em uma marca pessoal que vende programas de transformação, não consultas avulsas.
+              <p className="text-[15px] sm:text-lg mb-5 sm:mb-6 leading-snug sm:leading-relaxed" style={{ color: C.mute }}>
+                Quando seu posicionamento é sólido, o paciente não compara — ele te procura. A Drastikos transforma sua expertise clínica em uma marca pessoal que vende programas de transformação.
               </p>
-              <ul className="space-y-3">
+              <ul className="space-y-2 sm:space-y-3">
                 {[
                   "Posicionamento de autoridade no seu nicho",
                   "Funil de conteúdo que educa e converte",
                   "Estratégia 100% validada pelo CFN",
                 ].map((b) => (
-                  <li key={b} className="flex items-start gap-3">
-                    <Check className="w-5 h-5 mt-0.5 shrink-0" style={{ color: C.teal }} />
-                    <span style={{ color: C.ink }}>{b}</span>
+                  <li key={b} className="flex items-start gap-2.5 sm:gap-3">
+                    <Check className="w-4 h-4 sm:w-5 sm:h-5 mt-0.5 shrink-0" style={{ color: C.teal }} />
+                    <span className="text-[14px] sm:text-base" style={{ color: C.ink }}>{b}</span>
                   </li>
                 ))}
               </ul>
@@ -470,27 +490,29 @@ const Nutricionistas = () => {
         </div>
       </section>
 
+
+
       {/* ===== PREÇO ===== */}
-      <section className="py-8 sm:py-24 bg-white">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+      <section className="py-10 sm:py-24 bg-white">
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-16 items-center">
             <FadeIn>
-              <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
                 Investimento
               </span>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-5" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
+              <h2 className="text-[22px] sm:text-4xl lg:text-5xl font-bold leading-[1.2] sm:leading-tight mb-3 sm:mb-5" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
                 Time completo. Preço de uma{" "}
                 <em className="italic font-medium" style={{ color: C.teal }}>
                   assinatura de software.
                 </em>
               </h2>
-              <p className="text-base sm:text-lg leading-relaxed mb-8" style={{ color: C.mute }}>
+              <p className="text-[15px] sm:text-lg leading-snug sm:leading-relaxed mb-5 sm:mb-8" style={{ color: C.mute }}>
                 Por menos do que um software premium, você tem um time inteiro de marketing trabalhando pela sua carreira todos os dias.
               </p>
               <Button
                 size="lg"
                 onClick={planCTA}
-                className="text-white border-0 px-8 py-6 text-base font-semibold rounded-full shadow-lg hover:shadow-xl"
+                className="hidden sm:inline-flex text-white border-0 px-8 py-6 text-base font-semibold rounded-full shadow-lg hover:shadow-xl"
                 style={{ background: C.teal }}
               >
                 <MessageCircle className="w-5 h-5 mr-1" />
@@ -500,34 +522,34 @@ const Nutricionistas = () => {
 
             <FadeIn>
               <div
-                className="relative p-8 sm:p-10"
+                className="relative p-5 sm:p-10"
                 style={{ background: C.cream, border: `2px solid ${C.teal}`, borderRadius: "24px 4px 24px 4px" }}
               >
                 <span
-                  className="absolute -top-3 right-6 px-4 py-1 text-[10px] font-bold uppercase tracking-widest text-white rounded-full rotate-3 shadow-md"
+                  className="absolute -top-3 right-4 sm:right-6 px-3 sm:px-4 py-1 text-[10px] font-bold uppercase tracking-widest text-white rounded-full rotate-3 shadow-md"
                   style={{ background: C.teal }}
                 >
                   Mais escolhido
                 </span>
-                <p className="text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+                <p className="text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
                   Plano nutricionista mensal
                 </p>
-                <div className="flex items-baseline gap-2 mb-2">
-                  <span className="text-5xl sm:text-6xl font-bold" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
+                <div className="flex items-baseline gap-2 mb-1.5 sm:mb-2">
+                  <span className="text-4xl sm:text-6xl font-bold leading-none" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
                     R$199
                   </span>
-                  <span className="text-lg" style={{ color: C.mute }}>
+                  <span className="text-base sm:text-lg" style={{ color: C.mute }}>
                     /mês
                   </span>
                 </div>
-                <p className="mb-8" style={{ color: C.mute }}>
+                <p className="text-[13px] sm:text-base mb-5 sm:mb-8" style={{ color: C.mute }}>
                   Time completo de marketing nutricional
                 </p>
-                <ul className="space-y-3 mb-8">
+                <ul className="space-y-2 sm:space-y-3 mb-5 sm:mb-8">
                   {checklist.map((c) => (
-                    <li key={c} className="flex items-start gap-3">
-                      <Check className="w-5 h-5 mt-0.5 shrink-0" style={{ color: C.teal }} />
-                      <span className="text-sm sm:text-base" style={{ color: C.ink }}>
+                    <li key={c} className="flex items-start gap-2.5 sm:gap-3">
+                      <Check className="w-4 h-4 sm:w-5 sm:h-5 mt-0.5 shrink-0" style={{ color: C.teal }} />
+                      <span className="text-[13.5px] sm:text-base" style={{ color: C.ink }}>
                         {c}
                       </span>
                     </li>
@@ -536,7 +558,7 @@ const Nutricionistas = () => {
                 <Button
                   size="lg"
                   onClick={planCTA}
-                  className="w-full text-white border-0 py-6 text-base font-semibold rounded-full shadow-lg hover:shadow-xl"
+                  className="w-full text-white border-0 py-5 sm:py-6 text-[15px] sm:text-base font-semibold rounded-full shadow-lg hover:shadow-xl"
                   style={{ background: C.teal }}
                 >
                   <MessageCircle className="w-5 h-5 mr-1" />
@@ -549,20 +571,53 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== PROVA SOCIAL ===== */}
-      <section className="py-8 sm:py-24" style={{ background: C.cream2 }}>
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <FadeIn className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+      <section className="py-10 sm:py-24" style={{ background: C.cream2 }}>
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <FadeIn className="text-center mb-7 sm:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
               Quem já cresceu
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight max-w-3xl mx-auto" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
+            <h2 className="text-[22px] sm:text-4xl lg:text-5xl font-bold leading-[1.2] sm:leading-tight max-w-3xl mx-auto" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
               Nutricionistas que transformaram conhecimento em{" "}
               <em className="italic font-medium" style={{ color: C.teal }}>
                 carreira sólida.
               </em>
             </h2>
           </FadeIn>
-          <div className="grid md:grid-cols-3 gap-6 sm:gap-8">
+
+          {/* Mobile: horizontal carousel */}
+          <div className="md:hidden -mx-5 px-5 overflow-x-auto snap-x snap-mandatory scrollbar-hide" style={{ scrollbarWidth: "none" }}>
+            <div className="flex gap-3 pb-2">
+              {depoimentos.map((d) => (
+                <div
+                  key={d.name}
+                  className="relative bg-white p-5 flex flex-col snap-center shrink-0 w-[82vw] max-w-[320px]"
+                  style={{ border: `1px solid ${C.border}`, borderRadius: "12px 4px 12px 4px" }}
+                >
+                  <div className="flex gap-0.5 mb-2" aria-label="5 estrelas">
+                    {[...Array(5)].map((_, i) => (
+                      <span key={i} className="text-yellow-500 text-sm">★</span>
+                    ))}
+                  </div>
+                  <p className="italic text-[13.5px] leading-snug mb-4 flex-1" style={{ color: C.ink }}>
+                    {d.quote}
+                  </p>
+                  <div className="flex items-center gap-3 pt-3 border-t" style={{ borderColor: C.border }}>
+                    <div className="w-9 h-9 rounded-full text-white font-bold flex items-center justify-center text-sm" style={{ background: C.teal }}>
+                      {d.initial}
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[12.5px] leading-tight" style={{ color: C.ink }}>{d.name}</p>
+                      <p className="text-[10.5px]" style={{ color: C.mute }}>{d.area}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Desktop: grid */}
+          <div className="hidden md:grid md:grid-cols-3 gap-6 sm:gap-8">
             {depoimentos.map((d) => (
               <div
                 key={d.name}
@@ -578,28 +633,19 @@ const Nutricionistas = () => {
                 </span>
                 <div className="flex gap-1 mb-3" aria-label="5 estrelas">
                   {[...Array(5)].map((_, i) => (
-                    <span key={i} className="text-yellow-500 text-lg">
-                      ★
-                    </span>
+                    <span key={i} className="text-yellow-500 text-lg">★</span>
                   ))}
                 </div>
                 <p className="italic leading-relaxed mb-6 flex-1" style={{ color: C.ink }}>
                   {d.quote}
                 </p>
                 <div className="flex items-center gap-3 pt-4 border-t" style={{ borderColor: C.border }}>
-                  <div
-                    className="w-11 h-11 rounded-full text-white font-bold flex items-center justify-center"
-                    style={{ background: C.teal }}
-                  >
+                  <div className="w-11 h-11 rounded-full text-white font-bold flex items-center justify-center" style={{ background: C.teal }}>
                     {d.initial}
                   </div>
                   <div>
-                    <p className="font-semibold text-sm" style={{ color: C.ink }}>
-                      {d.name}
-                    </p>
-                    <p className="text-xs" style={{ color: C.mute }}>
-                      {d.area}
-                    </p>
+                    <p className="font-semibold text-sm" style={{ color: C.ink }}>{d.name}</p>
+                    <p className="text-xs" style={{ color: C.mute }}>{d.area}</p>
                   </div>
                 </div>
               </div>
@@ -609,13 +655,13 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== TABELA COMPARATIVA ===== */}
-      <section className="py-8 sm:py-24" style={{ background: C.ink }}>
-        <div className="container mx-auto px-6 sm:px-8 max-w-5xl">
-          <FadeIn className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+      <section className="py-10 sm:py-24" style={{ background: C.ink }}>
+        <div className="container mx-auto px-5 sm:px-8 max-w-5xl">
+          <FadeIn className="text-center mb-7 sm:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
               Por que a Drastikos?
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight" style={{ fontFamily: "'Playfair Display', serif" }}>
+            <h2 className="text-[22px] sm:text-4xl lg:text-5xl font-bold text-white leading-[1.2] sm:leading-tight" style={{ fontFamily: "'Playfair Display', serif" }}>
               Nutricionista comum vs.{" "}
               <em className="italic font-medium" style={{ color: C.teal }}>
                 referência no nicho.
@@ -623,8 +669,32 @@ const Nutricionistas = () => {
             </h2>
           </FadeIn>
 
+          {/* Mobile: compact cards */}
+          <div className="md:hidden space-y-2.5">
+            {comparativo.map(([crit, sem, com]) => (
+              <div
+                key={crit}
+                className="p-4"
+                style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "12px 4px 12px 4px" }}
+              >
+                <p className="text-[11px] font-bold uppercase tracking-widest text-white/80 mb-2">{crit}</p>
+                <div className="grid grid-cols-2 gap-2">
+                  <div className="rounded-lg p-2.5" style={{ background: "rgba(220,80,80,0.08)" }}>
+                    <p className="text-[10px] uppercase font-semibold mb-1 text-red-300/70">Sem estratégia</p>
+                    <p className="text-[12.5px] leading-tight text-red-300/90">{sem}</p>
+                  </div>
+                  <div className="rounded-lg p-2.5" style={{ background: "rgba(13,158,138,0.10)" }}>
+                    <p className="text-[10px] uppercase font-semibold mb-1" style={{ color: C.teal, opacity: 0.7 }}>Com Drastikos</p>
+                    <p className="text-[12.5px] leading-tight font-medium" style={{ color: C.teal }}>{com}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop: original table */}
           <div
-            className="overflow-hidden"
+            className="hidden md:block overflow-hidden"
             style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "12px 4px 12px 4px" }}
           >
             <div className="overflow-x-auto">
@@ -633,23 +703,15 @@ const Nutricionistas = () => {
                   <tr style={{ background: "rgba(255,255,255,0.05)", borderBottom: "1px solid rgba(255,255,255,0.1)" }}>
                     <th className="text-left p-4 sm:p-5 font-bold text-white">Critério</th>
                     <th className="text-left p-4 sm:p-5 font-bold text-red-400">Sem estratégia</th>
-                    <th className="text-left p-4 sm:p-5 font-bold" style={{ color: C.teal }}>
-                      Com Drastikos
-                    </th>
+                    <th className="text-left p-4 sm:p-5 font-bold" style={{ color: C.teal }}>Com Drastikos</th>
                   </tr>
                 </thead>
                 <tbody>
                   {comparativo.map(([crit, sem, com], i) => (
                     <tr key={crit} style={{ background: i % 2 === 0 ? "transparent" : "rgba(255,255,255,0.02)" }}>
-                      <td className="p-4 sm:p-5 font-semibold text-white" style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
-                        {crit}
-                      </td>
-                      <td className="p-4 sm:p-5 text-red-300/90" style={{ background: "rgba(220,80,80,0.05)", borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
-                        {sem}
-                      </td>
-                      <td className="p-4 sm:p-5 font-medium" style={{ color: C.teal, background: "rgba(13,158,138,0.07)", borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
-                        {com}
-                      </td>
+                      <td className="p-4 sm:p-5 font-semibold text-white" style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>{crit}</td>
+                      <td className="p-4 sm:p-5 text-red-300/90" style={{ background: "rgba(220,80,80,0.05)", borderBottom: "1px solid rgba(255,255,255,0.08)" }}>{sem}</td>
+                      <td className="p-4 sm:p-5 font-medium" style={{ color: C.teal, background: "rgba(13,158,138,0.07)", borderBottom: "1px solid rgba(255,255,255,0.08)" }}>{com}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -660,7 +722,7 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== CTA FINAL ===== */}
-      <section className="relative py-10 sm:py-28 overflow-hidden" style={{ background: C.cream }}>
+      <section className="relative py-12 sm:py-28 overflow-hidden pb-28 sm:pb-28" style={{ background: C.cream }}>
         <div
           className="absolute inset-0 pointer-events-none"
           style={{ background: "radial-gradient(circle at center, rgba(13,158,138,0.18) 0%, transparent 60%)" }}
@@ -669,26 +731,26 @@ const Nutricionistas = () => {
         <div className="absolute inset-0 opacity-20">
           <img src={CTA_IMG} alt="" className="w-full h-full object-cover" style={{ filter: "saturate(0.7)" }} />
         </div>
-        <div className="container mx-auto px-6 sm:px-8 relative z-10 text-center max-w-3xl">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-5" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
+        <div className="container mx-auto px-5 sm:px-8 relative z-10 text-center max-w-3xl">
+          <h2 className="text-[24px] sm:text-4xl lg:text-5xl font-bold leading-[1.2] sm:leading-tight mb-3 sm:mb-5" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
             Pronta para lotar a agenda com pacientes que{" "}
             <em className="italic font-medium" style={{ color: C.teal }}>
               investem em transformação?
             </em>
           </h2>
-          <p className="text-base sm:text-lg mb-10 max-w-2xl mx-auto" style={{ color: C.mute }}>
+          <p className="text-[15px] sm:text-lg mb-6 sm:mb-10 max-w-2xl mx-auto leading-snug sm:leading-normal" style={{ color: C.mute }}>
             Fale agora com um estrategista Drastikos e receba um diagnóstico gratuito do seu consultório.
           </p>
           <Button
             size="lg"
             onClick={finalCTA}
-            className="bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 px-8 sm:px-10 py-6 sm:py-7 text-base sm:text-lg font-semibold rounded-full shadow-xl group"
+            className="bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 px-7 sm:px-10 py-5 sm:py-7 text-[15px] sm:text-lg font-semibold rounded-full shadow-xl group"
           >
-            <MessageCircle className="w-6 h-6 mr-2" />
+            <MessageCircle className="w-5 h-5 sm:w-6 sm:h-6 mr-2" />
             Falar com estrategista agora
             <ArrowRight className="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform" />
           </Button>
-          <p className="text-sm mt-6" style={{ color: C.mute }}>
+          <p className="text-[12.5px] sm:text-sm mt-4 sm:mt-6" style={{ color: C.mute }}>
             Sem compromisso · Diagnóstico 100% gratuito · Resposta em minutos
           </p>
         </div>
@@ -714,6 +776,17 @@ const Nutricionistas = () => {
           </div>
         </div>
       </footer>
+
+      {/* Sticky mobile CTA */}
+      <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] bg-gradient-to-t from-white via-white to-white/90 backdrop-blur-sm" style={{ borderTop: `1px solid ${C.border}` }}>
+        <Button
+          onClick={finalCTA}
+          className="w-full bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 py-5 text-[15px] font-semibold rounded-full shadow-xl"
+        >
+          <MessageCircle className="w-5 h-5 mr-2" />
+          Falar com Especialista
+        </Button>
+      </div>
 
       <WhatsAppButton />
       <PromoPopup />
