@@ -100,8 +100,8 @@ const EditorialSection = ({
     return () => io.disconnect();
   }, []);
   return (
-    <section className="py-16 sm:py-24 bg-background">
-      <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
+    <section className="py-8 sm:py-24 bg-background">
+      <div className="container mx-auto px-4 sm:px-8 max-w-6xl">
         <div
           ref={ref}
           className={`grid lg:grid-cols-2 gap-10 lg:gap-16 items-center opacity-0 translate-y-6 transition-all duration-700 ${reverse ? "lg:[&>*:first-child]:order-2" : ""}`}
