@@ -267,31 +267,31 @@ const Estetica = () => {
 
       {/* SOLUÇÃO */}
       <section id="solucoes" className="py-12 sm:py-32" style={{ background: C.cream2 }}>
-        <div className="container mx-auto px-6 sm:px-8">
+        <div className="container mx-auto px-5 sm:px-8">
           <div className="max-w-3xl mx-auto text-center" data-reveal>
-            <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
+            <span className="inline-block text-[10px] sm:text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
               Sistema completo
             </span>
-            <h2 className="font-display text-3xl sm:text-5xl leading-tight mt-5" style={{ color: C.ink }}>
+            <h2 className="font-display text-[26px] sm:text-5xl leading-tight mt-4 sm:mt-5" style={{ color: C.ink }}>
               O que a Drastikos faz pela sua clínica
             </h2>
-            <p className="mt-4 text-base sm:text-lg" style={{ color: C.mute }}>
+            <p className="mt-3 sm:mt-4 text-sm sm:text-lg" style={{ color: C.mute }}>
               Um sistema completo de crescimento para estética premium.
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-14">
+          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 mt-8 sm:mt-14">
             {solucoes.map((s, i) => (
-              <div key={i} data-reveal className="p-7 bg-white card-lift top-line"
-                style={{ borderRadius: i % 2 === 0 ? "24px 4px 24px 4px" : "4px 24px 4px 24px", border: `1px solid ${C.border}` }}>
-                <div className="font-display text-lg" style={{ color: C.ink }}>{s.t}</div>
-                <p className="mt-3 text-sm leading-relaxed" style={{ color: C.mute }}>{s.d}</p>
+              <div key={i} data-reveal className="p-4 sm:p-7 bg-white card-lift top-line"
+                style={{ borderRadius: i % 2 === 0 ? "20px 4px 20px 4px" : "4px 20px 4px 20px", border: `1px solid ${C.border}` }}>
+                <div className="font-display text-[14px] sm:text-lg leading-snug" style={{ color: C.ink }}>{s.t}</div>
+                <p className="mt-2 sm:mt-3 text-[12px] sm:text-sm leading-relaxed" style={{ color: C.mute }}>{s.d}</p>
               </div>
             ))}
           </div>
 
-          <div data-reveal className="mt-10 p-10 sm:p-14 text-center" style={{ borderRadius: orgRadius, background: C.ink, color: C.cream }}>
-            <p className="font-display text-2xl sm:text-3xl leading-snug max-w-3xl mx-auto">
+          <div data-reveal className="mt-8 sm:mt-10 p-6 sm:p-14 text-center" style={{ borderRadius: orgRadius, background: C.ink, color: C.cream }}>
+            <p className="font-display text-lg sm:text-3xl leading-snug max-w-3xl mx-auto">
               Você não precisa viralizar.
               <span className="block italic mt-2" style={{ color: C.teal }}>
                 Você precisa aparecer para quem já está procurando o seu procedimento.
