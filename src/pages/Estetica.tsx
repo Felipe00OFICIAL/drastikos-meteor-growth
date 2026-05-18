@@ -224,23 +224,23 @@ const Estetica = () => {
       <Wave color={C.ink} />
 
       {/* DOR */}
-      <section className="py-10 sm:py-32" style={{ background: C.ink, color: C.cream }}>
-        <div className="container mx-auto px-6 sm:px-8">
+      <section className="py-12 sm:py-32" style={{ background: C.ink, color: C.cream }}>
+        <div className="container mx-auto px-5 sm:px-8">
           <div className="max-w-3xl" data-reveal>
-            <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: "rgba(45,212,191,0.12)", color: C.teal }}>
+            <span className="inline-block text-[10px] sm:text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: "rgba(45,212,191,0.12)", color: C.teal }}>
               O diagnóstico
             </span>
-            <h2 className="font-display text-3xl sm:text-5xl leading-tight mt-5">
+            <h2 className="font-display text-[26px] sm:text-5xl leading-tight mt-4 sm:mt-5">
               O problema não é seu procedimento.
             </h2>
-            <p className="mt-3 text-lg sm:text-xl italic" style={{ color: C.teal }}>
+            <p className="mt-3 text-base sm:text-xl italic" style={{ color: C.teal }}>
               O problema é que sua clínica parece igual a todas as outras.
             </p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-14">
+          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5 mt-8 sm:mt-14">
             {dores.map((d, i) => (
-              <div key={i} data-reveal className="p-7 card-lift" style={{ borderRadius: orgRadius, background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)" }}>
-                <div className="font-display text-lg leading-snug" style={{ color: C.cream }}>{d}</div>
+              <div key={i} data-reveal className="p-4 sm:p-7 card-lift" style={{ borderRadius: orgRadius, background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)" }}>
+                <div className="font-display text-[13px] sm:text-lg leading-snug" style={{ color: C.cream }}>{d}</div>
               </div>
             ))}
           </div>
