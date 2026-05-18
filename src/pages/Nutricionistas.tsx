@@ -777,6 +777,17 @@ const Nutricionistas = () => {
         </div>
       </footer>
 
+      {/* Sticky mobile CTA */}
+      <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] bg-gradient-to-t from-white via-white to-white/90 backdrop-blur-sm" style={{ borderTop: `1px solid ${C.border}` }}>
+        <Button
+          onClick={finalCTA}
+          className="w-full bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 py-5 text-[15px] font-semibold rounded-full shadow-xl"
+        >
+          <MessageCircle className="w-5 h-5 mr-2" />
+          Falar com Especialista
+        </Button>
+      </div>
+
       <WhatsAppButton />
       <PromoPopup />
     </main>
