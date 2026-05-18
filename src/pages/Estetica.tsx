@@ -250,23 +250,23 @@ const Estetica = () => {
       <Wave flip color={C.ink} />
 
       {/* QUEBRA DE PADRÃO */}
-      <section className="py-28 sm:py-36">
-        <div className="container mx-auto px-6 sm:px-8 text-center max-w-3xl" data-reveal>
-          <Sparkles className="w-6 h-6 mx-auto mb-6" style={{ color: C.tealDark }} />
-          <h2 className="font-display text-4xl sm:text-6xl leading-[1.05]" style={{ color: C.ink }}>
+      <section className="py-14 sm:py-36">
+        <div className="container mx-auto px-5 sm:px-8 text-center max-w-3xl" data-reveal>
+          <Sparkles className="w-6 h-6 mx-auto mb-4 sm:mb-6" style={{ color: C.tealDark }} />
+          <h2 className="font-display text-[28px] sm:text-6xl leading-[1.08]" style={{ color: C.ink }}>
             Clínicas premium não vendem sessões.
           </h2>
-          <p className="font-display italic text-2xl sm:text-3xl mt-4" style={{ color: C.tealDark }}>
+          <p className="font-display italic text-lg sm:text-3xl mt-3 sm:mt-4" style={{ color: C.tealDark }}>
             Elas vendem desejo, transformação e status.
           </p>
-          <p className="mt-8 text-base" style={{ color: C.mute }}>
+          <p className="mt-5 sm:mt-8 text-sm sm:text-base" style={{ color: C.mute }}>
             A Drastikos transforma clínicas invisíveis em referências locais.
           </p>
         </div>
       </section>
 
       {/* SOLUÇÃO */}
-      <section id="solucoes" className="py-10 sm:py-32" style={{ background: C.cream2 }}>
+      <section id="solucoes" className="py-12 sm:py-32" style={{ background: C.cream2 }}>
         <div className="container mx-auto px-6 sm:px-8">
           <div className="max-w-3xl mx-auto text-center" data-reveal>
             <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
