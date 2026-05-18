@@ -77,6 +77,7 @@ const HeroSection = () => {
                     muted
                     playsInline
                     preload="metadata"
+                    poster="/videos/hero-poster.jpg"
                     className="absolute inset-0 w-full h-full object-cover"
                   />
                 )}

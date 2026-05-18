@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
   <head>
-    <!-- Google Fonts - Otimizado: apenas pesos realmente usados -->
+    <!-- Google Fonts - Otimizado: apenas pesos realmente usados (display=swap garante paint imediato) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap">
@@ -9,6 +9,9 @@
     <noscript>
       <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     </noscript>
+
+    <!-- Preload do poster do hero (LCP) -->
+    <link rel="preload" as="image" href="/videos/hero-poster.jpg" fetchpriority="high">
 
     <!-- Google tag (gtag.js) - GA4 + Google Ads unificado -->
     <script defer src="https://www.googletagmanager.com/gtag/js?id=AW-17536725681"></script>
