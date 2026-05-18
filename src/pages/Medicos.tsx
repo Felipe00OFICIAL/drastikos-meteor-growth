@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { ArrowRight, Check, ShieldCheck, MessageCircle, ChevronDown } from "lucide-react";
+import { ArrowRight, Check, ShieldCheck, MessageCircle, ChevronDown, X } from "lucide-react";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import { Button } from "@/components/ui/button";
@@ -65,7 +65,7 @@ const comparativo = [
 ];
 
 const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?: boolean; color?: string }) => (
-  <div className="w-full overflow-hidden leading-[0]" aria-hidden>
+  <div className="w-full overflow-hidden leading-[0] hidden md:block" aria-hidden>
     <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className={`w-full h-12 sm:h-16 ${flip ? "rotate-180" : ""}`}>
       <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill={color} />
     </svg>
@@ -90,41 +90,41 @@ const EditorialSection = ({
     return () => io.disconnect();
   }, []);
   return (
-    <section className="py-8 sm:py-24 bg-background">
-      <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
+    <section className="py-10 md:py-24 bg-background">
+      <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
         <div
           ref={ref}
-          className={`grid lg:grid-cols-2 gap-10 lg:gap-16 items-center opacity-0 translate-y-6 transition-all duration-700 ${reverse ? "lg:[&>*:first-child]:order-2" : ""}`}
+          className={`grid lg:grid-cols-2 gap-6 lg:gap-16 items-center opacity-0 translate-y-6 transition-all duration-700 ${reverse ? "lg:[&>*:first-child]:order-2" : ""}`}
         >
           <div className="group relative rounded-2xl overflow-hidden shadow-card">
-            <div className="aspect-[4/3] relative">
+            <div className="aspect-[16/10] md:aspect-[4/3] relative">
               <OptimizedImage
                 src={image}
                 alt={alt}
                 placeholderColor="hsl(0 0% 90%)"
-                className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                className="w-full h-full object-cover md:grayscale md:group-hover:grayscale-0 md:transition-all md:duration-700"
                 containerClassName="w-full h-full"
               />
               <div
-                className="absolute inset-0 mix-blend-multiply opacity-80 group-hover:opacity-0 transition-opacity duration-700"
+                className="hidden md:block absolute inset-0 mix-blend-multiply opacity-80 group-hover:opacity-0 transition-opacity duration-700"
                 style={{ background: "hsl(174 72% 40%)" }}
               />
               {tag && (
-                <span className="absolute bottom-4 left-4 px-3 py-1.5 rounded-full bg-background/95 text-foreground text-xs font-semibold shadow-card">
+                <span className="absolute bottom-3 left-3 md:bottom-4 md:left-4 px-3 py-1.5 rounded-full bg-background/95 text-foreground text-[11px] md:text-xs font-semibold shadow-card">
                   {tag}
                 </span>
               )}
             </div>
           </div>
           <div>
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">{eyebrow}</span>
-            <h3 className="text-3xl sm:text-4xl font-bold text-foreground mb-4 leading-tight">{title}</h3>
-            <p className="text-base sm:text-lg text-muted-foreground mb-6 leading-relaxed">{text}</p>
-            <ul className="space-y-3">
+            <span className="inline-block text-[11px] md:text-xs font-semibold uppercase tracking-widest text-accent mb-2 md:mb-3">{eyebrow}</span>
+            <h3 className="text-[26px] md:text-4xl font-bold text-foreground mb-3 md:mb-4 leading-tight">{title}</h3>
+            <p className="text-[15px] md:text-lg text-muted-foreground mb-5 md:mb-6 leading-relaxed">{text}</p>
+            <ul className="space-y-2.5 md:space-y-3">
               {bullets.map((b, i) => (
                 <li key={b} className="flex items-start gap-3">
-                  <span className="text-accent font-bold text-sm w-6 shrink-0">{String(i + 1).padStart(2, "0")}</span>
-                  <span className="text-foreground/85">{b}</span>
+                  <span className="text-accent font-bold text-xs md:text-sm w-6 shrink-0">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="text-foreground/85 text-[15px] md:text-base">{b}</span>
                 </li>
               ))}
             </ul>
@@ -142,7 +142,7 @@ const Medicos = () => {
   const scrollToSolution = () => document.getElementById("solucao")?.scrollIntoView({ behavior: "smooth" });
 
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen bg-background pb-20 md:pb-0">
       <SEO
         title="Marketing Digital para Médicos | Drastikos"
         description="Atraia pacientes particulares e construa autoridade médica com estratégias 100% dentro do CODAME/CFM. Time completo por R$199/mês."
@@ -151,8 +151,9 @@ const Medicos = () => {
 
       <Header />
 
-      {/* ===== HERO — Diagonal Split ===== */}
-      <section className="relative pt-24 lg:pt-28 min-h-[90vh] flex items-center overflow-hidden" style={{ background: "#0a0f1e" }}>
+      {/* ===== HERO ===== */}
+      <section className="relative pt-20 md:pt-28 min-h-[62vh] md:min-h-[90vh] flex items-center overflow-hidden" style={{ background: "#0a0f1e" }}>
+        {/* Desktop diagonal split */}
         <div
           className="absolute inset-0 hidden lg:block"
           style={{ clipPath: "polygon(55% 0, 100% 0, 100% 100%, 45% 100%)" }}
@@ -169,54 +170,70 @@ const Medicos = () => {
           <div className="absolute inset-0 bg-gradient-to-r from-[#0a0f1e]/60 via-transparent to-transparent" />
         </div>
 
+        {/* Mobile background */}
         <div className="absolute inset-0 lg:hidden">
           <OptimizedImage
             src={imgConsultorio}
             alt=""
             priority
             placeholderColor="hsl(0 0% 5%)"
-            className="w-full h-full object-cover grayscale"
+            className="w-full h-full object-cover"
             containerClassName="w-full h-full"
           />
-          <div className="absolute inset-0" style={{ background: "rgba(10,15,30,0.88)" }} />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0a0f1e]/95 via-[#0a0f1e]/85 to-[#0a0f1e]/95" />
         </div>
 
-        <div className="container mx-auto px-6 sm:px-8 relative z-10 py-8 lg:py-24">
-          <div className="grid lg:grid-cols-2 gap-10 items-center">
+        <div className="container mx-auto px-5 sm:px-8 relative z-10 py-6 lg:py-24">
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-10 items-center">
             <div className="text-white">
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-white/80 text-xs font-medium mb-6 uppercase tracking-widest">
-                <ShieldCheck className="w-4 h-4 text-accent" />
-                Marketing Médico · 100% CFM ético
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 md:px-4 md:py-2 rounded-full glass-dark text-white/80 text-[10px] md:text-xs font-medium mb-4 md:mb-6 uppercase tracking-widest">
+                <ShieldCheck className="w-3.5 h-3.5 md:w-4 md:h-4 text-accent" />
+                100% CFM ético
               </div>
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] mb-5 text-white">
+              <h1 className="text-[30px] md:text-5xl lg:text-6xl font-bold leading-[1.1] mb-3 md:mb-5 text-white">
                 Sua autoridade médica convertida em <span className="text-accent">pacientes particulares.</span>
               </h1>
-              <p className="text-base sm:text-lg text-white/70 max-w-xl mb-8 leading-relaxed">
-                Enquanto você está no consultório transformando vidas, a Drastikos constrói sua presença digital para que os pacientes certos cheguem até você — todos os dias.
+              <p className="text-[15px] md:text-lg text-white/70 max-w-xl mb-5 md:mb-8 leading-relaxed">
+                A Drastikos constrói sua presença digital para que os pacientes certos cheguem até você — todos os dias.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
+              <div className="flex flex-col sm:flex-row gap-3">
                 <Button
                   size="lg"
                   onClick={handleHeroCTA}
-                  className="gradient-cta text-white border-0 shadow-ignition px-8 py-6 text-base font-semibold rounded-full"
+                  className="gradient-cta text-white border-0 shadow-ignition px-6 md:px-8 py-5 md:py-6 text-sm md:text-base font-semibold rounded-full"
                 >
-                  <MessageCircle className="w-5 h-5 mr-1" />
-                  Solicitar diagnóstico gratuito
+                  <MessageCircle className="w-4 h-4 md:w-5 md:h-5 mr-1" />
+                  Diagnóstico gratuito
                 </Button>
                 <Button
                   size="lg"
                   variant="outline"
                   onClick={scrollToSolution}
-                  className="bg-transparent border-white/30 text-white hover:bg-white/10 hover:text-white px-8 py-6 text-base font-semibold rounded-full"
+                  className="bg-transparent border-white/30 text-white hover:bg-white/10 hover:text-white px-6 md:px-8 py-5 md:py-6 text-sm md:text-base font-semibold rounded-full"
                 >
                   Como funciona
-                  <ChevronDown className="w-5 h-5 ml-1" />
+                  <ChevronDown className="w-4 h-4 md:w-5 md:h-5 ml-1" />
                 </Button>
+              </div>
+
+              {/* Inline stats — mobile only, above the fold */}
+              <div className="grid grid-cols-3 gap-2 mt-6 lg:hidden">
+                {[
+                  { stat: "4×", label: "consultas" },
+                  { stat: "R$199", label: "por mês" },
+                  { stat: "30d", label: "resultados" },
+                ].map((s) => (
+                  <div key={s.stat} className="rounded-xl bg-white/5 border border-white/10 px-2 py-3 text-center">
+                    <div className="text-lg font-bold gradient-text leading-none">{s.stat}</div>
+                    <div className="text-[10px] text-white/60 mt-1 uppercase tracking-wide">{s.label}</div>
+                  </div>
+                ))}
               </div>
             </div>
 
-            <div className="lg:justify-self-end w-full max-w-md">
+            {/* Desktop stat card */}
+            <div className="hidden lg:block lg:justify-self-end w-full max-w-md">
               <div className="glass-dark rounded-2xl p-6 sm:p-8 border border-white/10 shadow-glow">
                 <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-6">
                   Resultados que entregamos
@@ -241,26 +258,26 @@ const Medicos = () => {
 
       <WaveDivider />
 
-      {/* ===== DORES ===== */}
-      <section className="py-8 sm:py-24 bg-background">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+      {/* ===== DORES — 2-col compact on mobile ===== */}
+      <section className="py-10 md:py-24 bg-background">
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <div className="text-center mb-7 md:mb-16">
+            <span className="inline-block text-[11px] md:text-xs font-semibold uppercase tracking-widest text-accent mb-2 md:mb-3">
               Você se identifica?
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight max-w-3xl mx-auto">
+            <h2 className="text-[24px] md:text-4xl lg:text-5xl font-bold text-foreground leading-tight max-w-3xl mx-auto">
               O médico que não aparece no Google, perde o paciente particular.
             </h2>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6">
             {dores.map((d) => (
               <div
                 key={d.title}
-                className="group relative bg-card border border-border rounded-2xl p-6 sm:p-7 hover:border-accent/50 hover:shadow-card transition-all duration-300 overflow-hidden"
+                className="group relative bg-card border border-border rounded-2xl p-4 md:p-7 hover:border-accent/50 hover:shadow-card transition-all duration-300 overflow-hidden"
               >
-                <div className="text-3xl mb-4">{d.icon}</div>
-                <h3 className="text-lg font-bold text-foreground mb-2">{d.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{d.text}</p>
+                <div className="text-2xl md:text-3xl mb-2 md:mb-4">{d.icon}</div>
+                <h3 className="text-[13px] md:text-lg font-bold text-foreground mb-1.5 md:mb-2 leading-tight">{d.title}</h3>
+                <p className="text-[12px] md:text-sm text-muted-foreground leading-relaxed line-clamp-3 md:line-clamp-none">{d.text}</p>
                 <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-accent group-hover:w-full transition-all duration-500" />
               </div>
             ))}
@@ -270,39 +287,39 @@ const Medicos = () => {
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
-      {/* ===== SPLIT 1 — Solução numerada ===== */}
+      {/* ===== SOLUÇÃO ===== */}
       <section id="solucao" className="bg-muted scroll-mt-24">
         <div className="grid lg:grid-cols-2">
-          <div className="group relative min-h-[400px] lg:min-h-[600px] overflow-hidden">
+          <div className="group relative h-[200px] md:min-h-[400px] lg:min-h-[600px] overflow-hidden">
             <OptimizedImage
               src={imgJaleco}
               alt="Médico em jaleco"
               placeholderColor="hsl(0 0% 90%)"
-              className="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+              className="absolute inset-0 w-full h-full object-cover md:grayscale md:group-hover:grayscale-0 md:transition-all md:duration-700"
               containerClassName="absolute inset-0 w-full h-full"
             />
             <div
-              className="absolute inset-0 mix-blend-multiply opacity-75 group-hover:opacity-30 transition-opacity duration-700"
+              className="hidden md:block absolute inset-0 mix-blend-multiply opacity-75 group-hover:opacity-30 transition-opacity duration-700"
               style={{ background: "hsl(174 72% 40%)" }}
             />
-            <span className="absolute bottom-6 left-6 px-4 py-2 rounded-full bg-background/95 text-foreground text-xs font-semibold shadow-card">
-              Estratégia · Google Ads · Social
+            <span className="absolute bottom-3 left-3 md:bottom-6 md:left-6 px-3 py-1.5 md:px-4 md:py-2 rounded-full bg-background/95 text-foreground text-[11px] md:text-xs font-semibold shadow-card">
+              Estratégia · Ads · Social
             </span>
           </div>
-          <div className="py-8 sm:py-24 px-6 sm:px-12 lg:px-16" style={{ background: "#0a0f1e" }}>
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+          <div className="py-10 md:py-24 px-5 sm:px-12 lg:px-16" style={{ background: "#0a0f1e" }}>
+            <span className="inline-block text-[11px] md:text-xs font-semibold uppercase tracking-widest text-accent mb-2 md:mb-3">
               A solução Drastikos
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-8">
+            <h2 className="text-[26px] md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-6 md:mb-8">
               Um time completo para o seu consultório.
             </h2>
-            <div className="space-y-6">
+            <div className="space-y-4 md:space-y-6">
               {solucoes.map((s) => (
-                <div key={s.n} className="flex gap-5 pb-5 border-b border-white/10 last:border-0">
-                  <span className="text-2xl font-bold gradient-text shrink-0 w-12">{s.n}</span>
+                <div key={s.n} className="flex gap-4 md:gap-5 pb-4 md:pb-5 border-b border-white/10 last:border-0">
+                  <span className="text-xl md:text-2xl font-bold gradient-text shrink-0 w-10 md:w-12">{s.n}</span>
                   <div>
-                    <h4 className="text-lg font-bold text-white mb-1">{s.title}</h4>
-                    <p className="text-sm text-white/60 leading-relaxed">{s.text}</p>
+                    <h4 className="text-[15px] md:text-lg font-bold text-white mb-1">{s.title}</h4>
+                    <p className="text-[13px] md:text-sm text-white/60 leading-relaxed">{s.text}</p>
                   </div>
                 </div>
               ))}
@@ -311,7 +328,6 @@ const Medicos = () => {
         </div>
       </section>
 
-      {/* ===== SPLIT 2 — Particular liberta (reverse) ===== */}
       <EditorialSection
         image={imgPacientes}
         alt="Consulta particular humanizada"
@@ -326,56 +342,56 @@ const Medicos = () => {
       <WaveDivider color="#111827" />
 
       {/* ===== FAIXA PREÇO ===== */}
-      <section className="py-8 sm:py-24" style={{ background: "#111827" }}>
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+      <section className="py-10 md:py-24" style={{ background: "#111827" }}>
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <div className="grid lg:grid-cols-2 gap-7 lg:gap-16 items-center">
             <div>
-              <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+              <span className="inline-block text-[11px] md:text-xs font-semibold uppercase tracking-widest text-accent mb-2 md:mb-3">
                 Investimento mensal
               </span>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-5">
+              <h2 className="text-[26px] md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-3 md:mb-5">
                 Menos que uma consulta particular por mês.
               </h2>
-              <p className="text-base sm:text-lg text-white/70 mb-8 leading-relaxed">
+              <p className="text-[15px] md:text-lg text-white/70 mb-6 md:mb-8 leading-relaxed">
                 Por R$199 você terá um time completo de marketing médico cuidando da sua presença digital, do tráfego pago e do seu posicionamento como autoridade clínica.
               </p>
               <Button
                 size="lg"
                 onClick={handlePlanCTA}
-                className="gradient-cta text-white border-0 shadow-ignition px-8 py-6 text-base font-semibold rounded-full"
+                className="hidden md:inline-flex gradient-cta text-white border-0 shadow-ignition px-8 py-6 text-base font-semibold rounded-full"
               >
                 <MessageCircle className="w-5 h-5 mr-1" />
                 Quero começar
               </Button>
             </div>
 
-            <div className="relative bg-card rounded-2xl p-8 sm:p-10 shadow-glow overflow-hidden">
+            <div className="relative bg-card rounded-2xl p-6 md:p-10 shadow-glow overflow-hidden">
               <div
                 className="absolute top-0 left-0 right-0 h-1"
                 style={{ background: "linear-gradient(90deg, hsl(174 72% 40%), hsl(160 60% 38%), hsl(270 50% 45%))" }}
               />
-              <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+              <p className="text-[11px] md:text-xs font-semibold uppercase tracking-widest text-accent mb-2 md:mb-3">
                 Plano médico mensal
               </p>
               <div className="flex items-baseline gap-2 mb-2">
-                <span className="text-5xl sm:text-6xl font-bold text-foreground">R$199</span>
-                <span className="text-lg text-muted-foreground">/mês</span>
+                <span className="text-4xl md:text-6xl font-bold text-foreground">R$199</span>
+                <span className="text-base md:text-lg text-muted-foreground">/mês</span>
               </div>
-              <p className="text-muted-foreground mb-8">Time completo de marketing médico</p>
-              <ul className="space-y-3 mb-8">
+              <p className="text-muted-foreground text-sm md:text-base mb-5 md:mb-8">Time completo de marketing médico</p>
+              <ul className="space-y-2.5 md:space-y-3 mb-6 md:mb-8">
                 {checklist.map((c) => (
                   <li key={c} className="flex items-start gap-3">
-                    <Check className="w-5 h-5 text-accent mt-0.5 shrink-0" />
-                    <span className="text-foreground/85 text-sm sm:text-base">{c}</span>
+                    <Check className="w-4 h-4 md:w-5 md:h-5 text-accent mt-0.5 shrink-0" />
+                    <span className="text-foreground/85 text-[14px] md:text-base">{c}</span>
                   </li>
                 ))}
               </ul>
               <Button
                 size="lg"
                 onClick={handlePlanCTA}
-                className="w-full gradient-cta text-white border-0 shadow-ignition py-6 text-base font-semibold rounded-full"
+                className="w-full gradient-cta text-white border-0 shadow-ignition py-5 md:py-6 text-sm md:text-base font-semibold rounded-full"
               >
-                <MessageCircle className="w-5 h-5 mr-1" />
+                <MessageCircle className="w-4 h-4 md:w-5 md:h-5 mr-1" />
                 Quero começar
               </Button>
             </div>
@@ -383,21 +399,46 @@ const Medicos = () => {
         </div>
       </section>
 
-      {/* ===== PROVA SOCIAL ===== */}
+      {/* ===== PROVA SOCIAL — carrossel mobile ===== */}
       <section
-        className="py-8 sm:py-24"
+        className="py-10 md:py-24"
         style={{ background: "linear-gradient(135deg, hsl(220 60% 97%) 0%, hsl(260 50% 96%) 100%)" }}
       >
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <div className="text-center mb-7 md:mb-16">
+            <span className="inline-block text-[11px] md:text-xs font-semibold uppercase tracking-widest text-accent mb-2 md:mb-3">
               Quem já cresceu
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight max-w-3xl mx-auto">
+            <h2 className="text-[24px] md:text-4xl lg:text-5xl font-bold text-foreground leading-tight max-w-3xl mx-auto">
               Médicos que saíram do convênio e nunca mais voltaram.
             </h2>
           </div>
-          <div className="grid md:grid-cols-3 gap-6 sm:gap-8">
+
+          {/* Mobile carousel */}
+          <div className="md:hidden -mx-5 px-5 flex gap-3 overflow-x-auto snap-x snap-mandatory pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {depoimentos.map((d) => (
+              <div key={d.name} className="snap-start shrink-0 w-[85%] bg-white border border-border rounded-2xl p-5 shadow-card flex flex-col">
+                <div className="flex gap-0.5 mb-2" aria-label="5 estrelas">
+                  {[...Array(5)].map((_, i) => (
+                    <span key={i} className="text-yellow-400 text-sm">★</span>
+                  ))}
+                </div>
+                <p className="italic text-foreground/85 leading-relaxed mb-4 text-[14px] line-clamp-5">{d.quote}</p>
+                <div className="flex items-center gap-3 pt-3 border-t border-border mt-auto">
+                  <div className="w-9 h-9 rounded-full gradient-cta text-white font-bold flex items-center justify-center text-sm">
+                    {d.initial}
+                  </div>
+                  <div>
+                    <p className="font-semibold text-foreground text-[13px]">{d.name}</p>
+                    <p className="text-[11px] text-muted-foreground">{d.area}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop grid */}
+          <div className="hidden md:grid md:grid-cols-3 gap-6 sm:gap-8">
             {depoimentos.map((d) => (
               <div key={d.name} className="bg-white border border-border rounded-2xl p-7 sm:p-8 shadow-card flex flex-col">
                 <span className="font-serif text-6xl text-accent leading-none mb-2" aria-hidden>“</span>
@@ -422,19 +463,43 @@ const Medicos = () => {
         </div>
       </section>
 
-      {/* ===== TABELA COMPARATIVA ===== */}
-      <section className="py-8 sm:py-24" style={{ background: "#0a0f1e" }}>
-        <div className="container mx-auto px-6 sm:px-8 max-w-5xl">
-          <div className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+      {/* ===== COMPARATIVO ===== */}
+      <section className="py-10 md:py-24" style={{ background: "#0a0f1e" }}>
+        <div className="container mx-auto px-5 sm:px-8 max-w-5xl">
+          <div className="text-center mb-7 md:mb-16">
+            <span className="inline-block text-[11px] md:text-xs font-semibold uppercase tracking-widest text-accent mb-2 md:mb-3">
               Por que a Drastikos?
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4">
+            <h2 className="text-[24px] md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-3 md:mb-4">
               Médico comum vs. médico referência.
             </h2>
           </div>
 
-          <div className="bg-white/5 backdrop-blur rounded-2xl border border-white/10 overflow-hidden">
+          {/* Mobile: cards compactos */}
+          <div className="md:hidden space-y-3">
+            {comparativo.map(([crit, sem, com]) => (
+              <div key={crit} className="bg-white/5 backdrop-blur rounded-xl border border-white/10 p-4">
+                <p className="text-[11px] uppercase tracking-widest text-white/50 font-semibold mb-3">{crit}</p>
+                <div className="grid grid-cols-2 gap-2">
+                  <div className="rounded-lg bg-red-500/10 border border-red-500/20 p-3">
+                    <div className="flex items-center gap-1.5 text-red-300/90 text-[10px] font-semibold uppercase mb-1.5">
+                      <X className="w-3 h-3" /> Sem
+                    </div>
+                    <p className="text-red-200/90 text-[12px] leading-snug">{sem}</p>
+                  </div>
+                  <div className="rounded-lg bg-accent/10 border border-accent/30 p-3">
+                    <div className="flex items-center gap-1.5 text-accent text-[10px] font-semibold uppercase mb-1.5">
+                      <Check className="w-3 h-3" /> Com
+                    </div>
+                    <p className="text-accent text-[12px] leading-snug font-medium">{com}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop tabela */}
+          <div className="hidden md:block bg-white/5 backdrop-blur rounded-2xl border border-white/10 overflow-hidden">
             <div className="overflow-x-auto">
               <table className="w-full text-sm sm:text-base">
                 <thead>
@@ -459,8 +524,8 @@ const Medicos = () => {
         </div>
       </section>
 
-      {/* ===== CTA FINAL — bg image ===== */}
-      <section className="relative py-10 sm:py-28 overflow-hidden">
+      {/* ===== CTA FINAL ===== */}
+      <section className="relative py-12 md:py-28 overflow-hidden">
         <div className="absolute inset-0">
           <OptimizedImage
             src={imgBurnout}
@@ -472,48 +537,59 @@ const Medicos = () => {
           <div className="absolute inset-0 bg-gradient-to-br from-[#0a0f1e]/95 via-[#0a0f1e]/85 to-accent/70" />
         </div>
 
-        <div className="container mx-auto px-6 sm:px-8 relative z-10 text-center max-w-3xl">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-5">
+        <div className="container mx-auto px-5 sm:px-8 relative z-10 text-center max-w-3xl">
+          <h2 className="text-[26px] md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4 md:mb-5">
             Pronto para ter a agenda cheia de <span className="text-accent">pacientes que escolhem você?</span>
           </h2>
-          <p className="text-base sm:text-lg text-white/80 mb-10 max-w-2xl mx-auto">
+          <p className="text-[15px] md:text-lg text-white/80 mb-7 md:mb-10 max-w-2xl mx-auto">
             Fale agora com um estrategista Drastikos e receba um diagnóstico completo e gratuito da sua presença digital.
           </p>
           <Button
             size="lg"
             onClick={handleFinalCTA}
-            className="bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 shadow-ignition px-8 sm:px-10 py-6 sm:py-7 text-base sm:text-lg font-semibold rounded-full group"
+            className="bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 shadow-ignition px-7 md:px-10 py-6 md:py-7 text-sm md:text-lg font-semibold rounded-full group"
           >
-            <MessageCircle className="w-6 h-6 mr-2" />
+            <MessageCircle className="w-5 h-5 md:w-6 md:h-6 mr-2" />
             Falar com estrategista agora
-            <ArrowRight className="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform" />
+            <ArrowRight className="w-4 h-4 md:w-5 md:h-5 ml-1 group-hover:translate-x-1 transition-transform" />
           </Button>
-          <p className="text-sm text-white/60 mt-6">
+          <p className="text-xs md:text-sm text-white/60 mt-5 md:mt-6">
             Sem compromisso · Diagnóstico gratuito · Resposta em minutos
           </p>
         </div>
       </section>
 
       {/* ===== FOOTER ===== */}
-      <footer className="bg-foreground text-white py-6 sm:py-16">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="grid md:grid-cols-2 gap-8 items-center">
+      <footer className="bg-foreground text-white py-8 md:py-16">
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <div className="grid md:grid-cols-2 gap-6 md:gap-8 items-center">
             <div>
-              <img src={logoWhite} alt="Drastikos" className="h-10 mb-4" />
-              <p className="text-sm text-white/60 leading-relaxed">
+              <img src={logoWhite} alt="Drastikos" className="h-9 md:h-10 mb-3 md:mb-4" />
+              <p className="text-xs md:text-sm text-white/60 leading-relaxed">
                 Av. Brig. Luís Antônio, 2367 Sala 911 · Jardim Paulista · SP
                 <br />
                 CNPJ: 62.322.124/0001-40
               </p>
             </div>
             <div className="md:text-right">
-              <p className="text-accent font-semibold text-sm sm:text-base">
+              <p className="text-accent font-semibold text-xs md:text-base">
                 Marketing médico ético · CODAME/CFM validado
               </p>
             </div>
           </div>
         </div>
       </footer>
+
+      {/* Sticky CTA mobile */}
+      <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 px-4 py-3 bg-background/95 backdrop-blur border-t border-border">
+        <Button
+          onClick={handleFinalCTA}
+          className="w-full gradient-cta text-white border-0 shadow-ignition py-5 text-sm font-semibold rounded-full"
+        >
+          <MessageCircle className="w-4 h-4 mr-2" />
+          Falar com Especialista
+        </Button>
+      </div>
 
       <WhatsAppButton />
       <PromoPopup />
