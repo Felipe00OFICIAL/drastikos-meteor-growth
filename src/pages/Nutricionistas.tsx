@@ -493,26 +493,26 @@ const Nutricionistas = () => {
 
 
       {/* ===== PREÇO ===== */}
-      <section className="py-8 sm:py-24 bg-white">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+      <section className="py-10 sm:py-24 bg-white">
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-16 items-center">
             <FadeIn>
-              <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
                 Investimento
               </span>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-5" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
+              <h2 className="text-[22px] sm:text-4xl lg:text-5xl font-bold leading-[1.2] sm:leading-tight mb-3 sm:mb-5" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
                 Time completo. Preço de uma{" "}
                 <em className="italic font-medium" style={{ color: C.teal }}>
                   assinatura de software.
                 </em>
               </h2>
-              <p className="text-base sm:text-lg leading-relaxed mb-8" style={{ color: C.mute }}>
+              <p className="text-[15px] sm:text-lg leading-snug sm:leading-relaxed mb-5 sm:mb-8" style={{ color: C.mute }}>
                 Por menos do que um software premium, você tem um time inteiro de marketing trabalhando pela sua carreira todos os dias.
               </p>
               <Button
                 size="lg"
                 onClick={planCTA}
-                className="text-white border-0 px-8 py-6 text-base font-semibold rounded-full shadow-lg hover:shadow-xl"
+                className="hidden sm:inline-flex text-white border-0 px-8 py-6 text-base font-semibold rounded-full shadow-lg hover:shadow-xl"
                 style={{ background: C.teal }}
               >
                 <MessageCircle className="w-5 h-5 mr-1" />
@@ -522,34 +522,34 @@ const Nutricionistas = () => {
 
             <FadeIn>
               <div
-                className="relative p-8 sm:p-10"
+                className="relative p-5 sm:p-10"
                 style={{ background: C.cream, border: `2px solid ${C.teal}`, borderRadius: "24px 4px 24px 4px" }}
               >
                 <span
-                  className="absolute -top-3 right-6 px-4 py-1 text-[10px] font-bold uppercase tracking-widest text-white rounded-full rotate-3 shadow-md"
+                  className="absolute -top-3 right-4 sm:right-6 px-3 sm:px-4 py-1 text-[10px] font-bold uppercase tracking-widest text-white rounded-full rotate-3 shadow-md"
                   style={{ background: C.teal }}
                 >
                   Mais escolhido
                 </span>
-                <p className="text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+                <p className="text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
                   Plano nutricionista mensal
                 </p>
-                <div className="flex items-baseline gap-2 mb-2">
-                  <span className="text-5xl sm:text-6xl font-bold" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
+                <div className="flex items-baseline gap-2 mb-1.5 sm:mb-2">
+                  <span className="text-4xl sm:text-6xl font-bold leading-none" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
                     R$199
                   </span>
-                  <span className="text-lg" style={{ color: C.mute }}>
+                  <span className="text-base sm:text-lg" style={{ color: C.mute }}>
                     /mês
                   </span>
                 </div>
-                <p className="mb-8" style={{ color: C.mute }}>
+                <p className="text-[13px] sm:text-base mb-5 sm:mb-8" style={{ color: C.mute }}>
                   Time completo de marketing nutricional
                 </p>
-                <ul className="space-y-3 mb-8">
+                <ul className="space-y-2 sm:space-y-3 mb-5 sm:mb-8">
                   {checklist.map((c) => (
-                    <li key={c} className="flex items-start gap-3">
-                      <Check className="w-5 h-5 mt-0.5 shrink-0" style={{ color: C.teal }} />
-                      <span className="text-sm sm:text-base" style={{ color: C.ink }}>
+                    <li key={c} className="flex items-start gap-2.5 sm:gap-3">
+                      <Check className="w-4 h-4 sm:w-5 sm:h-5 mt-0.5 shrink-0" style={{ color: C.teal }} />
+                      <span className="text-[13.5px] sm:text-base" style={{ color: C.ink }}>
                         {c}
                       </span>
                     </li>
@@ -558,7 +558,7 @@ const Nutricionistas = () => {
                 <Button
                   size="lg"
                   onClick={planCTA}
-                  className="w-full text-white border-0 py-6 text-base font-semibold rounded-full shadow-lg hover:shadow-xl"
+                  className="w-full text-white border-0 py-5 sm:py-6 text-[15px] sm:text-base font-semibold rounded-full shadow-lg hover:shadow-xl"
                   style={{ background: C.teal }}
                 >
                   <MessageCircle className="w-5 h-5 mr-1" />
