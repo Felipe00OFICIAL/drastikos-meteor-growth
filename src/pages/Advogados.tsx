@@ -335,27 +335,27 @@ const Advogados = () => {
       <WaveDivider flip color="hsl(var(--muted))" />
 
       {/* ===== SOLUÇÃO + PREÇO ===== */}
-      <section id="solucao" className="py-8 sm:py-24 bg-muted scroll-mt-24">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16">
+      <section id="solucao" className="py-8 sm:py-16 lg:py-24 bg-muted scroll-mt-24">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <div className="grid lg:grid-cols-2 gap-7 sm:gap-10 lg:gap-16">
             {/* Left */}
             <div>
-              <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
                 A solução Drastikos
               </span>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight mb-4">
+              <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight mb-3 sm:mb-4">
                 Um time completo de marketing trabalhando pelo seu escritório.
               </h2>
-              <p className="text-base sm:text-lg text-muted-foreground mb-10 leading-relaxed">
-                Você foca no direito. A gente cuida de atrair, qualificar e converter os melhores clientes para o seu perfil.
+              <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground mb-6 lg:mb-10 leading-relaxed">
+                Você foca no direito. A gente atrai, qualifica e converte os melhores clientes para o seu perfil.
               </p>
-              <div className="space-y-6">
+              <div className="space-y-4 sm:space-y-6">
                 {solucoes.map((s) => (
-                  <div key={s.n} className="flex gap-5">
-                    <span className="text-2xl font-bold gradient-text shrink-0 w-12">{s.n}</span>
+                  <div key={s.n} className="flex gap-3 sm:gap-5">
+                    <span className="text-lg sm:text-2xl font-bold gradient-text shrink-0 w-8 sm:w-12">{s.n}</span>
                     <div>
-                      <h4 className="text-lg font-bold text-foreground mb-1">{s.title}</h4>
-                      <p className="text-sm text-muted-foreground leading-relaxed">{s.text}</p>
+                      <h4 className="text-[15px] sm:text-base lg:text-lg font-bold text-foreground mb-0.5 sm:mb-1">{s.title}</h4>
+                      <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed">{s.text}</p>
                     </div>
                   </div>
                 ))}
@@ -364,21 +364,21 @@ const Advogados = () => {
 
             {/* Right pricing card */}
             <div className="lg:sticky lg:top-28 lg:self-start">
-              <div className="bg-card rounded-2xl p-8 sm:p-10 border-2 border-accent shadow-glow">
-                <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-3">
+              <div className="bg-card rounded-xl lg:rounded-2xl p-5 sm:p-8 lg:p-10 border-2 border-accent shadow-glow">
+                <p className="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
                   Investimento mensal
                 </p>
-                <div className="flex items-baseline gap-2 mb-2">
-                  <span className="text-5xl sm:text-6xl font-bold text-foreground">R$199</span>
-                  <span className="text-lg text-muted-foreground">/mês</span>
+                <div className="flex items-baseline gap-2 mb-1 sm:mb-2">
+                  <span className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground">R$199</span>
+                  <span className="text-base sm:text-lg text-muted-foreground">/mês</span>
                 </div>
-                <p className="text-muted-foreground mb-8">Time completo de marketing jurídico</p>
+                <p className="text-[13px] sm:text-base text-muted-foreground mb-5 sm:mb-8">Time completo de marketing jurídico</p>
 
-                <ul className="space-y-3 mb-8">
+                <ul className="space-y-2 sm:space-y-3 mb-5 sm:mb-8">
                   {checklist.map((c) => (
-                    <li key={c} className="flex items-start gap-3">
-                      <Check className="w-5 h-5 text-accent mt-0.5 shrink-0" />
-                      <span className="text-foreground/85 text-sm sm:text-base">{c}</span>
+                    <li key={c} className="flex items-start gap-2.5 sm:gap-3">
+                      <Check className="w-4 h-4 sm:w-5 sm:h-5 text-accent mt-0.5 shrink-0" />
+                      <span className="text-foreground/85 text-[14px] sm:text-base">{c}</span>
                     </li>
                   ))}
                 </ul>
@@ -386,7 +386,7 @@ const Advogados = () => {
                 <Button
                   size="lg"
                   onClick={handlePlanCTA}
-                  className="w-full gradient-cta text-white border-0 shadow-ignition py-6 text-base font-semibold rounded-full"
+                  className="w-full gradient-cta text-white border-0 shadow-ignition py-5 sm:py-6 text-[15px] sm:text-base font-semibold rounded-full"
                 >
                   <MessageCircle className="w-5 h-5 mr-1" />
                   Quero começar agora
