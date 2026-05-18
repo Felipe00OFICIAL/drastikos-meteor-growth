@@ -265,43 +265,41 @@ const Nutricionistas = () => {
       </div>
 
       {/* ===== DORES ===== */}
-      <section className="py-8 sm:py-24" style={{ background: C.ink }}>
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <FadeIn className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+      <section className="py-10 sm:py-24" style={{ background: C.ink }}>
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <FadeIn className="text-center mb-7 sm:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
               Você se identifica?
             </span>
             <h2
-              className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight max-w-3xl mx-auto"
+              className="text-[22px] sm:text-4xl lg:text-5xl font-bold text-white leading-[1.2] sm:leading-tight max-w-3xl mx-auto"
               style={{ fontFamily: "'Playfair Display', serif" }}
             >
-              A nutricionista invisível no Google vende consulta. A visível vende{" "}
+              A nutricionista invisível vende consulta. A visível vende{" "}
               <em className="italic font-medium" style={{ color: C.teal }}>
                 transformação.
               </em>
             </h2>
           </FadeIn>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-6">
             {dores.map((d) => (
               <div
                 key={d.n}
-                className="group p-7 transition-all duration-300 hover:-translate-y-1"
+                className="group p-3.5 sm:p-7 transition-all duration-300 sm:hover:-translate-y-1"
                 style={{
                   background: "rgba(255,255,255,0.03)",
                   border: "1px solid rgba(255,255,255,0.08)",
                   borderRadius: "12px 4px 12px 4px",
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.borderColor = C.teal)}
-                onMouseLeave={(e) => (e.currentTarget.style.borderColor = "rgba(255,255,255,0.08)")}
               >
                 <span
-                  className="block text-3xl font-bold mb-3"
+                  className="block text-xl sm:text-3xl font-bold mb-1.5 sm:mb-3"
                   style={{ fontFamily: "'Playfair Display', serif", color: C.teal }}
                 >
                   {d.n}
                 </span>
-                <h3 className="text-lg font-bold text-white mb-2">{d.title}</h3>
-                <p className="text-sm leading-relaxed text-white/60">{d.text}</p>
+                <h3 className="text-[13px] sm:text-lg font-bold text-white mb-1 sm:mb-2 leading-tight">{d.title}</h3>
+                <p className="text-[11.5px] sm:text-sm leading-snug sm:leading-relaxed text-white/60">{d.text}</p>
               </div>
             ))}
           </div>
