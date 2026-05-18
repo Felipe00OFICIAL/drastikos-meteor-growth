@@ -311,14 +311,14 @@ const Nutricionistas = () => {
       </div>
 
       {/* ===== SOLUÇÃO MASONRY ===== */}
-      <section id="solucao" className="py-8 sm:py-24 scroll-mt-24" style={{ background: C.cream }}>
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <FadeIn className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+      <section id="solucao" className="py-10 sm:py-24 scroll-mt-24" style={{ background: C.cream }}>
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <FadeIn className="text-center mb-7 sm:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
               A solução Drastikos
             </span>
             <h2
-              className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight max-w-3xl mx-auto"
+              className="text-[22px] sm:text-4xl lg:text-5xl font-bold leading-[1.2] sm:leading-tight max-w-3xl mx-auto"
               style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}
             >
               Tudo que você precisa para{" "}
@@ -328,10 +328,10 @@ const Nutricionistas = () => {
             </h2>
           </FadeIn>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-6">
             {/* Featured card span 2 */}
             <div
-              className="sm:col-span-2 lg:col-span-2 p-8 sm:p-10 text-white relative overflow-hidden"
+              className="col-span-2 sm:col-span-2 lg:col-span-2 p-5 sm:p-10 text-white relative overflow-hidden"
               style={{ background: C.ink, borderRadius: "24px 4px 24px 4px" }}
             >
               <div
@@ -339,17 +339,17 @@ const Nutricionistas = () => {
                 style={{ background: `radial-gradient(circle, ${C.teal} 0%, transparent 70%)` }}
                 aria-hidden
               />
-              <span className="text-xs font-semibold uppercase tracking-widest mb-3 block" style={{ color: C.teal }}>
+              <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3 block" style={{ color: C.teal }}>
                 Carro-chefe
               </span>
               <h3
-                className="text-2xl sm:text-3xl font-bold mb-4 leading-tight"
+                className="text-lg sm:text-3xl font-bold mb-2 sm:mb-4 leading-tight"
                 style={{ fontFamily: "'Playfair Display', serif" }}
               >
                 Google Ads para Nutricionistas
               </h3>
-              <p className="text-white/70 leading-relaxed max-w-xl">
-                Seus anúncios aparecem exatamente quando o paciente busca "nutricionista especialista em [área] + cidade". Estratégia 100% dentro da Resolução 599 do CFN.
+              <p className="text-[13px] sm:text-base text-white/70 leading-snug sm:leading-relaxed max-w-xl">
+                Seus anúncios aparecem exatamente quando o paciente busca "nutricionista especialista em [área] + cidade". 100% dentro da Resolução 599 do CFN.
               </p>
             </div>
 
@@ -362,18 +362,18 @@ const Nutricionistas = () => {
             ].map((c) => (
               <div
                 key={c.title}
-                className="group relative p-7 bg-white overflow-hidden transition-all hover:-translate-y-1"
+                className="group relative p-3.5 sm:p-7 bg-white overflow-hidden transition-all sm:hover:-translate-y-1"
                 style={{ border: `1px solid ${C.border}`, borderRadius: "12px 4px 12px 4px" }}
               >
                 <span
                   className="absolute top-0 left-0 right-0 h-[3px] scale-x-0 group-hover:scale-x-100 transition-transform origin-left"
                   style={{ background: C.teal }}
                 />
-                <div className="text-3xl mb-3">{c.icon}</div>
-                <h4 className="text-lg font-bold mb-2" style={{ color: C.ink }}>
+                <div className="text-xl sm:text-3xl mb-1.5 sm:mb-3">{c.icon}</div>
+                <h4 className="text-[13px] sm:text-lg font-bold mb-1 sm:mb-2 leading-tight" style={{ color: C.ink }}>
                   {c.title}
                 </h4>
-                <p className="text-sm leading-relaxed" style={{ color: C.mute }}>
+                <p className="text-[11.5px] sm:text-sm leading-snug sm:leading-relaxed" style={{ color: C.mute }}>
                   {c.text}
                 </p>
               </div>
