@@ -571,20 +571,53 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== PROVA SOCIAL ===== */}
-      <section className="py-8 sm:py-24" style={{ background: C.cream2 }}>
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <FadeIn className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+      <section className="py-10 sm:py-24" style={{ background: C.cream2 }}>
+        <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
+          <FadeIn className="text-center mb-7 sm:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
               Quem já cresceu
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight max-w-3xl mx-auto" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
+            <h2 className="text-[22px] sm:text-4xl lg:text-5xl font-bold leading-[1.2] sm:leading-tight max-w-3xl mx-auto" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
               Nutricionistas que transformaram conhecimento em{" "}
               <em className="italic font-medium" style={{ color: C.teal }}>
                 carreira sólida.
               </em>
             </h2>
           </FadeIn>
-          <div className="grid md:grid-cols-3 gap-6 sm:gap-8">
+
+          {/* Mobile: horizontal carousel */}
+          <div className="md:hidden -mx-5 px-5 overflow-x-auto snap-x snap-mandatory scrollbar-hide" style={{ scrollbarWidth: "none" }}>
+            <div className="flex gap-3 pb-2">
+              {depoimentos.map((d) => (
+                <div
+                  key={d.name}
+                  className="relative bg-white p-5 flex flex-col snap-center shrink-0 w-[82vw] max-w-[320px]"
+                  style={{ border: `1px solid ${C.border}`, borderRadius: "12px 4px 12px 4px" }}
+                >
+                  <div className="flex gap-0.5 mb-2" aria-label="5 estrelas">
+                    {[...Array(5)].map((_, i) => (
+                      <span key={i} className="text-yellow-500 text-sm">★</span>
+                    ))}
+                  </div>
+                  <p className="italic text-[13.5px] leading-snug mb-4 flex-1" style={{ color: C.ink }}>
+                    {d.quote}
+                  </p>
+                  <div className="flex items-center gap-3 pt-3 border-t" style={{ borderColor: C.border }}>
+                    <div className="w-9 h-9 rounded-full text-white font-bold flex items-center justify-center text-sm" style={{ background: C.teal }}>
+                      {d.initial}
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[12.5px] leading-tight" style={{ color: C.ink }}>{d.name}</p>
+                      <p className="text-[10.5px]" style={{ color: C.mute }}>{d.area}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Desktop: grid */}
+          <div className="hidden md:grid md:grid-cols-3 gap-6 sm:gap-8">
             {depoimentos.map((d) => (
               <div
                 key={d.name}
@@ -600,28 +633,19 @@ const Nutricionistas = () => {
                 </span>
                 <div className="flex gap-1 mb-3" aria-label="5 estrelas">
                   {[...Array(5)].map((_, i) => (
-                    <span key={i} className="text-yellow-500 text-lg">
-                      ★
-                    </span>
+                    <span key={i} className="text-yellow-500 text-lg">★</span>
                   ))}
                 </div>
                 <p className="italic leading-relaxed mb-6 flex-1" style={{ color: C.ink }}>
                   {d.quote}
                 </p>
                 <div className="flex items-center gap-3 pt-4 border-t" style={{ borderColor: C.border }}>
-                  <div
-                    className="w-11 h-11 rounded-full text-white font-bold flex items-center justify-center"
-                    style={{ background: C.teal }}
-                  >
+                  <div className="w-11 h-11 rounded-full text-white font-bold flex items-center justify-center" style={{ background: C.teal }}>
                     {d.initial}
                   </div>
                   <div>
-                    <p className="font-semibold text-sm" style={{ color: C.ink }}>
-                      {d.name}
-                    </p>
-                    <p className="text-xs" style={{ color: C.mute }}>
-                      {d.area}
-                    </p>
+                    <p className="font-semibold text-sm" style={{ color: C.ink }}>{d.name}</p>
+                    <p className="text-xs" style={{ color: C.mute }}>{d.area}</p>
                   </div>
                 </div>
               </div>
@@ -631,13 +655,13 @@ const Nutricionistas = () => {
       </section>
 
       {/* ===== TABELA COMPARATIVA ===== */}
-      <section className="py-8 sm:py-24" style={{ background: C.ink }}>
-        <div className="container mx-auto px-6 sm:px-8 max-w-5xl">
-          <FadeIn className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: C.teal }}>
+      <section className="py-10 sm:py-24" style={{ background: C.ink }}>
+        <div className="container mx-auto px-5 sm:px-8 max-w-5xl">
+          <FadeIn className="text-center mb-7 sm:mb-16">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest mb-2 sm:mb-3" style={{ color: C.teal }}>
               Por que a Drastikos?
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight" style={{ fontFamily: "'Playfair Display', serif" }}>
+            <h2 className="text-[22px] sm:text-4xl lg:text-5xl font-bold text-white leading-[1.2] sm:leading-tight" style={{ fontFamily: "'Playfair Display', serif" }}>
               Nutricionista comum vs.{" "}
               <em className="italic font-medium" style={{ color: C.teal }}>
                 referência no nicho.
@@ -645,8 +669,32 @@ const Nutricionistas = () => {
             </h2>
           </FadeIn>
 
+          {/* Mobile: compact cards */}
+          <div className="md:hidden space-y-2.5">
+            {comparativo.map(([crit, sem, com]) => (
+              <div
+                key={crit}
+                className="p-4"
+                style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "12px 4px 12px 4px" }}
+              >
+                <p className="text-[11px] font-bold uppercase tracking-widest text-white/80 mb-2">{crit}</p>
+                <div className="grid grid-cols-2 gap-2">
+                  <div className="rounded-lg p-2.5" style={{ background: "rgba(220,80,80,0.08)" }}>
+                    <p className="text-[10px] uppercase font-semibold mb-1 text-red-300/70">Sem estratégia</p>
+                    <p className="text-[12.5px] leading-tight text-red-300/90">{sem}</p>
+                  </div>
+                  <div className="rounded-lg p-2.5" style={{ background: "rgba(13,158,138,0.10)" }}>
+                    <p className="text-[10px] uppercase font-semibold mb-1" style={{ color: C.teal, opacity: 0.7 }}>Com Drastikos</p>
+                    <p className="text-[12.5px] leading-tight font-medium" style={{ color: C.teal }}>{com}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop: original table */}
           <div
-            className="overflow-hidden"
+            className="hidden md:block overflow-hidden"
             style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "12px 4px 12px 4px" }}
           >
             <div className="overflow-x-auto">
@@ -655,23 +703,15 @@ const Nutricionistas = () => {
                   <tr style={{ background: "rgba(255,255,255,0.05)", borderBottom: "1px solid rgba(255,255,255,0.1)" }}>
                     <th className="text-left p-4 sm:p-5 font-bold text-white">Critério</th>
                     <th className="text-left p-4 sm:p-5 font-bold text-red-400">Sem estratégia</th>
-                    <th className="text-left p-4 sm:p-5 font-bold" style={{ color: C.teal }}>
-                      Com Drastikos
-                    </th>
+                    <th className="text-left p-4 sm:p-5 font-bold" style={{ color: C.teal }}>Com Drastikos</th>
                   </tr>
                 </thead>
                 <tbody>
                   {comparativo.map(([crit, sem, com], i) => (
                     <tr key={crit} style={{ background: i % 2 === 0 ? "transparent" : "rgba(255,255,255,0.02)" }}>
-                      <td className="p-4 sm:p-5 font-semibold text-white" style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
-                        {crit}
-                      </td>
-                      <td className="p-4 sm:p-5 text-red-300/90" style={{ background: "rgba(220,80,80,0.05)", borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
-                        {sem}
-                      </td>
-                      <td className="p-4 sm:p-5 font-medium" style={{ color: C.teal, background: "rgba(13,158,138,0.07)", borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
-                        {com}
-                      </td>
+                      <td className="p-4 sm:p-5 font-semibold text-white" style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>{crit}</td>
+                      <td className="p-4 sm:p-5 text-red-300/90" style={{ background: "rgba(220,80,80,0.05)", borderBottom: "1px solid rgba(255,255,255,0.08)" }}>{sem}</td>
+                      <td className="p-4 sm:p-5 font-medium" style={{ color: C.teal, background: "rgba(13,158,138,0.07)", borderBottom: "1px solid rgba(255,255,255,0.08)" }}>{com}</td>
                     </tr>
                   ))}
                 </tbody>
