@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
 import PromoPopup from "@/components/PromoPopup";
 import logoWhite from "@/assets/logo-white.png";
-import imgEscritorio from "@/assets/advogados/escritorio.webp";
+import imgEscritorio from "@/assets/advogados/hero-predios.png";
 import imgBiblioteca from "@/assets/advogados/cubos-juridico.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
 
@@ -111,12 +111,8 @@ const EditorialSection = ({
                 src={image}
                 alt={alt}
                 placeholderColor="hsl(0 0% 90%)"
-                className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                className="w-full h-full object-cover"
                 containerClassName="w-full h-full"
-              />
-              <div
-                className="absolute inset-0 mix-blend-multiply opacity-80 group-hover:opacity-0 transition-opacity duration-700"
-                style={{ background: "hsl(174 72% 40%)" }}
               />
             </div>
           </div>
@@ -178,12 +174,8 @@ const Advogados = () => {
             alt="Escritório de advocacia moderno"
             priority
             placeholderColor="hsl(0 0% 5%)"
-            className="w-full h-full object-cover grayscale"
+            className="w-full h-full object-cover"
             containerClassName="w-full h-full"
-          />
-          <div
-            className="absolute inset-0 mix-blend-multiply opacity-85"
-            style={{ background: "hsl(174 72% 40%)" }}
           />
           <div className="absolute inset-0 bg-gradient-to-r from-foreground/60 via-transparent to-transparent" />
         </div>
@@ -195,10 +187,10 @@ const Advogados = () => {
             alt=""
             priority
             placeholderColor="hsl(0 0% 5%)"
-            className="w-full h-full object-cover grayscale"
+            className="w-full h-full object-cover"
             containerClassName="w-full h-full"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-foreground/90 via-foreground/85 to-foreground/95" />
+          <div className="absolute inset-0 bg-gradient-to-b from-foreground/80 via-foreground/70 to-foreground/90" />
         </div>
 
         <div className="container mx-auto px-5 sm:px-6 lg:px-8 relative z-10 py-5 lg:py-24">
