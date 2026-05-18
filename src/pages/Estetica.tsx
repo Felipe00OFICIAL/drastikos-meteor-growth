@@ -145,43 +145,60 @@ const Estetica = () => {
       <Header />
 
       {/* HERO */}
-      <section className="pt-28 pb-20 sm:pt-36 sm:pb-28">
-        <div className="container mx-auto px-6 sm:px-8 grid lg:grid-cols-2 gap-12 items-center">
+      <section className="pt-20 pb-10 sm:pt-36 sm:pb-28">
+        <div className="container mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-8 sm:gap-12 items-center">
           <div data-reveal>
-            <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
-              Marketing para Estética • Público Premium • Alta Conversão
+            <span className="inline-block text-[10px] sm:text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
+              Estética • Premium • Alta Conversão
             </span>
-            <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] mt-6" style={{ color: C.ink }}>
+            <h1 className="font-display text-[30px] sm:text-5xl lg:text-6xl leading-[1.08] mt-4 sm:mt-6" style={{ color: C.ink }}>
               Sua clínica não precisa de mais seguidores.
               <span className="block italic mt-2" style={{ color: C.tealDark }}>Precisa de pacientes dispostos a pagar por transformação.</span>
             </h1>
-            <p className="mt-6 text-base sm:text-lg leading-relaxed max-w-xl" style={{ color: C.mute }}>
-              A maioria das clínicas de estética vive presa em promoções, permutas e pacientes que só perguntam preço.
-              A Drastikos cria posicionamento, tráfego e autoridade para transformar sua clínica em referência no seu bairro ou cidade.
+            <p className="mt-4 sm:mt-6 text-[15px] sm:text-lg leading-relaxed max-w-xl" style={{ color: C.mute }}>
+              A maioria das clínicas vive presa em promoções e pacientes que só perguntam preço.
+              <span className="hidden sm:inline"> A Drastikos cria posicionamento, tráfego e autoridade para transformar sua clínica em referência no seu bairro ou cidade.</span>
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-5 sm:mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
               <a href={waLink("Olá! Quero lotar minha clínica de estética com pacientes premium.")} target="_blank" rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-7 py-4 rounded-full text-sm font-semibold shadow-lg"
+                className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 rounded-full text-sm font-semibold shadow-lg"
                 style={{ background: C.tealDark, color: "#fff", boxShadow: "0 14px 30px -12px rgba(13,158,138,.55)" }}>
                 <MessageCircle className="w-4 h-4" /> Quero lotar minha clínica
               </a>
-              <a href="#solucoes" className="inline-flex items-center gap-2 px-7 py-4 rounded-full text-sm font-medium border"
+              <a href="#solucoes" className="hidden sm:inline-flex items-center gap-2 px-7 py-4 rounded-full text-sm font-medium border"
                 style={{ borderColor: C.border, color: C.ink }}>
                 Como funciona <ChevronDown className="w-4 h-4" />
               </a>
             </div>
-            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-xs uppercase tracking-wider" style={{ color: C.mute }}>
+
+            {/* Inline stats mobile */}
+            <div className="lg:hidden grid grid-cols-3 gap-2 mt-6 p-4 rounded-2xl bg-white" style={{ border: `1px solid ${C.border}` }}>
+              <div className="text-center">
+                <div className="font-display text-lg leading-none" style={{ color: C.ink }}>+412%</div>
+                <div className="text-[10px] mt-1 leading-tight" style={{ color: C.mute }}>Leads qualif.</div>
+              </div>
+              <div className="text-center border-x" style={{ borderColor: C.border }}>
+                <div className="font-display text-lg leading-none" style={{ color: C.ink }}>R$5–20k</div>
+                <div className="text-[10px] mt-1 leading-tight" style={{ color: C.mute }}>Protocolos</div>
+              </div>
+              <div className="text-center">
+                <div className="font-display text-lg leading-none" style={{ color: C.ink }}>30d</div>
+                <div className="text-[10px] mt-1 leading-tight" style={{ color: C.mute }}>1º agend.</div>
+              </div>
+            </div>
+
+            <div className="hidden sm:flex mt-8 flex-wrap gap-x-6 gap-y-2 text-xs uppercase tracking-wider" style={{ color: C.mute }}>
               <span>• Sem fidelidade</span>
               <span>• Estratégia premium</span>
               <span>• Leads em até 30 dias</span>
             </div>
           </div>
 
-          <div data-reveal className="relative">
+          <div data-reveal className="relative mt-2 lg:mt-0">
             <div className="img-soft-wrap shadow-2xl" style={{ borderRadius: orgRadius }}>
-              <img src={HERO_IMG} alt="Clínica de estética premium" className="img-soft w-full h-[460px] sm:h-[560px] object-cover" loading="eager" />
+              <img src={HERO_IMG} alt="Clínica de estética premium" className="img-soft w-full h-[260px] sm:h-[460px] lg:h-[560px] object-cover" loading="eager" />
             </div>
-            <div className="absolute -bottom-8 -left-4 sm:-left-10 max-w-[280px] p-5 shadow-xl bg-white" style={{ borderRadius: "16px 4px 16px 4px", border: `1px solid ${C.border}` }}>
+            <div className="hidden lg:block absolute -bottom-8 -left-4 sm:-left-10 max-w-[280px] p-5 shadow-xl bg-white" style={{ borderRadius: "16px 4px 16px 4px", border: `1px solid ${C.border}` }}>
               <div className="text-[10px] tracking-[0.2em] uppercase font-semibold mb-3" style={{ color: C.tealDark }}>Resultados Drastikos</div>
               <div className="space-y-3">
                 <div>
