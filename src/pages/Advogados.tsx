@@ -238,7 +238,7 @@ const Advogados = () => {
                 ].map((s) => (
                   <div key={s.stat}>
                     <div className="text-xl font-bold gradient-text leading-none">{s.stat}</div>
-                    <div className="text-[11px] text-white/60 mt-1 leading-tight">{s.label}</div>
+                    <div className="text-[11px] text-white/75 mt-1 leading-tight">{s.label}</div>
                   </div>
                 ))}
               </div>
@@ -535,7 +535,7 @@ const Advogados = () => {
             Falar com estrategista agora
             <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 ml-1 group-hover:translate-x-1 transition-transform" />
           </Button>
-          <p className="text-[12px] sm:text-sm text-white/60 mt-4 sm:mt-6">
+          <p className="text-[12px] sm:text-sm text-white/75 mt-4 sm:mt-6">
             Sem compromisso · Diagnóstico gratuito · Resposta em minutos
           </p>
         </div>
@@ -547,7 +547,7 @@ const Advogados = () => {
           <div className="grid md:grid-cols-2 gap-6 sm:gap-8 items-center">
             <div>
               <img src={logoWhite} alt="Drastikos" className="h-9 sm:h-10 mb-3 sm:mb-4" />
-              <p className="text-[12px] sm:text-sm text-white/60 leading-relaxed">
+              <p className="text-[12px] sm:text-sm text-white/75 leading-relaxed">
                 Av. Brig. Luís Antônio, 2367 Sala 911 · Jardim Paulista · SP
                 <br />
                 CNPJ: 62.322.124/0001-40
