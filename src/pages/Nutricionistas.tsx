@@ -299,7 +299,7 @@ const Nutricionistas = () => {
                   {d.n}
                 </span>
                 <h3 className="text-[13px] sm:text-lg font-bold text-white mb-1 sm:mb-2 leading-tight">{d.title}</h3>
-                <p className="text-[11.5px] sm:text-sm leading-snug sm:leading-relaxed text-white/60">{d.text}</p>
+                <p className="text-[11.5px] sm:text-sm leading-snug sm:leading-relaxed text-white/75">{d.text}</p>
               </div>
             ))}
           </div>
@@ -762,7 +762,7 @@ const Nutricionistas = () => {
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div>
               <img src={logoWhite} alt="Drastikos" className="h-10 mb-4" />
-              <p className="text-sm leading-relaxed text-white/60">
+              <p className="text-sm leading-relaxed text-white/75">
                 Av. Brig. Luís Antônio, 2367 Sala 911 · Jardim Paulista · SP
                 <br />
                 CNPJ: 62.322.124/0001-40

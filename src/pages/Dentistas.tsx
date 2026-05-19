@@ -231,7 +231,7 @@ const Dentistas = () => {
                 </Button>
               </div>
 
-              <div className="flex flex-wrap gap-x-4 gap-y-1.5 mt-4 lg:mt-8 text-[11px] lg:text-sm text-white/60">
+              <div className="flex flex-wrap gap-x-4 gap-y-1.5 mt-4 lg:mt-8 text-[11px] lg:text-sm text-white/75">
                 <span className="flex items-center gap-1.5"><Check className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" /> Sem permanência</span>
                 <span className="flex items-center gap-1.5"><Check className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" /> Resultado em 30d</span>
                 <span className="flex items-center gap-1.5 hidden sm:flex"><Check className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" /> 100% ético CFO</span>
@@ -553,7 +553,7 @@ const Dentistas = () => {
             Falar com especialista agora
             <ArrowRight className="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform" />
           </Button>
-          <p className="text-sm text-white/60 mt-6">
+          <p className="text-sm text-white/75 mt-6">
             Sem compromisso · Diagnóstico 100% gratuito · Resposta em minutos
           </p>
         </div>
@@ -565,7 +565,7 @@ const Dentistas = () => {
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div>
               <img src={logoWhite} alt="Drastikos" className="h-10 mb-4" />
-              <p className="text-sm text-white/60 leading-relaxed">
+              <p className="text-sm text-white/75 leading-relaxed">
                 Av. Brig. Luís Antônio, 2367 Sala 911 · Jardim Paulista · SP
                 <br />
                 CNPJ: 62.322.124/0001-40

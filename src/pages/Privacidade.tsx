@@ -35,7 +35,7 @@ const Privacidade = () => {
             <h1 className="text-4xl sm:text-5xl font-bold text-foreground font-display mb-4">
               Política de Privacidade da Drastikos
             </h1>
-            <p className="text-foreground/60 text-sm">Última revisão: 2025</p>
+            <p className="text-foreground/75 text-sm">Última revisão: 2025</p>
           </header>
 
           <div className="space-y-6 text-foreground/80 leading-relaxed text-base">

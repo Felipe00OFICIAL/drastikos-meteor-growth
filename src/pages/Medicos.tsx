@@ -226,7 +226,7 @@ const Medicos = () => {
                 ].map((s) => (
                   <div key={s.stat} className="rounded-xl bg-white/5 border border-white/10 px-2 py-3 text-center">
                     <div className="text-lg font-bold gradient-text leading-none">{s.stat}</div>
-                    <div className="text-[10px] text-white/60 mt-1 uppercase tracking-wide">{s.label}</div>
+                    <div className="text-[10px] text-white/75 mt-1 uppercase tracking-wide">{s.label}</div>
                   </div>
                 ))}
               </div>
@@ -319,7 +319,7 @@ const Medicos = () => {
                   <span className="text-xl md:text-2xl font-bold gradient-text shrink-0 w-10 md:w-12">{s.n}</span>
                   <div>
                     <h4 className="text-[15px] md:text-lg font-bold text-white mb-1">{s.title}</h4>
-                    <p className="text-[13px] md:text-sm text-white/60 leading-relaxed">{s.text}</p>
+                    <p className="text-[13px] md:text-sm text-white/75 leading-relaxed">{s.text}</p>
                   </div>
                 </div>
               ))}
@@ -479,7 +479,7 @@ const Medicos = () => {
           <div className="md:hidden space-y-3">
             {comparativo.map(([crit, sem, com]) => (
               <div key={crit} className="bg-white/5 backdrop-blur rounded-xl border border-white/10 p-4">
-                <p className="text-[11px] uppercase tracking-widest text-white/50 font-semibold mb-3">{crit}</p>
+                <p className="text-[11px] uppercase tracking-widest text-white/75 font-semibold mb-3">{crit}</p>
                 <div className="grid grid-cols-2 gap-2">
                   <div className="rounded-lg bg-red-500/10 border border-red-500/20 p-3">
                     <div className="flex items-center gap-1.5 text-red-300/90 text-[10px] font-semibold uppercase mb-1.5">
@@ -553,7 +553,7 @@ const Medicos = () => {
             Falar com estrategista agora
             <ArrowRight className="w-4 h-4 md:w-5 md:h-5 ml-1 group-hover:translate-x-1 transition-transform" />
           </Button>
-          <p className="text-xs md:text-sm text-white/60 mt-5 md:mt-6">
+          <p className="text-xs md:text-sm text-white/75 mt-5 md:mt-6">
             Sem compromisso · Diagnóstico gratuito · Resposta em minutos
           </p>
         </div>
@@ -565,7 +565,7 @@ const Medicos = () => {
           <div className="grid md:grid-cols-2 gap-6 md:gap-8 items-center">
             <div>
               <img src={logoWhite} alt="Drastikos" className="h-9 md:h-10 mb-3 md:mb-4" />
-              <p className="text-xs md:text-sm text-white/60 leading-relaxed">
+              <p className="text-xs md:text-sm text-white/75 leading-relaxed">
                 Av. Brig. Luís Antônio, 2367 Sala 911 · Jardim Paulista · SP
                 <br />
                 CNPJ: 62.322.124/0001-40
