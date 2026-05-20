@@ -1,3 +1,4 @@
+import ComparisonSection from "@/components/ComparisonSection";
 import { useEffect, useRef } from "react";
 import { ArrowRight, Check, Scale, MessageCircle, ChevronDown } from "lucide-react";
 import SEO from "@/components/SEO";
