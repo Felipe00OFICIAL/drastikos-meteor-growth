@@ -109,6 +109,29 @@ const HeroSection = () => {
                         Tenha um time completo de Marketing a partir de{" "}
                         <span className="text-accent font-bold text-lg sm:text-xl whitespace-nowrap">R$ 199,99</span>
                         <span className="text-white/70"> /mês</span>
+                        <span className="relative inline-flex items-center align-middle ml-2">
+                          <button
+                            type="button"
+                            onClick={(e) => { e.stopPropagation(); setShowNote((v) => !v); }}
+                            aria-label={showNote ? "Fechar aviso" : "Mostrar aviso"}
+                            className={`relative inline-flex items-center justify-center w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-red-600 text-white shadow-lg ${showNote ? "" : "animate-pulse"}`}
+                          >
+                            {!showNote && (
+                              <span className="absolute inset-0 rounded-full bg-red-600 animate-ping opacity-60" />
+                            )}
+                            <AlertCircle className="relative w-3 h-3 sm:w-4 sm:h-4" />
+                          </button>
+                          {showNote && (
+                            <button
+                              type="button"
+                              onClick={() => setShowNote(false)}
+                              className="absolute left-7 top-1/2 -translate-y-1/2 z-30 max-w-[240px] sm:max-w-xs text-left bg-white/95 text-red-600 text-[10px] sm:text-xs leading-snug rounded-lg shadow-lg px-3 py-2 animate-fade-in"
+                              aria-label="Fechar aviso"
+                            >
+                              Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
+                            </button>
+                          )}
+                        </span>
                       </p>
 
                       <div className="flex mb-6">
@@ -147,31 +170,6 @@ const HeroSection = () => {
             )}
           </div>
         ))}
-      </div>
-
-      {/* Aviso piscante: bolinha com exclamação que abre/fecha a observação */}
-      <div className="absolute bottom-4 right-4 sm:bottom-6 sm:right-6 z-20 flex items-end gap-2">
-        {showNote && (
-          <button
-            type="button"
-            onClick={() => setShowNote(false)}
-            className="max-w-[260px] sm:max-w-xs text-left bg-white/95 text-red-600 text-[10px] sm:text-xs leading-snug rounded-lg shadow-lg px-3 py-2 animate-fade-in"
-            aria-label="Fechar aviso"
-          >
-            Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
-          </button>
-        )}
-        <button
-          type="button"
-          onClick={() => setShowNote((v) => !v)}
-          aria-label={showNote ? "Fechar aviso" : "Mostrar aviso"}
-          className={`relative inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-red-600 text-white shadow-lg ${showNote ? "" : "animate-pulse"}`}
-        >
-          {!showNote && (
-            <span className="absolute inset-0 rounded-full bg-red-600 animate-ping opacity-60" />
-          )}
-          <AlertCircle className="relative w-5 h-5 sm:w-6 sm:h-6" />
-        </button>
       </div>
 
       {/* Setas e dots removidos: apenas um slide */}
