@@ -5,6 +5,7 @@ import SocialProofSection from "@/components/SocialProofSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import WhatYouLookingFor from "@/components/WhatYouLookingFor";
 import SolutionsGrid from "@/components/SolutionsGrid";
+import ComparisonSection from "@/components/ComparisonSection";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
 import { AuroraBackground } from "@/components/ui/aurora-background";
@@ -27,6 +28,7 @@ const Index = () => {
             <WhatYouLookingFor />
           </div>
           <TestimonialsCarousel />
+          <ComparisonSection />
           <div className="py-2 sm:py-4">
             <SolutionsGrid />
           </div>
