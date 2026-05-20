@@ -166,7 +166,7 @@ const Mei = () => {
               <a href={waLink("Olá! Quero uma consultoria para profissionalizar meu MEI com a Drastikos.")} target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-7 py-4 rounded-full text-sm font-semibold shadow-lg"
                 style={{ background: C.tealDark, color: "#fff", boxShadow: "0 14px 30px -12px rgba(13,158,138,.55)" }}>
-                <MessageCircle className="w-4 h-4" /> Quero uma consultoria
+                <MessageCircle className="w-4 h-4" /> Quero meu time agora.
               </a>
               <a href="#solucoes" className="inline-flex items-center gap-2 px-7 py-4 rounded-full text-sm font-medium border"
                 style={{ borderColor: C.border, color: C.ink }}>

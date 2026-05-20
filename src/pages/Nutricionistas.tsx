@@ -181,7 +181,7 @@ const Nutricionistas = () => {
                   style={{ background: C.teal }}
                 >
                   <MessageCircle className="w-5 h-5 mr-1" />
-                  Quero escalar meu consultório
+                  Quero meu time agora.
                 </Button>
                 <Button
                   size="lg"
