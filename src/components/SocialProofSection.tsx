@@ -76,7 +76,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
             style={{ transitionDelay: "150ms" }}
           >
             <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:justify-center gap-2 sm:gap-4 max-w-xs sm:max-w-3xl xl:max-w-5xl mx-auto">
-              {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas"].map((item) => (
+              {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas", "Clínicas/Escritórios/Empresas"].map((item) => (
                 <div key={item} className="px-2 py-1.5 sm:px-6 sm:py-3 rounded-lg bg-foreground/5 border border-foreground/10 flex items-center justify-center">
                   <span className="font-semibold text-[0.7rem] sm:text-base text-accent">{item}</span>
                 </div>
