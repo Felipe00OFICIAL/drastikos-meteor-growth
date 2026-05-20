@@ -59,7 +59,8 @@ export const openWhatsApp = async (message: string, label?: string) => {
   trackWhatsAppClick(label);
   const phoneNumber = "5511965439284";
   const encoded = encodeURIComponent(message);
-  const url = `https://web.whatsapp.com/send?phone=${phoneNumber}&text=${encoded}`;
+  // wa.me abre o app no celular e o WhatsApp Web/Desktop no computador automaticamente
+  const url = `https://wa.me/${phoneNumber}?text=${encoded}`;
 
   const isAdvogados =
     typeof window !== 'undefined' &&
