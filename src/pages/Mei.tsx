@@ -1,3 +1,4 @@
+import ComparisonSection from "@/components/ComparisonSection";
 import { useEffect, useRef } from "react";
 import { ArrowRight, Check, MessageCircle, ChevronDown, Sparkles, X, Instagram, MapPin, Bot, TrendingUp, Wallet, Target } from "lucide-react";
 import SEO from "@/components/SEO";
@@ -371,6 +372,8 @@ const Mei = () => {
           </div>
         </div>
       </section>
+
+      <ComparisonSection />
 
       {/* OFERTA */}
       <section id="precos" className="py-10 sm:py-32 scroll-mt-28" style={{ background: "#fff" }}>

@@ -1,3 +1,4 @@
+import ComparisonSection from "@/components/ComparisonSection";
 import { useEffect, useRef } from "react";
 import { ArrowRight, Check, Scale, MessageCircle, ChevronDown } from "lucide-react";
 import SEO from "@/components/SEO";
@@ -325,6 +326,8 @@ const Advogados = () => {
       />
 
       <WaveDivider flip color="hsl(var(--muted))" />
+
+      <ComparisonSection />
 
       {/* ===== SOLUÇÃO + PREÇO ===== */}
       <section id="solucao" className="py-8 sm:py-16 lg:py-24 bg-muted scroll-mt-24">

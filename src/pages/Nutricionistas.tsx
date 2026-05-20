@@ -1,3 +1,4 @@
+import ComparisonSection from "@/components/ComparisonSection";
 import { useEffect, useRef } from "react";
 import { ArrowRight, Check, Leaf, MessageCircle, ChevronDown } from "lucide-react";
 import SEO from "@/components/SEO";
@@ -490,6 +491,8 @@ const Nutricionistas = () => {
       </section>
 
 
+
+      <ComparisonSection />
 
       {/* ===== PREÇO ===== */}
       <section id="precos" className="py-10 sm:py-24 bg-white scroll-mt-28">

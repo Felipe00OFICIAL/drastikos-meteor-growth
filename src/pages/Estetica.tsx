@@ -1,3 +1,4 @@
+import ComparisonSection from "@/components/ComparisonSection";
 import { useEffect, useRef } from "react";
 import { ArrowRight, Check, MessageCircle, ChevronDown, Sparkles, X } from "lucide-react";
 import SEO from "@/components/SEO";
@@ -373,6 +374,8 @@ const Estetica = () => {
           </div>
         </div>
       </section>
+
+      <ComparisonSection />
 
       {/* OFERTA */}
       <section id="precos" className="py-12 sm:py-32 scroll-mt-28" style={{ background: "#fff" }}>
