@@ -32,7 +32,7 @@ const solucoes = [
 const checklist = [
   "Orientação de Google ADS (Tráfego Pago)",
   "Social Media (posts + stories)",
-  "Criação e manutenção de site",
+  "Criação e Otimização de Sites",
   "Otimização de Google Meu Negócio",
   "Relatório mensal de resultados",
   "Estratégia 100% dentro da OAB",
