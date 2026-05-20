@@ -373,7 +373,7 @@ const Mei = () => {
       </section>
 
       {/* OFERTA */}
-      <section className="py-10 sm:py-32" style={{ background: "#fff" }}>
+      <section id="precos" className="py-10 sm:py-32 scroll-mt-28" style={{ background: "#fff" }}>
         <div className="container mx-auto px-6 sm:px-8">
           <div className="max-w-3xl mx-auto text-center" data-reveal>
             <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
@@ -404,6 +404,9 @@ const Mei = () => {
                 </li>
               ))}
             </ul>
+            <p className="mt-5 text-[8px] sm:text-[10px] leading-snug text-red-600">
+              Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
+            </p>
             <a href={waLink("Olá! Quero começar agora com o Plano MEI da Drastikos.")} target="_blank" rel="noopener noreferrer"
               className="mt-8 w-full inline-flex items-center justify-center gap-2 py-4 rounded-full text-sm font-semibold"
               style={{ background: C.tealDark, color: "#fff", boxShadow: "0 14px 30px -12px rgba(13,158,138,.55)" }}>
