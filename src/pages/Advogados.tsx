@@ -355,7 +355,7 @@ const Advogados = () => {
             </div>
 
             {/* Right pricing card */}
-            <div className="lg:sticky lg:top-28 lg:self-start">
+            <div id="precos" className="lg:sticky lg:top-28 lg:self-start scroll-mt-28">
               <div className="bg-card rounded-xl lg:rounded-2xl p-5 sm:p-8 lg:p-10 border-2 border-accent shadow-glow">
                 <p className="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
                   Investimento mensal
@@ -374,6 +374,10 @@ const Advogados = () => {
                     </li>
                   ))}
                 </ul>
+
+                <p className="text-[8px] sm:text-[10px] leading-snug text-red-600 mb-4 sm:mb-5">
+                  Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
+                </p>
 
                 <Button
                   size="lg"

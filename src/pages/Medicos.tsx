@@ -341,7 +341,7 @@ const Medicos = () => {
       <WaveDivider color="#111827" />
 
       {/* ===== FAIXA PREÇO ===== */}
-      <section className="py-10 md:py-24" style={{ background: "#111827" }}>
+      <section id="precos" className="py-10 md:py-24 scroll-mt-28" style={{ background: "#111827" }}>
         <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
           <div className="grid lg:grid-cols-2 gap-7 lg:gap-16 items-center">
             <div>
@@ -385,6 +385,9 @@ const Medicos = () => {
                   </li>
                 ))}
               </ul>
+              <p className="text-[8px] md:text-[10px] leading-snug text-red-600 mb-4 md:mb-6">
+                Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
+              </p>
               <Button
                 size="lg"
                 onClick={handlePlanCTA}

@@ -361,7 +361,7 @@ const Dentistas = () => {
               </div>
             </div>
 
-            <div className="lg:sticky lg:top-28 lg:self-start">
+            <div id="precos" className="lg:sticky lg:top-28 lg:self-start scroll-mt-28">
               <div className="relative bg-card rounded-2xl p-8 sm:p-10 border-2 border-accent shadow-glow">
                 <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-accent text-white text-xs font-bold uppercase tracking-wider">
                   Mais Popular
@@ -383,6 +383,10 @@ const Dentistas = () => {
                     </li>
                   ))}
                 </ul>
+
+                <p className="text-[8px] sm:text-[10px] leading-snug text-red-600 mb-5 sm:mb-6">
+                  Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
+                </p>
 
                 <Button
                   size="lg"

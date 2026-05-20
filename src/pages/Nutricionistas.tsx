@@ -492,7 +492,7 @@ const Nutricionistas = () => {
 
 
       {/* ===== PREÇO ===== */}
-      <section className="py-10 sm:py-24 bg-white">
+      <section id="precos" className="py-10 sm:py-24 bg-white scroll-mt-28">
         <div className="container mx-auto px-5 sm:px-8 max-w-6xl">
           <div className="grid lg:grid-cols-2 gap-6 lg:gap-16 items-center">
             <FadeIn>
@@ -554,6 +554,9 @@ const Nutricionistas = () => {
                     </li>
                   ))}
                 </ul>
+                <p className="text-[8px] sm:text-[10px] leading-snug text-red-600 mb-5 sm:mb-6">
+                  Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
+                </p>
                 <Button
                   size="lg"
                   onClick={planCTA}
