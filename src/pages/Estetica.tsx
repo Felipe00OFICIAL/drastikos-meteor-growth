@@ -71,14 +71,12 @@ const depoimentos = [
 ];
 
 const checklist = [
-  "Gestão de tráfego pago",
-  "Landing page premium",
-  "Social media",
-  "Estratégia de posicionamento",
-  "Google Meu Negócio",
-  "Automação WhatsApp",
-  "Scripts de conversão",
-  "Relatórios mensais",
+  "Orientação de Google ADS (Tráfego Pago)",
+  "Social Media (posts + stories)",
+  "Criação e Otimização de Sites",
+  "Otimização de Google Meu Negócio",
+  "Relatório mensal de resultados",
+  "Estratégia 100% dentro da ANVISA",
 ];
 
 // Reveal-on-scroll

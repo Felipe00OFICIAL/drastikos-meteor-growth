@@ -76,14 +76,12 @@ const depoimentos = [
 ];
 
 const checklist = [
-  "Gestão de tráfego pago",
-  "Instagram profissional",
-  "Google Meu Negócio otimizado",
-  "Automação no WhatsApp",
-  "Landing page de conversão",
-  "CRM e follow-up",
-  "Estratégia local",
-  "Relatórios mensais",
+  "Orientação de Google ADS (Tráfego Pago)",
+  "Social Media (posts + stories)",
+  "Criação e Otimização de Sites",
+  "Otimização de Google Meu Negócio",
+  "Relatório mensal de resultados",
+  "Estratégia validada para o seu nicho",
 ];
 
 function useReveal() {
