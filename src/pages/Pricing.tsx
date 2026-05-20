@@ -73,6 +73,12 @@ const Pricing = () => {
             </Card>
           </div>
 
+          <p className="text-center text-[10px] md:text-xs leading-snug text-red-600 mt-6 max-w-3xl mx-auto px-4">
+            Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
+          </p>
+
+
+
           <div className="text-center mt-16">
             <p className="text-muted-foreground mb-6">Ainda tem dúvidas? Fale com nossos especialistas</p>
             <Button variant="outline" size="lg">Agendar Consultoria Gratuita</Button>
