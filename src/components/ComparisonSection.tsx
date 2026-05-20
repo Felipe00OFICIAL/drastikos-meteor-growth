@@ -1,6 +1,6 @@
 import comparativoImg from "@/assets/comparativo.jpg";
 
-const ComparisonSection = ({ className = "bg-background" }: { className?: string }) => {
+const ComparisonSection = ({ className = "" }: { className?: string }) => {
   return (
     <section className={`py-6 sm:py-12 ${className}`}>
       <div className="container mx-auto px-3 sm:px-6">
