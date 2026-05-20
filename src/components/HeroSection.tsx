@@ -125,7 +125,7 @@ const HeroSection = () => {
                             <button
                               type="button"
                               onClick={() => setShowNote(false)}
-                              className="absolute left-7 top-1/2 -translate-y-1/2 z-30 max-w-[240px] sm:max-w-xs text-left bg-white/95 text-red-600 text-[10px] sm:text-xs leading-snug rounded-lg shadow-lg px-3 py-2 animate-fade-in"
+                              className="absolute left-7 top-1/2 -translate-y-1/2 z-30 w-[min(86vw,420px)] sm:w-[460px] text-left bg-white/95 text-red-600 text-[10px] sm:text-xs leading-snug rounded-lg shadow-lg px-3 py-2 animate-fade-in"
                               aria-label="Fechar aviso"
                             >
                               Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
