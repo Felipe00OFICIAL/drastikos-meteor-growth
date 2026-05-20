@@ -30,7 +30,7 @@ const solucoes = [
 ];
 
 const checklist = [
-  "Gestão de Google Ads",
+  "Orientação de Google ADS (Tráfego Pago)",
   "Social Media (posts + stories)",
   "Criação e manutenção de site",
   "Otimização de Google Meu Negócio",
