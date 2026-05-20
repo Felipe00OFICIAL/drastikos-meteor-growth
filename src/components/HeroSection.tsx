@@ -140,7 +140,7 @@ const HeroSection = () => {
                           className="gradient-cta text-white border-0 px-8 py-4 text-base font-semibold"
                           onClick={handleWhatsAppClick}
                         >
-                          Quero Vender Mais
+                          Quero meu time agora.
                         </Button>
                       </div>
 
