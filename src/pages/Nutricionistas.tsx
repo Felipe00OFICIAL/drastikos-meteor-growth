@@ -491,6 +491,8 @@ const Nutricionistas = () => {
 
 
 
+      <ComparisonSection />
+
       {/* ===== PREÇO ===== */}
       <section id="precos" className="py-10 sm:py-24 bg-white scroll-mt-28">
         <div className="container mx-auto px-5 sm:px-8 max-w-6xl">

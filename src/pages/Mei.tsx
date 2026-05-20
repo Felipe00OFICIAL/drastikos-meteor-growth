@@ -372,6 +372,8 @@ const Mei = () => {
         </div>
       </section>
 
+      <ComparisonSection />
+
       {/* OFERTA */}
       <section id="precos" className="py-10 sm:py-32 scroll-mt-28" style={{ background: "#fff" }}>
         <div className="container mx-auto px-6 sm:px-8">

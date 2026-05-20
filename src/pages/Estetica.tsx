@@ -374,6 +374,8 @@ const Estetica = () => {
         </div>
       </section>
 
+      <ComparisonSection />
+
       {/* OFERTA */}
       <section id="precos" className="py-12 sm:py-32 scroll-mt-28" style={{ background: "#fff" }}>
         <div className="container mx-auto px-5 sm:px-8">

@@ -334,6 +334,8 @@ const Dentistas = () => {
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
+      <ComparisonSection />
+
       {/* ===== SOLUÇÃO + PREÇO ===== */}
       <section id="solucao" className="py-8 sm:py-24 bg-muted scroll-mt-24">
         <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
