@@ -37,13 +37,12 @@ const dores = [
 ];
 
 const checklist = [
-  "Gestão de Google Ads para nutricionistas",
-  "Social Media ético (posts + stories)",
-  "Site profissional do consultório",
-  "Google Meu Negócio otimizado",
-  "Landing page de programa high ticket",
-  "Script de conversão de leads",
+  "Orientação de Google ADS (Tráfego Pago)",
+  "Social Media (posts + stories)",
+  "Criação e Otimização de Sites",
+  "Otimização de Google Meu Negócio",
   "Relatório mensal de resultados",
+  "Estratégia 100% dentro do CFN",
 ];
 
 const depoimentos = [

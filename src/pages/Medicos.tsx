@@ -40,11 +40,10 @@ const liberdade = [
 ];
 
 const checklist = [
-  "Gestão de Google Ads médico",
-  "Instagram (posts + stories + reels)",
-  "Criação e manutenção de site clínico",
+  "Orientação de Google ADS (Tráfego Pago)",
+  "Social Media (posts + stories)",
+  "Criação e Otimização de Sites",
   "Otimização de Google Meu Negócio",
-  "Landing page para captação",
   "Relatório mensal de resultados",
   "Estratégia 100% dentro do CODAME/CFM",
 ];

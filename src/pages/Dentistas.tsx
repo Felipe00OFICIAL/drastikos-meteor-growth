@@ -32,13 +32,12 @@ const solucoes = [
 ];
 
 const checklist = [
-  "Gestão de Google Ads",
+  "Orientação de Google ADS (Tráfego Pago)",
   "Social Media (posts + stories)",
-  "Site profissional da clínica",
-  "Google Meu Negócio otimizado",
-  "Landing page de alta conversão",
-  "Script de vendas para secretária",
+  "Criação e Otimização de Sites",
+  "Otimização de Google Meu Negócio",
   "Relatório mensal de resultados",
+  "Estratégia 100% dentro do CFO",
 ];
 
 const depoimentos = [
