@@ -22,6 +22,7 @@ const C = {
 };
 
 import heroTeam from "@/assets/mei/hero-team.jpg";
+import meiProfissional from "@/assets/mei/profissional-moderno.jpg";
 const HERO_IMG = heroTeam;
 const TRANSF_IMG = "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=80";
 const CTA_IMG = "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1600&q=80";
@@ -71,9 +72,9 @@ const nichos = [
 ];
 
 const depoimentos = [
-  { quote: "Saí do MEI engessado e hoje tenho fila de espera. A diferença é parecer profissional.", name: "Rafael S.", area: "Personal Trainer" },
-  { quote: "Antes eu vivia de indicação. Hoje recebo cliente novo todos os dias pelo Google.", name: "Bianca L.", area: "Estética" },
-  { quote: "A automação no WhatsApp mudou meu dia. Eu trabalho e o sistema vende.", name: "Diego A.", area: "Barbearia" },
+  { quote: "Saí do MEI engessado e hoje tenho fila de espera. A diferença é parecer profissional. E quero agradecer ao Fernando que fez um ótimo atendimento e super indico a Drastikos, podem contratar sem medo.", name: "Rafael S.", area: "Personal Trainer" },
+  { quote: "Tráfego pago é caro, mas estou muito satisfeito com a Drastikos e vou continuar renovando meu contrato enquanto tiver chegando cliente. Agradeço pela paciência e deixo minha satisfação pelo trabalho entregue até agora.", name: "Bruno Lima D.", area: "Eletricista" },
+  { quote: "Recebo no meu Instagram e no meu WhatsApp pelo menos 5 clientes por dia, nunca imaginei que seria possível. O que mais gostei foi o site, espetacular. Parabéns Drastikos!", name: "Diego Conceição Alcantara", area: "Fotógrafos" },
 ];
 
 const checklist = [
@@ -249,6 +250,15 @@ const Mei = () => {
           <p className="mt-8 text-base" style={{ color: C.mute }}>
             Hoje o cliente pesquisa no Google, Instagram e WhatsApp antes de contratar qualquer serviço.
           </p>
+
+          <div data-reveal className="mt-10 sm:mt-14 overflow-hidden mx-auto max-w-4xl" style={{ borderRadius: 24, border: `1px solid ${C.border}` }}>
+            <img
+              src={meiProfissional}
+              alt="Profissional MEI moderno com aparência de empresa grande"
+              loading="lazy"
+              className="w-full h-[260px] sm:h-[460px] object-cover"
+            />
+          </div>
         </div>
       </section>
 
