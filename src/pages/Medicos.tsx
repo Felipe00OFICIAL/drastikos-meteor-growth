@@ -1,3 +1,4 @@
+import ComparisonSection from "@/components/ComparisonSection";
 import { useEffect, useRef } from "react";
 import { ArrowRight, Check, ShieldCheck, MessageCircle, ChevronDown, X } from "lucide-react";
 import SEO from "@/components/SEO";
@@ -101,12 +102,8 @@ const EditorialSection = ({
                 src={image}
                 alt={alt}
                 placeholderColor="hsl(0 0% 90%)"
-                className="w-full h-full object-cover md:grayscale md:group-hover:grayscale-0 md:transition-all md:duration-700"
+                className="w-full h-full object-cover"
                 containerClassName="w-full h-full"
-              />
-              <div
-                className="hidden md:block absolute inset-0 mix-blend-multiply opacity-80 group-hover:opacity-0 transition-opacity duration-700"
-                style={{ background: "hsl(174 72% 40%)" }}
               />
               {tag && (
                 <span className="absolute bottom-3 left-3 md:bottom-4 md:left-4 px-3 py-1.5 rounded-full bg-background/95 text-foreground text-[11px] md:text-xs font-semibold shadow-card">
@@ -162,11 +159,10 @@ const Medicos = () => {
             alt="Médico em consultório moderno"
             priority
             placeholderColor="hsl(0 0% 5%)"
-            className="w-full h-full object-cover grayscale"
+            className="w-full h-full object-cover"
             containerClassName="w-full h-full"
           />
-          <div className="absolute inset-0 mix-blend-multiply opacity-85" style={{ background: "hsl(174 72% 40%)" }} />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0a0f1e]/60 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0a0f1e]/80 via-[#0a0f1e]/30 to-transparent" />
         </div>
 
         {/* Mobile background */}
@@ -294,12 +290,8 @@ const Medicos = () => {
               src={imgJaleco}
               alt="Médico em jaleco"
               placeholderColor="hsl(0 0% 90%)"
-              className="absolute inset-0 w-full h-full object-cover md:grayscale md:group-hover:grayscale-0 md:transition-all md:duration-700"
+              className="absolute inset-0 w-full h-full object-cover"
               containerClassName="absolute inset-0 w-full h-full"
-            />
-            <div
-              className="hidden md:block absolute inset-0 mix-blend-multiply opacity-75 group-hover:opacity-30 transition-opacity duration-700"
-              style={{ background: "hsl(174 72% 40%)" }}
             />
             <span className="absolute bottom-3 left-3 md:bottom-6 md:left-6 px-3 py-1.5 md:px-4 md:py-2 rounded-full bg-background/95 text-foreground text-[11px] md:text-xs font-semibold shadow-card">
               Estratégia · Ads · Social
