@@ -1,6 +1,7 @@
 import { CountUp } from "@/components/ui/count-up";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
+import { Link } from "react-router-dom";
 
 interface StatProps {
   value: number;
