@@ -457,6 +457,8 @@ const Medicos = () => {
         </div>
       </section>
 
+      <ComparisonSection />
+
       {/* ===== COMPARATIVO ===== */}
       <section className="py-10 md:py-24" style={{ background: "#0a0f1e" }}>
         <div className="container mx-auto px-5 sm:px-8 max-w-5xl">

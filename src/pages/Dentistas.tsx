@@ -174,13 +174,10 @@ const Dentistas = () => {
             alt="Clínica odontológica moderna"
             priority
             placeholderColor="hsl(0 0% 5%)"
-            className="w-full h-full object-cover grayscale"
+            className="w-full h-full object-cover"
             containerClassName="w-full h-full"
           />
-          <div
-            className="absolute inset-0 mix-blend-multiply opacity-85"
-            style={{ background: "hsl(174 72% 40%)" }}
-          />
+          <div className="absolute inset-0 bg-gradient-to-r from-foreground/80 via-foreground/30 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-r from-foreground/60 via-transparent to-transparent" />
         </div>
 
