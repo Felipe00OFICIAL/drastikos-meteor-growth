@@ -277,8 +277,8 @@ const Estetica = () => {
 
           <div data-reveal className="mt-8 sm:mt-12 overflow-hidden" style={{ borderRadius: orgRadius, border: `1px solid ${C.border}` }}>
             <img
-              src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=80"
-              alt="Salão de estética de luxo"
+              src={clinicaPremium}
+              alt="Clínica de estética premium com ambiente sofisticado"
               loading="lazy"
               className="w-full h-[240px] sm:h-[420px] object-cover"
             />
