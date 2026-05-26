@@ -1,6 +1,7 @@
 import { CountUp } from "@/components/ui/count-up";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
+import { Link } from "react-router-dom";
 
 interface StatProps {
   value: number;
@@ -76,10 +77,21 @@ const SocialProofSection = ({ className }: { className?: string }) => {
             style={{ transitionDelay: "150ms" }}
           >
             <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:justify-center gap-2 sm:gap-4 max-w-xs sm:max-w-3xl xl:max-w-5xl mx-auto">
-              {["Médicos(as)", "Advogados(as)", "Dentistas", "Nutricionistas", "Clínicas de Estéticas", "Clínicas/Escritórios/Empresas"].map((item) => (
-                <div key={item} className="px-2 py-1.5 sm:px-6 sm:py-3 rounded-lg bg-foreground/5 border border-foreground/10 flex items-center justify-center">
-                  <span className="font-semibold text-[0.55rem] sm:text-base text-accent leading-tight text-center">{item}</span>
-                </div>
+              {[
+                { label: "Médicos(as)", to: "/medicos" },
+                { label: "Advogados(as)", to: "/advogados" },
+                { label: "Dentistas", to: "/dentistas" },
+                { label: "Nutricionistas", to: "/nutricionistas" },
+                { label: "Clínicas de Estéticas", to: "/estetica" },
+                { label: "Clínicas/Escritórios/Empresas", to: "/mei" },
+              ].map((item) => (
+                <Link
+                  key={item.label}
+                  to={item.to}
+                  className="px-2 py-1.5 sm:px-6 sm:py-3 rounded-lg bg-foreground/5 border border-foreground/10 flex items-center justify-center hover:bg-accent/10 hover:border-accent/30 transition-colors"
+                >
+                  <span className="font-semibold text-[0.55rem] sm:text-base text-accent leading-tight text-center">{item.label}</span>
+                </Link>
               ))}
             </div>
           </div>
