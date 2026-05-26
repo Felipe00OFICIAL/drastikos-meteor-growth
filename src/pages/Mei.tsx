@@ -250,6 +250,15 @@ const Mei = () => {
           <p className="mt-8 text-base" style={{ color: C.mute }}>
             Hoje o cliente pesquisa no Google, Instagram e WhatsApp antes de contratar qualquer serviço.
           </p>
+
+          <div data-reveal className="mt-10 sm:mt-14 overflow-hidden mx-auto max-w-4xl" style={{ borderRadius: 24, border: `1px solid ${C.border}` }}>
+            <img
+              src={meiProfissional}
+              alt="Profissional MEI moderno com aparência de empresa grande"
+              loading="lazy"
+              className="w-full h-[260px] sm:h-[460px] object-cover"
+            />
+          </div>
         </div>
       </section>
 
