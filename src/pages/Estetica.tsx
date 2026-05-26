@@ -274,6 +274,15 @@ const Estetica = () => {
             ))}
           </div>
 
+          <div data-reveal className="mt-8 sm:mt-12 overflow-hidden" style={{ borderRadius: orgRadius, border: `1px solid ${C.border}` }}>
+            <img
+              src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=80"
+              alt="Salão de estética de luxo"
+              loading="lazy"
+              className="w-full h-[240px] sm:h-[420px] object-cover"
+            />
+          </div>
+
           <div data-reveal className="mt-8 sm:mt-10 p-6 sm:p-14 text-center" style={{ borderRadius: orgRadius, background: C.ink, color: C.cream }}>
             <p className="font-display text-lg sm:text-3xl leading-snug max-w-3xl mx-auto">
               Você não precisa viralizar.
