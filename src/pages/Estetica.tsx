@@ -1,4 +1,5 @@
 import ComparisonSection from "@/components/ComparisonSection";
+import clinicaPremium from "@/assets/estetica/clinica-premium.jpg";
 import { useEffect, useRef } from "react";
 import { ArrowRight, Check, MessageCircle, ChevronDown, Sparkles, X } from "lucide-react";
 import SEO from "@/components/SEO";
