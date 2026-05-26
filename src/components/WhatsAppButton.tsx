@@ -1,6 +1,13 @@
 import { useState, useEffect } from "react";
-import { MessageCircle, X } from "lucide-react";
+import { MessageCircle, Phone, X } from "lucide-react";
 import { openWhatsApp } from "@/lib/tracking";
+
+declare global {
+  interface Window {
+    gtag_report_conversion?: (url?: string) => boolean;
+  }
+}
+
 
 const WhatsAppButton = () => {
   const [showPopup, setShowPopup] = useState(true);
