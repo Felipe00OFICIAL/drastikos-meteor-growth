@@ -36,6 +36,23 @@
           'event_label': 'whatsapp'
         });
       };
+
+      // Conversão de clique-para-ligar (Google Ads)
+      window.gtag_report_conversion = function(url) {
+        var callback = function () {
+          if (typeof(url) != 'undefined') {
+            window.location = url;
+          }
+        };
+        gtag('event', 'conversion', {
+          'send_to': 'AW-17536725681/FBYSCIze-7McELHllKpB',
+          'value': 1.0,
+          'currency': 'BRL',
+          'event_callback': callback
+        });
+        return false;
+      };
+    
     </script>
     
     <meta charset="UTF-8" />
