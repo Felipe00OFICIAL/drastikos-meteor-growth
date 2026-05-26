@@ -61,6 +61,20 @@ const WhatsAppButton = () => {
         </div>
       )}
 
+      <a
+        href="tel:+5511965439284"
+        onClick={(e) => {
+          if (window.gtag_report_conversion) {
+            e.preventDefault();
+            window.gtag_report_conversion("tel:+5511965439284");
+          }
+        }}
+        className="bg-blue-600 text-white rounded-full p-4 shadow-lg hover:bg-blue-700 transition-colors flex items-center justify-center"
+        aria-label="Ligar agora"
+      >
+        <Phone className="w-6 h-6" />
+      </a>
+
       <button
         onClick={handleClick}
         className="bg-green-500 text-white rounded-full p-4 shadow-lg hover:bg-green-600 transition-colors"
