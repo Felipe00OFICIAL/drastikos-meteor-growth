@@ -1,4 +1,13 @@
 import { Star, Quote } from "lucide-react";
+import Autoplay from "embla-carousel-autoplay";
+import { useRef } from "react";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 
 interface Testimonial {
   quote: string;
@@ -71,6 +80,9 @@ const TestimonialCard = ({ t }: { t: Testimonial }) => (
 
 const TestimonialsCarousel = () => {
   const loop = [...testimonials, ...testimonials];
+  const autoplay = useRef(
+    Autoplay({ delay: 10000, stopOnInteraction: false, stopOnMouseEnter: true })
+  );
 
   return (
     <section className="py-8 sm:py-12 relative overflow-hidden">
@@ -83,8 +95,9 @@ const TestimonialsCarousel = () => {
         </div>
       </div>
 
+      {/* Desktop: marquee */}
       <div
-        className="relative group"
+        className="relative group hidden md:block"
         style={{
           maskImage:
             "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
@@ -97,6 +110,25 @@ const TestimonialsCarousel = () => {
             <TestimonialCard key={i} t={t} />
           ))}
         </div>
+      </div>
+
+      {/* Mobile: one-at-a-time carousel with arrows + 10s autoplay */}
+      <div className="md:hidden px-6">
+        <Carousel
+          opts={{ loop: true, align: "center" }}
+          plugins={[autoplay.current]}
+          className="w-full max-w-sm mx-auto"
+        >
+          <CarouselContent>
+            {testimonials.map((t, i) => (
+              <CarouselItem key={i} className="flex justify-center">
+                <TestimonialCard t={t} />
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious className="-left-2" />
+          <CarouselNext className="-right-2" />
+        </Carousel>
       </div>
     </section>
   );
