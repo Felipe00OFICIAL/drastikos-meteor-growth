@@ -541,7 +541,7 @@ const Nutricionistas = () => {
                     R$199
                   </span>
                   <span className="text-base sm:text-lg" style={{ color: C.mute }}>
-                    /mês
+                    
                   </span>
                 </div>
                 <p className="text-[13px] sm:text-base mb-5 sm:mb-8" style={{ color: C.mute }}>
