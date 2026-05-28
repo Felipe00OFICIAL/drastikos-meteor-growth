@@ -12,7 +12,7 @@ import precosAvulsos from "@/assets/precos-avulsos.png";
 const Pricing = () => {
   const goldFeatures = ["BRANDING COMPLETO: Definição de identidade visual, posicionamento de mercado e arquitetura de marca de alto padrão.", "SITE PROFISSIONAL PREMIUM: Landing Page de alta conversão, totalmente otimizada para o Google Ads, com carregamento rápido e foco em captura de leads.", "REDES SOCIAIS ESTRATÉGICAS: Planejamento de conteúdo direcionado para tomadores de decisão, focando em autoridade, reputação e engajamento qualificado.", "CONSULTORIA ESTRATÉGICA: Diagnóstico inicial de canais e fornecimento de matriz de comunicação para validação de marca."];
   const diamondFeatures = ["GESTÃO DE TRÁFEGO PAGO ESPECIALIZADO: Criação, otimização e monitoramento diário de campanhas de alta performance na Rede de Pesquisa do Google Ads e Meta Ads.", "INTELIGÊNCIA EM AUTOMAÇÃO: Estruturação de fluxos de atendimento integrados para que nenhum lead qualificado fique sem resposta imediata.", "ANALYTICS E RELATÓRIOS: Monitoramento preciso de métricas de cliques (CTR) e origens de tráfego para garantir o máximo retorno sobre o investimento.", "ESTRATÉGIA DE CONVERSÃO DIÁRIA: Ajuste contínuo de palavras-chave negativas para blindar sua conta de cliques curiosos e focar apenas em intenção de compra."];
-  const sapphireFeatures = ["Soluções 100% personalizadas", "Consultoria exclusiva", "Desenvolvimento customizado", "Suporte dedicado", "Integração completa", "Análise detalhada do negócio", "Estratégia sob medida"];
+  const sapphireFeatures = ["SOLUÇÕES 100% PERSONALIZADAS: Alinhamento completo com o plano de negócios e objetivos de faturamento da empresa.", "MÉTODO DE PROSPECÇÃO ATIVA (B2B): Estruturação de processos avançados de atração inbound e outbound para o seu time comercial.", "CONSULTORIA EXCLUSIVA SEMANAL: Reuniões estratégicas de acompanhamento com análise detalhada de funil e taxa de conversão de fechamentos.", "SUPORTE DEDICADO E INTEGRAÇÃO: Acompanhamento integral da nossa equipe técnica para desenvolvimento de novas soluções e evolução de canais."];
 
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
@@ -57,17 +57,16 @@ const Pricing = () => {
             </Card>
 
             <Card className="relative border-2 border-blue-500/30 bg-background/80 backdrop-blur-sm">
-              <CardHeader className="text-center pb-8">
-                <CardTitle className="text-2xl font-bold text-blue-600">Pacote Safira</CardTitle>
-                <div className="mt-4"><span className="text-4xl font-bold text-foreground">Sob Medida</span></div>
-                <p className="text-sm text-muted-foreground mt-2">(Consulte-nos)</p>
-              </CardHeader>
-              <CardContent className="space-y-6">
-                <div className="space-y-4">
-                  {sapphireFeatures.map((feature, index) => <div key={index} className="flex items-center gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0" /><span className="text-foreground font-medium">{feature}</span></div>)}
-                </div>
-                <Button className="w-full bg-black hover:bg-black/90 text-white" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de solicitar um orçamento para o Pacote Safira sob medida!", "pacote_safira")}>Solicitar Orçamento</Button>
-              </CardContent>
+            <CardHeader className="text-center pb-8">
+              <CardTitle className="text-2xl font-bold text-blue-600">Assessoria de Business Development Sob Medida</CardTitle>
+              <p className="text-sm text-muted-foreground mt-2">Projetos customizados e integrados para empresas que buscam liderança de mercado.</p>
+            </CardHeader>
+            <CardContent className="space-y-6">
+              <div className="space-y-4">
+                {sapphireFeatures.map((feature, index) => <div key={index} className="flex items-start gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" /><span className="text-foreground font-medium text-sm leading-relaxed">{feature}</span></div>)}
+              </div>
+              <Button className="w-full bg-black hover:bg-black/90 text-white" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de solicitar um orçamento para a Solução Enterprise sob medida!", "pacote_safira")}>Solicitar Orçamento Customizado</Button>
+            </CardContent>
             </Card>
           </div>
 
