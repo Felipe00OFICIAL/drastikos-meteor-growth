@@ -378,7 +378,7 @@ const Medicos = () => {
                 ))}
               </ul>
               <p className="text-[8px] md:text-[10px] leading-snug text-red-600 mb-4 md:mb-6">
-                Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
+                ​
               </p>
               <Button
                 size="lg"

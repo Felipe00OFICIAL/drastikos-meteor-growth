@@ -379,7 +379,7 @@ const Advogados = () => {
                 </ul>
 
                 <p className="text-[8px] sm:text-[10px] leading-snug text-red-600 mb-4 sm:mb-5">
-                  Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
+                  ​
                 </p>
 
                 <Button

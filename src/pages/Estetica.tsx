@@ -405,7 +405,7 @@ const Estetica = () => {
               ))}
             </ul>
             <p className="mt-5 text-[8px] sm:text-[10px] leading-snug text-red-600">
-              Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
+              ​
             </p>
             <a href={waLink("Olá! Quero começar agora com o Plano Estética da Drastikos.")} target="_blank" rel="noopener noreferrer"
               className="mt-8 w-full inline-flex items-center justify-center gap-2 py-4 rounded-full text-sm font-semibold"

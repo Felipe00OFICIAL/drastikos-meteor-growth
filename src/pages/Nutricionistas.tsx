@@ -558,7 +558,7 @@ const Nutricionistas = () => {
                   ))}
                 </ul>
                 <p className="text-[8px] sm:text-[10px] leading-snug text-red-600 mb-5 sm:mb-6">
-                  Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
+                  ​
                 </p>
                 <Button
                   size="lg"
