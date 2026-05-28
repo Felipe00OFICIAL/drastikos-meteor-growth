@@ -16,7 +16,7 @@ const Pricing = () => {
 
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
-      <SEO title="Planos e Investimento | Drastikos Marketing Digital" description="Planos de marketing digital a partir de R$199/mês com time completo: gestão de redes sociais, tráfego pago, branding e site." path="/precos" />
+      <SEO title="Planos e Investimento | Drastikos Marketing Digital" description="Planos de marketing digital a partir de ​  com time completo: gestão de redes sociais, tráfego pago, branding e site." path="/precos" />
       <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
         <div />
       </AuroraBackground>

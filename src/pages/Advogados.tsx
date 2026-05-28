@@ -51,7 +51,7 @@ const comparativo = [
   ["Percepção de valor", "\"O advogado baratinho\"", "\"O especialista no meu problema\""],
   ["Honorários", "Negociados pra baixo", "Pro-labore + êxito com autoridade"],
   ["Conformidade OAB", "Medo de infringir", "100% dentro do Provimento 205/21"],
-  ["Custo de marketing", "Não faz ou gasta errado", "Time completo por R$199/mês"],
+  ["Custo de marketing", "Não faz ou gasta errado", "Time completo por ​ "],
 ];
 
 // Wave divider SVG
@@ -143,7 +143,7 @@ const Advogados = () => {
     window.open(waLink("Olá! Quero escalar meu escritório com a Drastikos."), "_blank");
   };
   const handlePlanCTA = () => {
-    window.open(waLink("Olá! Tenho interesse no plano de R$199 para advogados."), "_blank");
+    window.open(waLink("Olá! Tenho interesse no plano de ​ para advogados."), "_blank");
   };
   const handleFinalCTA = () => {
     window.open(waLink("Olá! Quero um diagnóstico gratuito para meu escritório."), "_blank");
@@ -234,7 +234,7 @@ const Advogados = () => {
               <div className="lg:hidden grid grid-cols-3 gap-3 mt-6 pt-5 border-t border-white/10">
                 {[
                   { stat: "3×", label: "mais leads" },
-                  { stat: "R$199", label: "/mês" },
+                  { stat: "​", label: " " },
                   { stat: "30d", label: "p/ resultados" },
                 ].map((s) => (
                   <div key={s.stat}>
@@ -254,7 +254,7 @@ const Advogados = () => {
                 <div className="space-y-6">
                   {[
                     { stat: "3×", label: "aumento médio em leads qualificados" },
-                    { stat: "R$199", label: "time completo de marketing/mês" },
+                    { stat: "​", label: "time completo de marketing " },
                     { stat: "30d", label: "para os primeiros resultados aparecerem" },
                   ].map((s) => (
                     <div key={s.stat} className="flex items-baseline gap-4 pb-4 border-b border-white/10 last:border-0 last:pb-0">
@@ -364,8 +364,8 @@ const Advogados = () => {
                   Investimento mensal
                 </p>
                 <div className="flex items-baseline gap-2 mb-1 sm:mb-2">
-                  <span className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground">R$199</span>
-                  <span className="text-base sm:text-lg text-muted-foreground">/mês</span>
+                  <span className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground">​</span>
+                  <span className="text-base sm:text-lg text-muted-foreground"> </span>
                 </div>
                 <p className="text-[13px] sm:text-base text-muted-foreground mb-5 sm:mb-8">Time completo de marketing jurídico</p>
 

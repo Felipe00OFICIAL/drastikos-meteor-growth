@@ -75,7 +75,7 @@ const comparativo = [
   ["Previsibilidade", "Agenda oscila todo mês", "Contratos de 3 a 6 meses"],
   ["Posicionamento", "\"Mais uma nutri de dicas\"", "\"A referência em [nicho]\""],
   ["Adesão do paciente", "Some após 1ª consulta", "Acompanhamento contínuo"],
-  ["Investimento", "Zero — fica para trás", "Time completo por R$199/mês"],
+  ["Investimento", "Zero — fica para trás", "Time completo por ​ "],
 ];
 
 const WaveDivider = ({ flip = false, color = C.cream }: { flip?: boolean; color?: string }) => (
@@ -123,7 +123,7 @@ const OrganicImg = ({ src, alt, className = "" }: { src: string; alt: string; cl
 
 const Nutricionistas = () => {
   const heroCTA = () => window.open(waLink("Olá! Sou nutricionista e quero escalar meu consultório com a Drastikos."), "_blank");
-  const planCTA = () => window.open(waLink("Olá! Tenho interesse no plano de R$199 para nutricionistas."), "_blank");
+  const planCTA = () => window.open(waLink("Olá! Tenho interesse no plano de ​ para nutricionistas."), "_blank");
   const finalCTA = () => window.open(waLink("Olá! Quero falar com um estrategista Drastikos para meu consultório de nutrição."), "_blank");
   const scrollToSolution = () => document.getElementById("solucao")?.scrollIntoView({ behavior: "smooth" });
 
@@ -213,7 +213,7 @@ const Nutricionistas = () => {
                 <div className="grid grid-cols-3 gap-2 mt-3 sm:hidden">
                   {[
                     { stat: "4×", label: "consultas premium" },
-                    { stat: "R$199", label: "time completo/mês" },
+                    { stat: "​", label: "time completo " },
                     { stat: "30d", label: "primeiros leads" },
                   ].map((s) => (
                     <div
@@ -240,7 +240,7 @@ const Nutricionistas = () => {
                   <div className="space-y-3">
                     {[
                       { stat: "4×", label: "mais consultas de alto valor" },
-                      { stat: "R$199", label: "time completo por mês" },
+                      { stat: "​", label: "time completo por mês" },
                       { stat: "30d", label: "para os primeiros leads" },
                     ].map((s) => (
                       <div key={s.stat} className="flex items-baseline gap-3">
@@ -538,10 +538,10 @@ const Nutricionistas = () => {
                 </p>
                 <div className="flex items-baseline gap-2 mb-1.5 sm:mb-2">
                   <span className="text-4xl sm:text-6xl font-bold leading-none" style={{ fontFamily: "'Playfair Display', serif", color: C.ink }}>
-                    R$199
+                    ​
                   </span>
                   <span className="text-base sm:text-lg" style={{ color: C.mute }}>
-                    /mês
+                    
                   </span>
                 </div>
                 <p className="text-[13px] sm:text-base mb-5 sm:mb-8" style={{ color: C.mute }}>

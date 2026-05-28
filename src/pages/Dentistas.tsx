@@ -53,7 +53,7 @@ const comparativo = [
   ["Taxa de fechamento", "Paciente pega orçamento e some", "Lead qualificado + script de vendas"],
   ["Previsibilidade", "Agenda oscila todo mês", "Fluxo constante de novos leads"],
   ["Posicionamento", "\"Mais uma clínica na cidade\"", "\"A referência em estética da região\""],
-  ["Investimento", "Zero — e fica para trás", "Time completo por R$199/mês"],
+  ["Investimento", "Zero — e fica para trás", "Time completo por ​ "],
 ];
 
 const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?: boolean; color?: string }) => (
@@ -143,7 +143,7 @@ const Dentistas = () => {
     window.open(waLink("Olá! Quero lotar minha agenda com a Drastikos."), "_blank");
   };
   const handlePlanCTA = () => {
-    window.open(waLink("Olá! Tenho interesse no plano de R$199 para dentistas."), "_blank");
+    window.open(waLink("Olá! Tenho interesse no plano de ​ para dentistas."), "_blank");
   };
   const handleFinalCTA = () => {
     window.open(waLink("Olá! Quero um diagnóstico gratuito para minha clínica."), "_blank");
@@ -238,7 +238,7 @@ const Dentistas = () => {
               <div className="lg:hidden mt-5 grid grid-cols-3 gap-2 pt-4 border-t border-white/10">
                 {[
                   { stat: "4×", label: "+ consultas" },
-                  { stat: "R$199", label: "/mês" },
+                  { stat: "​", label: " " },
                   { stat: "30d", label: "p/ resultado" },
                 ].map((s) => (
                   <div key={s.stat} className="text-center">
@@ -258,7 +258,7 @@ const Dentistas = () => {
                 <div className="space-y-6">
                   {[
                     { stat: "4×", label: "aumento médio em consultas de alto valor" },
-                    { stat: "R$199", label: "time completo de marketing/mês" },
+                    { stat: "​", label: "time completo de marketing " },
                     { stat: "30d", label: "para os primeiros pacientes chegarem" },
                   ].map((s) => (
                     <div key={s.stat} className="flex items-baseline gap-4 pb-4 border-b border-white/10 last:border-0 last:pb-0">
@@ -370,8 +370,8 @@ const Dentistas = () => {
                   Investimento mensal
                 </p>
                 <div className="flex items-baseline gap-2 mb-2">
-                  <span className="text-5xl sm:text-6xl font-bold text-foreground">R$199</span>
-                  <span className="text-lg text-muted-foreground">/mês</span>
+                  <span className="text-5xl sm:text-6xl font-bold text-foreground">​</span>
+                  <span className="text-lg text-muted-foreground"> </span>
                 </div>
                 <p className="text-muted-foreground mb-8">Time completo de marketing odontológico</p>
 
