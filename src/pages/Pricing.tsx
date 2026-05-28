@@ -57,17 +57,16 @@ const Pricing = () => {
             </Card>
 
             <Card className="relative border-2 border-blue-500/30 bg-background/80 backdrop-blur-sm">
-              <CardHeader className="text-center pb-8">
-                <CardTitle className="text-2xl font-bold text-blue-600">Pacote Safira</CardTitle>
-                <div className="mt-4"><span className="text-4xl font-bold text-foreground">Sob Medida</span></div>
-                <p className="text-sm text-muted-foreground mt-2">(Consulte-nos)</p>
-              </CardHeader>
-              <CardContent className="space-y-6">
-                <div className="space-y-4">
-                  {sapphireFeatures.map((feature, index) => <div key={index} className="flex items-center gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0" /><span className="text-foreground font-medium">{feature}</span></div>)}
-                </div>
-                <Button className="w-full bg-black hover:bg-black/90 text-white" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de solicitar um orçamento para o Pacote Safira sob medida!", "pacote_safira")}>Solicitar Orçamento</Button>
-              </CardContent>
+            <CardHeader className="text-center pb-8">
+              <CardTitle className="text-2xl font-bold text-blue-600">Assessoria de Business Development Sob Medida</CardTitle>
+              <p className="text-sm text-muted-foreground mt-2">Projetos customizados e integrados para empresas que buscam liderança de mercado.</p>
+            </CardHeader>
+            <CardContent className="space-y-6">
+              <div className="space-y-4">
+                {sapphireFeatures.map((feature, index) => <div key={index} className="flex items-start gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" /><span className="text-foreground font-medium text-sm leading-relaxed">{feature}</span></div>)}
+              </div>
+              <Button className="w-full bg-black hover:bg-black/90 text-white" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de solicitar um orçamento para a Solução Enterprise sob medida!", "pacote_safira")}>Solicitar Orçamento Customizado</Button>
+            </CardContent>
             </Card>
           </div>
 
