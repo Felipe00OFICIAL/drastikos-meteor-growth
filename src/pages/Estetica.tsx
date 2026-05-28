@@ -393,8 +393,8 @@ const Estetica = () => {
               style={{ background: C.tealDark, color: "#fff" }}>Mais escolhido</div>
             <div className="text-xs uppercase tracking-[0.2em] font-semibold" style={{ color: C.tealDark }}>Plano Estética</div>
             <div className="mt-3 flex items-baseline gap-2">
-              <span className="font-display text-5xl sm:text-6xl" style={{ color: C.ink }}>R$199</span>
-              <span className="text-sm" style={{ color: C.mute }}>/mês</span>
+              <span className="font-display text-5xl sm:text-6xl" style={{ color: C.ink }}>​</span>
+              <span className="text-sm" style={{ color: C.mute }}> </span>
             </div>
             <ul className="mt-7 space-y-3">
               {checklist.map((c) => (

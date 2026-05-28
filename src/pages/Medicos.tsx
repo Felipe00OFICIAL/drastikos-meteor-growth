@@ -61,7 +61,7 @@ const comparativo = [
   ["Tempo por paciente", "10–15 min com pressão", "45–90 min com qualidade"],
   ["Previsibilidade", "Agenda oscila todo mês", "Fluxo constante de leads"],
   ["Posicionamento", "\"Mais um médico na região\"", "\"O especialista em [área]\""],
-  ["Custo de marketing", "Zero — fica para trás", "Time completo por R$199/mês"],
+  ["Custo de marketing", "Zero — fica para trás", "Time completo por ​ "],
 ];
 
 const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?: boolean; color?: string }) => (
@@ -133,7 +133,7 @@ const EditorialSection = ({
 
 const Medicos = () => {
   const handleHeroCTA = () => window.open(waLink("Olá! Sou médico(a) e quero solicitar um diagnóstico gratuito da Drastikos."), "_blank");
-  const handlePlanCTA = () => window.open(waLink("Olá! Tenho interesse no plano de R$199 para médicos."), "_blank");
+  const handlePlanCTA = () => window.open(waLink("Olá! Tenho interesse no plano de ​ para médicos."), "_blank");
   const handleFinalCTA = () => window.open(waLink("Olá! Quero falar com um estrategista Drastikos para meu consultório."), "_blank");
   const scrollToSolution = () => document.getElementById("solucao")?.scrollIntoView({ behavior: "smooth" });
 
@@ -141,7 +141,7 @@ const Medicos = () => {
     <main className="min-h-screen bg-background pb-20 md:pb-0">
       <SEO
         title="Marketing Digital para Médicos | Drastikos"
-        description="Atraia pacientes particulares e construa autoridade médica com estratégias 100% dentro do CODAME/CFM. Time completo por R$199/mês."
+        description="Atraia pacientes particulares e construa autoridade médica com estratégias 100% dentro do CODAME/CFM. Time completo por ​ ."
         path="/medicos"
       />
 
@@ -216,7 +216,7 @@ const Medicos = () => {
               <div className="grid grid-cols-3 gap-2 mt-6 lg:hidden">
                 {[
                   { stat: "4×", label: "consultas" },
-                  { stat: "R$199", label: "por mês" },
+                  { stat: "​", label: "por mês" },
                   { stat: "30d", label: "resultados" },
                 ].map((s) => (
                   <div key={s.stat} className="rounded-xl bg-white/5 border border-white/10 px-2 py-3 text-center">
@@ -236,7 +236,7 @@ const Medicos = () => {
                 <div className="space-y-6">
                   {[
                     { stat: "4×", label: "mais consultas particulares" },
-                    { stat: "R$199", label: "time completo de marketing/mês" },
+                    { stat: "​", label: "time completo de marketing " },
                     { stat: "30d", label: "para os primeiros resultados aparecerem" },
                   ].map((s) => (
                     <div key={s.stat} className="flex items-baseline gap-4 pb-4 border-b border-white/10 last:border-0 last:pb-0">
@@ -344,7 +344,7 @@ const Medicos = () => {
                 Menos que uma consulta particular por mês.
               </h2>
               <p className="text-[15px] md:text-lg text-white/70 mb-6 md:mb-8 leading-relaxed">
-                Por R$199 você terá um time completo de marketing médico cuidando da sua presença digital, do tráfego pago e do seu posicionamento como autoridade clínica.
+                Por ​ você terá um time completo de marketing médico cuidando da sua presença digital, do tráfego pago e do seu posicionamento como autoridade clínica.
               </p>
               <Button
                 size="lg"
@@ -365,8 +365,8 @@ const Medicos = () => {
                 Plano médico mensal
               </p>
               <div className="flex items-baseline gap-2 mb-2">
-                <span className="text-4xl md:text-6xl font-bold text-foreground">R$199</span>
-                <span className="text-base md:text-lg text-muted-foreground">/mês</span>
+                <span className="text-4xl md:text-6xl font-bold text-foreground">​</span>
+                <span className="text-base md:text-lg text-muted-foreground"> </span>
               </div>
               <p className="text-muted-foreground text-sm md:text-base mb-5 md:mb-8">Time completo de marketing médico</p>
               <ul className="space-y-2.5 md:space-y-3 mb-6 md:mb-8">
