@@ -16,7 +16,6 @@ const HeroSection = () => {
   const isMobile = useIsMobile();
   const slides = isMobile ? mobileSlides : desktopSlides;
   const [current, setCurrent] = useState(0);
-  const [showNote, setShowNote] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
 
   const handleWhatsAppClick = () => {
