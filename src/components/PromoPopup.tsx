@@ -61,16 +61,7 @@ const PromoPopup = () => {
           Com mais de <strong>15 Serviços</strong> inclusos.
         </p>
 
-        <p className="text-lg sm:text-2xl font-bold text-gray-900 my-3">
-          Apenas R$ 2.388,00{" "}
-          <span className="block text-sm sm:text-base font-medium text-gray-500">
-            ou 12x Sem Juros
-          </span>
-        </p>
-
-        <p className="text-xs sm:text-sm font-semibold text-red-600 uppercase tracking-wide mb-6">
-          🔥 Por tempo Limitado
-        </p>
+        <div className="mb-6" />
 
         <button
           onClick={handleCTA}
