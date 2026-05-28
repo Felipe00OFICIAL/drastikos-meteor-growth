@@ -543,7 +543,7 @@ const Advogados = () => {
             <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 ml-1 group-hover:translate-x-1 transition-transform" />
           </Button>
           <p className="text-[12px] sm:text-sm text-white/75 mt-4 sm:mt-6">
-            Sem compromisso · Diagnóstico gratuito · Resposta em minutos
+            Diagnóstico e orçamento gratuito · Resposta em minutos
           </p>
         </div>
       </section>

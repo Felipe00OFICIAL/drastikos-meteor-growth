@@ -439,7 +439,7 @@ const Estetica = () => {
             <ArrowRight className="w-4 h-4" />
           </a>
           <div className="mt-4 sm:mt-5 text-[11px] sm:text-xs tracking-wider" style={{ color: C.mute }}>
-            Sem compromisso • Diagnóstico gratuito • Resposta rápida
+            Diagnóstico e orçamento gratuito • Resposta rápida
           </div>
         </div>
       </section>

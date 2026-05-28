@@ -557,7 +557,7 @@ const Dentistas = () => {
             <ArrowRight className="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform" />
           </Button>
           <p className="text-sm text-white/75 mt-6">
-            Sem compromisso · Diagnóstico 100% gratuito · Resposta em minutos
+            Diagnóstico e orçamento gratuito · Resposta em minutos
           </p>
         </div>
       </section>

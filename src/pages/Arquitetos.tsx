@@ -407,7 +407,7 @@ const Arquitetos = () => {
             <ArrowRight className="w-4 h-4" />
           </a>
           <div className="mt-5 text-xs tracking-wider" style={{ color: C.mute }}>
-            Diagnóstico gratuito • Sem compromisso • Resposta rápida
+            Diagnóstico e orçamento gratuito • Resposta rápida
           </div>
         </div>
       </section>

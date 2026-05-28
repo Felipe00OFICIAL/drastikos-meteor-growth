@@ -756,7 +756,7 @@ const Nutricionistas = () => {
             <ArrowRight className="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform" />
           </Button>
           <p className="text-[12.5px] sm:text-sm mt-4 sm:mt-6" style={{ color: C.mute }}>
-            Sem compromisso · Diagnóstico 100% gratuito · Resposta em minutos
+            Diagnóstico e orçamento gratuito · Resposta em minutos
           </p>
         </div>
       </section>

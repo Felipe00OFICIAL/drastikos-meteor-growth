@@ -550,7 +550,7 @@ const Medicos = () => {
             <ArrowRight className="w-4 h-4 md:w-5 md:h-5 ml-1 group-hover:translate-x-1 transition-transform" />
           </Button>
           <p className="text-xs md:text-sm text-white/75 mt-5 md:mt-6">
-            Sem compromisso · Diagnóstico gratuito · Resposta em minutos
+            Diagnóstico e orçamento gratuito · Resposta em minutos
           </p>
         </div>
       </section>
