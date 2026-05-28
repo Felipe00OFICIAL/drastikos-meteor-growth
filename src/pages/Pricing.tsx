@@ -10,7 +10,7 @@ import { AuroraBackground } from "@/components/ui/aurora-background";
 import precosAvulsos from "@/assets/precos-avulsos.png";
 
 const Pricing = () => {
-  const goldFeatures = ["BRANDING COMPLETO: Identidade visual, posicionamento, arquitetura, gestão de reputação, comunicação, branding digital, experiência do cliente e branding de serviços", "SITE PROFISSIONAL: Responsivo, conectado ao Google, links diretos para WhatsApp e redes sociais, layout personalizado, sem manutenção", "REDES SOCIAIS: Otimização, orientação estratégica de posts, estratégia individualizada e 20 artes para posts e campanhas", "CONSULTORIA ESTRATÉGICA: Planejamento de campanhas, scripts para Facebook e Google, indicação de softwares e prospecção, material em PDF", "NOVIDADE: Orientação para Registro de Marca"];
+  const goldFeatures = ["BRANDING COMPLETO: Definição de identidade visual, posicionamento de mercado e arquitetura de marca de alto padrão.", "SITE PROFISSIONAL PREMIUM: Landing Page de alta conversão, totalmente otimizada para o Google Ads, com carregamento rápido e foco em captura de leads.", "REDES SOCIAIS ESTRATÉGICAS: Planejamento de conteúdo direcionado para tomadores de decisão, focando em autoridade, reputação e engajamento qualificado.", "CONSULTORIA ESTRATÉGICA: Diagnóstico inicial de canais e fornecimento de matriz de comunicação para validação de marca."];
   const diamondFeatures = ["Tudo do Pacote Gold +", "Tráfego pago especializado", "Automação de marketing", "SEO avançado", "E-mail marketing", "Analytics avançado", "Consultoria estratégica semanal", "Mockup impresso (Consultar quantidade)", "Material Estrategico impresso (Consultar quantidade)", "Material de Venda Impresso (Consultar quantidade)"];
   const sapphireFeatures = ["Soluções 100% personalizadas", "Consultoria exclusiva", "Desenvolvimento customizado", "Suporte dedicado", "Integração completa", "Análise detalhada do negócio", "Estratégia sob medida"];
 
@@ -32,15 +32,16 @@ const Pricing = () => {
             <Card className="relative border-2 bg-background/80 backdrop-blur-sm">
               <Badge className="absolute -top-3 left-6 bg-red-600 hover:bg-red-700">Promoção</Badge>
               <CardHeader className="text-center pb-8">
-                <CardTitle className="text-2xl font-bold text-primary">Pacote Gold</CardTitle>
+                <CardTitle className="text-2xl font-bold text-primary">Posicionamento & Autoridade</CardTitle>
+                <p className="text-sm text-muted-foreground mt-2">Consolide sua presença no mercado e atraia a atenção do público certo.</p>
                 <div className="mt-4"><span className="text-4xl font-bold text-foreground">R$ 199,99</span><span className="text-muted-foreground"> por mês</span></div>
-                <p className="text-sm text-muted-foreground mt-2">(Conteúdo Digital)</p>
+                <p className="text-sm text-muted-foreground mt-2">(Estratégia de Marca & Canais Digitais)</p>
               </CardHeader>
               <CardContent className="space-y-6">
                 <div className="space-y-4">
                   {goldFeatures.map((feature, index) => <div key={index} className="flex items-start gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" /><span className="text-foreground font-medium text-sm leading-relaxed">{feature}</span></div>)}
                 </div>
-                <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de contratar o Pacote Gold!", "pacote_gold")}>Começar Agora</Button>
+                <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de saber mais sobre o Pacote Posicionamento & Autoridade!", "pacote_gold")}>Falar com um Especialista</Button>
               </CardContent>
             </Card>
 
