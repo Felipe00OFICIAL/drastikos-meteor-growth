@@ -81,19 +81,6 @@ const Pricing = () => {
             <Button variant="outline" size="lg">Agendar Consultoria Gratuita</Button>
           </div>
 
-          <div className="text-center mt-20">
-            <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-8 font-display">
-              Investimento <span className="text-accent">personalizado</span>
-            </h2>
-            <div className="max-w-3xl mx-auto">
-              <img
-                src={precosAvulsos}
-                alt="Tabela de preços avulsos da Drastikos: Branding, Site, Artes, Gestão de Redes, Consultoria e mais"
-                className="w-full h-auto rounded-2xl shadow-lg border border-foreground/10"
-                loading="lazy"
-              />
-            </div>
-          </div>
         </main>
         <Footer />
       </div>
