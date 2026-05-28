@@ -71,7 +71,7 @@ const Pricing = () => {
           </div>
 
           <p className="text-center text-[10px] md:text-xs leading-snug text-red-600 mt-6 max-w-3xl mx-auto px-4">
-            Obs: Projeto com execução progressiva em até 12 meses. Entrega integral antecipada mediante quitação total.
+            ​
           </p>
 
 
