@@ -11,7 +11,7 @@ import precosAvulsos from "@/assets/precos-avulsos.png";
 
 const Pricing = () => {
   const goldFeatures = ["BRANDING COMPLETO: Definição de identidade visual, posicionamento de mercado e arquitetura de marca de alto padrão.", "SITE PROFISSIONAL PREMIUM: Landing Page de alta conversão, totalmente otimizada para o Google Ads, com carregamento rápido e foco em captura de leads.", "REDES SOCIAIS ESTRATÉGICAS: Planejamento de conteúdo direcionado para tomadores de decisão, focando em autoridade, reputação e engajamento qualificado.", "CONSULTORIA ESTRATÉGICA: Diagnóstico inicial de canais e fornecimento de matriz de comunicação para validação de marca."];
-  const diamondFeatures = ["Tudo do Pacote Gold +", "Tráfego pago especializado", "Automação de marketing", "SEO avançado", "E-mail marketing", "Analytics avançado", "Consultoria estratégica semanal", "Mockup impresso (Consultar quantidade)", "Material Estrategico impresso (Consultar quantidade)", "Material de Venda Impresso (Consultar quantidade)"];
+  const diamondFeatures = ["GESTÃO DE TRÁFEGO PAGO ESPECIALIZADO: Criação, otimização e monitoramento diário de campanhas de alta performance na Rede de Pesquisa do Google Ads e Meta Ads.", "INTELIGÊNCIA EM AUTOMAÇÃO: Estruturação de fluxos de atendimento integrados para que nenhum lead qualificado fique sem resposta imediata.", "ANALYTICS E RELATÓRIOS: Monitoramento preciso de métricas de cliques (CTR) e origens de tráfego para garantir o máximo retorno sobre o investimento.", "ESTRATÉGIA DE CONVERSÃO DIÁRIA: Ajuste contínuo de palavras-chave negativas para blindar sua conta de cliques curiosos e focar apenas em intenção de compra."];
   const sapphireFeatures = ["Soluções 100% personalizadas", "Consultoria exclusiva", "Desenvolvimento customizado", "Suporte dedicado", "Integração completa", "Análise detalhada do negócio", "Estratégia sob medida"];
 
   return (
@@ -44,17 +44,16 @@ const Pricing = () => {
             </Card>
 
             <Card className="relative border-2 border-primary/30 bg-background/80 backdrop-blur-sm">
-              <CardHeader className="text-center pb-8">
-                <CardTitle className="text-2xl font-bold text-primary">Pacote Diamante</CardTitle>
-                <div className="mt-4"><span className="text-4xl font-bold text-foreground">R$ 279,99</span><span className="text-muted-foreground"> por mês</span></div>
-                <p className="text-sm text-muted-foreground mt-2">(Conteúdo Impresso)</p>
-              </CardHeader>
-              <CardContent className="space-y-6">
-                <div className="space-y-4">
-                  {diamondFeatures.map((feature, index) => <div key={index} className="flex items-center gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0" /><span className="text-foreground font-medium">{feature}</span></div>)}
-                </div>
-                <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de contratar o Pacote Diamante!", "pacote_diamante")}>Quero o Melhor</Button>
-              </CardContent>
+            <CardHeader className="text-center pb-8">
+              <CardTitle className="text-2xl font-bold text-primary">Aceleração Digital & Performance (Tráfego Pago)</CardTitle>
+              <p className="text-sm text-muted-foreground mt-2">Campanhas assertivas para colocar sua empresa no topo das buscas e gerar oportunidades reais.</p>
+            </CardHeader>
+            <CardContent className="space-y-6">
+              <div className="space-y-4">
+                {diamondFeatures.map((feature, index) => <div key={index} className="flex items-start gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" /><span className="text-foreground font-medium text-sm leading-relaxed">{feature}</span></div>)}
+              </div>
+              <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold" size="lg" onClick={() => openWhatsApp("Olá! Gostaria de saber mais sobre o Pacote Aceleração Digital & Performance!", "pacote_diamante")}>Quero Alavancar Minhas Vendas</Button>
+            </CardContent>
             </Card>
 
             <Card className="relative border-2 border-blue-500/30 bg-background/80 backdrop-blur-sm">
