@@ -31,12 +31,10 @@ const Pricing = () => {
           <div className="grid md:grid-cols-3 gap-6 max-w-7xl 2xl:max-w-[1500px] mx-auto">
             <Card className="relative border-2 bg-background/80 backdrop-blur-sm">
               <Badge className="absolute -top-3 left-6 bg-red-600 hover:bg-red-700">Promoção</Badge>
-              <CardHeader className="text-center pb-8">
-                <CardTitle className="text-2xl font-bold text-primary">Posicionamento & Autoridade</CardTitle>
-                <p className="text-sm text-muted-foreground mt-2">Consolide sua presença no mercado e atraia a atenção do público certo.</p>
-                <div className="mt-4"><span className="text-4xl font-bold text-foreground">R$ 199,99</span><span className="text-muted-foreground"> por mês</span></div>
-                <p className="text-sm text-muted-foreground mt-2">(Estratégia de Marca & Canais Digitais)</p>
-              </CardHeader>
+            <CardHeader className="text-center pb-8">
+              <CardTitle className="text-2xl font-bold text-primary">Posicionamento & Autoridade</CardTitle>
+              <p className="text-sm text-muted-foreground mt-2">Consolide sua presença no mercado e atraia a atenção do público certo.</p>
+            </CardHeader>
               <CardContent className="space-y-6">
                 <div className="space-y-4">
                   {goldFeatures.map((feature, index) => <div key={index} className="flex items-start gap-3"><Check className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" /><span className="text-foreground font-medium text-sm leading-relaxed">{feature}</span></div>)}
