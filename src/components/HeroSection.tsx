@@ -104,11 +104,6 @@ const HeroSection = () => {
                         </span>
                       </h1>
 
-                      <p className="text-sm md:text-base text-white/80 mb-6 leading-relaxed">
-                        Tenha um time completo de Marketing a partir de{" "}
-                        <span className="text-accent font-bold text-lg sm:text-xl whitespace-nowrap">​</span>
-                        <span className="text-white/70"> </span>
-                      </p>
 
                       <div className="flex mb-6">
                         <Button
