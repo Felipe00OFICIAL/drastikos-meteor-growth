@@ -68,7 +68,7 @@ const depois = [
 
 const depoimentos = [
   { quote: "Saímos de uma clínica comum para referência em harmonização facial na região. Hoje os pacientes chegam perguntando como fechar o protocolo.", name: "Amanda R.", area: "Harmonização Facial" },
-  { quote: "Em menos de 60 dias começamos a vender protocolos acima de R$ 8 mil.", name: "Fernanda M.", area: "Clínica Estética Premium" },
+  { quote: "Apesar da minha demora para escolher e ficar mudando o projeto, acredito que ficou perfeito. Acredito que vocês são uns dos melhores do Mercado, assim que começar a colher os frutos, vou contratar Tráfego Pago com vocês.", name: "Fernanda M.", area: "Clínica Estética Premium" },
   { quote: "A Drastikos transformou completamente nosso posicionamento. Hoje atraímos exatamente o público que queríamos.", name: "Juliana C.", area: "Estética Corporal" },
 ];
 
