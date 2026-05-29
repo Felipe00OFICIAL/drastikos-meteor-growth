@@ -41,7 +41,7 @@ const checklist = [
 
 const depoimentos = [
   { quote: "Em 45 dias com a Drastikos, começou a gerar em média 3 novos clientes por semana. E só de clientes que nunca me conheciam antes.", name: "Dr. Rafael M.", area: "Direito Trabalhista · SP", initial: "R" },
-  { quote: "Tinha medo de fazer marketing e infringir a OAB. A Drastikos cuidou de tudo dentro do Provimento 205/21. Hoje tenho Instagram ativo e clientes chegando.", name: "Dra. Ana L.", area: "Direito de Família · SP", initial: "A" },
+  { quote: "Aqui na minha cidade interior de SP tem muito coyote, mesmo denunciando não deu em nada. Com indicação de uma amiga que adoro o trabalho da Drastikos me passou o contato do Rodrigo. Um Amor de pessoa. Muito inteligente, visionário. Estou super grata, e agradeço por tudo. 5 Estrelas concerteza.", name: "Dra. Ana L.", area: "Direito de Família · SP", initial: "A" },
   { quote: "Aumentei meus honorários, porque agora o cliente já chega me vendo como especialista. A qualidade dos casos mudou completamente.", name: "Dr. Carlos V.", area: "Direito Tributário · SP", initial: "C" },
 ];
 
