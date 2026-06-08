@@ -21,7 +21,7 @@ const PromoPopup = () => {
   const handleCTA = () => {
     close();
     openWhatsApp(
-      "Olá! Quero saber mais sobre o time de marketing completo por R$ 2.388,00!",
+      "Olá! Quero saber mais sobre o time de marketing completo da Drastikos!",
       "promo_popup_cta"
     );
   };
