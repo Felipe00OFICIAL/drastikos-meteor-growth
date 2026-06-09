@@ -18,9 +18,9 @@ interface BannerProps {
 }
 
 const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, imageLeft = false }: BannerProps) => (
-  <div className="relative rounded-xl md:rounded-2xl overflow-hidden mb-4 md:mb-6 max-w-6xl xl:max-w-7xl 2xl:max-w-[1400px] mx-auto border border-foreground/10 bg-card">
-    <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-0">
-      <div className={`relative w-full h-full ${imageLeft ? "order-1" : "order-1 md:order-2"}`}>
+  <div className="relative rounded-xl md:rounded-2xl overflow-hidden mb-3 md:mb-6 max-w-6xl xl:max-w-7xl 2xl:max-w-[1400px] mx-auto border border-foreground/10 bg-card">
+    <div className="grid grid-cols-2 items-center gap-0">
+      <div className={`relative w-full h-full ${imageLeft ? "order-1" : "order-2"}`}>
         <OptimizedImage
           src={image}
           alt={imageAlt}
@@ -30,19 +30,19 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
           containerClassName="w-full h-full"
         />
       </div>
-      <div className={`p-5 md:p-6 lg:p-8 relative z-10 ${imageLeft ? "order-2" : "order-2 md:order-1"}`}>
-        <div className="inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-lg bg-accent/20 border border-accent/20 mb-3">
-          <div className="text-accent">{icon}</div>
+      <div className={`p-2.5 sm:p-5 md:p-6 lg:p-8 relative z-10 ${imageLeft ? "order-2" : "order-1"}`}>
+        <div className="inline-flex items-center justify-center w-7 h-7 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-lg bg-accent/20 border border-accent/20 mb-1.5 sm:mb-3">
+          <div className="text-accent [&>svg]:w-4 [&>svg]:h-4 sm:[&>svg]:w-6 sm:[&>svg]:h-6">{icon}</div>
         </div>
-        <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-foreground mb-3 md:mb-4 font-display">
+        <h3 className="text-xs sm:text-lg md:text-xl lg:text-2xl font-bold text-foreground mb-1.5 sm:mb-3 md:mb-4 font-display leading-tight">
           {title} {titleHighlight}
         </h3>
-        <p className="text-muted-foreground text-sm leading-relaxed mb-4">
+        <p className="text-muted-foreground text-[0.65rem] sm:text-sm leading-snug sm:leading-relaxed mb-2 sm:mb-4 line-clamp-4 sm:line-clamp-none">
           {description}
         </p>
         <Link
           to="/servicos"
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-lg gradient-cta text-white font-semibold text-xs"
+          className="inline-flex items-center gap-2 px-2.5 py-1 sm:px-4 sm:py-2 rounded-lg gradient-cta text-white font-semibold text-[0.65rem] sm:text-xs"
         >
           Saiba mais
         </Link>
