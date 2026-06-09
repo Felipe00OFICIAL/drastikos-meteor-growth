@@ -178,7 +178,7 @@ const Estetica = () => {
                 <div className="text-[10px] mt-1 leading-tight" style={{ color: C.mute }}>Leads qualif.</div>
               </div>
               <div className="text-center border-x" style={{ borderColor: C.border }}>
-                <div className="font-display text-lg leading-none" style={{ color: C.ink }}>R$5–20k</div>
+                <div className="font-display text-lg leading-none" style={{ color: C.ink }}>Premium</div>
                 <div className="text-[10px] mt-1 leading-tight" style={{ color: C.mute }}>Protocolos</div>
               </div>
               <div className="text-center">
