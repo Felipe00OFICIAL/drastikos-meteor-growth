@@ -187,7 +187,7 @@ const Arquitetos = () => {
                 </div>
                 <div className="h-px" style={{ background: C.border }} />
                 <div>
-                  <div className="font-display text-2xl" style={{ color: C.ink }}>R$ 80k–500k</div>
+                  <div className="font-display text-2xl" style={{ color: C.ink }}>Alto Padrão</div>
                   <div className="text-xs" style={{ color: C.mute }}>Projetos fechados</div>
                 </div>
                 <div className="h-px" style={{ background: C.border }} />
