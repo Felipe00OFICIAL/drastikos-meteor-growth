@@ -36,7 +36,7 @@ const testimonials: Testimonial[] = [
     initial: "R",
   },
   {
-    quote: "Lancei meu programa high ticket de R$3.500 com a estratégia da Drastikos. Fechei 6 vagas em 3 semanas. Nunca imaginei que teria fila de espera.",
+    quote: "Lancei meu programa high ticket com a estratégia da Drastikos. Fechei 6 vagas em 3 semanas. Nunca imaginei que teria fila de espera.",
     name: "Nutricionista Carolina R.",
     area: "Emagrecimento Hormonal · BH",
     initial: "C",
