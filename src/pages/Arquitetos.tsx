@@ -37,7 +37,7 @@ const solucoes = [
   { t: "Google Ads para Arquitetura", d: "Campanhas para quem já procura arquiteto, reforma premium e design de interiores." },
   { t: "Instagram de Autoridade", d: "Conteúdo editorial que vende posicionamento — não inspiração gratuita." },
   { t: "Landing Pages de Conversão", d: "Páginas sofisticadas desenhadas para fechar projetos high ticket." },
-  { t: "Estratégia para Alto Padrão", d: "Funis e ofertas para projetos de R$ 80k a R$ 500k." },
+  { t: "Estratégia para Alto Padrão", d: "Funis e ofertas para projetos autorais de alto padrão." },
   { t: "Google Meu Negócio", d: "Seu escritório no topo das buscas locais por arquitetura premium." },
   { t: "CRM + Automação WhatsApp", d: "Atendimento qualificado da primeira mensagem à reunião." },
   { t: "Posicionamento Premium", d: "Identidade, copy e percepção de marca de escritório boutique." },
