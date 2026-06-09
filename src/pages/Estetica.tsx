@@ -207,7 +207,7 @@ const Estetica = () => {
                 </div>
                 <div className="h-px" style={{ background: C.border }} />
                 <div>
-                  <div className="font-display text-2xl" style={{ color: C.ink }}>R$ 5k–20k</div>
+                  <div className="font-display text-2xl" style={{ color: C.ink }}>High Ticket</div>
                   <div className="text-xs" style={{ color: C.mute }}>Protocolos premium vendidos</div>
                 </div>
                 <div className="h-px" style={{ background: C.border }} />
