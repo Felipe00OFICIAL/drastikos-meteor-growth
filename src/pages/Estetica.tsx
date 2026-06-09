@@ -41,7 +41,7 @@ const solucoes = [
   { t: "Google Ads para Estética", d: "Campanhas para quem já procura harmonização, bioestimulador e protocolos premium." },
   { t: "Instagram de Autoridade", d: "Conteúdo editorial premium que vende posicionamento — não desconto." },
   { t: "Landing Pages de Conversão", d: "Páginas sofisticadas desenhadas para fechar protocolos high ticket." },
-  { t: "Estratégia High Ticket", d: "Funis e ofertas para protocolos de R$ 5k a R$ 20k." },
+  { t: "Estratégia High Ticket", d: "Funis e ofertas para protocolos premium de alto valor agregado." },
   { t: "Google Meu Negócio", d: "Sua clínica em primeiro lugar nas buscas locais por procedimentos premium." },
   { t: "CRM + Automação WhatsApp", d: "Atendimento concierge automatizado da primeira mensagem ao agendamento." },
   { t: "Posicionamento Premium", d: "Identidade visual, copy e percepção de marca de clínica boutique." },
