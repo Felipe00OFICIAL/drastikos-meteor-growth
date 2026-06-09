@@ -57,7 +57,7 @@ const depoimentos = [
 
 const comparativo = [
   ["Origem dos pacientes", "Convênio e indicações", "Google, Instagram e Maps"],
-  ["Ticket por consulta", "R$30–R$80 (convênio)", "R$300–R$800 (particular)"],
+  ["Ticket por consulta", "Baixo (convênio)", "Alto (particular)"],
   ["Tempo por paciente", "10–15 min com pressão", "45–90 min com qualidade"],
   ["Previsibilidade", "Agenda oscila todo mês", "Fluxo constante de leads"],
   ["Posicionamento", "\"Mais um médico na região\"", "\"O especialista em [área]\""],
