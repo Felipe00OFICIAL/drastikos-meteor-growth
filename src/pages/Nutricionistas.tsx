@@ -54,7 +54,7 @@ const depoimentos = [
 
 const antes = [
   ["Modelo", "Consulta avulsa + \"retorno\""],
-  ["Ticket", "R$150–R$280 por consulta"],
+  ["Ticket", "Baixo por consulta avulsa"],
   ["Origem", "Indicação incerta"],
   ["Recorrência", "Paciente some após 1 consulta"],
   ["Adesão", "Baixa — sem acompanhamento"],
