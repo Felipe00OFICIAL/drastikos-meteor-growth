@@ -1,6 +1,6 @@
 import { TrendingUp, Megaphone, ShoppingCart, Target } from "lucide-react";
 import { Link } from "react-router-dom";
-import vendasOnline from "@/assets/mais-clientes-pacientes.jpg";
+import vendasOnline from "@/assets/mais-clientes-pacientes-v2.png";
 import marketingImg from "@/assets/marketing-divulgacao.png";
 import visitasImg from "@/assets/ampliacao-visitas.png";
 import conteudoImg from "@/assets/gerenciamento-conteudo.png";
