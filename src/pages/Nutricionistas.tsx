@@ -62,7 +62,7 @@ const antes = [
 ];
 const depois = [
   ["Modelo", "Programa 3–6 meses high ticket"],
-  ["Ticket", "R$2.000–R$8.000 por programa"],
+  ["Ticket", "Alto por programa completo"],
   ["Origem", "Google, Instagram e Maps"],
   ["Recorrência", "Contrato fechado — previsível"],
   ["Adesão", "Alta — monitoramento contínuo"],
