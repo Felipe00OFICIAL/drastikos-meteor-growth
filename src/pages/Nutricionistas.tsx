@@ -71,7 +71,7 @@ const depois = [
 
 const comparativo = [
   ["Origem dos pacientes", "Indicação e sorte", "Google, Instagram e Maps"],
-  ["Ticket por paciente", "R$150–R$280/consulta", "R$2.000–R$8.000/programa"],
+  ["Ticket por paciente", "Baixo por consulta", "Alto por programa"],
   ["Previsibilidade", "Agenda oscila todo mês", "Contratos de 3 a 6 meses"],
   ["Posicionamento", "\"Mais uma nutri de dicas\"", "\"A referência em [nicho]\""],
   ["Adesão do paciente", "Some após 1ª consulta", "Acompanhamento contínuo"],
