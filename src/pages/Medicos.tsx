@@ -199,7 +199,7 @@ const Medicos = () => {
                   className="gradient-cta text-white border-0 shadow-ignition px-6 md:px-8 py-5 md:py-6 text-sm md:text-base font-semibold rounded-full"
                 >
                   <MessageCircle className="w-4 h-4 md:w-5 md:h-5 mr-1" />
-                  Quero meu time agora.
+                  Quero atrair mais clientes/pacientes.
                 </Button>
                 <Button
                   size="lg"

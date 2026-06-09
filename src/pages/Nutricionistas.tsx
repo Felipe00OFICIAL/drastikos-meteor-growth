@@ -182,7 +182,7 @@ const Nutricionistas = () => {
                   style={{ background: C.teal }}
                 >
                   <MessageCircle className="w-5 h-5 mr-1" />
-                  Quero meu time agora.
+                  Quero atrair mais clientes/pacientes.
                 </Button>
                 <Button
                   size="lg"

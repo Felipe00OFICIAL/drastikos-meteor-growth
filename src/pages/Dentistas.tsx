@@ -215,7 +215,7 @@ const Dentistas = () => {
                   className="gradient-cta text-white border-0 shadow-ignition px-6 py-4 lg:px-8 lg:py-6 text-[15px] lg:text-base font-semibold rounded-full"
                 >
                   <MessageCircle className="w-4 h-4 lg:w-5 lg:h-5 mr-1" />
-                  Quero meu time agora.
+                  Quero atrair mais clientes/pacientes.
                 </Button>
                 <Button
                   size="lg"
