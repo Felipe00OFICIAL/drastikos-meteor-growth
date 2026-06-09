@@ -49,7 +49,7 @@ const depoimentos = [
 
 const comparativo = [
   ["Origem dos pacientes", "Convênio e sorte", "Google, Instagram e Maps"],
-  ["Ticket médio", "R$50–R$200", "R$2.000–R$30.000"],
+  ["Ticket médio", "Baixo (convênio)", "Alto (particular/protocolos)"],
   ["Taxa de fechamento", "Paciente pega orçamento e some", "Lead qualificado + script de vendas"],
   ["Previsibilidade", "Agenda oscila todo mês", "Fluxo constante de novos leads"],
   ["Posicionamento", "\"Mais uma clínica na cidade\"", "\"A referência em estética da região\""],
