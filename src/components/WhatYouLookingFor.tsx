@@ -18,39 +18,9 @@ interface BannerProps {
 }
 
 const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, imageLeft = false }: BannerProps) => (
-  <div className="relative rounded-xl md:rounded-2xl overflow-hidden mb-3 md:mb-6 max-w-6xl xl:max-w-7xl 2xl:max-w-[1400px] mx-auto border border-foreground/10 bg-card">
-    {/* Mobile: compact horizontal card */}
-    <div className="flex md:hidden items-stretch gap-0">
-      <div
-        className="w-[38%] flex-shrink-0 bg-cover bg-center"
-        style={{ backgroundImage: `url(${image})` }}
-        role="img"
-        aria-label={imageAlt}
-      />
-      <div className="flex-1 p-3.5 min-w-0">
-        <div className="flex items-center gap-2 mb-1.5">
-          <div className="inline-flex items-center justify-center w-7 h-7 rounded-md bg-accent/15 border border-accent/20 text-accent shrink-0">
-            <div className="[&_svg]:w-3.5 [&_svg]:h-3.5">{icon}</div>
-          </div>
-          <h3 className="text-[0.95rem] font-bold text-foreground font-display leading-tight">
-            {title} <span className="text-accent">{titleHighlight}</span>
-          </h3>
-        </div>
-        <p className="text-muted-foreground text-[0.72rem] leading-snug mb-2.5 line-clamp-3">
-          {description}
-        </p>
-        <Link
-          to="/servicos"
-          className="inline-flex items-center gap-1 px-3 py-1.5 rounded-md gradient-cta text-white font-semibold text-[0.7rem]"
-        >
-          Saiba mais →
-        </Link>
-      </div>
-    </div>
-
-    {/* Desktop: original layout */}
-    <div className="hidden md:grid md:grid-cols-2 items-center gap-0">
-      <div className={`relative w-full md:h-full ${imageLeft ? "md:order-1" : "md:order-2"}`}>
+  <div className="relative rounded-xl md:rounded-2xl overflow-hidden mb-4 md:mb-6 max-w-6xl xl:max-w-7xl 2xl:max-w-[1400px] mx-auto border border-foreground/10 bg-card">
+    <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-0">
+      <div className={`relative w-full h-full ${imageLeft ? "order-1" : "order-1 md:order-2"}`}>
         <OptimizedImage
           src={image}
           alt={imageAlt}
@@ -60,11 +30,11 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
           containerClassName="w-full h-full"
         />
       </div>
-      <div className={`p-6 lg:p-8 relative z-10 ${imageLeft ? "md:order-2" : "md:order-1"}`}>
-        <div className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-accent/20 border border-accent/20 mb-3">
+      <div className={`p-5 md:p-6 lg:p-8 relative z-10 ${imageLeft ? "order-2" : "order-2 md:order-1"}`}>
+        <div className="inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-lg bg-accent/20 border border-accent/20 mb-3">
           <div className="text-accent">{icon}</div>
         </div>
-        <h3 className="text-xl lg:text-2xl font-bold text-foreground mb-4 font-display">
+        <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-foreground mb-3 md:mb-4 font-display">
           {title} {titleHighlight}
         </h3>
         <p className="text-muted-foreground text-sm leading-relaxed mb-4">
@@ -79,6 +49,7 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
       </div>
     </div>
   </div>
+
 );
 
 const WhatYouLookingFor = () => {
