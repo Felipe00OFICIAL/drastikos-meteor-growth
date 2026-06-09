@@ -49,12 +49,12 @@ const checklist = [
 const depoimentos = [
   { quote: "Em 60 dias com a Drastikos, fechei 4 programas de acompanhamento de 6 meses. To muito Feliz e quero agradecer a Caterine pelo excelente atendimento.", name: "Nutricionista Juliana F.", area: "Nutrição Esportiva · São Paulo", initial: "J" },
   { quote: "Tinha medo de fazer anúncios e infringir o CFN. A Drastikos criou toda a estratégia dentro da Resolução 599. Hoje meu Instagram converte seguidoras em pacientes toda semana.", name: "Nutricionista Beatriz M.", area: "Nutrição Clínica · Campinas", initial: "B" },
-  { quote: "Lancei meu programa high ticket de R$3.500 com a estratégia da Drastikos. Fechei 6 vagas em 3 semanas. Nunca imaginei que teria fila de espera.", name: "Nutricionista Carolina R.", area: "Emagrecimento Hormonal · BH", initial: "C" },
+  { quote: "Lancei meu programa high ticket com a estratégia da Drastikos. Fechei 6 vagas em 3 semanas. Nunca imaginei que teria fila de espera.", name: "Nutricionista Carolina R.", area: "Emagrecimento Hormonal · BH", initial: "C" },
 ];
 
 const antes = [
   ["Modelo", "Consulta avulsa + \"retorno\""],
-  ["Ticket", "R$150–R$280 por consulta"],
+  ["Ticket", "Baixo por consulta avulsa"],
   ["Origem", "Indicação incerta"],
   ["Recorrência", "Paciente some após 1 consulta"],
   ["Adesão", "Baixa — sem acompanhamento"],
@@ -62,7 +62,7 @@ const antes = [
 ];
 const depois = [
   ["Modelo", "Programa 3–6 meses high ticket"],
-  ["Ticket", "R$2.000–R$8.000 por programa"],
+  ["Ticket", "Alto por programa completo"],
   ["Origem", "Google, Instagram e Maps"],
   ["Recorrência", "Contrato fechado — previsível"],
   ["Adesão", "Alta — monitoramento contínuo"],
@@ -71,7 +71,7 @@ const depois = [
 
 const comparativo = [
   ["Origem dos pacientes", "Indicação e sorte", "Google, Instagram e Maps"],
-  ["Ticket por paciente", "R$150–R$280/consulta", "R$2.000–R$8.000/programa"],
+  ["Ticket por paciente", "Baixo por consulta", "Alto por programa"],
   ["Previsibilidade", "Agenda oscila todo mês", "Contratos de 3 a 6 meses"],
   ["Posicionamento", "\"Mais uma nutri de dicas\"", "\"A referência em [nicho]\""],
   ["Adesão do paciente", "Some após 1ª consulta", "Acompanhamento contínuo"],

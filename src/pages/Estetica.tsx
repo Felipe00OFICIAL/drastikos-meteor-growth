@@ -41,7 +41,7 @@ const solucoes = [
   { t: "Google Ads para Estética", d: "Campanhas para quem já procura harmonização, bioestimulador e protocolos premium." },
   { t: "Instagram de Autoridade", d: "Conteúdo editorial premium que vende posicionamento — não desconto." },
   { t: "Landing Pages de Conversão", d: "Páginas sofisticadas desenhadas para fechar protocolos high ticket." },
-  { t: "Estratégia High Ticket", d: "Funis e ofertas para protocolos de R$ 5k a R$ 20k." },
+  { t: "Estratégia High Ticket", d: "Funis e ofertas para protocolos premium de alto valor agregado." },
   { t: "Google Meu Negócio", d: "Sua clínica em primeiro lugar nas buscas locais por procedimentos premium." },
   { t: "CRM + Automação WhatsApp", d: "Atendimento concierge automatizado da primeira mensagem ao agendamento." },
   { t: "Posicionamento Premium", d: "Identidade visual, copy e percepção de marca de clínica boutique." },
@@ -178,7 +178,7 @@ const Estetica = () => {
                 <div className="text-[10px] mt-1 leading-tight" style={{ color: C.mute }}>Leads qualif.</div>
               </div>
               <div className="text-center border-x" style={{ borderColor: C.border }}>
-                <div className="font-display text-lg leading-none" style={{ color: C.ink }}>R$5–20k</div>
+                <div className="font-display text-lg leading-none" style={{ color: C.ink }}>Premium</div>
                 <div className="text-[10px] mt-1 leading-tight" style={{ color: C.mute }}>Protocolos</div>
               </div>
               <div className="text-center">
@@ -207,7 +207,7 @@ const Estetica = () => {
                 </div>
                 <div className="h-px" style={{ background: C.border }} />
                 <div>
-                  <div className="font-display text-2xl" style={{ color: C.ink }}>R$ 5k–20k</div>
+                  <div className="font-display text-2xl" style={{ color: C.ink }}>High Ticket</div>
                   <div className="text-xs" style={{ color: C.mute }}>Protocolos premium vendidos</div>
                 </div>
                 <div className="h-px" style={{ background: C.border }} />
