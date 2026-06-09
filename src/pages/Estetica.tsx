@@ -163,7 +163,7 @@ const Estetica = () => {
               <a href={waLink("Olá! Quero lotar minha clínica de estética com pacientes premium.")} target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 rounded-full text-sm font-semibold shadow-lg"
                 style={{ background: C.tealDark, color: "#fff", boxShadow: "0 14px 30px -12px rgba(13,158,138,.55)" }}>
-                <MessageCircle className="w-4 h-4" /> Quero meu time agora.
+                <MessageCircle className="w-4 h-4" /> Quero atrair mais clientes/pacientes.
               </a>
               <a href="#solucoes" className="hidden sm:inline-flex items-center gap-2 px-7 py-4 rounded-full text-sm font-medium border"
                 style={{ borderColor: C.border, color: C.ink }}>

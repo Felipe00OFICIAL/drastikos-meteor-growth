@@ -217,7 +217,7 @@ const Advogados = () => {
                   className="gradient-cta text-white border-0 shadow-ignition px-6 lg:px-8 py-5 lg:py-6 text-[15px] lg:text-base font-semibold rounded-full"
                 >
                   <MessageCircle className="w-5 h-5 mr-1" />
-                  Quero meu time agora.
+                  Quero atrair mais clientes/pacientes.
                 </Button>
                 <Button
                   size="lg"
