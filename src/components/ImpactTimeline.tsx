@@ -9,7 +9,7 @@ const milestones = [
   {
     year: "2020",
     title: "Primeiro Marco",
-    description: "+100 projetos realizados e R$ 85K economizados para clientes ou pacientes.",
+    description: "+100 projetos realizados com retorno comprovado para clientes ou pacientes.",
   },
   {
     year: "2021",
