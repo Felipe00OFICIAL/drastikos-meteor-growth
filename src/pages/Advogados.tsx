@@ -1,14 +1,13 @@
 import ComparisonSection from "@/components/ComparisonSection";
-import { useEffect, useRef } from "react";
 import { ArrowRight, Check, Scale, MessageCircle, ChevronDown } from "lucide-react";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
 import PromoPopup from "@/components/PromoPopup";
+import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
 import logoWhite from "@/assets/logo-white.png";
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
-import imgBiblioteca from "@/assets/advogados/cubos-juridico.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
