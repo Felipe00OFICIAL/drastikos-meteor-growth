@@ -192,61 +192,8 @@ const Advogados = () => {
         </div>
       </section>
 
-      <WaveDivider />
+      <EspecialidadesAdvocacia />
 
-      {/* ===== DORES ===== */}
-      <section className="py-8 sm:py-16 lg:py-24 bg-background">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
-          <div className="text-center mb-7 sm:mb-12 lg:mb-16">
-            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
-              Você se identifica?
-            </span>
-            <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground max-w-3xl mx-auto lg:leading-tight">
-              O escritório que não aparece no Google, não existe.
-            </h2>
-          </div>
-          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5 lg:gap-6">
-            {dores.map((d) => (
-              <div
-                key={d.title}
-                className="bg-card border border-border rounded-xl lg:rounded-2xl p-3.5 sm:p-6 lg:p-7 hover:border-accent/50 hover:shadow-card transition-all duration-300"
-              >
-                <div className="text-2xl sm:text-3xl mb-2 sm:mb-4">{d.icon}</div>
-                <h3 className="text-[14px] sm:text-base lg:text-lg font-bold text-foreground mb-1.5 sm:mb-2 leading-snug">{d.title}</h3>
-                <p className="text-[12.5px] sm:text-sm text-muted-foreground leading-relaxed">{d.text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Editorial alternating sections with real photos */}
-      <EditorialSection
-        image={imgBiblioteca}
-        alt="Biblioteca jurídica"
-        eyebrow="Autoridade que converte"
-        title="Posicionamento que faz o cliente escolher você antes de comparar preço."
-        text="Cada peça de conteúdo é desenhada para mostrar sua expertise sem violar uma vírgula do Código de Ética. O resultado: clientes que chegam já te reconhecendo como especialista."
-        bullets={[
-          "Conteúdo revisado dentro do Provimento 205/21",
-          "Linha editorial alinhada à sua área de atuação",
-          "Tom profissional e humano, sem sensacionalismo",
-        ]}
-      />
-
-      <EditorialSection
-        image={imgReuniao}
-        alt="Reunião com cliente"
-        eyebrow="Captação previsível"
-        title="Pare de depender só de indicação. Tenha um fluxo diário de novos casos."
-        text="Combinamos Google Ads, SEO local e Google Meu Negócio para colocar você na frente de quem está procurando exatamente o serviço que você oferece — no momento da decisão."
-        bullets={[
-          "Anúncios segmentados por área e cidade",
-          "Otimização contínua do Google Meu Negócio",
-          "Funil de WhatsApp para qualificar antes da consulta",
-        ]}
-        reverse
-      />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
