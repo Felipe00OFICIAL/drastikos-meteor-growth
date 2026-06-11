@@ -165,7 +165,7 @@ const Advogados = () => {
             {/* Right stats card — desktop only */}
             <div className="hidden lg:block lg:justify-self-end w-full max-w-md">
               <div className="glass-dark rounded-2xl p-6 sm:p-8 border border-white/10 shadow-glow">
-                <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-6">
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-6 text-center">
                   Resultados que entregamos
                 </p>
                 <div className="space-y-6">
