@@ -11,6 +11,7 @@ import logoWhite from "@/assets/logo-white.png";
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
 import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
+import automacoesTI from "@/assets/advogados/automacoes-ti.jpg";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
@@ -331,85 +332,113 @@ const Advogados = () => {
 
 
       {/* ===== AUTOMAÇÕES DRASTIKOS T.I ===== */}
-      <section className="py-12 sm:py-20 lg:py-28 bg-muted">
+      <section className="py-14 sm:py-24 lg:py-32 bg-muted">
         <div className="w-full px-4 sm:px-6 lg:px-12">
-          <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-14">
-            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
-              Automações Drastikos T.I
-            </span>
-            <h2 className="text-[24px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight">
-              Pare de apagar incêndio na operação. Automatize.
-            </h2>
+
+          {/* Hero da seção: imagem em destaque + texto ao lado */}
+          <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-16 items-center mb-16 sm:mb-24">
+            {/* Imagem destaque */}
+            <div className="relative order-2 lg:order-1">
+              <div className="absolute -inset-4 sm:-inset-6 bg-gradient-to-br from-accent/20 via-transparent to-primary/10 blur-2xl rounded-3xl" aria-hidden />
+              <div className="relative overflow-hidden rounded-2xl border border-border/60 shadow-2xl">
+                <OptimizedImage
+                  src={automacoesTI}
+                  alt="Automação e inteligência artificial integrando a operação de um escritório de advocacia"
+                  placeholderColor="hsl(220 40% 8%)"
+                  className="w-full h-auto object-cover aspect-square"
+                  containerClassName="w-full"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent pointer-events-none" />
+              </div>
+              {/* Selo flutuante */}
+              <div className="hidden sm:flex absolute -bottom-6 -right-4 lg:-right-8 bg-card border border-border rounded-2xl shadow-xl px-5 py-4 items-center gap-3 max-w-[260px]">
+                <div className="w-10 h-10 rounded-xl gradient-cta flex items-center justify-center shrink-0">
+                  <Check className="w-5 h-5 text-white" />
+                </div>
+                <div>
+                  <p className="text-[11px] uppercase tracking-widest text-muted-foreground">Implementação</p>
+                  <p className="text-sm font-semibold text-foreground leading-tight">Sob medida, sem travar a operação</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Texto */}
+            <div className="order-1 lg:order-2">
+              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-4">
+                Automações Drastikos · T.I
+              </span>
+              <h2 className="text-[28px] leading-tight sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
+                Pare de apagar incêndio na operação. <span className="text-accent">Automatize.</span>
+              </h2>
+              <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed mb-5">
+                Você passou anos aprimorando sua técnica. Construiu reputação, conquistou clientes, estruturou um negócio. Mesmo assim, boa parte do seu dia ainda é consumida por agendamentos manuais, cobranças em aberto, lembretes que ninguém enviou e documentos que alguém precisa assinar.
+              </p>
+              <p className="text-[15px] sm:text-base lg:text-lg text-foreground font-semibold mb-5">
+                Isso não é falta de organização. É falta de tecnologia certa.
+              </p>
+              <p className="text-[14px] sm:text-base text-muted-foreground leading-relaxed">
+                A Drastikos implementa automações sob medida para escritórios que querem voltar a focar no que gera resultado: atender bem, crescer com consistência e ter controle real do negócio — sem departamento de T.I interno, sem contratos complexos e sem treinamentos intermináveis.
+              </p>
+            </div>
           </div>
 
-          {/* Stats */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto mb-12 sm:mb-16">
+          {/* Stats — linha minimalista */}
+          <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-px bg-border/60 border border-border/60 rounded-2xl overflow-hidden mb-16 sm:mb-24">
             {[
               { stat: "55%", label: "dos profissionais já usam IA na rotina diária" },
-              { stat: "30%", label: "do tempo de trabalho é gasto em tarefas que podem ser automatizadas" },
-              { stat: "3×", label: "mais produtividade média após implementação de automações" },
+              { stat: "30%", label: "do tempo de trabalho é gasto em tarefas automatizáveis" },
+              { stat: "3×", label: "mais produtividade média após implementação" },
             ].map((s) => (
-              <div key={s.stat} className="bg-card border border-border rounded-2xl p-6 sm:p-8 text-center">
-                <div className="text-4xl sm:text-5xl lg:text-6xl font-bold gradient-text mb-2 sm:mb-3 leading-none">{s.stat}</div>
-                <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed">{s.label}</p>
+              <div key={s.stat} className="bg-card p-8 sm:p-10 text-center">
+                <div className="text-5xl sm:text-6xl font-bold gradient-text mb-3 leading-none">{s.stat}</div>
+                <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed max-w-[220px] mx-auto">{s.label}</p>
               </div>
             ))}
           </div>
 
-          {/* Texto principal */}
-          <div className="max-w-4xl mx-auto space-y-4 sm:space-y-5 text-[14px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed text-center">
-            <p>
-              Você passou anos aprimorando sua técnica. Construiu reputação, conquistou pacientes e clientes, estruturou um negócio. E mesmo assim, parte considerável do seu dia ainda é consumida por agendamentos manuais, cobranças em aberto, lembretes que ninguém enviou e documentos que alguém precisa assinar.
-            </p>
-            <p className="font-semibold text-foreground">
-              Isso não é falta de organização. É falta de tecnologia certa.
-            </p>
-            <p>
-              A automação chegou para os grandes escritórios e redes de clínicas há anos. Agora, a mesma tecnologia está disponível para consultórios e escritórios de qualquer porte — sem precisar de um departamento de T.I interno, sem contratos complexos e sem treinamentos intermináveis.
-            </p>
-            <p>
-              A Drastikos implementa automações sob medida para profissionais que querem parar de apagar incêndio na operação e voltar a focar no que realmente gera resultado: atender bem, crescer com consistência e ter controle real do negócio.
-            </p>
-          </div>
-
           {/* O que automatizamos */}
-          <div className="max-w-6xl mx-auto mt-12 sm:mt-16">
-            <h3 className="text-[20px] sm:text-2xl lg:text-3xl font-bold text-foreground mb-6 sm:mb-10 text-center">
-              O que automatizamos
-            </h3>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+          <div className="max-w-6xl mx-auto mb-16 sm:mb-24">
+            <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">
+                Escopo
+              </span>
+              <h3 className="text-[22px] sm:text-3xl lg:text-4xl font-bold text-foreground leading-tight">
+                O que automatizamos
+              </h3>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border/60 border border-border/60 rounded-2xl overflow-hidden">
               {[
-                { title: "Atendimento e agendamento", text: "Confirmações automáticas, lembretes por WhatsApp, reagendamentos sem intervenção humana e triagem de novos pacientes ou clientes antes do primeiro contato." },
+                { title: "Atendimento e agendamento", text: "Confirmações automáticas, lembretes por WhatsApp, reagendamentos sem intervenção humana e triagem de novos clientes antes do primeiro contato." },
                 { title: "Cobrança e financeiro", text: "Régua de cobrança automatizada, emissão de boletos e notas fiscais, alertas de inadimplência e relatórios de fluxo de caixa sem planilha manual." },
-                { title: "Comunicação e relacionamento", text: "Sequências automáticas de pós-atendimento, pesquisas de satisfação, reativação de pacientes ou clientes inativos e nutrição de leads que ainda não fecharam." },
-                { title: "Documentos e contratos", text: "Geração automática de contratos, prontuários, anamneses digitais e termos de consentimento — preenchidos e assinados pelo próprio paciente ou cliente antes da consulta." },
-                { title: "Gestão e indicadores", text: "Dashboards em tempo real com os números que realmente importam: taxa de retorno, ticket médio, taxa de no-show, conversão de novos contatos e rentabilidade por procedimento ou serviço." },
+                { title: "Comunicação e relacionamento", text: "Sequências automáticas de pós-atendimento, pesquisas de satisfação, reativação de clientes inativos e nutrição de leads que ainda não fecharam." },
+                { title: "Documentos e contratos", text: "Geração automática de contratos, procurações e termos — preenchidos e assinados pelo próprio cliente antes da reunião." },
+                { title: "Gestão e indicadores", text: "Dashboards em tempo real com os números que importam: taxa de retorno, ticket médio, no-show, conversão de novos contatos e rentabilidade por área." },
+                { title: "Integrações sob medida", text: "Conectamos as ferramentas que você já usa — CRM, agenda, WhatsApp, e-mail e ERP — em um único fluxo sem retrabalho." },
               ].map((item) => (
-                <div key={item.title} className="bg-card border border-border rounded-xl p-5 sm:p-6 hover:shadow-card transition-all duration-300">
-                  <div className="flex items-start gap-3">
-                    <div className="shrink-0 w-9 h-9 rounded-lg gradient-cta flex items-center justify-center mt-0.5">
-                      <Check className="w-5 h-5 text-white" />
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-foreground text-[15px] sm:text-lg mb-1.5">{item.title}</h4>
-                      <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed">{item.text}</p>
-                    </div>
+                <div key={item.title} className="bg-card p-7 sm:p-8 hover:bg-card/80 transition-colors duration-300">
+                  <div className="w-10 h-10 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center mb-5">
+                    <Check className="w-5 h-5 text-accent" />
                   </div>
+                  <h4 className="font-bold text-foreground text-[16px] sm:text-lg mb-2">{item.title}</h4>
+                  <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed">{item.text}</p>
                 </div>
               ))}
             </div>
           </div>
 
           {/* Por que a Drastikos */}
-          <div className="max-w-4xl mx-auto mt-12 sm:mt-16 text-center">
-            <h3 className="text-[20px] sm:text-2xl lg:text-3xl font-bold text-foreground mb-4 sm:mb-6">
+          <div className="max-w-3xl mx-auto text-center">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">
+              Diferencial
+            </span>
+            <h3 className="text-[22px] sm:text-3xl lg:text-4xl font-bold text-foreground mb-6 leading-tight">
               Por que a Drastikos?
             </h3>
-            <div className="space-y-4 sm:space-y-5 text-[14px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
+            <div className="space-y-5 text-[15px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
               <p>
-                Não somos uma empresa de software. Somos especialistas em entender a rotina do seu negócio e construir automações que realmente funcionam no dia a dia — integradas às ferramentas que você já usa, implementadas sem travar a operação e com suporte próximo em cada etapa.
+                Não somos uma empresa de software. Somos especialistas em entender a rotina do seu escritório e construir automações que realmente funcionam no dia a dia — integradas às ferramentas que você já usa, implementadas sem travar a operação e com suporte próximo em cada etapa.
               </p>
-              <p className="font-semibold text-foreground">
+              <p className="text-foreground font-semibold">
                 Se a sua equipe ainda resolve manualmente o que poderia ser automático — é hora de mudar isso.
               </p>
             </div>
