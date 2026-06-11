@@ -1,5 +1,6 @@
 import ComparisonSection from "@/components/ComparisonSection";
 import { ArrowRight, Check, Scale, MessageCircle, ChevronDown } from "lucide-react";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import { Button } from "@/components/ui/button";
@@ -211,6 +212,51 @@ const Advogados = () => {
                 <p>
                   A Drastikos oferece consultoria especializada para profissionais que querem transformar sua prática em um negócio sólido — sem perder o foco no que realmente importa: os seus clientes e pacientes.
                 </p>
+              </div>
+
+              {/* Tópicos accordion */}
+              <div className="mt-6 sm:mt-10">
+                <h3 className="text-[14px] sm:text-xl lg:text-2xl font-bold text-foreground mb-3 sm:mb-5">
+                  O que fazemos pelo seu negócio
+                </h3>
+                <Accordion type="single" collapsible className="w-full">
+                  {[
+                    {
+                      title: "Mapeamento de processos",
+                      text: "Identificamos gargalos e riscos na operação do seu consultório ou clínica: desde o agendamento até o faturamento, passando pelo controle financeiro e a gestão da equipe. O resultado é mais transparência, menos erros e mais tempo para você.",
+                    },
+                    {
+                      title: "Performance e resultados",
+                      text: "Revisamos sua estrutura de custos, analisamos onde o dinheiro está sendo desperdiçado e apresentamos caminhos concretos para aumentar a rentabilidade — sem comprometer a qualidade do atendimento.",
+                    },
+                    {
+                      title: "Transformação digital",
+                      text: "Mapeamos as ferramentas certas para automatizar o que pode ser automatizado, integrar sistemas e reduzir o retrabalho que consome o tempo da sua equipe todos os dias.",
+                    },
+                    {
+                      title: "Estratégia de negócios",
+                      text: "Planejamento personalizado com metas claras, indicadores reais e acompanhamento próximo — para que as decisões do seu negócio sejam tomadas com dados, não com intuição.",
+                    },
+                  ].map((item, i) => (
+                    <AccordionItem key={item.title} value={`item-${i}`} className="border-border">
+                      <AccordionTrigger className="text-left text-[13px] sm:text-base lg:text-lg font-semibold text-foreground hover:no-underline py-3 sm:py-4">
+                        {item.title}
+                      </AccordionTrigger>
+                      <AccordionContent className="text-[12px] sm:text-base text-muted-foreground leading-relaxed">
+                        {item.text}
+                      </AccordionContent>
+                    </AccordionItem>
+                  ))}
+                </Accordion>
+
+                <div className="mt-5 sm:mt-8 space-y-3 sm:space-y-4 text-[12px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
+                  <p>
+                    A consultoria Drastikos não entrega relatórios que ficam na gaveta. Trabalhamos lado a lado com você, do diagnóstico à implementação, medindo resultados em cada etapa.
+                  </p>
+                  <p className="font-semibold text-foreground">
+                    Se o seu negócio tem potencial, mas os números ainda não refletem isso — é hora de conversar.
+                  </p>
+                </div>
               </div>
             </div>
 
