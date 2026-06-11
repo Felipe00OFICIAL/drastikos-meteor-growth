@@ -202,8 +202,8 @@ const Advogados = () => {
 
       {/* ===== CONSULTORIA DRASTIKOS ===== */}
       <section id="consultoria" className="py-12 sm:py-16 lg:py-24 bg-muted scroll-mt-24">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
-          <div className="grid grid-cols-2 gap-5 sm:gap-10 lg:gap-16 items-center">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.35fr_1fr] gap-8 sm:gap-10 lg:gap-24 items-center">
             {/* Texto — esquerda */}
             <div>
               <span className="inline-block text-[9px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
@@ -223,12 +223,12 @@ const Advogados = () => {
             </div>
 
             {/* Imagem — direita */}
-            <div className="flex justify-center lg:justify-end">
+            <div className="flex justify-end">
               <img
                 src={advisoryImg.url}
                 alt="Advisory & Consulting Drastikos"
                 loading="lazy"
-                className="w-full max-w-[520px] h-auto rounded-xl lg:rounded-2xl shadow-lg object-cover"
+                className="w-full max-w-[598px] h-auto rounded-xl lg:rounded-2xl shadow-lg object-cover"
               />
             </div>
           </div>
