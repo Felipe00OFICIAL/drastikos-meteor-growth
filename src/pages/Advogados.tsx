@@ -9,6 +9,7 @@ import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
 import logoWhite from "@/assets/logo-white.png";
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
+import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
@@ -199,68 +200,36 @@ const Advogados = () => {
 
       <ComparisonSection />
 
-      {/* ===== SOLUÇÃO + PREÇO ===== */}
-      <section id="solucao" className="py-8 sm:py-16 lg:py-24 bg-muted scroll-mt-24">
+      {/* ===== CONSULTORIA DRASTIKOS ===== */}
+      <section id="consultoria" className="py-12 sm:py-16 lg:py-24 bg-muted scroll-mt-24">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
-          <div className="grid lg:grid-cols-2 gap-7 sm:gap-10 lg:gap-16">
-            {/* Left */}
+          <div className="grid grid-cols-2 gap-5 sm:gap-10 lg:gap-16 items-center">
+            {/* Texto — esquerda */}
             <div>
-              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
-                A solução Drastikos
+              <span className="inline-block text-[9px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
+                Consultoria Drastikos
               </span>
-              <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight mb-3 sm:mb-4">
-                Um time completo de marketing trabalhando pelo seu escritório.
+              <h2 className="text-[16px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight mb-3 sm:mb-5">
+                Você estudou anos para se tornar um excelente profissional. Mas ninguém te ensinou a gerir um negócio.
               </h2>
-              <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground mb-6 lg:mb-10 leading-relaxed">
-                Você foca no direito. A gente atrai, qualifica e converte os melhores clientes para o seu perfil.
-              </p>
-              <div className="space-y-4 sm:space-y-6">
-                {solucoes.map((s) => (
-                  <div key={s.n} className="flex gap-3 sm:gap-5">
-                    <span className="text-lg sm:text-2xl font-bold gradient-text shrink-0 w-8 sm:w-12">{s.n}</span>
-                    <div>
-                      <h4 className="text-[15px] sm:text-base lg:text-lg font-bold text-foreground mb-0.5 sm:mb-1">{s.title}</h4>
-                      <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed">{s.text}</p>
-                    </div>
-                  </div>
-                ))}
+              <div className="space-y-3 sm:space-y-5 text-[12px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
+                <p>
+                  É por isso que tantos consultórios, clínicas e escritórios altamente competentes tecnicamente enfrentam os mesmos problemas: agenda cheia, mas faturamento abaixo do esperado. Processos que dependem de você para funcionar. Custos que crescem mais rápido que a receita. Decisões financeiras tomadas no feeling, sem dados.
+                </p>
+                <p>
+                  A Drastikos oferece consultoria especializada para profissionais que querem transformar sua prática em um negócio sólido — sem perder o foco no que realmente importa: os seus clientes e pacientes.
+                </p>
               </div>
             </div>
 
-            {/* Right pricing card */}
-            <div id="precos" className="lg:sticky lg:top-28 lg:self-start scroll-mt-28">
-              <div className="bg-card rounded-xl lg:rounded-2xl p-5 sm:p-8 lg:p-10 border-2 border-accent shadow-glow">
-                <p className="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
-                  Investimento mensal
-                </p>
-                <div className="flex items-baseline gap-2 mb-1 sm:mb-2">
-                  <span className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground">​</span>
-                  <span className="text-base sm:text-lg text-muted-foreground"> </span>
-                </div>
-                <p className="text-[13px] sm:text-base text-muted-foreground mb-5 sm:mb-8">Time completo de marketing jurídico</p>
-
-                <ul className="space-y-2 sm:space-y-3 mb-5 sm:mb-8">
-                  {checklist.map((c) => (
-                    <li key={c} className="flex items-start gap-2.5 sm:gap-3">
-                      <Check className="w-4 h-4 sm:w-5 sm:h-5 text-accent mt-0.5 shrink-0" />
-                      <span className="text-foreground/85 text-[14px] sm:text-base">{c}</span>
-                    </li>
-                  ))}
-                </ul>
-
-                <p className="text-[8px] sm:text-[10px] leading-snug text-red-600 mb-4 sm:mb-5">
-                  ​
-                </p>
-
-                <Button
-                  size="lg"
-                  onClick={handlePlanCTA}
-                  className="w-full gradient-cta text-white border-0 shadow-ignition py-5 sm:py-6 text-[15px] sm:text-base font-semibold rounded-full"
-                >
-                  <MessageCircle className="w-5 h-5 mr-1" />
-                  Quero começar agora
-                </Button>
-              </div>
+            {/* Imagem — direita */}
+            <div className="flex justify-center lg:justify-end">
+              <img
+                src={advisoryImg.url}
+                alt="Advisory & Consulting Drastikos"
+                loading="lazy"
+                className="w-full max-w-[520px] h-auto rounded-xl lg:rounded-2xl shadow-lg object-cover"
+              />
             </div>
           </div>
         </div>
