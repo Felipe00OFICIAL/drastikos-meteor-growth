@@ -9,6 +9,7 @@ import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
 import logoWhite from "@/assets/logo-white.png";
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
+import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
