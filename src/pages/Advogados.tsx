@@ -171,7 +171,6 @@ const Advogados = () => {
                 <div className="space-y-6">
                   {[
                     { stat: "3×", label: "aumento médio em leads qualificados" },
-                    { stat: "​", label: "time completo de marketing " },
                     { stat: "30d", label: "para os primeiros resultados aparecerem" },
                   ].map((s) => (
                     <div key={s.stat} className="flex items-baseline gap-4 pb-4 border-b border-white/10 last:border-0 last:pb-0">
