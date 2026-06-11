@@ -13,15 +13,6 @@ import imgReuniao from "@/assets/advogados/estatua-justica.png";
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
 
-const dores = [
-  { icon: "📉", title: "Dependência de indicações", text: "Sua agenda oscila. Bons meses e meses no sufoco, sem previsibilidade de novos clientes." },
-  { icon: "💸", title: "Honorários abaixo do valor", text: "Sem autoridade digital, o cliente te vê como commodity e negocia o preço pra baixo." },
-  { icon: "🔇", title: "Invisível no Google", text: "Enquanto você estuda o processo, o concorrente está no topo das buscas captando seu cliente." },
-  { icon: "😰", title: "Medo de infringir a OAB", text: "Sem saber o que pode ou não, acaba não fazendo marketing algum — e ficando pra trás." },
-  { icon: "⏳", title: "Sem tempo para marketing", text: "Entre audiências, prazos e petições, não sobra tempo para cuidar da presença digital." },
-  { icon: "🎯", title: "Casos sem perfil ideal", text: "Aceita qualquer caso porque não atrai os clientes certos — e isso drena energia e tempo." },
-];
-
 const solucoes = [
   { n: "01", title: "Google Ads Jurídico", text: "Seus anúncios para quem busca ativamente \"advogado + [sua área]\" em SP. O cliente certo, na hora certa." },
   { n: "02", title: "Social Media com Autoridade", text: "Conteúdo ético e estratégico no Instagram que posiciona você como especialista — sem violar o Provimento 205/21." },
