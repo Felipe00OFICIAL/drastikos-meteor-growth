@@ -150,7 +150,7 @@ const EspecialidadesAdvocacia = () => {
           7 Especialidades de Advocacia
         </span>
         <h2
-          className="font-serif font-bold leading-tight mb-5 sm:mb-7"
+          className="font-serif font-bold leading-tight mb-5 sm:mb-7 text-center"
           style={{ color: VERDE, fontSize: "clamp(28px, 4vw, 48px)" }}
         >
           O cliente pesquisa no Google antes de procurar um advogado.
