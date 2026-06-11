@@ -330,6 +330,93 @@ const Advogados = () => {
       </section>
 
 
+      {/* ===== AUTOMAÇÕES DRASTIKOS T.I ===== */}
+      <section className="py-12 sm:py-20 lg:py-28 bg-muted">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
+          <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-14">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
+              Automações Drastikos T.I
+            </span>
+            <h2 className="text-[24px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight">
+              Pare de apagar incêndio na operação. Automatize.
+            </h2>
+          </div>
+
+          {/* Stats */}
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto mb-12 sm:mb-16">
+            {[
+              { stat: "55%", label: "dos profissionais já usam IA na rotina diária" },
+              { stat: "30%", label: "do tempo de trabalho é gasto em tarefas que podem ser automatizadas" },
+              { stat: "3×", label: "mais produtividade média após implementação de automações" },
+            ].map((s) => (
+              <div key={s.stat} className="bg-card border border-border rounded-2xl p-6 sm:p-8 text-center">
+                <div className="text-4xl sm:text-5xl lg:text-6xl font-bold gradient-text mb-2 sm:mb-3 leading-none">{s.stat}</div>
+                <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed">{s.label}</p>
+              </div>
+            ))}
+          </div>
+
+          {/* Texto principal */}
+          <div className="max-w-4xl mx-auto space-y-4 sm:space-y-5 text-[14px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed text-center">
+            <p>
+              Você passou anos aprimorando sua técnica. Construiu reputação, conquistou pacientes e clientes, estruturou um negócio. E mesmo assim, parte considerável do seu dia ainda é consumida por agendamentos manuais, cobranças em aberto, lembretes que ninguém enviou e documentos que alguém precisa assinar.
+            </p>
+            <p className="font-semibold text-foreground">
+              Isso não é falta de organização. É falta de tecnologia certa.
+            </p>
+            <p>
+              A automação chegou para os grandes escritórios e redes de clínicas há anos. Agora, a mesma tecnologia está disponível para consultórios e escritórios de qualquer porte — sem precisar de um departamento de T.I interno, sem contratos complexos e sem treinamentos intermináveis.
+            </p>
+            <p>
+              A Drastikos implementa automações sob medida para profissionais que querem parar de apagar incêndio na operação e voltar a focar no que realmente gera resultado: atender bem, crescer com consistência e ter controle real do negócio.
+            </p>
+          </div>
+
+          {/* O que automatizamos */}
+          <div className="max-w-6xl mx-auto mt-12 sm:mt-16">
+            <h3 className="text-[20px] sm:text-2xl lg:text-3xl font-bold text-foreground mb-6 sm:mb-10 text-center">
+              O que automatizamos
+            </h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+              {[
+                { title: "Atendimento e agendamento", text: "Confirmações automáticas, lembretes por WhatsApp, reagendamentos sem intervenção humana e triagem de novos pacientes ou clientes antes do primeiro contato." },
+                { title: "Cobrança e financeiro", text: "Régua de cobrança automatizada, emissão de boletos e notas fiscais, alertas de inadimplência e relatórios de fluxo de caixa sem planilha manual." },
+                { title: "Comunicação e relacionamento", text: "Sequências automáticas de pós-atendimento, pesquisas de satisfação, reativação de pacientes ou clientes inativos e nutrição de leads que ainda não fecharam." },
+                { title: "Documentos e contratos", text: "Geração automática de contratos, prontuários, anamneses digitais e termos de consentimento — preenchidos e assinados pelo próprio paciente ou cliente antes da consulta." },
+                { title: "Gestão e indicadores", text: "Dashboards em tempo real com os números que realmente importam: taxa de retorno, ticket médio, taxa de no-show, conversão de novos contatos e rentabilidade por procedimento ou serviço." },
+              ].map((item) => (
+                <div key={item.title} className="bg-card border border-border rounded-xl p-5 sm:p-6 hover:shadow-card transition-all duration-300">
+                  <div className="flex items-start gap-3">
+                    <div className="shrink-0 w-9 h-9 rounded-lg gradient-cta flex items-center justify-center mt-0.5">
+                      <Check className="w-5 h-5 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-foreground text-[15px] sm:text-lg mb-1.5">{item.title}</h4>
+                      <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed">{item.text}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Por que a Drastikos */}
+          <div className="max-w-4xl mx-auto mt-12 sm:mt-16 text-center">
+            <h3 className="text-[20px] sm:text-2xl lg:text-3xl font-bold text-foreground mb-4 sm:mb-6">
+              Por que a Drastikos?
+            </h3>
+            <div className="space-y-4 sm:space-y-5 text-[14px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
+              <p>
+                Não somos uma empresa de software. Somos especialistas em entender a rotina do seu negócio e construir automações que realmente funcionam no dia a dia — integradas às ferramentas que você já usa, implementadas sem travar a operação e com suporte próximo em cada etapa.
+              </p>
+              <p className="font-semibold text-foreground">
+                Se a sua equipe ainda resolve manualmente o que poderia ser automático — é hora de mudar isso.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ===== CTA FINAL — bg image ===== */}
       <section className="relative py-10 sm:py-20 lg:py-28 overflow-hidden">
         <div className="absolute inset-0">
