@@ -36,14 +36,6 @@ const depoimentos = [
   { quote: "Aumentei meus honorários, porque agora o cliente já chega me vendo como especialista. A qualidade dos casos mudou completamente.", name: "Dr. Carlos V.", area: "Direito Tributário · SP", initial: "C" },
 ];
 
-const comparativo = [
-  ["Origem dos clientes", "Só indicações e sorte", "Google, Instagram e Maps"],
-  ["Previsibilidade", "Oscila todo mês", "Fluxo constante de leads"],
-  ["Percepção de valor", "\"O advogado baratinho\"", "\"O especialista no meu problema\""],
-  ["Honorários", "Negociados pra baixo", "Pro-labore + êxito com autoridade"],
-  ["Conformidade OAB", "Medo de infringir", "100% dentro do Provimento 205/21"],
-  ["Custo de marketing", "Não faz ou gasta errado", "Time completo por ​ "],
-];
 
 // Wave divider SVG
 const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?: boolean; color?: string }) => (
@@ -292,65 +284,6 @@ const Advogados = () => {
         </div>
       </section>
 
-      {/* ===== TABELA COMPARATIVA ===== */}
-      <section className="py-8 sm:py-16 lg:py-24 bg-muted">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl">
-          <div className="text-center mb-7 sm:mb-12 lg:mb-16">
-            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
-              Por que a Drastikos?
-            </span>
-            <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight mb-3 sm:mb-4">
-              Advocacia reativa vs. escritório estratégico.
-            </h2>
-            <p className="text-[14px] sm:text-base lg:text-lg text-muted-foreground max-w-2xl mx-auto">
-              A diferença entre esperar o telefone tocar e ter clientes chegando todos os dias.
-            </p>
-          </div>
-
-          {/* Mobile: lista de cards comparativos */}
-          <div className="md:hidden space-y-3">
-            {comparativo.map(([crit, sem, com]) => (
-              <div key={crit} className="bg-card rounded-xl border border-border p-4">
-                <p className="text-[13px] font-bold text-foreground mb-2.5">{crit}</p>
-                <div className="grid grid-cols-2 gap-2">
-                  <div className="rounded-lg bg-destructive/5 p-2.5">
-                    <p className="text-[10px] uppercase tracking-wide text-destructive/70 font-semibold mb-0.5">Sem</p>
-                    <p className="text-[12px] text-destructive/90 leading-snug">{sem}</p>
-                  </div>
-                  <div className="rounded-lg bg-accent/5 p-2.5">
-                    <p className="text-[10px] uppercase tracking-wide text-accent/80 font-semibold mb-0.5">Com</p>
-                    <p className="text-[12px] text-accent font-medium leading-snug">{com}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* Desktop: tabela */}
-          <div className="hidden md:block bg-card rounded-2xl border border-border overflow-hidden shadow-card">
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm sm:text-base">
-                <thead>
-                  <tr className="border-b border-border bg-background">
-                    <th className="text-left p-4 sm:p-5 font-bold text-foreground">Critério</th>
-                    <th className="text-left p-4 sm:p-5 font-bold text-destructive">Sem estratégia</th>
-                    <th className="text-left p-4 sm:p-5 font-bold text-accent">Com Drastikos</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {comparativo.map(([crit, sem, com], i) => (
-                    <tr key={crit} className={i % 2 === 0 ? "bg-card" : "bg-background/50"}>
-                      <td className="p-4 sm:p-5 font-semibold text-foreground border-b border-border">{crit}</td>
-                      <td className="p-4 sm:p-5 text-destructive/90 bg-destructive/5 border-b border-border">{sem}</td>
-                      <td className="p-4 sm:p-5 text-accent bg-accent/5 border-b border-border font-medium">{com}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* ===== CTA FINAL — bg image ===== */}
       <section className="relative py-10 sm:py-20 lg:py-28 overflow-hidden">
