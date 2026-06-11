@@ -228,7 +228,7 @@ const Advogados = () => {
                 src={advisoryImg.url}
                 alt="Advisory & Consulting Drastikos"
                 loading="lazy"
-                className="w-full max-w-[688px] h-auto rounded-xl lg:rounded-2xl shadow-lg object-cover"
+                className="w-full max-w-[860px] h-auto rounded-xl lg:rounded-2xl shadow-lg object-cover"
               />
             </div>
           </div>
