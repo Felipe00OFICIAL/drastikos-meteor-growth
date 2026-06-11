@@ -1,45 +1,20 @@
 import ComparisonSection from "@/components/ComparisonSection";
-import { useEffect, useRef } from "react";
 import { ArrowRight, Check, Smile, MessageCircle, ChevronDown } from "lucide-react";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
 import PromoPopup from "@/components/PromoPopup";
+import EspecialidadesOdontologia from "@/components/EspecialidadesOdontologia";
 import logoWhite from "@/assets/logo-white.png";
 import imgClinica from "@/assets/dentistas/clinica.webp";
-import imgConsulta from "@/assets/dentistas/sorriso-perfeito.png";
-import imgTecnologia from "@/assets/dentistas/alinhador-invisivel.png";
 import imgAutoridade from "@/assets/dentistas/sorriso-escala.png";
+import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
+import automacoesTI from "@/assets/advogados/automacoes-ti.jpg";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
-
-const dores = [
-  { icon: "📋", title: "Escravo dos convênios", text: "15 minutos por paciente, material limitado e margem de centavos. Trabalha muito para lucrar pouco." },
-  { icon: "📉", title: "Agenda oscilante", text: "Semanas com cadeira vazia e semanas sobrecarregadas. Sem previsibilidade, impossível crescer." },
-  { icon: "💸", title: "Orçamentos perdidos", text: "O paciente pede o preço do protocolo, leva o orçamento para casa e some. Sem follow-up estratégico." },
-  { icon: "🔇", title: "Invisível no Google", text: "A clínica do lado investe em tráfego e aparece no topo quando o paciente pesquisa 'implante perto de mim'." },
-  { icon: "📱", title: "Redes sociais paradas", text: "Instagram criado, mas sem consistência. Postar 'feliz dia do dentista' não atrai paciente de alto ticket." },
-  { icon: "🎯", title: "Paciente errado na cadeira", text: "Sem segmentação, chegam pacientes buscando o mais barato — não os que querem lente, protocolo ou estética." },
-];
-
-const solucoes = [
-  { n: "01", title: "Google Ads de Fundo de Funil", text: "Anúncios para quem já busca \"implante dentário SP\" ou \"lentes de contato dental\". O paciente certo, na hora da decisão." },
-  { n: "02", title: "Instagram de Autoridade Clínica", text: "Conteúdo que mostra resultado, tecnologia e cuidado — posicionando você como referência antes da consulta." },
-  { n: "03", title: "Google Meu Negócio Otimizado", text: "Apareça no Maps para quem busca dentista perto de você. Avaliações, fotos e perfil que converte visita em agendamento." },
-  { n: "04", title: "Landing Page de Alta Conversão", text: "Página focada em implante e estética que qualifica o lead — chegando na cadeira já decidido a fechar." },
-  { n: "05", title: "Script de Clientes para Secretária", text: "Sua recepção aprende a responder o WhatsApp, contornar objeções de preço e agendar pacientes de alto valor." },
-];
-
-const checklist = [
-  "Orientação de Google ADS (Tráfego Pago)",
-  "Social Media (posts + stories)",
-  "Criação e Otimização de Sites",
-  "Otimização de Google Meu Negócio",
-  "Relatório mensal de resultados",
-  "Estratégia 100% dentro do CFO",
-];
 
 const depoimentos = [
   { quote: "Em 60 dias com a Drastikos, fechei 3 protocolos de implante — algo que antes levava 6 meses. O Google Ads trouxe pacientes que já chegaram sabendo o que queriam.", name: "Dra. Marina F.", area: "Implantodontia · São Paulo", initial: "M" },
@@ -47,124 +22,31 @@ const depoimentos = [
   { quote: "Minha secretária usou o script da Drastikos e a taxa de fechamento subiu de 30% para 70%. Os pacientes chegam pelo Instagram já querendo fazer faceta.", name: "Dra. Patricia L.", area: "Odontologia Estética · SP", initial: "P" },
 ];
 
-const comparativo = [
-  ["Origem dos pacientes", "Convênio e sorte", "Google, Instagram e Maps"],
-  ["Ticket médio", "Baixo (convênio)", "Alto (particular/protocolos)"],
-  ["Taxa de fechamento", "Paciente pega orçamento e some", "Lead qualificado + script de vendas"],
-  ["Previsibilidade", "Agenda oscila todo mês", "Fluxo constante de novos leads"],
-  ["Posicionamento", "\"Mais uma clínica na cidade\"", "\"A referência em estética da região\""],
-  ["Investimento", "Zero — e fica para trás", "Time completo por ​ "],
-];
-
 const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?: boolean; color?: string }) => (
   <div className="w-full overflow-hidden leading-[0]" aria-hidden>
-    <svg
-      viewBox="0 0 1440 80"
-      preserveAspectRatio="none"
-      className={`w-full h-12 sm:h-16 ${flip ? "rotate-180" : ""}`}
-    >
-      <path
-        d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z"
-        fill={color}
-      />
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className={`w-full h-12 sm:h-16 ${flip ? "rotate-180" : ""}`}>
+      <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill={color} />
     </svg>
   </div>
 );
 
-const EditorialSection = ({
-  image,
-  alt,
-  eyebrow,
-  title,
-  text,
-  bullets,
-  reverse = false,
-}: {
-  image: string;
-  alt: string;
-  eyebrow: string;
-  title: string;
-  text: string;
-  bullets: string[];
-  reverse?: boolean;
-}) => {
-  const ref = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const io = new IntersectionObserver(
-      (entries) => entries.forEach((e) => e.isIntersecting && el.classList.add("opacity-100", "translate-y-0")),
-      { threshold: 0.15 }
-    );
-    io.observe(el);
-    return () => io.disconnect();
-  }, []);
-  return (
-    <section className="py-6 sm:py-10 lg:py-24 bg-background">
-      <div className="container mx-auto px-4 sm:px-8 max-w-6xl">
-        <div
-          ref={ref}
-          className={`grid lg:grid-cols-2 gap-5 sm:gap-8 lg:gap-16 items-center opacity-0 translate-y-6 transition-all duration-700 ${reverse ? "lg:[&>*:first-child]:order-2" : ""}`}
-        >
-          <div className="relative rounded-xl lg:rounded-2xl overflow-hidden shadow-card">
-            <div className="aspect-[16/10] sm:aspect-[16/9] lg:aspect-[4/3] relative">
-              <OptimizedImage
-                src={image}
-                alt={alt}
-                placeholderColor="hsl(0 0% 90%)"
-                className="w-full h-full object-cover"
-                containerClassName="w-full h-full"
-              />
-            </div>
-          </div>
-          <div>
-            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
-              {eyebrow}
-            </span>
-            <h3 className="text-[22px] leading-snug sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4 lg:leading-tight">{title}</h3>
-            <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground mb-4 sm:mb-6 leading-relaxed">{text}</p>
-            <ul className="space-y-2 sm:space-y-3">
-              {bullets.map((b) => (
-                <li key={b} className="flex items-start gap-2.5 sm:gap-3">
-                  <Check className="w-4 h-4 sm:w-5 sm:h-5 text-accent mt-0.5 shrink-0" />
-                  <span className="text-[15px] sm:text-base text-foreground/80">{b}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-};
-
 const Dentistas = () => {
-  const handleHeroCTA = () => {
-    window.open(waLink("Olá! Quero lotar minha agenda com a Drastikos."), "_blank");
-  };
-  const handlePlanCTA = () => {
-    window.open(waLink("Olá! Tenho interesse no plano de ​ para dentistas."), "_blank");
-  };
-  const handleFinalCTA = () => {
-    window.open(waLink("Olá! Quero um diagnóstico gratuito para minha clínica."), "_blank");
-  };
-
-  const scrollToSolution = () => {
-    document.getElementById("solucao")?.scrollIntoView({ behavior: "smooth" });
-  };
+  const handleHeroCTA = () => window.open(waLink("Olá! Sou dentista e quero lotar minha agenda com a Drastikos."), "_blank");
+  const handleFinalCTA = () => window.open(waLink("Olá! Quero um diagnóstico gratuito para minha clínica odontológica."), "_blank");
+  const scrollToSolution = () => document.getElementById("especialidades")?.scrollIntoView({ behavior: "smooth" });
 
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen bg-background pb-20 md:pb-0">
       <SEO
         title="Marketing Digital para Dentistas | Drastikos"
-        description="Lote a agenda do seu consultório odontológico com tráfego pago, branding e estratégias para vender protocolos, facetas e implantes — 100% ético CFO."
+        description="Atraia pacientes particulares de implante, ortodontia, estética e reabilitação oral — 100% ético CFO."
         path="/dentistas"
       />
 
       <Header />
 
-      {/* ===== HERO — Diagonal Split (desktop) / Stack compacto (mobile) ===== */}
-      <section className="relative pt-20 lg:pt-28 min-h-[62vh] sm:min-h-[78vh] lg:min-h-[90vh] flex items-center overflow-hidden bg-foreground">
+      {/* ===== HERO ===== */}
+      <section className="relative pt-20 lg:pt-28 min-h-[88vh] sm:min-h-[90vh] lg:min-h-[90vh] flex items-center overflow-hidden bg-foreground">
         <div
           className="absolute inset-0 hidden lg:block"
           style={{ clipPath: "polygon(55% 0, 100% 0, 100% 100%, 45% 100%)" }}
@@ -177,7 +59,6 @@ const Dentistas = () => {
             className="w-full h-full object-cover"
             containerClassName="w-full h-full"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-foreground/80 via-foreground/30 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-r from-foreground/60 via-transparent to-transparent" />
         </div>
 
@@ -190,76 +71,67 @@ const Dentistas = () => {
             className="w-full h-full object-cover"
             containerClassName="w-full h-full"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-foreground/90 via-foreground/75 to-foreground/95" />
+          <div className="absolute inset-0 bg-gradient-to-b from-foreground/80 via-foreground/70 to-foreground/90" />
         </div>
 
-        <div className="container mx-auto px-5 sm:px-8 relative z-10 py-5 lg:py-24">
-          <div className="grid lg:grid-cols-2 gap-6 lg:gap-10 items-center">
+        <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10 py-5 lg:py-24">
+          <div className="grid lg:grid-cols-2 gap-5 lg:gap-10 items-center">
             <div className="text-background">
               <div className="inline-flex items-center gap-1.5 px-3 py-1.5 lg:px-4 lg:py-2 rounded-full glass-dark text-white/80 text-[10px] lg:text-xs font-medium mb-4 lg:mb-6 uppercase tracking-widest">
                 <Smile className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" />
-                <span className="hidden sm:inline">Marketing Odontológico · CFO + CFM Validado</span>
-                <span className="sm:hidden">Ético · CFO Validado</span>
+                <span className="hidden sm:inline">Marketing Odontológico Ético · CFO</span>
+                <span className="sm:hidden">Ético · CFO</span>
               </div>
               <h1 className="text-[30px] leading-[1.1] sm:text-5xl lg:text-6xl font-bold mb-3 lg:mb-5 text-white">
-                Agenda cheia de pacientes que pagam para <span className="text-accent">sorrir</span>.
+                Agenda cheia de pacientes que pagam para <span className="text-accent">sorrir.</span>
               </h1>
-              <p className="text-[14px] sm:text-base lg:text-lg text-white/75 max-w-xl mb-5 lg:mb-8 leading-relaxed">
-                Atraímos pacientes de implantes, lentes e estética todos os dias — sem depender de convênio ou indicação.
+              <p className="text-[15px] sm:text-base lg:text-lg text-white/75 max-w-xl mb-5 lg:mb-8 leading-relaxed">
+                Enquanto você atende, a Drastikos atrai pacientes de alto valor — 100% dentro do CFO.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-4">
                 <Button
                   size="lg"
                   onClick={handleHeroCTA}
-                  className="gradient-cta text-white border-0 shadow-ignition px-6 py-4 lg:px-8 lg:py-6 text-[15px] lg:text-base font-semibold rounded-full"
+                  className="gradient-cta text-white border-0 shadow-ignition px-6 lg:px-8 py-5 lg:py-6 text-[15px] lg:text-base font-semibold rounded-full"
                 >
-                  <MessageCircle className="w-4 h-4 lg:w-5 lg:h-5 mr-1" />
-                  Quero atrair mais clientes/pacientes.
+                  <MessageCircle className="w-5 h-5 mr-1" />
+                  Quero atrair mais pacientes.
                 </Button>
                 <Button
                   size="lg"
                   variant="outline"
                   onClick={scrollToSolution}
-                  className="bg-transparent border-white/30 text-white hover:bg-white/10 hover:text-white px-6 py-4 lg:px-8 lg:py-6 text-[15px] lg:text-base font-semibold rounded-full"
+                  className="bg-transparent border-white/30 text-white hover:bg-white/10 hover:text-white px-6 lg:px-8 py-5 lg:py-6 text-[15px] lg:text-base font-semibold rounded-full"
                 >
-                  Como funciona
-                  <ChevronDown className="w-4 h-4 lg:w-5 lg:h-5 ml-1" />
+                  Ver como funciona
+                  <ChevronDown className="w-5 h-5 ml-1" />
                 </Button>
               </div>
 
-              <div className="flex flex-wrap gap-x-4 gap-y-1.5 mt-4 lg:mt-8 text-[11px] lg:text-sm text-white/75">
-                <span className="flex items-center gap-1.5"><Check className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" /> Sem permanência</span>
-                <span className="flex items-center gap-1.5"><Check className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" /> Resultado em 30d</span>
-                <span className="flex items-center gap-1.5 hidden sm:flex"><Check className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" /> 100% ético CFO</span>
-              </div>
-
-              {/* Stats compactas — apenas mobile */}
-              <div className="lg:hidden mt-5 grid grid-cols-3 gap-2 pt-4 border-t border-white/10">
+              <div className="lg:hidden grid grid-cols-3 gap-3 mt-6 pt-5 border-t border-white/10">
                 {[
-                  { stat: "4×", label: "+ consultas" },
+                  { stat: "4×", label: "mais consultas" },
                   { stat: "​", label: " " },
-                  { stat: "30d", label: "p/ resultado" },
+                  { stat: "30d", label: "p/ resultados" },
                 ].map((s) => (
-                  <div key={s.stat} className="text-center">
-                    <div className="text-base font-bold gradient-text leading-none">{s.stat}</div>
-                    <div className="text-[10px] text-white/55 mt-1 leading-tight">{s.label}</div>
+                  <div key={s.stat}>
+                    <div className="text-xl font-bold gradient-text leading-none">{s.stat}</div>
+                    <div className="text-[11px] text-white/75 mt-1 leading-tight">{s.label}</div>
                   </div>
                 ))}
               </div>
             </div>
 
-            {/* Card de stats — apenas desktop */}
             <div className="hidden lg:block lg:justify-self-end w-full max-w-md">
               <div className="glass-dark rounded-2xl p-6 sm:p-8 border border-white/10 shadow-glow">
-                <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-6">
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-6 text-center">
                   Resultados que entregamos
                 </p>
                 <div className="space-y-6">
                   {[
-                    { stat: "4×", label: "aumento médio em consultas de alto valor" },
-                    { stat: "​", label: "time completo de marketing " },
-                    { stat: "30d", label: "para os primeiros pacientes chegarem" },
+                    { stat: "4×", label: "aumento médio em consultas particulares" },
+                    { stat: "30d", label: "para os primeiros resultados aparecerem" },
                   ].map((s) => (
                     <div key={s.stat} className="flex items-baseline gap-4 pb-4 border-b border-white/10 last:border-0 last:pb-0">
                       <span className="text-3xl sm:text-4xl font-bold gradient-text shrink-0">{s.stat}</span>
@@ -273,130 +145,84 @@ const Dentistas = () => {
         </div>
       </section>
 
-      <WaveDivider />
-
-      {/* ===== DORES ===== */}
-      <section className="py-8 sm:py-16 lg:py-24 bg-background">
-        <div className="container mx-auto px-4 sm:px-8 max-w-6xl">
-          <div className="text-center mb-6 sm:mb-12 lg:mb-16">
-            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
-              Você se identifica?
-            </span>
-            <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight max-w-3xl mx-auto">
-              A clínica que não aparece no Google perde para quem aparece.
-            </h2>
-          </div>
-          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5 lg:gap-6">
-            {dores.map((d) => (
-              <div
-                key={d.title}
-                className="group relative bg-card border border-border rounded-xl lg:rounded-2xl p-4 sm:p-6 lg:p-7 hover:border-accent/50 hover:shadow-card transition-all duration-300 overflow-hidden"
-              >
-                <div className="text-xl sm:text-2xl lg:text-3xl mb-2 sm:mb-4">{d.icon}</div>
-                <h3 className="text-[13px] leading-tight sm:text-base lg:text-lg font-bold text-foreground mb-1 sm:mb-2">{d.title}</h3>
-                <p className="text-[12px] leading-snug sm:text-sm text-muted-foreground sm:leading-relaxed">{d.text}</p>
-                <div className="absolute bottom-0 left-0 h-1 w-0 bg-accent group-hover:w-full transition-all duration-500" />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Editorial alternating sections */}
-      <EditorialSection
-        image={imgConsulta}
-        alt="Consulta odontológica"
-        eyebrow="Autoridade clínica"
-        title="O paciente já chega te reconhecendo como referência."
-        text="Conteúdo profissional que mostra tecnologia, resultado e cuidado — posicionando sua clínica antes da primeira consulta. Estratégia 100% dentro do CFO."
-        bullets={[
-          "Linha editorial alinhada à sua especialidade",
-          "Conteúdo revisado dentro do CFO",
-          "Branding clínico premium, sem sensacionalismo",
-        ]}
-      />
-
-      <EditorialSection
-        image={imgTecnologia}
-        alt="Tecnologia odontológica"
-        eyebrow="Pacientes previsíveis"
-        title="Pare de depender do convênio. Tenha pacientes particulares todos os dias."
-        text="Combinamos Google Ads de fundo de funil, SEO local e Google Meu Negócio para colocar sua clínica na frente de quem busca implante, faceta ou estética dental — no momento da decisão."
-        bullets={[
-          "Anúncios segmentados por procedimento e bairro",
-          "Otimização contínua do Google Meu Negócio",
-          "Funil de WhatsApp + script para a recepção fechar",
-        ]}
-        reverse
-      />
+      <EspecialidadesOdontologia />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
       <ComparisonSection />
 
-      {/* ===== SOLUÇÃO + PREÇO ===== */}
-      <section id="solucao" className="py-8 sm:py-24 bg-muted scroll-mt-24">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16">
+      {/* ===== CONSULTORIA DRASTIKOS ===== */}
+      <section id="consultoria" className="py-12 sm:py-16 lg:py-24 bg-muted scroll-mt-24">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-8 sm:gap-10 lg:gap-16 items-center">
             <div>
-              <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
-                A solução Drastikos
+              <span className="inline-block text-[9px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
+                Consultoria Drastikos
               </span>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight mb-4">
-                Um time de marketing trabalhando pela sua clínica todo dia.
+              <h2 className="text-[16px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight mb-3 sm:mb-5">
+                Você domina sua área. Mas ninguém te ensinou a gerir um negócio.
               </h2>
-              <p className="text-base sm:text-lg text-muted-foreground mb-10 leading-relaxed">
-                Você cuida do sorriso dos pacientes. A gente cuida de trazer os pacientes certos — com alto valor e intenção real de fechar.
-              </p>
-              <div className="space-y-6">
-                {solucoes.map((s) => (
-                  <div key={s.n} className="flex gap-5">
-                    <span className="text-2xl font-bold gradient-text shrink-0 w-12">{s.n}</span>
-                    <div>
-                      <h4 className="text-lg font-bold text-foreground mb-1">{s.title}</h4>
-                      <p className="text-sm text-muted-foreground leading-relaxed">{s.text}</p>
-                    </div>
-                  </div>
-                ))}
+              <div className="space-y-3 sm:space-y-5 text-[12px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
+                <p>
+                  É por isso que tantos consultórios, clínicas e escritórios altamente competentes tecnicamente enfrentam os mesmos problemas: agenda cheia, mas faturamento abaixo do esperado. Processos que dependem de você para funcionar. Custos que crescem mais rápido que a receita. Decisões financeiras tomadas no feeling, sem dados.
+                </p>
+                <p>
+                  A Drastikos oferece consultoria especializada para profissionais que querem transformar sua prática em um negócio sólido — sem perder o foco no que realmente importa: os seus pacientes.
+                </p>
+              </div>
+
+              <div className="mt-6 sm:mt-10">
+                <h3 className="text-[14px] sm:text-xl lg:text-2xl font-bold text-foreground mb-3 sm:mb-5">
+                  O que fazemos pelo seu negócio
+                </h3>
+                <Accordion type="single" collapsible className="w-full">
+                  {[
+                    {
+                      title: "Mapeamento de processos",
+                      text: "Identificamos gargalos e riscos na operação do seu consultório ou clínica: desde o agendamento até o faturamento, passando pelo controle financeiro e a gestão da equipe. O resultado é mais transparência, menos erros e mais tempo para você.",
+                    },
+                    {
+                      title: "Performance e resultados",
+                      text: "Revisamos sua estrutura de custos, analisamos onde o dinheiro está sendo desperdiçado e apresentamos caminhos concretos para aumentar a rentabilidade — sem comprometer a qualidade do atendimento.",
+                    },
+                    {
+                      title: "Transformação digital",
+                      text: "Mapeamos as ferramentas certas para automatizar o que pode ser automatizado, integrar sistemas e reduzir o retrabalho que consome o tempo da sua equipe todos os dias.",
+                    },
+                    {
+                      title: "Estratégia de negócios",
+                      text: "Planejamento personalizado com metas claras, indicadores reais e acompanhamento próximo — para que as decisões do seu negócio sejam tomadas com dados, não com intuição.",
+                    },
+                  ].map((item, i) => (
+                    <AccordionItem key={item.title} value={`item-${i}`} className="border-border">
+                      <AccordionTrigger className="text-left text-[13px] sm:text-base lg:text-lg font-semibold text-foreground hover:no-underline py-3 sm:py-4">
+                        {item.title}
+                      </AccordionTrigger>
+                      <AccordionContent className="text-[12px] sm:text-base text-muted-foreground leading-relaxed">
+                        {item.text}
+                      </AccordionContent>
+                    </AccordionItem>
+                  ))}
+                </Accordion>
+
+                <div className="mt-5 sm:mt-8 space-y-3 sm:space-y-4 text-[12px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
+                  <p>
+                    A consultoria Drastikos não entrega relatórios que ficam na gaveta. Trabalhamos lado a lado com você, do diagnóstico à implementação, medindo resultados em cada etapa.
+                  </p>
+                  <p className="font-semibold text-foreground">
+                    Se o seu negócio tem potencial, mas os números ainda não refletem isso — é hora de conversar.
+                  </p>
+                </div>
               </div>
             </div>
 
-            <div id="precos" className="lg:sticky lg:top-28 lg:self-start scroll-mt-28">
-              <div className="relative bg-card rounded-2xl p-8 sm:p-10 border-2 border-accent shadow-glow">
-                <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-accent text-white text-xs font-bold uppercase tracking-wider">
-                  Mais Popular
-                </div>
-                <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-3">
-                  Investimento mensal
-                </p>
-                <div className="flex items-baseline gap-2 mb-2">
-                  <span className="text-5xl sm:text-6xl font-bold text-foreground">​</span>
-                  <span className="text-lg text-muted-foreground"> </span>
-                </div>
-                <p className="text-muted-foreground mb-8">Time completo de marketing odontológico</p>
-
-                <ul className="space-y-3 mb-8">
-                  {checklist.map((c) => (
-                    <li key={c} className="flex items-start gap-3">
-                      <Check className="w-5 h-5 text-accent mt-0.5 shrink-0" />
-                      <span className="text-foreground/85 text-sm sm:text-base">{c}</span>
-                    </li>
-                  ))}
-                </ul>
-
-                <p className="text-[8px] sm:text-[10px] leading-snug text-red-600 mb-5 sm:mb-6">
-                  ​
-                </p>
-
-                <Button
-                  size="lg"
-                  onClick={handlePlanCTA}
-                  className="w-full gradient-cta text-white border-0 shadow-ignition py-6 text-base font-semibold rounded-full"
-                >
-                  <MessageCircle className="w-5 h-5 mr-1" />
-                  Quero começar agora
-                </Button>
-              </div>
+            <div className="flex justify-end">
+              <img
+                src={advisoryImg.url}
+                alt="Advisory & Consulting Drastikos"
+                loading="lazy"
+                className="w-full max-w-[860px] h-auto rounded-xl lg:rounded-2xl shadow-lg object-cover"
+              />
             </div>
           </div>
         </div>
@@ -405,53 +231,38 @@ const Dentistas = () => {
       <WaveDivider color="hsl(var(--background))" />
 
       {/* ===== PROVA SOCIAL ===== */}
-      <section className="py-8 sm:py-24 bg-background">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
-              Quem já transformou
+      <section className="py-8 sm:py-16 lg:py-24 bg-background">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
+          <div className="text-center mb-6 sm:mb-12 lg:mb-16 px-2">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
+              Quem já cresceu
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight max-w-3xl mx-auto">
+            <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground max-w-3xl mx-auto lg:leading-tight">
               Dentistas que pararam de depender de convênio.
             </h2>
           </div>
-          {/* Mobile: carrossel horizontal */}
-          <div className="md:hidden -mx-4 px-4 overflow-x-auto snap-x snap-mandatory scrollbar-hide">
-            <div className="flex gap-3 pb-2">
-              {depoimentos.map((d) => (
-                <div
-                  key={d.name}
-                  className="snap-center shrink-0 w-[82vw] bg-card border border-border rounded-xl p-5 flex flex-col"
-                >
-                  <div className="flex gap-0.5 mb-2 text-yellow-500 text-sm" aria-hidden>
-                    {"★★★★★".split("").map((s, i) => <span key={i}>{s}</span>)}
+          <div className="flex md:hidden gap-3 overflow-x-auto snap-x snap-mandatory pb-4 -mx-4 px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {depoimentos.map((d) => (
+              <div key={d.name} className="bg-card border border-border rounded-xl p-5 flex flex-col shrink-0 w-[82%] snap-center">
+                <span className="font-serif text-4xl text-accent leading-none mb-1" aria-hidden>“</span>
+                <p className="italic text-foreground/85 text-[14px] leading-relaxed mb-4 flex-1">{d.quote}</p>
+                <div className="flex items-center gap-2.5 pt-3 border-t border-border">
+                  <div className="w-9 h-9 rounded-full gradient-cta text-white font-bold flex items-center justify-center text-sm">
+                    {d.initial}
                   </div>
-                  <p className="italic text-foreground/85 text-[14px] leading-relaxed mb-4 flex-1">"{d.quote}"</p>
-                  <div className="flex items-center gap-3 pt-3 border-t border-border">
-                    <div className="w-9 h-9 rounded-full gradient-cta text-white text-sm font-bold flex items-center justify-center">
-                      {d.initial}
-                    </div>
-                    <div>
-                      <p className="font-semibold text-foreground text-[13px]">{d.name}</p>
-                      <p className="text-[11px] text-muted-foreground">{d.area}</p>
-                    </div>
+                  <div>
+                    <p className="font-semibold text-foreground text-[13px] leading-tight">{d.name}</p>
+                    <p className="text-[11px] text-muted-foreground">{d.area}</p>
                   </div>
                 </div>
-              ))}
-            </div>
+              </div>
+            ))}
           </div>
-
-          {/* Desktop/tablet: grid */}
           <div className="hidden md:grid md:grid-cols-3 gap-6 sm:gap-8">
             {depoimentos.map((d) => (
-              <div
-                key={d.name}
-                className="bg-card border border-border rounded-2xl p-7 sm:p-8 hover:shadow-card transition-all duration-300 flex flex-col"
-              >
-                <div className="flex gap-1 mb-3 text-yellow-500" aria-hidden>
-                  {"★★★★★".split("").map((s, i) => <span key={i}>{s}</span>)}
-                </div>
-                <p className="italic text-foreground/85 leading-relaxed mb-6 flex-1">"{d.quote}"</p>
+              <div key={d.name} className="bg-card border border-border rounded-2xl p-7 sm:p-8 hover:shadow-card transition-all duration-300 flex flex-col">
+                <span className="font-serif text-6xl text-accent leading-none mb-2" aria-hidden>“</span>
+                <p className="italic text-foreground/85 leading-relaxed mb-6 flex-1">{d.quote}</p>
                 <div className="flex items-center gap-3 pt-4 border-t border-border">
                   <div className="w-11 h-11 rounded-full gradient-cta text-white font-bold flex items-center justify-center">
                     {d.initial}
@@ -467,68 +278,116 @@ const Dentistas = () => {
         </div>
       </section>
 
-      {/* ===== TABELA COMPARATIVA ===== */}
-      <section className="py-8 sm:py-24 bg-muted">
-        <div className="container mx-auto px-6 sm:px-8 max-w-5xl">
-          <div className="text-center mb-12 sm:mb-16">
-            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent mb-3">
-              Por que a Drastikos?
-            </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight mb-4">
-              Clínica comum vs. clínica de referência.
-            </h2>
-            <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto">
-              A diferença entre lotar a agenda com qualquer paciente e atrair quem realmente valoriza o seu trabalho.
-            </p>
+      {/* ===== AUTOMAÇÕES DRASTIKOS T.I ===== */}
+      <section className="py-14 sm:py-24 lg:py-32 bg-muted">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
+
+          <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-16 items-center mb-16 sm:mb-24">
+            <div className="relative order-2 lg:order-1">
+              <div className="absolute -inset-4 sm:-inset-6 bg-gradient-to-br from-accent/20 via-transparent to-primary/10 blur-2xl rounded-3xl" aria-hidden />
+              <div className="relative overflow-hidden rounded-2xl border border-border/60 shadow-2xl">
+                <OptimizedImage
+                  src={automacoesTI}
+                  alt="Automação e inteligência artificial integrando a operação do consultório odontológico"
+                  placeholderColor="hsl(220 40% 8%)"
+                  className="w-full h-auto object-cover aspect-square"
+                  containerClassName="w-full"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent pointer-events-none" />
+              </div>
+              <div className="hidden sm:flex absolute -bottom-6 -right-4 lg:-right-8 bg-card border border-border rounded-2xl shadow-xl px-5 py-4 items-center gap-3 max-w-[260px]">
+                <div className="w-10 h-10 rounded-xl gradient-cta flex items-center justify-center shrink-0">
+                  <Check className="w-5 h-5 text-white" />
+                </div>
+                <div>
+                  <p className="text-[11px] uppercase tracking-widest text-muted-foreground">Implementação</p>
+                  <p className="text-sm font-semibold text-foreground leading-tight">Sob medida, sem travar a operação</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="order-1 lg:order-2">
+              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-4">
+                Automações Drastikos · T.I
+              </span>
+              <h2 className="text-[28px] leading-tight sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
+                Pare de apagar incêndio na operação. <span className="text-accent">Automatize.</span>
+              </h2>
+              <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed mb-5">
+                Você passou anos aprimorando sua técnica. Construiu reputação, conquistou pacientes, estruturou um negócio. Mesmo assim, boa parte do seu dia ainda é consumida por agendamentos manuais, cobranças em aberto, lembretes que ninguém enviou e documentos que alguém precisa assinar.
+              </p>
+              <p className="text-[15px] sm:text-base lg:text-lg text-foreground font-semibold mb-5">
+                Isso não é falta de organização. É falta de tecnologia certa.
+              </p>
+              <p className="text-[14px] sm:text-base text-muted-foreground leading-relaxed">
+                A Drastikos implementa automações sob medida para consultórios que querem voltar a focar no que gera resultado: atender bem, crescer com consistência e ter controle real do negócio — sem departamento de T.I interno, sem contratos complexos e sem treinamentos intermináveis.
+              </p>
+            </div>
           </div>
 
-          {/* Mobile: lista de cards */}
-          <div className="md:hidden space-y-2.5">
-            {comparativo.map(([crit, sem, com]) => (
-              <div key={crit} className="bg-card rounded-xl border border-border p-4">
-                <p className="text-[11px] font-semibold uppercase tracking-widest text-muted-foreground mb-2">{crit}</p>
-                <div className="grid grid-cols-2 gap-2">
-                  <div className="bg-destructive/5 rounded-lg p-2.5">
-                    <p className="text-[10px] font-semibold uppercase text-destructive mb-1">Sem</p>
-                    <p className="text-[12px] text-destructive/90 leading-snug">{sem}</p>
-                  </div>
-                  <div className="bg-accent/5 rounded-lg p-2.5">
-                    <p className="text-[10px] font-semibold uppercase text-accent mb-1">Drastikos</p>
-                    <p className="text-[12px] text-accent leading-snug font-medium">{com}</p>
-                  </div>
-                </div>
+          <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-px bg-border/60 border border-border/60 rounded-2xl overflow-hidden mb-16 sm:mb-24">
+            {[
+              { stat: "55%", label: "dos profissionais já usam IA na rotina diária" },
+              { stat: "30%", label: "do tempo de trabalho é gasto em tarefas automatizáveis" },
+              { stat: "3×", label: "mais produtividade média após implementação" },
+            ].map((s) => (
+              <div key={s.stat} className="bg-card p-8 sm:p-10 text-center">
+                <div className="text-5xl sm:text-6xl font-bold gradient-text mb-3 leading-none">{s.stat}</div>
+                <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed max-w-[220px] mx-auto">{s.label}</p>
               </div>
             ))}
           </div>
 
-          {/* Desktop/tablet: tabela */}
-          <div className="hidden md:block bg-card rounded-2xl border border-border overflow-hidden shadow-card">
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm sm:text-base">
-                <thead>
-                  <tr className="border-b border-border bg-background">
-                    <th className="text-left p-4 sm:p-5 font-bold text-foreground">Critério</th>
-                    <th className="text-left p-4 sm:p-5 font-bold text-destructive">Sem estratégia</th>
-                    <th className="text-left p-4 sm:p-5 font-bold text-accent">Com Drastikos</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {comparativo.map(([crit, sem, com], i) => (
-                    <tr key={crit} className={i % 2 === 0 ? "bg-card" : "bg-background/50"}>
-                      <td className="p-4 sm:p-5 font-semibold text-foreground border-b border-border">{crit}</td>
-                      <td className="p-4 sm:p-5 text-destructive/90 bg-destructive/5 border-b border-border">{sem}</td>
-                      <td className="p-4 sm:p-5 text-accent bg-accent/5 border-b border-border font-medium">{com}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
+          <div className="max-w-6xl mx-auto mb-16 sm:mb-24">
+            <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">
+                Escopo
+              </span>
+              <h3 className="text-[22px] sm:text-3xl lg:text-4xl font-bold text-foreground leading-tight">
+                O que automatizamos
+              </h3>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border/60 border border-border/60 rounded-2xl overflow-hidden">
+              {[
+                { title: "Atendimento e agendamento", text: "Confirmações automáticas, lembretes por WhatsApp, reagendamentos sem intervenção humana e triagem de novos pacientes antes do primeiro contato." },
+                { title: "Cobrança e financeiro", text: "Régua de cobrança automatizada, emissão de boletos e notas fiscais, alertas de inadimplência e relatórios de fluxo de caixa sem planilha manual." },
+                { title: "Comunicação e relacionamento", text: "Sequências automáticas de pós-atendimento, pesquisas de satisfação, reativação de pacientes inativos e nutrição de leads que ainda não fecharam." },
+                { title: "Documentos e contratos", text: "Geração automática de contratos, termos de consentimento e prontuários — preenchidos e assinados pelo próprio paciente antes da consulta." },
+                { title: "Gestão e indicadores", text: "Dashboards em tempo real com os números que importam: taxa de retorno, ticket médio, no-show, conversão de novos contatos e rentabilidade por procedimento." },
+                { title: "Integrações sob medida", text: "Conectamos as ferramentas que você já usa — software odontológico, agenda, WhatsApp, e-mail e ERP — em um único fluxo sem retrabalho." },
+              ].map((item) => (
+                <div key={item.title} className="bg-card p-7 sm:p-8 hover:bg-card/80 transition-colors duration-300">
+                  <div className="w-10 h-10 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center mb-5">
+                    <Check className="w-5 h-5 text-accent" />
+                  </div>
+                  <h4 className="font-bold text-foreground text-[16px] sm:text-lg mb-2">{item.title}</h4>
+                  <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed">{item.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="max-w-3xl mx-auto text-center">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">
+              Diferencial
+            </span>
+            <h3 className="text-[22px] sm:text-3xl lg:text-4xl font-bold text-foreground mb-6 leading-tight">
+              Por que a Drastikos?
+            </h3>
+            <div className="space-y-5 text-[15px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
+              <p>
+                Não somos uma empresa de software. Somos especialistas em entender a rotina do seu consultório e construir automações que realmente funcionam no dia a dia — integradas às ferramentas que você já usa, implementadas sem travar a operação e com suporte próximo em cada etapa.
+              </p>
+              <p className="text-foreground font-semibold">
+                Se a sua equipe ainda resolve manualmente o que poderia ser automático — é hora de mudar isso.
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ===== CTA FINAL — bg image ===== */}
-      <section className="relative py-10 sm:py-28 overflow-hidden">
+      {/* ===== CTA FINAL ===== */}
+      <section className="relative py-10 sm:py-20 lg:py-28 overflow-hidden">
         <div className="absolute inset-0">
           <OptimizedImage
             src={imgAutoridade}
@@ -540,42 +399,42 @@ const Dentistas = () => {
           <div className="absolute inset-0 bg-gradient-to-br from-foreground/95 via-foreground/85 to-accent/70" />
         </div>
 
-        <div className="container mx-auto px-6 sm:px-8 relative z-10 text-center max-w-3xl">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-5">
+        <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10 text-center">
+          <h2 className="text-[24px] leading-snug sm:text-3xl lg:text-5xl font-bold text-white lg:leading-tight mb-3 sm:mb-5">
             Pronto para encher a agenda de <span className="text-accent">pacientes que investem no sorriso?</span>
           </h2>
-          <p className="text-base sm:text-lg text-white/80 mb-10 max-w-2xl mx-auto">
-            Fale agora com um especialista Drastikos e receba um diagnóstico gratuito da sua clínica.
+          <p className="text-[14px] sm:text-base lg:text-lg text-white/80 mb-6 sm:mb-10 max-w-2xl mx-auto">
+            Fale agora com um estrategista Drastikos e receba um diagnóstico gratuito da sua clínica.
           </p>
           <Button
             size="lg"
             onClick={handleFinalCTA}
-            className="bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 shadow-ignition px-8 sm:px-10 py-6 sm:py-7 text-base sm:text-lg font-semibold rounded-full group"
+            className="bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 shadow-ignition px-6 sm:px-10 py-5 sm:py-7 text-[15px] sm:text-lg font-semibold rounded-full group"
           >
-            <MessageCircle className="w-6 h-6 mr-2" />
-            Falar com especialista agora
-            <ArrowRight className="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform" />
+            <MessageCircle className="w-5 h-5 sm:w-6 sm:h-6 mr-2" />
+            Falar com estrategista agora
+            <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 ml-1 group-hover:translate-x-1 transition-transform" />
           </Button>
-          <p className="text-sm text-white/75 mt-6">
+          <p className="text-[12px] sm:text-sm text-white/75 mt-4 sm:mt-6">
             Diagnóstico e orçamento gratuito · Resposta em minutos
           </p>
         </div>
       </section>
 
       {/* ===== FOOTER ===== */}
-      <footer className="bg-foreground text-white py-6 sm:py-16">
-        <div className="container mx-auto px-6 sm:px-8 max-w-6xl">
-          <div className="grid md:grid-cols-2 gap-8 items-center">
+      <footer className="bg-foreground text-white py-6 sm:py-16 pb-24 lg:pb-16">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
+          <div className="grid md:grid-cols-2 gap-6 sm:gap-8 items-center">
             <div>
-              <img src={logoWhite} alt="Drastikos" className="h-10 mb-4" />
-              <p className="text-sm text-white/75 leading-relaxed">
+              <img src={logoWhite} alt="Drastikos" className="h-9 sm:h-10 mb-3 sm:mb-4" />
+              <p className="text-[12px] sm:text-sm text-white/75 leading-relaxed">
                 Av. Brig. Luís Antônio, 2367 Sala 911 · Jardim Paulista · SP
                 <br />
                 CNPJ: 62.322.124/0001-40
               </p>
             </div>
             <div className="md:text-right">
-              <p className="text-accent font-semibold text-sm sm:text-base">
+              <p className="text-accent font-semibold text-[13px] sm:text-base">
                 Marketing odontológico ético · CFO validado
               </p>
             </div>
@@ -583,13 +442,13 @@ const Dentistas = () => {
         </div>
       </footer>
 
-      {/* Sticky CTA — apenas mobile */}
-      <div className="lg:hidden fixed bottom-0 inset-x-0 z-40 px-4 pb-4 pt-3 bg-gradient-to-t from-background via-background/95 to-transparent pointer-events-none">
+      {/* Sticky CTA mobile */}
+      <div className="lg:hidden fixed bottom-0 left-0 right-0 z-40 px-4 pb-[max(env(safe-area-inset-bottom),12px)] pt-3 bg-gradient-to-t from-background via-background/95 to-transparent pointer-events-none">
         <Button
           onClick={handleFinalCTA}
-          className="w-full pointer-events-auto gradient-cta text-white border-0 shadow-ignition py-5 text-[15px] font-semibold rounded-full"
+          className="pointer-events-auto w-full bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 shadow-ignition py-5 text-[15px] font-semibold rounded-full"
         >
-          <MessageCircle className="w-4 h-4 mr-2" />
+          <MessageCircle className="w-5 h-5 mr-2" />
           Falar com Especialista
         </Button>
       </div>
