@@ -36,14 +36,6 @@ const depoimentos = [
   { quote: "Aumentei meus honorários, porque agora o cliente já chega me vendo como especialista. A qualidade dos casos mudou completamente.", name: "Dr. Carlos V.", area: "Direito Tributário · SP", initial: "C" },
 ];
 
-const comparativo = [
-  ["Origem dos clientes", "Só indicações e sorte", "Google, Instagram e Maps"],
-  ["Previsibilidade", "Oscila todo mês", "Fluxo constante de leads"],
-  ["Percepção de valor", "\"O advogado baratinho\"", "\"O especialista no meu problema\""],
-  ["Honorários", "Negociados pra baixo", "Pro-labore + êxito com autoridade"],
-  ["Conformidade OAB", "Medo de infringir", "100% dentro do Provimento 205/21"],
-  ["Custo de marketing", "Não faz ou gasta errado", "Time completo por ​ "],
-];
 
 // Wave divider SVG
 const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?: boolean; color?: string }) => (
