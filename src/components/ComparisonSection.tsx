@@ -78,7 +78,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
       className={`w-full bg-white ${className}`}
       style={{ color: INK }}
     >
-      <div className="container mx-auto px-5 sm:px-8 lg:px-12 max-w-6xl py-16 sm:py-20 lg:py-28">
+      <div className="w-full px-4 sm:px-6 lg:px-12 py-16 sm:py-20 lg:py-28">
         {/* SEÇÃO 1 — Header + 4 pilares */}
         <header className="max-w-3xl mb-12 sm:mb-16">
           <span

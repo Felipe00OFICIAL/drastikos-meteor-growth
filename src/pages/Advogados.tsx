@@ -111,7 +111,7 @@ const Advogados = () => {
           <div className="absolute inset-0 bg-gradient-to-b from-foreground/80 via-foreground/70 to-foreground/90" />
         </div>
 
-        <div className="container mx-auto px-5 sm:px-6 lg:px-8 relative z-10 py-5 lg:py-24">
+        <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10 py-5 lg:py-24">
           <div className="grid lg:grid-cols-2 gap-5 lg:gap-10 items-center">
             {/* Left text */}
             <div className="text-background">
@@ -277,7 +277,7 @@ const Advogados = () => {
 
       {/* ===== PROVA SOCIAL ===== */}
       <section className="py-8 sm:py-16 lg:py-24 bg-background">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
           <div className="text-center mb-6 sm:mb-12 lg:mb-16 px-2">
             <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
               Quem já escalonou
@@ -344,7 +344,7 @@ const Advogados = () => {
           <div className="absolute inset-0 bg-gradient-to-br from-foreground/95 via-foreground/85 to-accent/70" />
         </div>
 
-        <div className="container mx-auto px-5 sm:px-6 lg:px-8 relative z-10 text-center max-w-3xl">
+        <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10 text-center">
           <h2 className="text-[24px] leading-snug sm:text-3xl lg:text-5xl font-bold text-white lg:leading-tight mb-3 sm:mb-5">
             Pronto para ter <span className="text-accent">causas chegando todo dia?</span>
           </h2>
@@ -368,7 +368,7 @@ const Advogados = () => {
 
       {/* ===== FOOTER ===== */}
       <footer className="bg-foreground text-white py-6 sm:py-16 pb-24 lg:pb-16">
-        <div className="container mx-auto px-5 sm:px-6 lg:px-8 max-w-6xl">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
           <div className="grid md:grid-cols-2 gap-6 sm:gap-8 items-center">
             <div>
               <img src={logoWhite} alt="Drastikos" className="h-9 sm:h-10 mb-3 sm:mb-4" />

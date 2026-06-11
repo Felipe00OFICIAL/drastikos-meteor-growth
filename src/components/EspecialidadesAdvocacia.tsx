@@ -142,7 +142,7 @@ const EspecialidadesAdvocacia = () => {
       style={{ backgroundColor: CINZA_BG }}
     >
       {/* Intro */}
-      <div className="container mx-auto px-5 sm:px-8 lg:px-12 max-w-6xl mb-10 sm:mb-14 lg:mb-20">
+      <div className="w-full px-4 sm:px-6 lg:px-12 mb-10 sm:mb-14 lg:mb-20">
         <span
           className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
           style={{ color: DOURADO }}
@@ -175,7 +175,7 @@ const EspecialidadesAdvocacia = () => {
       </div>
 
       {/* Switcher */}
-      <div className="container mx-auto px-5 sm:px-8 lg:px-12 max-w-6xl">
+      <div className="w-full px-4 sm:px-6 lg:px-12">
         <div className="relative">
           {/* Arrows desktop */}
           <button
