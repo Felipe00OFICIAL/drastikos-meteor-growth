@@ -156,7 +156,7 @@ const EspecialidadesAdvocacia = () => {
           O cliente pesquisa no Google antes de procurar um advogado.
         </h2>
         <div
-          className="space-y-4 max-w-3xl"
+          className="space-y-4 text-center max-w-5xl mx-auto"
           style={{ color: TEXTO, fontSize: "clamp(15px, 1.1vw, 18px)", lineHeight: 1.8 }}
         >
           <p>
