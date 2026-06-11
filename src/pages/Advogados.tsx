@@ -203,14 +203,14 @@ const Advogados = () => {
       {/* ===== CONSULTORIA DRASTIKOS ===== */}
       <section id="consultoria" className="py-12 sm:py-16 lg:py-24 bg-muted scroll-mt-24">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
-          <div className="grid grid-cols-1 lg:grid-cols-[1.35fr_1fr] gap-8 sm:gap-10 lg:gap-24 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-8 sm:gap-10 lg:gap-24 items-center">
             {/* Texto — esquerda */}
             <div>
               <span className="inline-block text-[9px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
                 Consultoria Drastikos
               </span>
               <h2 className="text-[16px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight mb-3 sm:mb-5">
-                Você estudou anos para se tornar um excelente profissional. Mas ninguém te ensinou a gerir um negócio.
+                Você domina sua área. Mas ninguém te ensinou a gerir um negócio.
               </h2>
               <div className="space-y-3 sm:space-y-5 text-[12px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
                 <p>
@@ -228,7 +228,7 @@ const Advogados = () => {
                 src={advisoryImg.url}
                 alt="Advisory & Consulting Drastikos"
                 loading="lazy"
-                className="w-full max-w-[598px] h-auto rounded-xl lg:rounded-2xl shadow-lg object-cover"
+                className="w-full max-w-[688px] h-auto rounded-xl lg:rounded-2xl shadow-lg object-cover"
               />
             </div>
           </div>
