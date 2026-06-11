@@ -1,27 +1,17 @@
 import ComparisonSection from "@/components/ComparisonSection";
-import { useEffect, useRef } from "react";
 import { ArrowRight, Check, Scale, MessageCircle, ChevronDown } from "lucide-react";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
 import PromoPopup from "@/components/PromoPopup";
+import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
 import logoWhite from "@/assets/logo-white.png";
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
-import imgBiblioteca from "@/assets/advogados/cubos-juridico.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
-
-const dores = [
-  { icon: "📉", title: "Dependência de indicações", text: "Sua agenda oscila. Bons meses e meses no sufoco, sem previsibilidade de novos clientes." },
-  { icon: "💸", title: "Honorários abaixo do valor", text: "Sem autoridade digital, o cliente te vê como commodity e negocia o preço pra baixo." },
-  { icon: "🔇", title: "Invisível no Google", text: "Enquanto você estuda o processo, o concorrente está no topo das buscas captando seu cliente." },
-  { icon: "😰", title: "Medo de infringir a OAB", text: "Sem saber o que pode ou não, acaba não fazendo marketing algum — e ficando pra trás." },
-  { icon: "⏳", title: "Sem tempo para marketing", text: "Entre audiências, prazos e petições, não sobra tempo para cuidar da presença digital." },
-  { icon: "🎯", title: "Casos sem perfil ideal", text: "Aceita qualquer caso porque não atrai os clientes certos — e isso drena energia e tempo." },
-];
 
 const solucoes = [
   { n: "01", title: "Google Ads Jurídico", text: "Seus anúncios para quem busca ativamente \"advogado + [sua área]\" em SP. O cliente certo, na hora certa." },
@@ -70,73 +60,6 @@ const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?
   </div>
 );
 
-// Editorial section with photo + text alternating
-const EditorialSection = ({
-  image,
-  alt,
-  eyebrow,
-  title,
-  text,
-  bullets,
-  reverse = false,
-}: {
-  image: string;
-  alt: string;
-  eyebrow: string;
-  title: string;
-  text: string;
-  bullets: string[];
-  reverse?: boolean;
-}) => {
-  const ref = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const io = new IntersectionObserver(
-      (entries) => entries.forEach((e) => e.isIntersecting && el.classList.add("opacity-100", "translate-y-0")),
-      { threshold: 0.15 }
-    );
-    io.observe(el);
-    return () => io.disconnect();
-  }, []);
-  return (
-    <section className="py-6 sm:py-10 lg:py-24 bg-background">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
-        <div
-          ref={ref}
-          className={`grid lg:grid-cols-2 gap-5 sm:gap-8 lg:gap-16 items-center opacity-0 translate-y-6 transition-all duration-700 ${reverse ? "lg:[&>*:first-child]:order-2" : ""}`}
-        >
-          <div className="group relative rounded-xl lg:rounded-2xl overflow-hidden shadow-card">
-            <div className="aspect-[16/10] sm:aspect-[16/9] lg:aspect-[4/3] relative">
-              <OptimizedImage
-                src={image}
-                alt={alt}
-                placeholderColor="hsl(0 0% 90%)"
-                className="w-full h-full object-cover"
-                containerClassName="w-full h-full"
-              />
-            </div>
-          </div>
-          <div>
-            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
-              {eyebrow}
-            </span>
-            <h3 className="text-[22px] leading-snug sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4 lg:leading-tight">{title}</h3>
-            <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground mb-4 sm:mb-6 leading-relaxed">{text}</p>
-            <ul className="space-y-2 sm:space-y-3">
-              {bullets.map((b) => (
-                <li key={b} className="flex items-start gap-2.5 sm:gap-3">
-                  <Check className="w-4 h-4 sm:w-5 sm:h-5 text-accent mt-0.5 shrink-0" />
-                  <span className="text-[15px] sm:text-base text-foreground/80">{b}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-};
 
 const Advogados = () => {
   const handleHeroCTA = () => {
@@ -269,61 +192,8 @@ const Advogados = () => {
         </div>
       </section>
 
-      <WaveDivider />
+      <EspecialidadesAdvocacia />
 
-      {/* ===== DORES ===== */}
-      <section className="py-8 sm:py-16 lg:py-24 bg-background">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
-          <div className="text-center mb-7 sm:mb-12 lg:mb-16">
-            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
-              Você se identifica?
-            </span>
-            <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground max-w-3xl mx-auto lg:leading-tight">
-              O escritório que não aparece no Google, não existe.
-            </h2>
-          </div>
-          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5 lg:gap-6">
-            {dores.map((d) => (
-              <div
-                key={d.title}
-                className="bg-card border border-border rounded-xl lg:rounded-2xl p-3.5 sm:p-6 lg:p-7 hover:border-accent/50 hover:shadow-card transition-all duration-300"
-              >
-                <div className="text-2xl sm:text-3xl mb-2 sm:mb-4">{d.icon}</div>
-                <h3 className="text-[14px] sm:text-base lg:text-lg font-bold text-foreground mb-1.5 sm:mb-2 leading-snug">{d.title}</h3>
-                <p className="text-[12.5px] sm:text-sm text-muted-foreground leading-relaxed">{d.text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Editorial alternating sections with real photos */}
-      <EditorialSection
-        image={imgBiblioteca}
-        alt="Biblioteca jurídica"
-        eyebrow="Autoridade que converte"
-        title="Posicionamento que faz o cliente escolher você antes de comparar preço."
-        text="Cada peça de conteúdo é desenhada para mostrar sua expertise sem violar uma vírgula do Código de Ética. O resultado: clientes que chegam já te reconhecendo como especialista."
-        bullets={[
-          "Conteúdo revisado dentro do Provimento 205/21",
-          "Linha editorial alinhada à sua área de atuação",
-          "Tom profissional e humano, sem sensacionalismo",
-        ]}
-      />
-
-      <EditorialSection
-        image={imgReuniao}
-        alt="Reunião com cliente"
-        eyebrow="Captação previsível"
-        title="Pare de depender só de indicação. Tenha um fluxo diário de novos casos."
-        text="Combinamos Google Ads, SEO local e Google Meu Negócio para colocar você na frente de quem está procurando exatamente o serviço que você oferece — no momento da decisão."
-        bullets={[
-          "Anúncios segmentados por área e cidade",
-          "Otimização contínua do Google Meu Negócio",
-          "Funil de WhatsApp para qualificar antes da consulta",
-        ]}
-        reverse
-      />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
