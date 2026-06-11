@@ -121,16 +121,16 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
         </div>
 
         {/* SEÇÃO 2 — Comparação Estratégica */}
-        <div className="mb-12 sm:mb-14">
+        <div className="mb-6 sm:mb-7">
           <span
-            className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.22em] mb-3"
+            className="inline-block text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.22em] mb-2"
             style={{ color: GOLD }}
           >
             Comparação Estratégica
           </span>
           <h3
             className="font-serif font-semibold leading-tight"
-            style={{ color: INK, fontSize: "clamp(22px, 2.4vw, 32px)" }}
+            style={{ color: INK, fontSize: "clamp(18px, 2vw, 26px)" }}
           >
             Drastikos vs. Mercado Tradicional
           </h3>
@@ -145,13 +145,13 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
             <thead>
               <tr style={{ backgroundColor: "#FAFAFA" }}>
                 <th
-                  className="text-xs font-semibold uppercase tracking-[0.18em] py-5 px-6"
+                  className="text-[10px] font-semibold uppercase tracking-[0.18em] py-2.5 px-3"
                   style={{ color: MUTED, width: "32%" }}
                 >
                   Critério
                 </th>
                 <th
-                  className="text-sm font-semibold py-5 px-6 relative"
+                  className="text-[11px] font-semibold py-2.5 px-3 relative"
                   style={{
                     color: INK,
                     backgroundColor: "#FFFFFF",
@@ -161,16 +161,16 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                     boxShadow: "0 1px 2px rgba(0,0,0,0.04)",
                   }}
                 >
-                  <span className="inline-flex items-center gap-2">
+                  <span className="inline-flex items-center gap-1.5">
                     <span
-                      className="inline-block w-1.5 h-1.5 rounded-full"
+                      className="inline-block w-1 h-1 rounded-full"
                       style={{ backgroundColor: GOLD }}
                     />
                     Drastikos
                   </span>
                 </th>
                 <th
-                  className="text-sm font-semibold py-5 px-6"
+                  className="text-[11px] font-semibold py-2.5 px-3"
                   style={{ color: MUTED }}
                 >
                   Mercado Tradicional
