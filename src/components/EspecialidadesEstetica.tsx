@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
+import harmonizacaoAsset from "@/assets/estetica/harmonizacao-facial.png.asset.json";
 
 const WHATSAPP = "https://wa.me/5511965439284";
 const wa = (msg: string) => `${WHATSAPP}?text=${encodeURIComponent(msg)}`;
