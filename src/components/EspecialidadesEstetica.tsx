@@ -26,9 +26,8 @@ const especialidades: Especialidade[] = [
       'A cliente pesquisa "harmonização facial" no Instagram antes de pesquisar qualquer coisa no Google. Você aparece nos dois?',
     description:
       "Toxina botulínica, preenchimento com ácido hialurônico, bioestimuladores de colágeno, rinomodelação, lip flip — a harmonização facial é hoje a área da estética que mais cresce, mais fatura e mais atrai clientes dispostos a investir em resultado. O Brasil é o segundo país que mais realiza procedimentos estéticos no mundo — e a harmonização é o carro-chefe dessa demanda. A Drastikos entende que nessa área, a imagem é o currículo. A cliente não contrata diploma — ela contrata resultado, confiança e a sensação de que está em boas mãos. Construímos a sua presença digital para que quando ela pesquisar harmonização na sua cidade, o seu portfólio seja a primeira coisa que ela veja — e a que ela não consiga ignorar.",
-    image:
-      "https://images.unsplash.com/photo-1614859275348-9c0bbfc8c0a3?auto=format&fit=crop&w=1200&q=80",
-    alt: "Profissional aplicando procedimento de harmonização facial",
+    image: harmonizacaoAsset.url,
+    alt: "Rosto feminino com linhas de harmonização facial",
     ctaMsg: "Olá! Faço harmonização facial e quero atrair pacientes premium.",
   },
   {
