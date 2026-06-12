@@ -1,5 +1,5 @@
 import ComparisonSection from "@/components/ComparisonSection";
-import { ArrowRight, Check, Scale, MessageCircle, ChevronDown } from "lucide-react";
+import { ArrowRight, Check, Scale, MessageCircle, ChevronDown, CalendarCheck, Banknote, MessageSquare, FileText, BarChart3, Plug } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
