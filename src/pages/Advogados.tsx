@@ -408,16 +408,16 @@ const Advogados = () => {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border/60 border border-border/60 rounded-2xl overflow-hidden">
               {[
-                { title: "Atendimento e agendamento", text: "Confirmações automáticas, lembretes por WhatsApp, reagendamentos sem intervenção humana e triagem de novos clientes antes do primeiro contato." },
-                { title: "Cobrança e financeiro", text: "Régua de cobrança automatizada, emissão de boletos e notas fiscais, alertas de inadimplência e relatórios de fluxo de caixa sem planilha manual." },
-                { title: "Comunicação e relacionamento", text: "Sequências automáticas de pós-atendimento, pesquisas de satisfação, reativação de clientes inativos e nutrição de leads que ainda não fecharam." },
-                { title: "Documentos e contratos", text: "Geração automática de contratos, procurações e termos — preenchidos e assinados pelo próprio cliente antes da reunião." },
-                { title: "Gestão e indicadores", text: "Dashboards em tempo real com os números que importam: taxa de retorno, ticket médio, no-show, conversão de novos contatos e rentabilidade por área." },
-                { title: "Integrações sob medida", text: "Conectamos as ferramentas que você já usa — CRM, agenda, WhatsApp, e-mail e ERP — em um único fluxo sem retrabalho." },
+                { Icon: CalendarCheck, title: "Atendimento e agendamento", text: "Confirmações automáticas, lembretes por WhatsApp, reagendamentos sem intervenção humana e triagem de novos clientes antes do primeiro contato." },
+                { Icon: Banknote, title: "Cobrança e financeiro", text: "Régua de cobrança automatizada, emissão de boletos e notas fiscais, alertas de inadimplência e relatórios de fluxo de caixa sem planilha manual." },
+                { Icon: MessageSquare, title: "Comunicação e relacionamento", text: "Sequências automáticas de pós-atendimento, pesquisas de satisfação, reativação de clientes inativos e nutrição de leads que ainda não fecharam." },
+                { Icon: FileText, title: "Documentos e contratos", text: "Geração automática de contratos, procurações e termos — preenchidos e assinados pelo próprio cliente antes da reunião." },
+                { Icon: BarChart3, title: "Gestão e indicadores", text: "Dashboards em tempo real com os números que importam: taxa de retorno, ticket médio, no-show, conversão de novos contatos e rentabilidade por área." },
+                { Icon: Plug, title: "Integrações sob medida", text: "Conectamos as ferramentas que você já usa — CRM, agenda, WhatsApp, e-mail e ERP — em um único fluxo sem retrabalho." },
               ].map((item) => (
                 <div key={item.title} className="bg-card p-7 sm:p-8 hover:bg-card/80 transition-colors duration-300">
                   <div className="w-10 h-10 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center mb-5">
-                    <Check className="w-5 h-5 text-accent" />
+                    <item.Icon className="w-5 h-5 text-accent" strokeWidth={1.75} />
                   </div>
                   <h4 className="font-bold text-foreground text-[16px] sm:text-lg mb-2">{item.title}</h4>
                   <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed">{item.text}</p>
