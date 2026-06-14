@@ -3,6 +3,7 @@ import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
 import nossaHistoria from "@/assets/nossa-historia.jpg";
+import meteorTimeline from "@/assets/meteor-timeline.png";
 
 import { AuroraBackground } from "@/components/ui/aurora-background";
 
