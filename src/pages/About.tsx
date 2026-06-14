@@ -3,6 +3,7 @@ import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
 import nossaHistoria from "@/assets/nossa-historia.jpg";
+import nossaHistoriaIlustracao from "@/assets/nossa-historia-ilustracao.jpg";
 
 import { AuroraBackground } from "@/components/ui/aurora-background";
 
@@ -29,6 +30,16 @@ const About = () => {
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-6 sm:mb-10 text-foreground">
               Nossa História
             </h2>
+            <div className="max-w-4xl mx-auto mb-6 sm:mb-10">
+              <img
+                src={nossaHistoriaIlustracao}
+                alt="Ilustração da trajetória da Drastikos: meteoro central e órbita de marcos"
+                className="w-full h-auto"
+                loading="lazy"
+                width={1920}
+                height={1080}
+              />
+            </div>
             <div className="max-w-5xl mx-auto rounded-2xl overflow-hidden border border-border bg-white">
               <img
                 src={nossaHistoria}
