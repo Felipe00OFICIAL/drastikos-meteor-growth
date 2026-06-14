@@ -121,7 +121,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
         </div>
 
         {/* SEÇÃO 2 — Comparação Estratégica */}
-        <div className="mb-6 sm:mb-7">
+        <div className="mb-6 sm:mb-7 text-center">
           <span
             className="inline-block text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.22em] mb-2"
             style={{ color: GOLD }}
@@ -130,7 +130,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
           </span>
           <h3
             className="font-serif font-semibold leading-tight"
-            style={{ color: INK, fontSize: "clamp(18px, 2vw, 26px)" }}
+            style={{ color: INK, fontSize: "clamp(16px, 1.7vw, 22px)" }}
           >
             Drastikos vs. Mercado Tradicional
           </h3>
@@ -138,20 +138,20 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
 
         {/* Tabela — desktop / tablet */}
         <div
-          className="hidden md:block rounded-sm overflow-hidden border"
-          style={{ borderColor: LINE }}
+          className="hidden md:block rounded-sm overflow-hidden border mx-auto"
+          style={{ borderColor: LINE, maxWidth: "880px" }}
         >
-          <table className="w-full border-collapse text-left">
+          <table className="w-full border-collapse text-center">
             <thead>
               <tr style={{ backgroundColor: "#FAFAFA" }}>
                 <th
-                  className="text-[10px] font-semibold uppercase tracking-[0.18em] py-2.5 px-3"
-                  style={{ color: MUTED, width: "32%" }}
+                  className="text-[10px] font-semibold uppercase tracking-[0.18em] py-2 px-2 text-center"
+                  style={{ color: MUTED, width: "28%" }}
                 >
                   Critério
                 </th>
                 <th
-                  className="text-[11px] font-semibold py-2.5 px-3 relative"
+                  className="text-[10px] font-semibold py-2 px-2 relative text-center"
                   style={{
                     color: INK,
                     backgroundColor: "#FFFFFF",
@@ -161,7 +161,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                     boxShadow: "0 1px 2px rgba(0,0,0,0.04)",
                   }}
                 >
-                  <span className="inline-flex items-center gap-1.5">
+                  <span className="inline-flex items-center justify-center gap-1.5">
                     <span
                       className="inline-block w-1 h-1 rounded-full"
                       style={{ backgroundColor: GOLD }}
@@ -170,7 +170,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                   </span>
                 </th>
                 <th
-                  className="text-[11px] font-semibold py-2.5 px-3"
+                  className="text-[10px] font-semibold py-2 px-2 text-center"
                   style={{ color: MUTED }}
                 >
                   Mercado Tradicional
