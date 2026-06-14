@@ -121,7 +121,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
         </div>
 
         {/* SEÇÃO 2 — Comparação Estratégica */}
-        <div className="mb-6 sm:mb-7">
+        <div className="mb-6 sm:mb-7 text-center">
           <span
             className="inline-block text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.22em] mb-2"
             style={{ color: GOLD }}
@@ -130,7 +130,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
           </span>
           <h3
             className="font-serif font-semibold leading-tight"
-            style={{ color: INK, fontSize: "clamp(18px, 2vw, 26px)" }}
+            style={{ color: INK, fontSize: "clamp(16px, 1.7vw, 22px)" }}
           >
             Drastikos vs. Mercado Tradicional
           </h3>
@@ -138,20 +138,20 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
 
         {/* Tabela — desktop / tablet */}
         <div
-          className="hidden md:block rounded-sm overflow-hidden border"
-          style={{ borderColor: LINE }}
+          className="hidden md:block rounded-sm overflow-hidden border mx-auto"
+          style={{ borderColor: LINE, maxWidth: "880px" }}
         >
-          <table className="w-full border-collapse text-left">
+          <table className="w-full border-collapse text-center">
             <thead>
               <tr style={{ backgroundColor: "#FAFAFA" }}>
                 <th
-                  className="text-[10px] font-semibold uppercase tracking-[0.18em] py-2.5 px-3"
-                  style={{ color: MUTED, width: "32%" }}
+                  className="text-[10px] font-semibold uppercase tracking-[0.18em] py-2 px-2 text-center"
+                  style={{ color: MUTED, width: "28%" }}
                 >
                   Critério
                 </th>
                 <th
-                  className="text-[11px] font-semibold py-2.5 px-3 relative"
+                  className="text-[10px] font-semibold py-2 px-2 relative text-center"
                   style={{
                     color: INK,
                     backgroundColor: "#FFFFFF",
@@ -161,7 +161,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                     boxShadow: "0 1px 2px rgba(0,0,0,0.04)",
                   }}
                 >
-                  <span className="inline-flex items-center gap-1.5">
+                  <span className="inline-flex items-center justify-center gap-1.5">
                     <span
                       className="inline-block w-1 h-1 rounded-full"
                       style={{ backgroundColor: GOLD }}
@@ -170,7 +170,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                   </span>
                 </th>
                 <th
-                  className="text-[11px] font-semibold py-2.5 px-3"
+                  className="text-[10px] font-semibold py-2 px-2 text-center"
                   style={{ color: MUTED }}
                 >
                   Mercado Tradicional
@@ -183,16 +183,16 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                 const last = i === rows.length - 1;
                 return (
                   <tr key={r.criterio} style={{ borderTop: `1px solid ${LINE}` }}>
-                    <td className="py-2.5 px-3 align-top">
-                      <div className="flex items-start gap-2">
-                        <Icon className="w-3 h-3 mt-0.5 shrink-0" strokeWidth={1.5} style={{ color: GOLD }} />
-                        <span className="text-[11px] font-medium" style={{ color: INK }}>
+                    <td className="py-2 px-2 align-middle text-center">
+                      <div className="flex items-center justify-center gap-1.5">
+                        <Icon className="w-3 h-3 shrink-0" strokeWidth={1.5} style={{ color: GOLD }} />
+                        <span className="text-[10px] font-medium" style={{ color: INK }}>
                           {r.criterio}
                         </span>
                       </div>
                     </td>
                     <td
-                      className="py-2.5 px-3 align-top"
+                      className="py-2 px-2 align-middle text-center"
                       style={{
                         borderLeft: `1px solid ${GOLD}`,
                         borderRight: `1px solid ${GOLD}`,
@@ -201,29 +201,29 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                         boxShadow: last ? "0 2px 4px rgba(0,0,0,0.04)" : undefined,
                       }}
                     >
-                      <div className="flex items-start gap-2">
+                      <div className="flex items-center justify-center gap-1.5">
                         <span
-                          className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0 mt-0.5"
+                          className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0"
                           style={{ backgroundColor: GOLD }}
                           aria-hidden
                         >
                           <Check className="w-2 h-2 text-white" strokeWidth={3} />
                         </span>
-                        <span className="text-[11px] leading-relaxed" style={{ color: INK }}>
+                        <span className="text-[10px] leading-snug" style={{ color: INK }}>
                           {r.drastikos}
                         </span>
                       </div>
                     </td>
-                    <td className="py-2.5 px-3 align-top">
-                      <div className="flex items-start gap-2">
+                    <td className="py-2 px-2 align-middle text-center">
+                      <div className="flex items-center justify-center gap-1.5">
                         <span
-                          className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0 mt-0.5"
+                          className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0"
                           style={{ backgroundColor: RED }}
                           aria-hidden
                         >
                           <X className="w-2 h-2 text-white" strokeWidth={3} />
                         </span>
-                        <span className="text-[11px] leading-relaxed" style={{ color: MUTED }}>
+                        <span className="text-[10px] leading-snug" style={{ color: MUTED }}>
                           {r.mercado}
                         </span>
                       </div>
@@ -236,25 +236,25 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
         </div>
 
         {/* Cards — mobile */}
-        <div className="md:hidden space-y-3">
+        <div className="md:hidden space-y-3 mx-auto" style={{ maxWidth: "440px" }}>
           {rows.map((r) => {
             const Icon = r.icon;
             return (
               <article
                 key={r.criterio}
-                className="border bg-white p-3"
+                className="border bg-white p-3 text-center"
                 style={{ borderColor: LINE, borderTop: `2px solid ${GOLD}` }}
               >
-                <div className="flex items-center gap-2 mb-2 pb-2" style={{ borderBottom: `1px solid ${LINE}` }}>
+                <div className="flex items-center justify-center gap-2 mb-2 pb-2" style={{ borderBottom: `1px solid ${LINE}` }}>
                   <Icon className="w-3 h-3 shrink-0" strokeWidth={1.5} style={{ color: GOLD }} />
-                  <h4 className="text-[11px] font-semibold uppercase tracking-wider" style={{ color: INK }}>
+                  <h4 className="text-[10px] font-semibold uppercase tracking-wider" style={{ color: INK }}>
                     {r.criterio}
                   </h4>
                 </div>
                 <div className="space-y-2">
-                  <div className="flex items-start gap-2">
+                  <div className="flex flex-col items-center gap-1">
                     <span
-                      className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0 mt-0.5"
+                      className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0"
                       style={{ backgroundColor: GOLD }}
                       aria-hidden
                     >
@@ -264,14 +264,14 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                       <div className="text-[9px] font-semibold uppercase tracking-[0.16em] mb-0.5" style={{ color: GOLD }}>
                         Drastikos
                       </div>
-                      <p className="text-[11px] leading-relaxed" style={{ color: INK }}>
+                      <p className="text-[10px] leading-snug" style={{ color: INK }}>
                         {r.drastikos}
                       </p>
                     </div>
                   </div>
-                  <div className="flex items-start gap-2">
+                  <div className="flex flex-col items-center gap-1">
                     <span
-                      className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0 mt-0.5"
+                      className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0"
                       style={{ backgroundColor: RED }}
                       aria-hidden
                     >
@@ -281,7 +281,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                       <div className="text-[9px] font-semibold uppercase tracking-[0.16em] mb-0.5" style={{ color: MUTED }}>
                         Mercado Tradicional
                       </div>
-                      <p className="text-[11px] leading-relaxed" style={{ color: MUTED }}>
+                      <p className="text-[10px] leading-snug" style={{ color: MUTED }}>
                         {r.mercado}
                       </p>
                     </div>
