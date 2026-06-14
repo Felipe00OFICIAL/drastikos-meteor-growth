@@ -183,16 +183,16 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                 const last = i === rows.length - 1;
                 return (
                   <tr key={r.criterio} style={{ borderTop: `1px solid ${LINE}` }}>
-                    <td className="py-2.5 px-3 align-top">
-                      <div className="flex items-start gap-2">
-                        <Icon className="w-3 h-3 mt-0.5 shrink-0" strokeWidth={1.5} style={{ color: GOLD }} />
-                        <span className="text-[11px] font-medium" style={{ color: INK }}>
+                    <td className="py-2 px-2 align-middle text-center">
+                      <div className="flex items-center justify-center gap-1.5">
+                        <Icon className="w-3 h-3 shrink-0" strokeWidth={1.5} style={{ color: GOLD }} />
+                        <span className="text-[10px] font-medium" style={{ color: INK }}>
                           {r.criterio}
                         </span>
                       </div>
                     </td>
                     <td
-                      className="py-2.5 px-3 align-top"
+                      className="py-2 px-2 align-middle text-center"
                       style={{
                         borderLeft: `1px solid ${GOLD}`,
                         borderRight: `1px solid ${GOLD}`,
@@ -201,29 +201,29 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                         boxShadow: last ? "0 2px 4px rgba(0,0,0,0.04)" : undefined,
                       }}
                     >
-                      <div className="flex items-start gap-2">
+                      <div className="flex items-center justify-center gap-1.5">
                         <span
-                          className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0 mt-0.5"
+                          className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0"
                           style={{ backgroundColor: GOLD }}
                           aria-hidden
                         >
                           <Check className="w-2 h-2 text-white" strokeWidth={3} />
                         </span>
-                        <span className="text-[11px] leading-relaxed" style={{ color: INK }}>
+                        <span className="text-[10px] leading-snug" style={{ color: INK }}>
                           {r.drastikos}
                         </span>
                       </div>
                     </td>
-                    <td className="py-2.5 px-3 align-top">
-                      <div className="flex items-start gap-2">
+                    <td className="py-2 px-2 align-middle text-center">
+                      <div className="flex items-center justify-center gap-1.5">
                         <span
-                          className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0 mt-0.5"
+                          className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0"
                           style={{ backgroundColor: RED }}
                           aria-hidden
                         >
                           <X className="w-2 h-2 text-white" strokeWidth={3} />
                         </span>
-                        <span className="text-[11px] leading-relaxed" style={{ color: MUTED }}>
+                        <span className="text-[10px] leading-snug" style={{ color: MUTED }}>
                           {r.mercado}
                         </span>
                       </div>
