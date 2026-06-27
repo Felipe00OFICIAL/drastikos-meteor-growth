@@ -102,7 +102,7 @@ const HeroSection = () => {
                       <div className="flex mb-6">
                         <Button
                           size="lg"
-                          className="gradient-cta text-white border-0 px-8 py-4 text-base font-semibold"
+                          className="gradient-cta text-white border-0 px-6 py-3 text-sm sm:px-8 sm:py-4 sm:text-base font-semibold"
                           onClick={handleWhatsAppClick}
                         >
                           Quero atrair mais Clientes/Pacientes.
