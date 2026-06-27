@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
+import EspecialidadesIntroCard from "@/components/EspecialidadesIntroCard";
 
 import imgTrabalhista from "@/assets/advogados/especialidades/trabalhista.jpg";
 import imgCivel from "@/assets/advogados/especialidades/civel.jpg";
@@ -142,7 +143,7 @@ const EspecialidadesAdvocacia = () => {
       style={{ backgroundColor: CINZA_BG }}
     >
       {/* Intro */}
-      <div className="w-full px-4 sm:px-6 lg:px-12 mb-10 sm:mb-14 lg:mb-20">
+      <div className="hidden lg:block w-full px-4 sm:px-6 lg:px-12 mb-10 sm:mb-14 lg:mb-20">
         <span
           className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
           style={{ color: DOURADO }}
@@ -176,7 +177,7 @@ const EspecialidadesAdvocacia = () => {
 
       {/* Switcher */}
       <div className="w-full px-4 sm:px-6 lg:px-12">
-        <div className="relative">
+        <div className="relative flex flex-col lg:block">
           {/* Arrows desktop */}
           <button
             type="button"
@@ -197,9 +198,9 @@ const EspecialidadesAdvocacia = () => {
             <ChevronRight className="w-6 h-6" />
           </button>
 
-          <div className="grid lg:grid-cols-[40%_60%] gap-8 sm:gap-12 lg:gap-16 items-center">
+          <div className="contents lg:grid lg:grid-cols-[40%_60%] lg:gap-16 lg:items-center">
             {/* Image */}
-            <div className="flex justify-center lg:justify-start">
+            <div className="order-1 lg:order-none flex justify-center lg:justify-start">
               <div
                 className={`relative w-[250px] h-[250px] sm:w-[360px] sm:h-[360px] lg:w-[460px] lg:h-[460px] rounded-full overflow-hidden border transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}
                 style={{ borderColor: "rgba(0,0,0,0.08)" }}
@@ -216,7 +217,7 @@ const EspecialidadesAdvocacia = () => {
 
             {/* Content */}
             <div
-              className={`text-center lg:text-left transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}
+              className={`order-3 lg:order-none mt-8 lg:mt-0 text-center lg:text-left transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}
             >
               <span
                 className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
@@ -252,7 +253,7 @@ const EspecialidadesAdvocacia = () => {
         </div>
 
         {/* Bottom menu */}
-        <div className="mt-10 sm:mt-14 lg:mt-20 relative">
+        <div className="order-2 lg:order-none mt-8 lg:mt-20 relative">
           <div className="lg:hidden flex items-center gap-2 mb-3">
             <button
               type="button"
@@ -305,6 +306,25 @@ const EspecialidadesAdvocacia = () => {
         </div>
       </div>
 
+      <EspecialidadesIntroCard
+        badge="7 Especialidades de Advocacia"
+        badgeColor={DOURADO}
+        title="O cliente pesquisa no Google antes de procurar um advogado."
+        titleColor={VERDE}
+      >
+        <p>
+          Divórcio, inventário, revisão contratual, ação trabalhista, aposentadoria, defesa criminal — a necessidade
+          jurídica surge de forma urgente, mas a escolha do advogado acontece muito antes da primeira ligação. O
+          problema não é a falta de pessoas precisando de ajuda: é que a maioria dos escritórios ainda depende apenas
+          de indicação, enquanto os clientes pesquisam, comparam e decidem online.
+        </p>
+        <p>
+          A Drastikos entende que o advogado não precisa apenas de mais visibilidade — precisa ser encontrado pelas
+          pessoas certas, no momento exato em que elas procuram uma solução jurídica. Nós posicionamos o seu
+          escritório para atrair clientes que valorizam atendimento especializado, autoridade profissional e segurança
+          na tomada de decisão.
+        </p>
+      </EspecialidadesIntroCard>
     </section>
   );
 };

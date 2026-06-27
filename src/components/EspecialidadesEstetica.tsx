@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
+import EspecialidadesIntroCard from "@/components/EspecialidadesIntroCard";
 import harmonizacaoAsset from "@/assets/estetica/harmonizacao-facial.png.asset.json";
 
 const WHATSAPP = "https://wa.me/5511965439284";
@@ -145,7 +146,7 @@ const EspecialidadesEstetica = () => {
       className="w-full py-12 sm:py-16 lg:py-24 scroll-mt-24"
       style={{ backgroundColor: CINZA_BG }}
     >
-      <div className="w-full px-4 sm:px-6 lg:px-12 mb-10 sm:mb-14 lg:mb-20">
+      <div className="hidden lg:block w-full px-4 sm:px-6 lg:px-12 mb-10 sm:mb-14 lg:mb-20">
         <span
           className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
           style={{ color: TEAL_DARK }}
@@ -176,7 +177,7 @@ const EspecialidadesEstetica = () => {
       </div>
 
       <div className="w-full px-4 sm:px-6 lg:px-12">
-        <div className="relative">
+        <div className="relative flex flex-col lg:block">
           <button
             type="button"
             aria-label="Anterior"
@@ -196,8 +197,8 @@ const EspecialidadesEstetica = () => {
             <ChevronRight className="w-6 h-6" />
           </button>
 
-          <div className="grid lg:grid-cols-[40%_60%] gap-8 sm:gap-12 lg:gap-16 items-center">
-            <div className="flex justify-center lg:justify-start">
+          <div className="contents lg:grid lg:grid-cols-[40%_60%] lg:gap-16 lg:items-center">
+            <div className="order-1 lg:order-none flex justify-center lg:justify-start">
               <div
                 className={`relative w-[250px] h-[250px] sm:w-[360px] sm:h-[360px] lg:w-[460px] lg:h-[460px] rounded-full overflow-hidden border transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}
                 style={{ borderColor: "rgba(0,0,0,0.08)" }}
@@ -212,7 +213,7 @@ const EspecialidadesEstetica = () => {
               </div>
             </div>
 
-            <div className={`text-center lg:text-left transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}>
+            <div className={`order-3 lg:order-none mt-8 lg:mt-0 text-center lg:text-left transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}>
               <span
                 className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
                 style={{ color: TEAL_DARK }}
@@ -246,7 +247,7 @@ const EspecialidadesEstetica = () => {
           </div>
         </div>
 
-        <div className="mt-10 sm:mt-14 lg:mt-20 relative">
+        <div className="order-2 lg:order-none mt-8 lg:mt-20 relative">
           <div className="lg:hidden flex items-center gap-2 mb-3">
             <button
               type="button"
@@ -298,6 +299,23 @@ const EspecialidadesEstetica = () => {
           </div>
         </div>
       </div>
+      <EspecialidadesIntroCard
+        badge="7 Especialidades de Estética"
+        badgeColor={TEAL_DARK}
+        title="O Brasil é um dos maiores mercados de estética do mundo — mas isso não significa que os melhores profissionais sejam os mais encontrados."
+        titleColor={INK}
+      >
+        <p>
+          Harmonização facial, estética corporal, tricologia, drenagem pós-operatória, depilação a laser e
+          rejuvenescimento íntimo movimentam um mercado que cresce todos os anos. O desafio é que a concorrência
+          cresce na mesma velocidade, tornando cada vez mais difícil se destacar apenas pela técnica.
+        </p>
+        <p>
+          A Drastikos entende que a cliente pesquisa, compara e cria confiança antes mesmo do primeiro contato. Por
+          isso, posicionamos o seu espaço para atrair clientes que valorizam resultado, segurança e profissionalismo
+          — não apenas preço.
+        </p>
+      </EspecialidadesIntroCard>
     </section>
   );
 };

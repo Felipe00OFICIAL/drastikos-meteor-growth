@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
+import EspecialidadesIntroCard from "@/components/EspecialidadesIntroCard";
 
 import imgCardio from "@/assets/medicos/consultorio.webp";
 import imgPediatria from "@/assets/medicos/fidelizacao-pacientes.jpg";
@@ -140,7 +141,7 @@ const EspecialidadesMedicina = () => {
       style={{ backgroundColor: CINZA_BG }}
     >
       {/* Intro */}
-      <div className="w-full px-4 sm:px-6 lg:px-12 mb-10 sm:mb-14 lg:mb-20">
+      <div className="hidden lg:block w-full px-4 sm:px-6 lg:px-12 mb-10 sm:mb-14 lg:mb-20">
         <span
           className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
           style={{ color: DOURADO }}
@@ -172,7 +173,7 @@ const EspecialidadesMedicina = () => {
 
       {/* Switcher */}
       <div className="w-full px-4 sm:px-6 lg:px-12">
-        <div className="relative">
+        <div className="relative flex flex-col lg:block">
           <button
             type="button"
             aria-label="Anterior"
@@ -192,8 +193,8 @@ const EspecialidadesMedicina = () => {
             <ChevronRight className="w-6 h-6" />
           </button>
 
-          <div className="grid lg:grid-cols-[40%_60%] gap-8 sm:gap-12 lg:gap-16 items-center">
-            <div className="flex justify-center lg:justify-start">
+          <div className="contents lg:grid lg:grid-cols-[40%_60%] lg:gap-16 lg:items-center">
+            <div className="order-1 lg:order-none flex justify-center lg:justify-start">
               <div
                 className={`relative w-[250px] h-[250px] sm:w-[360px] sm:h-[360px] lg:w-[460px] lg:h-[460px] rounded-full overflow-hidden border transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}
                 style={{ borderColor: "rgba(0,0,0,0.08)" }}
@@ -208,7 +209,7 @@ const EspecialidadesMedicina = () => {
               </div>
             </div>
 
-            <div className={`text-center lg:text-left transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}>
+            <div className={`order-3 lg:order-none mt-8 lg:mt-0 text-center lg:text-left transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}>
               <span
                 className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
                 style={{ color: DOURADO }}
@@ -243,7 +244,7 @@ const EspecialidadesMedicina = () => {
         </div>
 
         {/* Bottom menu */}
-        <div className="mt-10 sm:mt-14 lg:mt-20 relative">
+        <div className="order-2 lg:order-none mt-8 lg:mt-20 relative">
           <div className="lg:hidden flex items-center gap-2 mb-3">
             <button
               type="button"
@@ -295,6 +296,23 @@ const EspecialidadesMedicina = () => {
           </div>
         </div>
       </div>
+      <EspecialidadesIntroCard
+        badge="7 Especialidades Médicas"
+        badgeColor={DOURADO}
+        title={'O seu paciente pesquisa "cardiologista perto de mim" antes de ligar para o seu consultório.'}
+        titleColor={VERDE}
+      >
+        <p>
+          HAS, FA, insuficiência cardíaca, check-up pré-operatório — a agenda do cardiologista nunca falta demanda.
+          O problema não é a falta de pacientes: é que a maioria deles vem pelo convênio, com tabela tabelada,
+          consulta cronometrada e repasse que não cobre o custo real do atendimento.
+        </p>
+        <p>
+          A Drastikos entende que o médico quer crescer no particular, sem depender do TUSS e das glosas que chegam
+          no fim do mês. Nós posicionamos o seu consultório para atrair pacientes que valorizam o tempo do
+          especialista — e que chegam já sabendo que o atendimento diferenciado tem um preço justo.
+        </p>
+      </EspecialidadesIntroCard>
     </section>
   );
 };
