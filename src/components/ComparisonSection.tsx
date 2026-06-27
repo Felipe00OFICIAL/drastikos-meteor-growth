@@ -103,7 +103,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
           </p>
         </header>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-[color:var(--line)] mb-20 sm:mb-24" style={{ ["--line" as any]: LINE }}>
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-[color:var(--line)] mb-20 sm:mb-24" style={{ ["--line" as any]: LINE }}>
           {pillars.map((p) => {
             const Icon = p.icon;
             return (
