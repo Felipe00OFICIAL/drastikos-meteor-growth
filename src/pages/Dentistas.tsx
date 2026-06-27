@@ -75,71 +75,16 @@ const Dentistas = () => {
         </div>
 
         <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10 py-5 lg:py-24">
-          <div className="grid lg:grid-cols-2 gap-5 lg:gap-10 items-center">
+          <div className="grid lg:grid-cols-1 gap-5 lg:gap-10 items-center">
             <div className="text-background">
               <div className="inline-flex items-center gap-1.5 px-3 py-1.5 lg:px-4 lg:py-2 rounded-full glass-dark text-white/80 text-[10px] lg:text-xs font-medium mb-4 lg:mb-6 uppercase tracking-widest">
                 <Smile className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" />
                 <span className="hidden sm:inline">Marketing Odontológico Ético · CFO</span>
                 <span className="sm:hidden">Ético · CFO</span>
               </div>
-              <h1 className="text-[30px] leading-[1.1] sm:text-5xl lg:text-6xl font-bold mb-3 lg:mb-5 text-white">
+              <h1 className="text-4xl leading-[1.05] sm:text-6xl lg:text-7xl xl:text-8xl font-bold mb-3 lg:mb-5 text-white">
                 Agenda cheia de pacientes que pagam para <span className="text-accent">sorrir.</span>
               </h1>
-              <p className="text-[15px] sm:text-base lg:text-lg text-white/75 max-w-xl mb-5 lg:mb-8 leading-relaxed">
-                Enquanto você atende, a Drastikos atrai pacientes de alto valor — 100% dentro do CFO.
-              </p>
-
-              <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-4">
-                <Button
-                  size="lg"
-                  onClick={handleHeroCTA}
-                  className="gradient-cta text-white border-0 shadow-ignition px-6 lg:px-8 py-5 lg:py-6 text-[15px] lg:text-base font-semibold rounded-full"
-                >
-                  <MessageCircle className="w-5 h-5 mr-1" />
-                  Quero atrair mais pacientes.
-                </Button>
-                <Button
-                  size="lg"
-                  variant="outline"
-                  onClick={scrollToSolution}
-                  className="bg-transparent border-white/30 text-white hover:bg-white/10 hover:text-white px-6 lg:px-8 py-5 lg:py-6 text-[15px] lg:text-base font-semibold rounded-full"
-                >
-                  Ver como funciona
-                  <ChevronDown className="w-5 h-5 ml-1" />
-                </Button>
-              </div>
-
-              <div className="lg:hidden grid grid-cols-3 gap-3 mt-6 pt-5 border-t border-white/10">
-                {[
-                  { stat: "4×", label: "mais consultas" },
-                  { stat: "​", label: " " },
-                  { stat: "30d", label: "p/ resultados" },
-                ].map((s) => (
-                  <div key={s.stat}>
-                    <div className="text-xl font-bold gradient-text leading-none">{s.stat}</div>
-                    <div className="text-[11px] text-white/75 mt-1 leading-tight">{s.label}</div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="hidden lg:block lg:justify-self-end w-full max-w-md">
-              <div className="glass-dark rounded-2xl p-6 sm:p-8 border border-white/10 shadow-glow">
-                <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-6 text-center">
-                  Resultados que entregamos
-                </p>
-                <div className="space-y-6">
-                  {[
-                    { stat: "4×", label: "aumento médio em consultas particulares" },
-                    { stat: "30d", label: "para os primeiros resultados aparecerem" },
-                  ].map((s) => (
-                    <div key={s.stat} className="flex items-baseline gap-4 pb-4 border-b border-white/10 last:border-0 last:pb-0">
-                      <span className="text-3xl sm:text-4xl font-bold gradient-text shrink-0">{s.stat}</span>
-                      <span className="text-sm text-white/70">{s.label}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
             </div>
           </div>
         </div>
