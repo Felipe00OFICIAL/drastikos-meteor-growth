@@ -4,7 +4,7 @@ import HeroSection from "@/components/HeroSection";
 import SocialProofSection from "@/components/SocialProofSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import WhatYouLookingFor from "@/components/WhatYouLookingFor";
-import SolutionsGrid from "@/components/SolutionsGrid";
+
 import ComparisonSection from "@/components/ComparisonSection";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
@@ -29,9 +29,6 @@ const Index = () => {
           </div>
           <TestimonialsCarousel />
           <ComparisonSection />
-          <div className="py-2 sm:py-4">
-            <SolutionsGrid />
-          </div>
           <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
         </main>
         <Footer />
