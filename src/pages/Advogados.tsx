@@ -199,7 +199,7 @@ const Advogados = () => {
             </div>
 
             {/* Imagem — direita */}
-            <div className="flex justify-end">
+            <div className="hidden lg:flex justify-end">
               <img
                 src={advisoryImg.url}
                 alt="Advisory & Consulting Drastikos"
