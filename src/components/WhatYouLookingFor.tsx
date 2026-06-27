@@ -57,9 +57,6 @@ const WhatYouLookingFor = () => {
     <section className="relative py-3 sm:py-7">
       <div className="container mx-auto px-3 sm:px-6 relative z-10">
         <div className="text-center mb-4 sm:mb-8">
-          <span className="inline-block px-3 py-1 sm:px-4 sm:py-2 rounded-full bg-foreground/10 text-accent text-[0.65rem] sm:text-sm font-medium mb-2 sm:mb-4 border border-accent/20">
-            Soluções Personalizadas
-          </span>
           <h2 className="text-xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-2 sm:mb-4 font-display flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-3">
             <span>Você procura mais</span>
             <span className="text-accent">Clientes ou Pacientes</span>
