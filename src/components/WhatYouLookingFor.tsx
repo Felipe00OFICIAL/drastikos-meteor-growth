@@ -1,4 +1,4 @@
-import { TrendingUp, Megaphone, ShoppingCart, Target } from "lucide-react";
+import { TrendingUp, Megaphone, User, Target } from "lucide-react";
 import { Link } from "react-router-dom";
 import vendasOnline from "@/assets/mais-clientes-pacientes-v2.png";
 import marketingImg from "@/assets/marketing-divulgacao.png";
@@ -67,7 +67,7 @@ const WhatYouLookingFor = () => {
           </h2>
         </div>
 
-        <Banner icon={<ShoppingCart className="w-6 h-6" />} title="Mais Clientes e" titleHighlight="Mais Pacientes" description="Funis de conversão otimizados para transformar visitantes em clientes. Estratégias comprovadas para maximizar seu faturamento online." image={vendasOnline} imageAlt="Vendas Online - E-commerce e produtos" imageLeft={false} />
+        <Banner icon={<User className="w-6 h-6" />} title="Mais Clientes e" titleHighlight="Mais Pacientes" description="Funis de conversão otimizados para transformar visitantes em clientes. Estratégias comprovadas para maximizar seu faturamento online." image={vendasOnline} imageAlt="Vendas Online - E-commerce e produtos" imageLeft={false} />
         <Banner icon={<Target className="w-6 h-6" />} title="Publicidade e" titleHighlight="Divulgação" description="Gestão de Tráfego Pago, Identidade Visual, Copywriting e Estratégias de Vendas. Posicione sua marca onde seu público está." image={marketingImg} imageAlt="Publicidade e Divulgação - Mídia e publicidade" imageLeft={true} />
         <Banner icon={<TrendingUp className="w-6 h-6" />} title="Ampliação de" titleHighlight="Visitas" description="Aumente o tráfego qualificado do seu site com estratégias de SEO e mídia paga. Mais visibilidade, mais oportunidades de negócio." image={visitasImg} imageAlt="Ampliação de Visitas - SEO e tráfego qualificado" imageLeft={false} />
         <Banner icon={<Megaphone className="w-6 h-6" />} title="Gerenciamento de" titleHighlight="Conteúdo" description="Conteúdo estratégico para redes sociais que engaja e converte sua audiência. Planejamento, criação e gestão completa das suas mídias." image={conteudoImg} imageAlt="Gerenciamento de Conteúdo - Redes sociais e mídia" imageLeft={true} />
