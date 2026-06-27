@@ -1,4 +1,4 @@
-import { useState, useEffect, ReactNode } from "react";
+import { useState, ReactNode } from "react";
 import { ChevronDown } from "lucide-react";
 
 type Props = {
@@ -11,16 +11,6 @@ type Props = {
 
 const EspecialidadesIntroCard = ({ badge, badgeColor, title, titleColor, children }: Props) => {
   const [open, setOpen] = useState(false);
-
-  useEffect(() => {
-    if (!open) return;
-    const startY = window.scrollY;
-    const onScroll = () => {
-      if (Math.abs(window.scrollY - startY) > 60) setOpen(false);
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, [open]);
 
   return (
     <div className="lg:hidden w-full px-4 sm:px-6 mt-10">
