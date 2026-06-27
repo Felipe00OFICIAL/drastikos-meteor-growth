@@ -134,6 +134,12 @@ const Advogados = () => {
               <span className="inline-block text-[9px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
                 Consultoria Drastikos
               </span>
+              <img
+                src={advisoryImg.url}
+                alt="Advisory & Consulting Drastikos"
+                loading="lazy"
+                className="lg:hidden w-full h-auto rounded-xl shadow-md object-cover mb-4"
+              />
               <h2 className="text-[16px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight mb-3 sm:mb-5">
                 Você domina sua área. Mas ninguém te ensinou a gerir um negócio.
               </h2>
