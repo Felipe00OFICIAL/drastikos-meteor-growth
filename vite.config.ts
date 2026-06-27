@@ -27,12 +27,9 @@ export default defineConfig(({ mode }) => ({
           'react-vendor': ['react', 'react-dom', 'react-router-dom'],
           'ui-vendor': [
             '@radix-ui/react-dialog',
-            '@radix-ui/react-dropdown-menu',
-            '@radix-ui/react-popover',
             '@radix-ui/react-tooltip',
             '@radix-ui/react-toast',
             '@radix-ui/react-accordion',
-            '@radix-ui/react-tabs',
           ],
           'motion-vendor': ['framer-motion'],
           'icons-vendor': ['lucide-react'],

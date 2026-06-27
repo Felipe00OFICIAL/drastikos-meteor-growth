@@ -94,13 +94,7 @@ const HeroSection = () => {
 
                       <h1 className={`font-bold text-white leading-[1.15] mb-4 font-display tracking-tight ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
                         <span className={`block text-2xl sm:text-3xl md:text-4xl lg:text-5xl ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
-                          Agência de Marketing Digital Drastikos:
-                        </span>
-                        <span
-                          className={`block text-white/80 text-base sm:text-lg md:text-xl lg:text-2xl mt-2 font-normal ${isMobile ? '[animation:none] [transition:none]' : ''}`}
-                          style={{ fontFamily: "'Montserrat', sans-serif" }}
-                        >
-                          Impactante como um Meteoro
+                          Marketing para Doutores:
                         </span>
                       </h1>
 
@@ -113,12 +107,6 @@ const HeroSection = () => {
                         >
                           Quero atrair mais clientes/pacientes.
                         </Button>
-                      </div>
-
-                      <div className="flex flex-wrap gap-x-4 gap-y-1 text-white/75 text-xs">
-                        <span className="whitespace-nowrap">✓Diagnóstico e orçamento gratuito</span>
-                        <span className="whitespace-nowrap">✓ Resposta em 24h</span>
-                        <span className="whitespace-nowrap">✓ +150 clientes ou pacientes</span>
                       </div>
                     </div>
                   </div>
