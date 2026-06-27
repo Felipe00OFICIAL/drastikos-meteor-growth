@@ -57,18 +57,8 @@ const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?
 
 
 const Advogados = () => {
-  const handleHeroCTA = () => {
-    window.open(waLink("Olá! Quero escalar meu escritório com a Drastikos."), "_blank");
-  };
-  const handlePlanCTA = () => {
-    window.open(waLink("Olá! Tenho interesse no plano de ​ para advogados."), "_blank");
-  };
   const handleFinalCTA = () => {
     window.open(waLink("Olá! Quero um diagnóstico gratuito para meu escritório."), "_blank");
-  };
-
-  const scrollToSolution = () => {
-    document.getElementById("solucao")?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (

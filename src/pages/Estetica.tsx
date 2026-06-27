@@ -32,9 +32,7 @@ const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?
 );
 
 const Estetica = () => {
-  const handleHeroCTA = () => window.open(waLink("Olá! Quero lotar minha clínica de estética com pacientes premium."), "_blank");
   const handleFinalCTA = () => window.open(waLink("Olá! Quero um diagnóstico gratuito para minha clínica de estética."), "_blank");
-  const scrollToSolution = () => document.getElementById("especialidades")?.scrollIntoView({ behavior: "smooth" });
 
   return (
     <main className="min-h-screen bg-background pb-20 md:pb-0">

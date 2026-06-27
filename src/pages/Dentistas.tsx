@@ -31,9 +31,7 @@ const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?
 );
 
 const Dentistas = () => {
-  const handleHeroCTA = () => window.open(waLink("Olá! Sou dentista e quero lotar minha agenda com a Drastikos."), "_blank");
   const handleFinalCTA = () => window.open(waLink("Olá! Quero um diagnóstico gratuito para minha clínica odontológica."), "_blank");
-  const scrollToSolution = () => document.getElementById("especialidades")?.scrollIntoView({ behavior: "smooth" });
 
   return (
     <main className="min-h-screen bg-background pb-20 md:pb-0">

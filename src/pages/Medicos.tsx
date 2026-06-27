@@ -32,9 +32,7 @@ const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?
 );
 
 const Medicos = () => {
-  const handleHeroCTA = () => window.open(waLink("Olá! Sou médico(a) e quero solicitar um diagnóstico gratuito da Drastikos."), "_blank");
   const handleFinalCTA = () => window.open(waLink("Olá! Quero falar com um estrategista Drastikos para meu consultório."), "_blank");
-  const scrollToSolution = () => document.getElementById("especialidades")?.scrollIntoView({ behavior: "smooth" });
 
   return (
     <main className="min-h-screen bg-background pb-20 md:pb-0">

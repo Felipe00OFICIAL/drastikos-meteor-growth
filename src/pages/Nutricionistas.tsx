@@ -32,9 +32,7 @@ const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?
 );
 
 const Nutricionistas = () => {
-  const handleHeroCTA = () => window.open(waLink("Olá! Sou nutricionista e quero lotar minha agenda com pacientes que valorizam acompanhamento."), "_blank");
   const handleFinalCTA = () => window.open(waLink("Olá! Quero um diagnóstico gratuito para meu consultório de nutrição."), "_blank");
-  const scrollToSolution = () => document.getElementById("especialidades")?.scrollIntoView({ behavior: "smooth" });
 
   return (
     <main className="min-h-screen bg-background pb-20 md:pb-0">
