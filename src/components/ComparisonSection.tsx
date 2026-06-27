@@ -292,30 +292,6 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
           })}
         </div>
 
-        {/* SEÇÃO 3 — Bloco horizontal */}
-        <div
-          className="mt-20 sm:mt-24 border p-8 sm:p-10 lg:p-12 flex flex-col lg:flex-row lg:items-center gap-8 lg:gap-12"
-          style={{ borderColor: LINE, borderLeft: `3px solid ${GOLD}` }}
-        >
-          <p
-            className="flex-1 font-serif leading-snug"
-            style={{ color: INK, fontSize: "clamp(18px, 1.5vw, 24px)" }}
-          >
-            A Drastikos foi criada para empresas e profissionais que desejam mais do que
-            presença digital. Desejam{" "}
-            <span style={{ color: GOLD }}>crescimento estruturado, segurança e autoridade</span>.
-          </p>
-          <a
-            href={WHATSAPP}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => (window as any).trackWhatsAppConversion?.()}
-            className="inline-flex items-center justify-center px-7 py-4 text-sm font-semibold uppercase tracking-[0.14em] bg-white transition-colors hover:bg-[#FFFBF1] shrink-0"
-            style={{ color: INK, border: `1.5px solid ${GOLD}` }}
-          >
-            Falar com um especialista
-          </a>
-        </div>
       </div>
     </section>
   );
