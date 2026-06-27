@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
+import EspecialidadesIntroCard from "@/components/EspecialidadesIntroCard";
 
 import imgOrto from "@/assets/dentistas/alinhador-invisivel.png";
 import imgImplante from "@/assets/dentistas/protocolos.jpg";
@@ -303,6 +304,24 @@ const EspecialidadesOdontologia = () => {
           </div>
         </div>
       </div>
+      <EspecialidadesIntroCard
+        badge="7 Especialidades Odontológicas"
+        badgeColor={DOURADO}
+        title="O maior número de especialistas do Brasil — e ainda assim, o paciente certo não encontra o seu consultório."
+        titleColor={VERDE}
+      >
+        <p>
+          Aparelho fixo, alinhador, contenção, retentor — o tratamento ortodôntico dura em média dois anos. É o tipo
+          de serviço que fideliza o paciente, gera indicação natural e tem o maior LTV da odontologia. O problema é
+          que a Ortodontia também é a especialidade com mais profissionais registrados no Brasil, e se destacar nesse
+          mar de opções exige muito mais do que um bom bracket.
+        </p>
+        <p>
+          A Drastikos entende que o dentista não precisa de mais volume — precisa dos pacientes certos: adultos que
+          querem alinhador, casos multidisciplinares com bom honorário e famílias que colocam os filhos e depois ficam
+          para se tratar também. Nós posicionamos o seu consultório para atrair exatamente esse perfil.
+        </p>
+      </EspecialidadesIntroCard>
     </section>
   );
 };

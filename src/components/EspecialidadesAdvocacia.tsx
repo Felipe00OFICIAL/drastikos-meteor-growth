@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
+import EspecialidadesIntroCard from "@/components/EspecialidadesIntroCard";
 
 import imgTrabalhista from "@/assets/advogados/especialidades/trabalhista.jpg";
 import imgCivel from "@/assets/advogados/especialidades/civel.jpg";
@@ -305,6 +306,25 @@ const EspecialidadesAdvocacia = () => {
         </div>
       </div>
 
+      <EspecialidadesIntroCard
+        badge="7 Especialidades de Advocacia"
+        badgeColor={DOURADO}
+        title="O cliente pesquisa no Google antes de procurar um advogado."
+        titleColor={VERDE}
+      >
+        <p>
+          Divórcio, inventário, revisão contratual, ação trabalhista, aposentadoria, defesa criminal — a necessidade
+          jurídica surge de forma urgente, mas a escolha do advogado acontece muito antes da primeira ligação. O
+          problema não é a falta de pessoas precisando de ajuda: é que a maioria dos escritórios ainda depende apenas
+          de indicação, enquanto os clientes pesquisam, comparam e decidem online.
+        </p>
+        <p>
+          A Drastikos entende que o advogado não precisa apenas de mais visibilidade — precisa ser encontrado pelas
+          pessoas certas, no momento exato em que elas procuram uma solução jurídica. Nós posicionamos o seu
+          escritório para atrair clientes que valorizam atendimento especializado, autoridade profissional e segurança
+          na tomada de decisão.
+        </p>
+      </EspecialidadesIntroCard>
     </section>
   );
 };

@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
+import EspecialidadesIntroCard from "@/components/EspecialidadesIntroCard";
 
 import imgCardio from "@/assets/medicos/consultorio.webp";
 import imgPediatria from "@/assets/medicos/fidelizacao-pacientes.jpg";
@@ -295,6 +296,23 @@ const EspecialidadesMedicina = () => {
           </div>
         </div>
       </div>
+      <EspecialidadesIntroCard
+        badge="7 Especialidades Médicas"
+        badgeColor={DOURADO}
+        title={'O seu paciente pesquisa "cardiologista perto de mim" antes de ligar para o seu consultório.'}
+        titleColor={VERDE}
+      >
+        <p>
+          HAS, FA, insuficiência cardíaca, check-up pré-operatório — a agenda do cardiologista nunca falta demanda.
+          O problema não é a falta de pacientes: é que a maioria deles vem pelo convênio, com tabela tabelada,
+          consulta cronometrada e repasse que não cobre o custo real do atendimento.
+        </p>
+        <p>
+          A Drastikos entende que o médico quer crescer no particular, sem depender do TUSS e das glosas que chegam
+          no fim do mês. Nós posicionamos o seu consultório para atrair pacientes que valorizam o tempo do
+          especialista — e que chegam já sabendo que o atendimento diferenciado tem um preço justo.
+        </p>
+      </EspecialidadesIntroCard>
     </section>
   );
 };

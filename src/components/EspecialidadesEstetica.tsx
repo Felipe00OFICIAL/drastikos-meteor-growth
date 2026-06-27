@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
+import EspecialidadesIntroCard from "@/components/EspecialidadesIntroCard";
 import harmonizacaoAsset from "@/assets/estetica/harmonizacao-facial.png.asset.json";
 
 const WHATSAPP = "https://wa.me/5511965439284";
@@ -298,6 +299,23 @@ const EspecialidadesEstetica = () => {
           </div>
         </div>
       </div>
+      <EspecialidadesIntroCard
+        badge="7 Especialidades de Estética"
+        badgeColor={TEAL_DARK}
+        title="O Brasil é um dos maiores mercados de estética do mundo — mas isso não significa que os melhores profissionais sejam os mais encontrados."
+        titleColor={INK}
+      >
+        <p>
+          Harmonização facial, estética corporal, tricologia, drenagem pós-operatória, depilação a laser e
+          rejuvenescimento íntimo movimentam um mercado que cresce todos os anos. O desafio é que a concorrência
+          cresce na mesma velocidade, tornando cada vez mais difícil se destacar apenas pela técnica.
+        </p>
+        <p>
+          A Drastikos entende que a cliente pesquisa, compara e cria confiança antes mesmo do primeiro contato. Por
+          isso, posicionamos o seu espaço para atrair clientes que valorizam resultado, segurança e profissionalismo
+          — não apenas preço.
+        </p>
+      </EspecialidadesIntroCard>
     </section>
   );
 };
