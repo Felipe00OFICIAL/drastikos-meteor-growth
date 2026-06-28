@@ -108,7 +108,7 @@ const HeroSection = () => {
                       </h1>
 
 
-                      <div className="flex mb-6">
+                      <div className="hidden md:flex mb-6">
                         <Button
                           size="lg"
                           className="gradient-cta text-white border-0 px-3 py-1.5 text-xs sm:px-6 sm:py-3 sm:text-sm md:px-8 md:py-4 md:text-base font-semibold"
@@ -119,6 +119,17 @@ const HeroSection = () => {
                       </div>
                     </div>
                   </div>
+                </div>
+
+                {/* Mobile CTA at bottom of hero */}
+                <div className="absolute bottom-4 left-0 right-0 flex justify-center z-20 md:hidden">
+                  <Button
+                    size="lg"
+                    className="gradient-cta text-white border-0 px-3 py-1.5 text-xs font-semibold"
+                    onClick={handleWhatsAppClick}
+                  >
+                    Quero atrair mais Clientes/Pacientes.
+                  </Button>
                 </div>
               </>
             ) : (
