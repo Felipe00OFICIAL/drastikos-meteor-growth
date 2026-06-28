@@ -113,7 +113,7 @@ const HeroSection = () => {
                           alt="Especialistas Drastikos: Advogado, Dentista, Médico, Esteticista e Nutricionista"
                           width={940}
                           height={580}
-                          className="mt-[5px] mb-[5px] mx-auto w-full max-w-full max-h-[calc(60vh-210px)] sm:max-h-[calc(75vh-210px)] md:max-h-[calc(85vh-210px)] object-contain drop-shadow-2xl"
+                          className="mt-[5px] mb-[5px] mx-auto w-[110vw] sm:w-full max-w-none max-h-[calc(60vh-254px)] sm:max-h-[calc(75vh-267px)] md:max-h-[calc(85vh-297px)] object-contain drop-shadow-2xl"
                           loading="eager"
                         />
                       </h1>
