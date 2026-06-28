@@ -95,27 +95,29 @@ const HeroSection = () => {
                 {/* Hero text overlay - left side */}
                 <div className="absolute inset-0 flex flex-col items-start pt-20 z-10 h-full">
                   <div className="container mx-auto px-6 sm:px-8 h-full">
-                    <div className="max-w-[700px] w-full flex flex-col flex-1 min-h-0">
+                    <div className="max-w-[980px] w-full flex flex-col flex-1 min-h-0">
                       <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-sm text-white text-xs font-medium mb-6">
                         <span className="w-2 h-2 rounded-full bg-accent flex-shrink-0" />
                         <span>Maior STARTUP de Marketing do Brasil</span>
                       </div>
 
-                      <h1 className={`font-bold text-white leading-[1.15] mb-4 font-display tracking-tight ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
+                      <h1 className={`w-full font-bold text-white leading-[1.15] mb-4 font-display tracking-tight ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
                         <span className={`block text-[clamp(1.125rem,4vw,3rem)] whitespace-nowrap ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
                           Marketing para Doutores:
                         </span>
-                        <span className="block text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 font-medium mt-2 whitespace-nowrap">
-                          Atraia 10x mais Clientes e Pacientes qualificados.
-                        </span>
-                        <img
-                          src={profissoesCards.url}
-                          alt="Especialistas Drastikos: Advogado, Dentista, Médico, Esteticista e Nutricionista"
-                          width={940}
-                          height={580}
-                          className="mt-[5px] mb-[5px] mx-auto w-[110vw] sm:w-full max-w-none max-h-[calc(60vh-254px)] sm:max-h-[calc(75vh-267px)] md:max-h-[calc(85vh-297px)] object-contain drop-shadow-2xl"
-                          loading="eager"
-                        />
+                        <div className="flex flex-col items-center text-center w-full">
+                          <span className="block text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 font-medium mt-2 whitespace-nowrap">
+                            Atraia 10x mais Clientes e Pacientes qualificados.
+                          </span>
+                          <img
+                            src={profissoesCards.url}
+                            alt="Especialistas Drastikos: Advogado, Dentista, Médico, Esteticista e Nutricionista"
+                            width={940}
+                            height={580}
+                            className="mt-[5px] mb-[5px] relative left-1/2 -translate-x-1/2 w-[154vw] sm:w-full max-w-none max-h-[calc(84vh-356px)] sm:max-h-[calc(105vh-374px)] md:max-h-[calc(119vh-416px)] object-contain drop-shadow-2xl"
+                            loading="eager"
+                          />
+                        </div>
                       </h1>
                     </div>
                   </div>
