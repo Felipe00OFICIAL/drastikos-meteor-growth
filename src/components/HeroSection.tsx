@@ -93,7 +93,7 @@ const HeroSection = () => {
                   loading="eager"
                 />
                 {/* Hero text overlay - left side */}
-                <div className="absolute inset-0 flex items-start pt-20 md:items-center z-10">
+                <div className="absolute inset-0 flex items-start pt-20 z-10">
                   <div className="container mx-auto px-6 sm:px-8">
                     <div className="max-w-xl pr-12 sm:pr-16 md:pr-0">
                       <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-sm text-white text-xs font-medium mb-6">
@@ -106,23 +106,12 @@ const HeroSection = () => {
                           Marketing para Doutores:
                         </span>
                       </h1>
-
-
-                      <div className="hidden md:flex mb-6">
-                        <Button
-                          size="lg"
-                          className="gradient-cta text-white border-0 px-3 py-1.5 text-xs sm:px-6 sm:py-3 sm:text-sm md:px-8 md:py-4 md:text-base font-semibold"
-                          onClick={handleWhatsAppClick}
-                        >
-                          Quero atrair mais Clientes/Pacientes.
-                        </Button>
-                      </div>
                     </div>
                   </div>
                 </div>
 
-                {/* Mobile CTA at bottom of hero */}
-                <div className="absolute bottom-4 left-0 right-0 flex justify-start pl-4 z-20 md:hidden">
+                {/* CTA at bottom of hero */}
+                <div className="absolute bottom-4 left-0 right-0 flex justify-start pl-4 z-20">
                   <Button
                     size="lg"
                     className="gradient-cta text-white border-0 px-3 py-1.5 text-xs font-semibold"
