@@ -84,6 +84,15 @@ const HeroSection = () => {
                 )}
                 {/* Dark overlay for text readability */}
                 <div className="absolute inset-0 bg-black/50" />
+                {/* Mobile bottom image */}
+                <img
+                  src={heroBottomMobile.url}
+                  alt="Imagem decorativa inferior"
+                  width={1024}
+                  height={1024}
+                  className="absolute bottom-0 left-0 right-0 w-full h-[35%] object-cover z-[5] block md:hidden"
+                  loading="eager"
+                />
                 {/* Hero text overlay - left side */}
                 <div className="absolute inset-0 flex items-center z-10">
                   <div className="container mx-auto px-6 sm:px-8">
@@ -103,7 +112,7 @@ const HeroSection = () => {
                       <div className="flex mb-6">
                         <Button
                           size="lg"
-                          className="gradient-cta text-white border-0 px-6 py-3 text-sm sm:px-8 sm:py-4 sm:text-base font-semibold"
+                          className="gradient-cta text-white border-0 px-3 py-1.5 text-xs sm:px-6 sm:py-3 sm:text-sm md:px-8 md:py-4 md:text-base font-semibold"
                           onClick={handleWhatsAppClick}
                         >
                           Quero atrair mais Clientes/Pacientes.
