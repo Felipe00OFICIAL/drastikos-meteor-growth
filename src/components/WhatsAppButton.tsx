@@ -10,11 +10,13 @@ declare global {
 
 
 const WhatsAppButton = () => {
-  const [showPopup, setShowPopup] = useState(true);
+  const [showPopup, setShowPopup] = useState(false);
 
   useEffect(() => {
     const dismissed = sessionStorage.getItem("wa_guide_popup_dismissed");
-    if (dismissed) setShowPopup(false);
+    if (dismissed) return;
+    const timer = setTimeout(() => setShowPopup(true), 10000);
+    return () => clearTimeout(timer);
   }, []);
 
   const closePopup = (e?: React.MouseEvent) => {
@@ -32,34 +34,33 @@ const WhatsAppButton = () => {
   };
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
-      {showPopup && (
-        <div
-          onClick={handleClick}
-          className="relative max-w-[260px] cursor-pointer rounded-2xl bg-white text-gray-900 p-4 pr-8 shadow-2xl animate-bounce"
-          style={{
-            animationDuration: "1.8s",
-            boxShadow: "0 10px 30px rgba(0,0,0,0.25)",
-          }}
-        >
-          <button
-            onClick={closePopup}
-            aria-label="Fechar"
-            className="absolute top-1.5 right-1.5 w-6 h-6 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200"
-          >
-            <X className="w-3.5 h-3.5 text-gray-600" />
-          </button>
-          <p className="text-xs sm:text-sm leading-snug">
-            Mande uma mensagem agora em nosso WhatsApp com a palavra{" "}
-            <strong>"Guia"</strong> e receba um Guia de Marketing completo
-            referente à sua profissão.
-          </p>
-          <span
-            className="absolute -bottom-2 right-6 w-4 h-4 bg-white rotate-45"
-            style={{ boxShadow: "2px 2px 4px rgba(0,0,0,0.05)" }}
-          />
-        </div>
-      )}
+    <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end">
+      <div className="relative flex flex-col items-end gap-3">
+        {showPopup && (
+          <div className="fixed inset-0 z-[9998] flex items-center justify-center p-4" onClick={closePopup}>
+            <div
+              onClick={(e) => e.stopPropagation()}
+              className="relative w-full max-w-[320px] sm:max-w-[380px] rounded-2xl bg-white text-gray-900 p-5 sm:p-6 text-center shadow-2xl animate-fade-in"
+              style={{
+                boxShadow: "0 25px 60px rgba(0,0,0,0.35)",
+              }}
+            >
+              <button
+                onClick={closePopup}
+                aria-label="Fechar"
+                className="absolute top-2.5 right-2.5 w-7 h-7 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200 transition-colors"
+              >
+                <X className="w-4 h-4 text-gray-600" />
+              </button>
+              <p className="text-sm sm:text-base leading-snug pr-2">
+                Mande uma mensagem agora em nosso WhatsApp com a palavra{" "}
+                <strong>"Guia"</strong> e receba um Guia de Marketing completo
+                referente à sua profissão.
+              </p>
+            </div>
+          </div>
+        )}
+      </div>
 
       <a
         href="tel:+5511965439284"
@@ -69,7 +70,7 @@ const WhatsAppButton = () => {
             window.gtag_report_conversion("tel:+5511965439284");
           }
         }}
-        className="bg-blue-600 text-white rounded-full p-4 shadow-lg hover:bg-blue-700 transition-colors flex items-center justify-center"
+        className="bg-blue-600 text-white rounded-full p-4 shadow-lg hover:bg-blue-700 transition-colors flex items-center justify-center mb-3"
         aria-label="Ligar agora"
       >
         <Phone className="w-6 h-6" />
@@ -87,3 +88,4 @@ const WhatsAppButton = () => {
 };
 
 export default WhatsAppButton;
+
