@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import { MessageCircle, Phone, X } from "lucide-react";
 import { openWhatsApp } from "@/lib/tracking";
 
@@ -7,7 +8,6 @@ declare global {
     gtag_report_conversion?: (url?: string) => boolean;
   }
 }
-
 
 const WhatsAppButton = () => {
   const [showPopup, setShowPopup] = useState(false);
@@ -35,12 +35,20 @@ const WhatsAppButton = () => {
 
   return (
     <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end">
-      <div className="relative flex flex-col items-end gap-3">
+      <AnimatePresence>
         {showPopup && (
-          <div className="fixed inset-0 z-[9998] flex items-center justify-center p-4" onClick={closePopup}>
+          <motion.div
+            key="wa-popup"
+            initial={{ opacity: 0, scale: 0.2, x: 140, y: 180 }}
+            animate={{ opacity: 1, scale: 1, x: 0, y: 0 }}
+            exit={{ opacity: 0, scale: 0.8, y: 40 }}
+            transition={{ type: "spring", stiffness: 180, damping: 18 }}
+            className="fixed inset-0 z-[9998] flex items-center justify-center p-4"
+            onClick={closePopup}
+          >
             <div
               onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-[320px] sm:max-w-[380px] rounded-2xl bg-white text-gray-900 p-5 sm:p-6 text-center shadow-2xl animate-fade-in"
+              className="relative w-full max-w-[320px] sm:max-w-[380px] rounded-2xl bg-white text-gray-900 p-5 sm:p-6 text-center shadow-2xl"
               style={{
                 boxShadow: "0 25px 60px rgba(0,0,0,0.35)",
               }}
@@ -58,9 +66,9 @@ const WhatsAppButton = () => {
                 referente à sua profissão.
               </p>
             </div>
-          </div>
+          </motion.div>
         )}
-      </div>
+      </AnimatePresence>
 
       <a
         href="tel:+5511965439284"
