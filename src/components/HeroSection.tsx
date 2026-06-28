@@ -104,7 +104,7 @@ const HeroSection = () => {
                         <span className={`block text-[clamp(1.125rem,4vw,3rem)] whitespace-nowrap ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
                           Marketing para Doutores:
                         </span>
-                        <span className="block text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 font-medium mt-2">
+                        <span className="block text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 font-medium mt-2 whitespace-nowrap">
                           Atraia 10x mais Clientes e Pacientes qualificados.
                         </span>
                       </h1>
