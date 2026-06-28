@@ -85,7 +85,7 @@ const HeroSection = () => {
                 <div className="absolute inset-0 bg-black/50" />
                 {/* Mobile bottom image */}
                 <img
-                  src={heroBottomMobile.url}
+                  src="/hero-bottom-mobile.png"
                   alt="Imagem decorativa inferior"
                   width={1024}
                   height={1024}
