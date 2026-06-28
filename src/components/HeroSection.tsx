@@ -122,7 +122,7 @@ const HeroSection = () => {
                 </div>
 
                 {/* Mobile CTA at bottom of hero */}
-                <div className="absolute bottom-4 left-0 right-0 flex justify-center z-20 md:hidden">
+                <div className="absolute bottom-4 left-0 right-0 flex justify-start pl-4 z-20 md:hidden">
                   <Button
                     size="lg"
                     className="gradient-cta text-white border-0 px-3 py-1.5 text-xs font-semibold"
