@@ -93,7 +93,7 @@ const HeroSection = () => {
                   loading="eager"
                 />
                 {/* Hero text overlay - left side */}
-                <div className="absolute inset-0 flex items-center z-10">
+                <div className="absolute inset-0 flex items-start pt-20 md:items-center z-10">
                   <div className="container mx-auto px-6 sm:px-8">
                     <div className="max-w-xl pr-12 sm:pr-16 md:pr-0">
                       <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-sm text-white text-xs font-medium mb-6">
