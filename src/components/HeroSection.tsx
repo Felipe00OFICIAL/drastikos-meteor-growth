@@ -93,9 +93,9 @@ const HeroSection = () => {
                   loading="eager"
                 />
                 {/* Hero text overlay - left side */}
-                <div className="absolute inset-0 flex items-start pt-20 z-10">
-                  <div className="container mx-auto px-6 sm:px-8">
-                    <div className="max-w-xl pr-12 sm:pr-16 md:pr-0">
+                <div className="absolute inset-0 flex flex-col items-start pt-20 z-10 h-full">
+                  <div className="container mx-auto px-6 sm:px-8 h-full">
+                    <div className="max-w-[700px] w-full flex flex-col flex-1 min-h-0">
                       <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-sm text-white text-xs font-medium mb-6">
                         <span className="w-2 h-2 rounded-full bg-accent flex-shrink-0" />
                         <span>Maior STARTUP de Marketing do Brasil</span>
@@ -111,9 +111,9 @@ const HeroSection = () => {
                         <img
                           src={profissoesCards.url}
                           alt="Especialistas Drastikos: Advogado, Dentista, Médico, Esteticista e Nutricionista"
-                          width={520}
-                          height={320}
-                          className="mt-4 mx-auto max-w-[550px] sm:max-w-[706px] md:max-w-[940px] w-full h-auto object-contain drop-shadow-2xl"
+                          width={940}
+                          height={580}
+                          className="mt-[5px] mb-[5px] mx-auto w-[110vw] sm:w-full max-w-none max-h-[calc(60vh-254px)] sm:max-h-[calc(75vh-267px)] md:max-h-[calc(85vh-297px)] object-contain drop-shadow-2xl"
                           loading="eager"
                         />
                       </h1>
