@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useIsMobile } from "@/hooks/use-mobile";
+import heroBottomMobile from "@/assets/hero-bottom-mobile.png.asset.json";
 
 const desktopSlides = [
   { type: "video" as const, src: "/videos/hero.mp4" },
