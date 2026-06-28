@@ -39,7 +39,7 @@ const WhatsAppButton = () => {
         {showPopup && (
           <motion.div
             key="wa-popup"
-            initial={{ opacity: 0, scale: 0.2, x: 140, y: 180 }}
+            initial={{ opacity: 0, scale: 0.15, x: 260, y: 320 }}
             animate={{ opacity: 1, scale: 1, x: 0, y: 0 }}
             exit={{ opacity: 0, scale: 0.8, y: 40 }}
             transition={{ type: "spring", stiffness: 180, damping: 18 }}
