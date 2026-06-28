@@ -102,7 +102,7 @@ const HeroSection = () => {
                       </div>
 
                       <h1 className={`font-bold text-white leading-[1.15] mb-4 font-display tracking-tight ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
-                        <span className={`block text-2xl sm:text-3xl md:text-4xl lg:text-5xl ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
+                        <span className={`block text-[clamp(1.125rem,4vw,3rem)] whitespace-nowrap ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
                           Marketing para Doutores:
                         </span>
                       </h1>
