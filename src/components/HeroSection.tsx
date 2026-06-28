@@ -1,9 +1,7 @@
 import { useState, useRef, useCallback, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
-import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useIsMobile } from "@/hooks/use-mobile";
-import HeroRightPanel from "@/components/HeroRightPanel";
 
 const desktopSlides = [
   { type: "video" as const, src: "/videos/hero.mp4" },
@@ -96,27 +94,20 @@ const HeroSection = () => {
                 {/* Hero text overlay - left side */}
                 <div className="absolute inset-0 flex items-start pt-20 z-10">
                   <div className="container mx-auto px-6 sm:px-8">
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
-                      <div className="max-w-xl pr-12 sm:pr-16 md:pr-0">
-                        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-sm text-white text-xs font-medium mb-6">
-                          <span className="w-2 h-2 rounded-full bg-accent flex-shrink-0" />
-                          <span>Maior STARTUP de Marketing do Brasil</span>
-                        </div>
-
-                        <h1 className={`font-bold text-white leading-[1.15] mb-4 font-display tracking-tight ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
-                          <span className={`block text-[clamp(1.125rem,4vw,3rem)] whitespace-nowrap ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
-                            Marketing para Doutores:
-                          </span>
-                          <span className="block text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 font-medium mt-2">
-                            Atraia 10x mais Clientes e Pacientes qualificados.
-                          </span>
-                        </h1>
+                    <div className="max-w-xl pr-12 sm:pr-16 md:pr-0">
+                      <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-sm text-white text-xs font-medium mb-6">
+                        <span className="w-2 h-2 rounded-full bg-accent flex-shrink-0" />
+                        <span>Maior STARTUP de Marketing do Brasil</span>
                       </div>
 
-                      {/* Right glassmorphism panel — desktop only */}
-                      <div className="hidden md:block relative h-[560px]">
-                        <HeroRightPanel />
-                      </div>
+                      <h1 className={`font-bold text-white leading-[1.15] mb-4 font-display tracking-tight ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
+                        <span className={`block text-[clamp(1.125rem,4vw,3rem)] whitespace-nowrap ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
+                          Marketing para Doutores:
+                        </span>
+                        <span className="block text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 font-medium mt-2">
+                          Atraia 10x mais Clientes e Pacientes qualificados.
+                        </span>
+                      </h1>
                     </div>
                   </div>
                 </div>
