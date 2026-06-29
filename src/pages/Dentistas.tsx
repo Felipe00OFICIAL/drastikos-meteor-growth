@@ -232,7 +232,7 @@ const Dentistas = () => {
         <div className="w-full px-4 sm:px-6 lg:px-12">
 
           <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-16 items-center mb-16 sm:mb-24">
-            <div className="relative order-2 lg:order-1">
+            <div className="relative order-2 lg:order-1 hidden lg:block">
               <div className="absolute -inset-4 sm:-inset-6 bg-gradient-to-br from-accent/20 via-transparent to-primary/10 blur-2xl rounded-3xl" aria-hidden />
               <div className="relative overflow-hidden rounded-2xl border border-border/60 shadow-2xl">
                 <OptimizedImage
@@ -259,6 +259,12 @@ const Dentistas = () => {
               <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-4">
                 Automações Drastikos · T.I
               </span>
+              <img
+                src={automacoesTI}
+                alt="Automação e inteligência artificial integrando a operação do consultório odontológico"
+                loading="lazy"
+                className="lg:hidden w-full h-auto rounded-xl shadow-md object-cover mb-4"
+              />
               <h2 className="text-[28px] leading-tight sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
                 Pare de apagar incêndio na operação. <span className="text-accent">Automatize.</span>
               </h2>
