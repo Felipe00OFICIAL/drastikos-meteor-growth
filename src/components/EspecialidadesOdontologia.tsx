@@ -291,5 +291,4 @@ const EspecialidadesOdontologia = () => {
   );
 };
 
-
 export default EspecialidadesOdontologia;

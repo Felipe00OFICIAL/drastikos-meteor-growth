@@ -283,5 +283,4 @@ const EspecialidadesMedicina = () => {
   );
 };
 
-
 export default EspecialidadesMedicina;

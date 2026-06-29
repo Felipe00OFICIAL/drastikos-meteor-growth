@@ -286,5 +286,4 @@ const EspecialidadesEstetica = () => {
   );
 };
 
-
 export default EspecialidadesEstetica;

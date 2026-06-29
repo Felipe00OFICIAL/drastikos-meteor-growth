@@ -286,5 +286,4 @@ const EspecialidadesNutricao = () => {
   );
 };
 
-
 export default EspecialidadesNutricao;

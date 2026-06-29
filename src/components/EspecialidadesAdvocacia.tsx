@@ -287,5 +287,4 @@ const EspecialidadesAdvocacia = () => {
   );
 };
 
-
 export default EspecialidadesAdvocacia;
