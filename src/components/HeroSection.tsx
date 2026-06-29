@@ -106,6 +106,8 @@ const HeroSection = () => {
                             height={580}
                             className="w-full max-w-[770px] sm:max-w-[800px] md:max-w-[700px] lg:max-w-[750px] h-auto object-contain drop-shadow-2xl -translate-x-[20%] sm:translate-x-0 md:-translate-x-[15%] lg:-translate-x-[20%] translate-y-[15%] sm:translate-y-0"
                             loading="eager"
+                            fetchPriority="high"
+                            decoding="sync"
                           />
                         </div>
                       </h1>
