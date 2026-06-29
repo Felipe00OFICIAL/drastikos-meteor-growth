@@ -260,6 +260,12 @@ const Estetica = () => {
               <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-4">
                 Automações Drastikos · T.I
               </span>
+              <img
+                src={automacoesTI}
+                alt="Automação e inteligência artificial integrando a operação da clínica de estética"
+                loading="lazy"
+                className="lg:hidden w-full h-auto rounded-xl shadow-md object-cover mb-4"
+              />
               <h2 className="text-[28px] leading-tight sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
                 Pare de apagar incêndio na operação. <span className="text-accent">Automatize.</span>
               </h2>
