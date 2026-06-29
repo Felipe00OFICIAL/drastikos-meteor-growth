@@ -83,15 +83,6 @@ const HeroSection = () => {
                 )}
                 {/* Dark overlay for text readability */}
                 <div className="absolute inset-0 bg-black/50" />
-                {/* Mobile bottom image */}
-                <img
-                  src="/hero-bottom-mobile.png"
-                  alt="Imagem decorativa inferior"
-                  width={1024}
-                  height={1024}
-                  className="absolute bottom-0 left-0 right-0 w-full h-[35%] object-cover z-[5] block md:hidden"
-                  loading="eager"
-                />
                 {/* Hero text overlay - left side */}
                 <div className="absolute inset-0 flex flex-col items-start pt-20 z-10 h-full">
                   <div className="container mx-auto px-6 sm:px-8 h-full">
