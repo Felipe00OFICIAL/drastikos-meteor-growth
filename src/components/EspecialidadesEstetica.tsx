@@ -3,7 +3,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
 import harmonizacaoAsset from "@/assets/estetica/harmonizacao-facial.png.asset.json";
 
-const WHATSAPP = "https://wa.me/5511965439284";
+
 
 type Especialidade = {
   id: string;

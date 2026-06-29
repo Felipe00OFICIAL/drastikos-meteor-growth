@@ -10,7 +10,7 @@ import imgImobiliario from "@/assets/advogados/especialidades/imobiliario.jpg";
 import imgPrevidenciario from "@/assets/advogados/especialidades/previdenciario.jpg";
 import imgCriminal from "@/assets/advogados/especialidades/criminal.jpg";
 
-const WHATSAPP = "https://wa.me/5511965439284";
+
 
 type Especialidade = {
   id: string;

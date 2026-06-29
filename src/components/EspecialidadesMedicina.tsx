@@ -10,7 +10,7 @@ import imgGineco from "@/assets/medicos/pacientes-particulares.jpg";
 import imgClinica from "@/assets/medicos/jaleco.webp";
 import imgCirurgia from "@/assets/medicos/cirurgia.png";
 
-const WHATSAPP = "https://wa.me/5511965439284";
+
 
 type Especialidade = {
   id: string;

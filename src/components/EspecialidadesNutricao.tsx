@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
 
-const WHATSAPP = "https://wa.me/5511965439284";
+
 
 type Especialidade = {
   id: string;

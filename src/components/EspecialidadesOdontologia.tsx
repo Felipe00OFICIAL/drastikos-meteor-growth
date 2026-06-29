@@ -10,7 +10,7 @@ import imgEstetica from "@/assets/dentistas/sorriso-perfeito.png";
 import imgOdontoped from "@/assets/dentistas/primeiros-pacientes.jpg";
 import imgProtese from "@/assets/dentistas/tecnologia.webp";
 
-const WHATSAPP = "https://wa.me/5511965439284";
+
 
 type Especialidade = {
   id: string;
