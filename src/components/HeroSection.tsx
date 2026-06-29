@@ -108,6 +108,16 @@ const HeroSection = () => {
                         <span className="block text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 font-medium mt-2">
                           Atraia 10x mais Clientes e Pacientes qualificados.
                         </span>
+                        <div className="flex justify-center w-full mt-[5px] mb-[5px]">
+                          <img
+                            src={profissoesCards.url}
+                            alt="Especialistas Drastikos: Advogado, Dentista, Médico, Esteticista e Nutricionista"
+                            width={940}
+                            height={580}
+                            className="w-full max-w-[700px] sm:max-w-[800px] md:max-w-[900px] h-auto object-contain drop-shadow-2xl"
+                            loading="eager"
+                          />
+                        </div>
                       </h1>
 
                     </div>
