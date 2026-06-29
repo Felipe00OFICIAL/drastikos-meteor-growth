@@ -321,23 +321,6 @@ const Nutricionistas = () => {
               ))}
             </div>
           </div>
-
-          <div className="max-w-3xl mx-auto text-center">
-            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">
-              Diferencial
-            </span>
-            <h3 className="text-[22px] sm:text-3xl lg:text-4xl font-bold text-foreground mb-6 leading-tight">
-              Por que a Drastikos?
-            </h3>
-            <div className="space-y-5 text-[15px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
-              <p>
-                Não somos uma empresa de software. Somos especialistas em entender a rotina do seu consultório e construir automações que realmente funcionam no dia a dia — integradas às ferramentas que você já usa, implementadas sem travar a operação e com suporte próximo em cada etapa.
-              </p>
-              <p className="text-foreground font-semibold">
-                Se a sua equipe ainda resolve manualmente o que poderia ser automático — é hora de mudar isso.
-              </p>
-            </div>
-          </div>
         </div>
       </section>
 
