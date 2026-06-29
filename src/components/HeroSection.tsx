@@ -96,7 +96,7 @@ const HeroSection = () => {
                 <div className="absolute inset-0 flex flex-col items-start pt-20 z-10 h-full">
                   <div className="container mx-auto px-6 sm:px-8 h-full">
                     <div className="max-w-[980px] w-full flex flex-col flex-1 min-h-0">
-                      <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-sm text-white text-xs font-medium mb-6">
+                      <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-sm text-white text-xs font-medium mb-6 self-start w-fit">
                         <span className="w-2 h-2 rounded-full bg-accent flex-shrink-0" />
                         <span>Maior STARTUP de Marketing do Brasil</span>
                       </div>
