@@ -2,7 +2,6 @@ import { useState, useRef, useCallback, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import { useIsMobile } from "@/hooks/use-mobile";
-import profissoesCards from "@/assets/profissoes-cards.png.asset.json";
 
 const desktopSlides = [
   { type: "video" as const, src: "/videos/hero.mp4" },
