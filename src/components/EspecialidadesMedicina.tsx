@@ -1,7 +1,6 @@
 import { useState, useEffect, useRef } from "react";
-import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
-import EspecialidadesIntroCard from "@/components/EspecialidadesIntroCard";
 
 import imgCardio from "@/assets/medicos/consultorio.webp";
 import imgPediatria from "@/assets/medicos/fidelizacao-pacientes.jpg";
@@ -10,9 +9,6 @@ import imgOrtopedia from "@/assets/medicos/cirurgia.webp";
 import imgGineco from "@/assets/medicos/pacientes-particulares.jpg";
 import imgClinica from "@/assets/medicos/jaleco.webp";
 import imgCirurgia from "@/assets/medicos/cirurgia.png";
-
-const WHATSAPP = "https://wa.me/5511965439284";
-const wa = (msg: string) => `${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 
 type Especialidade = {
   id: string;
@@ -227,17 +223,6 @@ const EspecialidadesMedicina = () => {
             >
               {item.description}
             </p>
-            <a
-              href={wa(item.ctaMsg)}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => window.trackWhatsAppConversion?.()}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-md text-white font-semibold transition-colors hover:opacity-90"
-              style={{ backgroundColor: VERDE }}
-            >
-              <ArrowRight className="w-4 h-4" />
-              Saiba mais
-            </a>
           </div>
 
           {/* Bottom menu */}
@@ -294,31 +279,8 @@ const EspecialidadesMedicina = () => {
           </div>
         </div>
       </div>
-      <EspecialidadesIntroCard
-        badge="7 Especialidades Médicas"
-        badgeColor={DOURADO}
-        title={'O seu paciente pesquisa "cardiologista perto de mim" antes de ligar para o seu consultório.'}
-        titleColor={VERDE}
-      >
-        <p>
-          HAS, FA, insuficiência cardíaca, check-up pré-operatório — a agenda do cardiologista nunca falta demanda.
-          O problema não é a falta de pacientes: é que a maioria deles vem pelo convênio, com tabela tabelada,
-          consulta cronometrada e repasse que não cobre o custo real do atendimento.
-        </p>
-        <p>
-          A Drastikos entende que o médico quer crescer no particular, sem depender do TUSS e das glosas que chegam
-          no fim do mês. Nós posicionamos o seu consultório para atrair pacientes que valorizam o tempo do
-          especialista — e que chegam já sabendo que o atendimento diferenciado tem um preço justo.
-        </p>
-      </EspecialidadesIntroCard>
     </section>
   );
 };
-
-declare global {
-  interface Window {
-    trackWhatsAppConversion?: () => void;
-  }
-}
 
 export default EspecialidadesMedicina;

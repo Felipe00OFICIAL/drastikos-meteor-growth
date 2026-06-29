@@ -1,8 +1,6 @@
 import { useState, useEffect, useRef } from "react";
-import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
-import EspecialidadesIntroCard from "@/components/EspecialidadesIntroCard";
 
 import imgTrabalhista from "@/assets/advogados/especialidades/trabalhista.jpg";
 import imgCivel from "@/assets/advogados/especialidades/civel.jpg";
@@ -11,9 +9,6 @@ import imgFamilia from "@/assets/advogados/especialidades/familia.jpg";
 import imgImobiliario from "@/assets/advogados/especialidades/imobiliario.jpg";
 import imgPrevidenciario from "@/assets/advogados/especialidades/previdenciario.jpg";
 import imgCriminal from "@/assets/advogados/especialidades/criminal.jpg";
-
-const WHATSAPP = "https://wa.me/5511965439284";
-const wa = (msg: string) => `${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 
 type Especialidade = {
   id: string;
@@ -231,17 +226,6 @@ const EspecialidadesAdvocacia = () => {
             >
               {item.description}
             </p>
-            <a
-              href={wa(item.ctaMsg)}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => window.trackWhatsAppConversion?.()}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-md text-white font-semibold transition-colors hover:opacity-90"
-              style={{ backgroundColor: VERDE }}
-            >
-              <ArrowRight className="w-4 h-4" />
-              Saiba mais
-            </a>
           </div>
 
           {/* Bottom menu */}
@@ -299,33 +283,8 @@ const EspecialidadesAdvocacia = () => {
         </div>
       </div>
 
-      <EspecialidadesIntroCard
-        badge="7 Especialidades de Advocacia"
-        badgeColor={DOURADO}
-        title="O cliente pesquisa no Google antes de procurar um advogado."
-        titleColor={VERDE}
-      >
-        <p>
-          Divórcio, inventário, revisão contratual, ação trabalhista, aposentadoria, defesa criminal — a necessidade
-          jurídica surge de forma urgente, mas a escolha do advogado acontece muito antes da primeira ligação. O
-          problema não é a falta de pessoas precisando de ajuda: é que a maioria dos escritórios ainda depende apenas
-          de indicação, enquanto os clientes pesquisam, comparam e decidem online.
-        </p>
-        <p>
-          A Drastikos entende que o advogado não precisa apenas de mais visibilidade — precisa ser encontrado pelas
-          pessoas certas, no momento exato em que elas procuram uma solução jurídica. Nós posicionamos o seu
-          escritório para atrair clientes que valorizam atendimento especializado, autoridade profissional e segurança
-          na tomada de decisão.
-        </p>
-      </EspecialidadesIntroCard>
     </section>
   );
 };
-
-declare global {
-  interface Window {
-    trackWhatsAppConversion?: () => void;
-  }
-}
 
 export default EspecialidadesAdvocacia;
