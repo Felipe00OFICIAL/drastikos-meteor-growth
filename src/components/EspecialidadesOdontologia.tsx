@@ -291,10 +291,5 @@ const EspecialidadesOdontologia = () => {
   );
 };
 
-declare global {
-  interface Window {
-    trackWhatsAppConversion?: () => void;
-  }
-}
 
 export default EspecialidadesOdontologia;

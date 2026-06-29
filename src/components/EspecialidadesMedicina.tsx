@@ -283,10 +283,5 @@ const EspecialidadesMedicina = () => {
   );
 };
 
-declare global {
-  interface Window {
-    trackWhatsAppConversion?: () => void;
-  }
-}
 
 export default EspecialidadesMedicina;

@@ -287,10 +287,5 @@ const EspecialidadesAdvocacia = () => {
   );
 };
 
-declare global {
-  interface Window {
-    trackWhatsAppConversion?: () => void;
-  }
-}
 
 export default EspecialidadesAdvocacia;

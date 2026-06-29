@@ -286,10 +286,5 @@ const EspecialidadesNutricao = () => {
   );
 };
 
-declare global {
-  interface Window {
-    trackWhatsAppConversion?: () => void;
-  }
-}
 
 export default EspecialidadesNutricao;
