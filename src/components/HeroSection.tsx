@@ -100,7 +100,7 @@ const HeroSection = () => {
                         </span>
                         <div className="flex justify-center w-full mt-[5px] mb-[5px]">
                           <img
-                            src={profissoesCards.url}
+                            src="/profissoes-cards.png"
                             alt="Especialistas Drastikos: Advogado, Dentista, Médico, Esteticista e Nutricionista"
                             width={940}
                             height={580}
