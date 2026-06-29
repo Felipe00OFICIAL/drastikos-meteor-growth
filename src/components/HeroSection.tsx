@@ -109,16 +109,6 @@ const HeroSection = () => {
                         </span>
                       </h1>
 
-                      <div className="w-full flex justify-center flex-1 min-h-0">
-                        <img
-                          src={profissoesCards.url}
-                          alt="Especialistas Drastikos: Advogado, Dentista, Médico, Esteticista e Nutricionista"
-                          width={940}
-                          height={580}
-                          className="mt-[5px] mb-[5px] w-auto h-full max-h-[calc(84vh-356px)] sm:max-h-[calc(105vh-374px)] md:max-h-[calc(119vh-416px)] object-contain drop-shadow-2xl"
-                          loading="eager"
-                        />
-                      </div>
                     </div>
                   </div>
                 </div>
