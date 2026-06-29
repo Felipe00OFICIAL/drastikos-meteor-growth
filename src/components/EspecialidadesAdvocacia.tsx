@@ -10,8 +10,6 @@ import imgImobiliario from "@/assets/advogados/especialidades/imobiliario.jpg";
 import imgPrevidenciario from "@/assets/advogados/especialidades/previdenciario.jpg";
 import imgCriminal from "@/assets/advogados/especialidades/criminal.jpg";
 
-
-
 type Especialidade = {
   id: string;
   menu: string;

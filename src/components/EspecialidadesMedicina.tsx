@@ -10,8 +10,6 @@ import imgGineco from "@/assets/medicos/pacientes-particulares.jpg";
 import imgClinica from "@/assets/medicos/jaleco.webp";
 import imgCirurgia from "@/assets/medicos/cirurgia.png";
 
-
-
 type Especialidade = {
   id: string;
   menu: string;

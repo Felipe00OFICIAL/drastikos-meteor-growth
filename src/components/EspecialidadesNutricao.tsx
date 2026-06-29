@@ -2,8 +2,6 @@ import { useState, useEffect, useRef } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
 
-
-
 type Especialidade = {
   id: string;
   menu: string;

@@ -10,8 +10,6 @@ import imgEstetica from "@/assets/dentistas/sorriso-perfeito.png";
 import imgOdontoped from "@/assets/dentistas/primeiros-pacientes.jpg";
 import imgProtese from "@/assets/dentistas/tecnologia.webp";
 
-
-
 type Especialidade = {
   id: string;
   menu: string;
