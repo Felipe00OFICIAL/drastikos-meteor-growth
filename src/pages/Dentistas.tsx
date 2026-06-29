@@ -343,18 +343,7 @@ const Dentistas = () => {
           <p className="text-[14px] sm:text-base lg:text-lg text-white/80 mb-6 sm:mb-10 max-w-2xl mx-auto">
             Fale agora com um estrategista Drastikos e receba um diagnóstico gratuito da sua clínica.
           </p>
-          <Button
-            size="lg"
-            onClick={handleFinalCTA}
-            className="bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 shadow-ignition px-6 sm:px-10 py-5 sm:py-7 text-[15px] sm:text-lg font-semibold rounded-full group"
-          >
-            <MessageCircle className="w-5 h-5 sm:w-6 sm:h-6 mr-2" />
-            Falar com estrategista agora
-            <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 ml-1 group-hover:translate-x-1 transition-transform" />
-          </Button>
-          <p className="text-[12px] sm:text-sm text-white/75 mt-4 sm:mt-6">
-            Diagnóstico e orçamento gratuito · Resposta em minutos
-          </p>
+          {/* CTA removido a pedido do cliente */}
         </div>
       </section>
 
