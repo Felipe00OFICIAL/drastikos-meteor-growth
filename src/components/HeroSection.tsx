@@ -105,20 +105,21 @@ const HeroSection = () => {
                         <span className={`block text-[clamp(1.125rem,4vw,3rem)] whitespace-nowrap ${isMobile ? '[animation:none] [transition:none]' : ''}`}>
                           Marketing para Doutores:
                         </span>
-                        <div className="flex flex-col items-center text-center w-full">
-                          <span className="block text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 font-medium mt-2 whitespace-nowrap">
-                            Atraia 10x mais Clientes e Pacientes qualificados.
-                          </span>
-                          <img
-                            src={profissoesCards.url}
-                            alt="Especialistas Drastikos: Advogado, Dentista, Médico, Esteticista e Nutricionista"
-                            width={940}
-                            height={580}
-                            className="mt-[5px] mb-[5px] relative left-1/2 -translate-x-1/2 w-[154vw] sm:w-full max-w-none max-h-[calc(84vh-356px)] sm:max-h-[calc(105vh-374px)] md:max-h-[calc(119vh-416px)] object-contain drop-shadow-2xl"
-                            loading="eager"
-                          />
-                        </div>
+                        <span className="block text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 font-medium mt-2">
+                          Atraia 10x mais Clientes e Pacientes qualificados.
+                        </span>
                       </h1>
+
+                      <div className="w-full flex justify-center flex-1 min-h-0">
+                        <img
+                          src={profissoesCards.url}
+                          alt="Especialistas Drastikos: Advogado, Dentista, Médico, Esteticista e Nutricionista"
+                          width={940}
+                          height={580}
+                          className="mt-[5px] mb-[5px] w-auto h-full max-h-[calc(84vh-356px)] sm:max-h-[calc(105vh-374px)] md:max-h-[calc(119vh-416px)] object-contain drop-shadow-2xl"
+                          loading="eager"
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
