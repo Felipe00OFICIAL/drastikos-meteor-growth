@@ -2,7 +2,6 @@ import { useState, useRef, useCallback, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import { useIsMobile } from "@/hooks/use-mobile";
-import profissoesCards from "@/assets/profissoes-cards.png.asset.json";
 
 const desktopSlides = [
   { type: "video" as const, src: "/videos/hero.mp4" },
@@ -101,11 +100,11 @@ const HeroSection = () => {
                         </span>
                         <div className="flex justify-center w-full mt-[5px] mb-[5px]">
                           <img
-                            src={profissoesCards.url}
+                            src="/profissoes-cards.png"
                             alt="Especialistas Drastikos: Advogado, Dentista, Médico, Esteticista e Nutricionista"
                             width={940}
                             height={580}
-                            className="w-full max-w-[770px] sm:max-w-[800px] md:max-w-[900px] h-auto object-contain drop-shadow-2xl -translate-x-[20%] sm:translate-x-0 md:-translate-x-[25%] translate-y-[15%] sm:translate-y-0"
+                            className="w-full max-w-[770px] sm:max-w-[800px] md:max-w-[700px] lg:max-w-[750px] h-auto object-contain drop-shadow-2xl -translate-x-[20%] sm:translate-x-0 md:-translate-x-[15%] lg:-translate-x-[20%] translate-y-[15%] sm:translate-y-0"
                             loading="eager"
                           />
                         </div>
