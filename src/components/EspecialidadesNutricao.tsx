@@ -1,10 +1,8 @@
 import { useState, useEffect, useRef } from "react";
-import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
-import EspecialidadesIntroCard from "@/components/EspecialidadesIntroCard";
 
 const WHATSAPP = "https://wa.me/5511965439284";
-const wa = (msg: string) => `${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 
 type Especialidade = {
   id: string;
@@ -231,17 +229,6 @@ const EspecialidadesNutricao = () => {
             >
               {item.description}
             </p>
-            <a
-              href={wa(item.ctaMsg)}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => window.trackWhatsAppConversion?.()}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-md text-white font-semibold transition-colors hover:opacity-90"
-              style={{ backgroundColor: TEAL_DARK }}
-            >
-              <ArrowRight className="w-4 h-4" />
-              Saiba mais
-            </a>
           </div>
 
           <div className="order-2 lg:order-none lg:col-span-2 mt-8 lg:mt-20 relative">
@@ -297,23 +284,6 @@ const EspecialidadesNutricao = () => {
           </div>
         </div>
       </div>
-      <EspecialidadesIntroCard
-        badge="7 Especialidades de Nutrição"
-        badgeColor={TEAL_DARK}
-        title="A nutrição brasileira tem milhares de profissionais — mas o paciente certo só encontra quem se posiciona como especialista."
-        titleColor={INK}
-      >
-        <p>
-          Nutrição esportiva, clínica, estética, materno-infantil, comportamental, hospitalar e geriátrica
-          movimentam um mercado em expansão. O problema é que a maioria dos nutricionistas continua sendo
-          encontrada apenas por indicação — enquanto o paciente já pesquisa, compara e decide no digital.
-        </p>
-        <p>
-          A Drastikos entende que o paciente da nutrição contrata transformação, não consulta avulsa.
-          Posicionamos o seu consultório para atrair quem busca acompanhamento sério, valoriza ciência e
-          está disposto a investir em quem realmente domina a sua especialidade.
-        </p>
-      </EspecialidadesIntroCard>
     </section>
   );
 };

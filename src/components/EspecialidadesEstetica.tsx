@@ -1,11 +1,9 @@
 import { useState, useEffect, useRef } from "react";
-import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
-import EspecialidadesIntroCard from "@/components/EspecialidadesIntroCard";
 import harmonizacaoAsset from "@/assets/estetica/harmonizacao-facial.png.asset.json";
 
 const WHATSAPP = "https://wa.me/5511965439284";
-const wa = (msg: string) => `${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 
 type Especialidade = {
   id: string;
@@ -231,17 +229,6 @@ const EspecialidadesEstetica = () => {
             >
               {item.description}
             </p>
-            <a
-              href={wa(item.ctaMsg)}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => window.trackWhatsAppConversion?.()}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-md text-white font-semibold transition-colors hover:opacity-90"
-              style={{ backgroundColor: TEAL_DARK }}
-            >
-              <ArrowRight className="w-4 h-4" />
-              Saiba mais
-            </a>
           </div>
 
           <div className="order-2 lg:order-none lg:col-span-2 mt-8 lg:mt-20 relative">
@@ -297,23 +284,6 @@ const EspecialidadesEstetica = () => {
           </div>
         </div>
       </div>
-      <EspecialidadesIntroCard
-        badge="7 Especialidades de Estética"
-        badgeColor={TEAL_DARK}
-        title="O Brasil é um dos maiores mercados de estética do mundo — mas isso não significa que os melhores profissionais sejam os mais encontrados."
-        titleColor={INK}
-      >
-        <p>
-          Harmonização facial, estética corporal, tricologia, drenagem pós-operatória, depilação a laser e
-          rejuvenescimento íntimo movimentam um mercado que cresce todos os anos. O desafio é que a concorrência
-          cresce na mesma velocidade, tornando cada vez mais difícil se destacar apenas pela técnica.
-        </p>
-        <p>
-          A Drastikos entende que a cliente pesquisa, compara e cria confiança antes mesmo do primeiro contato. Por
-          isso, posicionamos o seu espaço para atrair clientes que valorizam resultado, segurança e profissionalismo
-          — não apenas preço.
-        </p>
-      </EspecialidadesIntroCard>
     </section>
   );
 };

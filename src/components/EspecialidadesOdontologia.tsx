@@ -1,7 +1,6 @@
 import { useState, useEffect, useRef } from "react";
-import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
-import EspecialidadesIntroCard from "@/components/EspecialidadesIntroCard";
 
 import imgOrto from "@/assets/dentistas/alinhador-invisivel.png";
 import imgImplante from "@/assets/dentistas/protocolos.jpg";
@@ -12,7 +11,6 @@ import imgOdontoped from "@/assets/dentistas/primeiros-pacientes.jpg";
 import imgProtese from "@/assets/dentistas/tecnologia.webp";
 
 const WHATSAPP = "https://wa.me/5511965439284";
-const wa = (msg: string) => `${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 
 type Especialidade = {
   id: string;
@@ -235,17 +233,6 @@ const EspecialidadesOdontologia = () => {
             >
               {item.description}
             </p>
-            <a
-              href={wa(item.ctaMsg)}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => window.trackWhatsAppConversion?.()}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-md text-white font-semibold transition-colors hover:opacity-90"
-              style={{ backgroundColor: VERDE }}
-            >
-              <ArrowRight className="w-4 h-4" />
-              Saiba mais
-            </a>
           </div>
 
           {/* Bottom menu */}
@@ -302,24 +289,6 @@ const EspecialidadesOdontologia = () => {
           </div>
         </div>
       </div>
-      <EspecialidadesIntroCard
-        badge="7 Especialidades Odontológicas"
-        badgeColor={DOURADO}
-        title="O maior número de especialistas do Brasil — e ainda assim, o paciente certo não encontra o seu consultório."
-        titleColor={VERDE}
-      >
-        <p>
-          Aparelho fixo, alinhador, contenção, retentor — o tratamento ortodôntico dura em média dois anos. É o tipo
-          de serviço que fideliza o paciente, gera indicação natural e tem o maior LTV da odontologia. O problema é
-          que a Ortodontia também é a especialidade com mais profissionais registrados no Brasil, e se destacar nesse
-          mar de opções exige muito mais do que um bom bracket.
-        </p>
-        <p>
-          A Drastikos entende que o dentista não precisa de mais volume — precisa dos pacientes certos: adultos que
-          querem alinhador, casos multidisciplinares com bom honorário e famílias que colocam os filhos e depois ficam
-          para se tratar também. Nós posicionamos o seu consultório para atrair exatamente esse perfil.
-        </p>
-      </EspecialidadesIntroCard>
     </section>
   );
 };
