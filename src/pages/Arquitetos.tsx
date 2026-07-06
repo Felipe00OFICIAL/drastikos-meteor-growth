@@ -124,7 +124,7 @@ const Arquitetos = () => {
       />
 
       <style>{`
-        .font-display{font-family:'Playfair Display', Georgia, serif;}
+        .font-display{font-family:'Cormorant Garamond', Georgia, serif;}
         .img-soft{filter:saturate(0.95) contrast(1.03);}
         .img-soft-wrap{position:relative; overflow:hidden;}
         .img-soft-wrap::after{content:""; position:absolute; inset:0; background:${C.tealSoft}; transition:opacity .5s ease; pointer-events:none;}
