@@ -1,8 +1,4 @@
 import {
-  Shield,
-  Target,
-  TrendingUp,
-  Handshake,
   Check,
   X,
   DollarSign,
@@ -30,29 +26,6 @@ const RED = "#C62828";
 const INK = "#111111";
 const MUTED = "#555555";
 const LINE = "#EAEAEA";
-
-const pillars = [
-  {
-    icon: Shield,
-    title: "Segurança",
-    desc: "Adequação às normas, LGPD, contratos e boas práticas.",
-  },
-  {
-    icon: Target,
-    title: "Estratégia",
-    desc: "Metodologia própria focada em crescimento estruturado.",
-  },
-  {
-    icon: TrendingUp,
-    title: "Resultados",
-    desc: "Foco em métricas reais, previsibilidade e crescimento.",
-  },
-  {
-    icon: Handshake,
-    title: "Parceria",
-    desc: "Acompanhamento próximo, transparência e comunicação constante.",
-  },
-];
 
 const rows: { icon: React.ElementType; criterio: string; drastikos: string; mercado: string }[] = [
   { icon: DollarSign, criterio: "Investimento", drastikos: "R$ 2.399 a R$ 35.000", mercado: "R$ 8.000 a R$ 60.000+" },
@@ -102,23 +75,6 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
             posicionamento, previsibilidade e crescimento.
           </p>
         </header>
-
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-[color:var(--line)] mb-20 sm:mb-24" style={{ ["--line" as any]: LINE }}>
-          {pillars.map((p) => {
-            const Icon = p.icon;
-            return (
-              <div key={p.title} className="bg-white p-7 sm:p-8">
-                <Icon className="w-7 h-7 mb-5" strokeWidth={1.5} style={{ color: GOLD }} />
-                <h3 className="text-base sm:text-lg font-semibold mb-2" style={{ color: INK }}>
-                  {p.title}
-                </h3>
-                <p className="text-sm leading-relaxed" style={{ color: MUTED }}>
-                  {p.desc}
-                </p>
-              </div>
-            );
-          })}
-        </div>
 
         {/* SEÇÃO 2 — Comparação Estratégica */}
         <div className="mb-6 sm:mb-7 text-center">
