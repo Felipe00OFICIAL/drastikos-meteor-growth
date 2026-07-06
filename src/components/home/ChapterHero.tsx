@@ -29,16 +29,14 @@ const ChapterHero = () => {
         </motion.div>
 
         {/* Headline */}
-        <div className="max-w-[16ch] sm:max-w-[22ch]">
+        <div className="max-w-[24ch]">
           <motion.h1
             initial={reduce ? {} : { opacity: 0, y: 24, filter: "blur(10px)" }}
             animate={{ opacity: 1, y: 0, filter: "blur(0)" }}
             transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
-            className="font-serif text-ink-900 leading-[0.98] tracking-[-0.03em] text-[clamp(3rem,9vw,8.5rem)]"
+            className="font-serif text-ink-900 leading-[0.98] tracking-[-0.03em] text-[clamp(2.6rem,7vw,6.4rem)]"
           >
-            Nós não fazemos <em className="not-italic text-petrol">marketing</em>.
-            <br />
-            Nós construímos empresas que não podem ser ignoradas.
+            Nós não fazemos <em className="not-italic text-petrol">marketing</em>. Nós construímos empresas que não podem ser ignoradas.
           </motion.h1>
         </div>
 
