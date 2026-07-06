@@ -228,7 +228,7 @@ const BlogContentSection = () => {
                 } hover:-translate-y-1 hover:shadow-xl`}
                 style={{ transitionDelay: `${visible ? i * 80 : 0}ms` }}
               >
-                <div className="aspect-[16/10] w-full overflow-hidden bg-neutral-100">
+                <div className="aspect-[16/7] w-full overflow-hidden bg-neutral-100">
                   <img
                     src={p.image}
                     alt={p.title}
@@ -237,19 +237,34 @@ const BlogContentSection = () => {
                     draggable={false}
                   />
                 </div>
-                <div className="p-5">
-                  <p className="text-[11px] uppercase tracking-[0.2em] text-neutral-500 mb-2">
+                <div className="p-4">
+                  <p className="text-[10px] uppercase tracking-[0.2em] text-neutral-500 mb-1">
                     {p.category}
                   </p>
-                  <h3 className="font-heading text-lg leading-snug text-black line-clamp-2 min-h-[3.2em]">
+                  <h3 className="font-heading text-base leading-snug text-black mb-3">
                     {p.title}
                   </h3>
+                  <ul className="space-y-1.5 mb-4">
+                    {p.bullets.map((b, bi) => (
+                      <li
+                        key={bi}
+                        className="flex gap-2 text-[12px] leading-snug text-neutral-700"
+                      >
+                        <Check
+                          size={12}
+                          className="mt-0.5 shrink-0 text-primary"
+                          strokeWidth={3}
+                        />
+                        <span>{b}</span>
+                      </li>
+                    ))}
+                  </ul>
                   <a
                     href={p.href}
-                    className="mt-4 inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-primary hover:underline underline-offset-4"
+                    className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-primary hover:underline underline-offset-4"
                   >
                     Leia mais
-                    <ExternalLink size={12} />
+                    <ExternalLink size={11} />
                   </a>
                 </div>
               </article>
