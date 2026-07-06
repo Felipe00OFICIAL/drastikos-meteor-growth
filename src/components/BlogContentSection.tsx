@@ -255,12 +255,12 @@ const BlogContentSection = () => {
               <article
                 key={i}
                 data-card
-                className={`snap-start shrink-0 w-[84%] sm:w-[50%] md:w-[38%] lg:w-[32%] xl:w-[28%] bg-white rounded-t-xl overflow-hidden shadow-md transition-all duration-500 ${
+                className={`snap-start shrink-0 w-[88%] sm:w-[54%] md:w-[42%] lg:w-[36%] xl:w-[30%] bg-white rounded-t-xl overflow-hidden shadow-md transition-all duration-500 ${
                   visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
                 } hover:-translate-y-1 hover:shadow-xl`}
                 style={{ transitionDelay: `${visible ? i * 80 : 0}ms` }}
               >
-                <div className="aspect-[3/2] w-full overflow-hidden bg-neutral-100">
+                <div className="aspect-[16/10] w-full overflow-hidden bg-neutral-100">
                   <img
                     src={p.image}
                     alt={p.title}
