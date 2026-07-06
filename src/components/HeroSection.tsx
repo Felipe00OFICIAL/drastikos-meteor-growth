@@ -2,7 +2,7 @@ import heroVideo from "@/assets/hero-video.mp4.asset.json";
 
 const HeroSection = () => {
   return (
-    <section className="relative w-full bg-white overflow-hidden">
+    <section className="relative w-full bg-[#F9FAF8] overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center min-h-[60vh] lg:min-h-[75vh]">
           {/* Left: white space (placeholder for future content) */}
