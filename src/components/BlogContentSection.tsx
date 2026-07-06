@@ -260,7 +260,7 @@ const BlogContentSection = () => {
                 } hover:-translate-y-1 hover:shadow-xl`}
                 style={{ transitionDelay: `${visible ? i * 80 : 0}ms` }}
               >
-                <div className="aspect-[16/4] w-full overflow-hidden bg-neutral-100">
+                <div className="aspect-[16/3] w-full overflow-hidden bg-neutral-100">
                   <img
                     src={p.image}
                     alt={p.title}
