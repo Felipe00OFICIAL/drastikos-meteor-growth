@@ -30,8 +30,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Identidade Visual",
-    image:
-      "https://images.unsplash.com/photo-1561070791-2526d30994b8?auto=format&fit=crop&w=800&q=70",
+    image: cardIdentidade.url,
     href: "#",
     bullets: [
       "Seja reconhecido instantaneamente",
