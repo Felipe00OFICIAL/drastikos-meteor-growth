@@ -28,7 +28,7 @@ import {
 import meteorHero from "@/assets/meteor-hero.png";
 import meteorFragment from "@/assets/meteor-fragment.png";
 import meteorCta from "@/assets/meteor-cta.jpg";
-import logoAsset from "@/assets/logo-drastikos-transparent.png";
+import logoAsset from "@/assets/logo-drastikos-wide.png";
 
 /* ----------  Tokens locais (paleta editorial premium)  ---------- */
 const INK = "#0a0a0a";

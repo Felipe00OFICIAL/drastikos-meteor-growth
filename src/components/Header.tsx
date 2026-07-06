@@ -3,7 +3,7 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Link } from "react-router-dom";
 import { useState } from "react";
 import { Menu, Moon, Sun } from "lucide-react";
-import logoAsset from "@/assets/logo-drastikos-transparent.png";
+import logoAsset from "@/assets/logo-drastikos-wide.png";
 import { openWhatsApp } from "@/lib/tracking";
 import { useTheme } from "@/hooks/use-theme";
 
