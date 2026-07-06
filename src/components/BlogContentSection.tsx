@@ -1,5 +1,5 @@
 import { useRef, useEffect, useState } from "react";
-import { ArrowLeft, ArrowRight, ExternalLink, Menu, Check } from "lucide-react";
+import { ArrowLeft, ArrowRight, Menu, Check } from "lucide-react";
 import cardWebsites from "@/assets/card-websites.png.asset.json";
 import cardIdentidade from "@/assets/card-identidade.png.asset.json";
 import cardTrafego from "@/assets/card-trafego.png.asset.json";
