@@ -21,9 +21,6 @@ const Index = () => {
           <div className="py-2 sm:py-4 px-0">
             <SocialProofSection className="mx-3 sm:mx-[54px]" />
           </div>
-          <div className="py-2 sm:py-4">
-            <WhatYouLookingFor />
-          </div>
           <BlogContentSection />
           <TestimonialsCarousel />
           <ComparisonSection />
