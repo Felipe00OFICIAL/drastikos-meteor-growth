@@ -38,7 +38,7 @@ const Header = () => {
             {...({ fetchpriority: "high" } as Record<string, string>)}
             width={280}
             height={60}
-            className="h-12 sm:h-14 lg:h-16 w-auto object-contain"
+            className="h-16 sm:h-20 lg:h-24 w-auto object-contain"
           />
         </Link>
 
