@@ -1,4 +1,4 @@
-import { Star, Quote } from "lucide-react";
+import { Star, User } from "lucide-react";
 import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
 import {
@@ -56,22 +56,20 @@ const testimonials: Testimonial[] = [
 ];
 
 const TestimonialCard = ({ t }: { t: Testimonial }) => (
-  <div className="w-[280px] sm:w-[420px] shrink-0 bg-card border border-border rounded-xl px-5 py-4 flex items-center gap-4 shadow-sm mx-3">
-    <div className="w-11 h-11 shrink-0 rounded-full bg-gradient-to-br from-accent to-primary flex items-center justify-center text-white font-bold text-sm">
-      {t.initial}
+  <div className="w-[280px] sm:w-[420px] shrink-0 bg-card border border-border rounded-xl px-4 py-3 flex items-center gap-3 shadow-sm mx-3">
+    <div className="w-10 h-10 shrink-0 rounded-full bg-gradient-to-br from-accent to-primary flex items-center justify-center text-white">
+      <User className="w-5 h-5" />
     </div>
     <div className="flex-1 min-w-0">
-      <div className="flex items-center gap-2 mb-1">
-        <div className="flex gap-0.5">
-          {Array.from({ length: 5 }).map((_, idx) => (
-            <Star key={idx} className="w-3 h-3 fill-yellow-400 text-yellow-400" />
-          ))}
-        </div>
+      <div className="flex gap-0.5 mb-1">
+        {Array.from({ length: 5 }).map((_, idx) => (
+          <Star key={idx} className="w-3 h-3 fill-yellow-400 text-yellow-400" />
+        ))}
       </div>
-      <p className="text-foreground/90 text-xs sm:text-sm leading-snug line-clamp-3">
+      <p className="text-foreground/90 text-xs sm:text-sm leading-snug line-clamp-2">
         {t.quote}
       </p>
-      <div className="mt-2 flex items-center gap-1.5 text-xs">
+      <div className="mt-1.5 flex items-center gap-1.5 text-xs">
         <span className="font-semibold text-foreground truncate">{t.name}</span>
         <span className="text-muted-foreground truncate">· {t.area}</span>
       </div>
