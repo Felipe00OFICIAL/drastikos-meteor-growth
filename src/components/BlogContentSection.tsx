@@ -1,5 +1,5 @@
 import { useRef, useEffect, useState } from "react";
-import { ArrowLeft, ArrowRight, ExternalLink, Menu } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink, Menu, Check } from "lucide-react";
 
 type Post = {
   category: string;
