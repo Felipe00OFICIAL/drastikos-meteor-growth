@@ -56,23 +56,24 @@ const testimonials: Testimonial[] = [
 ];
 
 const TestimonialCard = ({ t }: { t: Testimonial }) => (
-  <div className="w-[320px] sm:w-[380px] shrink-0 bg-card border border-border rounded-2xl p-6 flex flex-col shadow-sm mx-3">
-    <Quote className="w-7 h-7 text-accent mb-4" />
-    <div className="flex gap-1 mb-3">
-      {Array.from({ length: 5 }).map((_, idx) => (
-        <Star key={idx} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-      ))}
+  <div className="w-[280px] sm:w-[420px] shrink-0 bg-card border border-border rounded-xl px-5 py-4 flex items-center gap-4 shadow-sm mx-3">
+    <div className="w-11 h-11 shrink-0 rounded-full bg-gradient-to-br from-accent to-primary flex items-center justify-center text-white font-bold text-sm">
+      {t.initial}
     </div>
-    <p className="text-foreground/90 italic text-sm sm:text-base leading-relaxed flex-1">
-      {t.quote}
-    </p>
-    <div className="border-t border-border mt-5 pt-4 flex items-center gap-3">
-      <div className="w-10 h-10 rounded-full bg-gradient-to-br from-accent to-primary flex items-center justify-center text-white font-bold">
-        {t.initial}
+    <div className="flex-1 min-w-0">
+      <div className="flex items-center gap-2 mb-1">
+        <div className="flex gap-0.5">
+          {Array.from({ length: 5 }).map((_, idx) => (
+            <Star key={idx} className="w-3 h-3 fill-yellow-400 text-yellow-400" />
+          ))}
+        </div>
       </div>
-      <div>
-        <div className="font-semibold text-foreground text-sm">{t.name}</div>
-        <div className="text-muted-foreground text-xs">{t.area}</div>
+      <p className="text-foreground/90 text-xs sm:text-sm leading-snug line-clamp-3">
+        {t.quote}
+      </p>
+      <div className="mt-2 flex items-center gap-1.5 text-xs">
+        <span className="font-semibold text-foreground truncate">{t.name}</span>
+        <span className="text-muted-foreground truncate">· {t.area}</span>
       </div>
     </div>
   </div>
@@ -86,7 +87,7 @@ const TestimonialsCarousel = () => {
 
   return (
     <section className="py-8 sm:py-12 relative overflow-hidden">
-      <div className="container mx-auto px-4 sm:px-6 mb-8">
+      <div className="container mx-auto px-4 sm:px-6 mb-6">
         <div className="text-center">
         <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground font-display flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-3">
           <span>O que dizem nossos</span>
