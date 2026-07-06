@@ -31,7 +31,7 @@ import meteorCta from "@/assets/meteor-cta.jpg";
 
 /* ----------  Tokens locais (paleta editorial premium)  ---------- */
 const INK = "#0a0a0a";
-const PAPER = "#fafaf7";
+const PAPER = "#ffffff";
 const MUTED = "#6b6b6b";
 const LINE = "#e8e6e0";
 const TEAL = "#0f9b8e";
