@@ -13,7 +13,6 @@ interface Testimonial {
   quote: string;
   name: string;
   area: string;
-  initial: string;
 }
 
 const testimonials: Testimonial[] = [
@@ -21,37 +20,31 @@ const testimonials: Testimonial[] = [
     quote: "Sempre tive medo do CFM. A Drastikos cuidou de tudo dentro do CODAME. Hoje meu Instagram atrai pacientes toda semana.",
     name: "Dra. Camila R.",
     area: "Dermatologia · RJ",
-    initial: "C",
   },
   {
     quote: "Aumentei meus honorários, porque agora o cliente já chega me vendo como especialista. A qualidade dos casos mudou completamente.",
     name: "Dr. Carlos V.",
     area: "Direito Tributário · SP",
-    initial: "C",
   },
   {
     quote: "Saí do convênio com medo de ficar sem pacientes. A Drastikos montou minha estratégia particular e em 3 meses faturei mais do que no semestre inteiro de convênio.",
     name: "Dr. Rafael S.",
     area: "Estética Dental · Campinas",
-    initial: "R",
   },
   {
     quote: "Lancei meu programa high ticket com a estratégia da Drastikos. Fechei 6 vagas em 3 semanas. Nunca imaginei que teria fila de espera.",
     name: "Nutricionista Carolina R.",
     area: "Emagrecimento Hormonal · BH",
-    initial: "C",
   },
   {
     quote: "A Drastikos transformou completamente nosso posicionamento. Hoje atraímos exatamente o público que queríamos.",
     name: "Juliana C.",
     area: "Estética Corporal",
-    initial: "J",
   },
   {
     quote: "Saí do MEI engessado e hoje tenho fila de espera. A diferença é parecer profissional.",
     name: "Rafael S.",
     area: "Personal Trainer",
-    initial: "R",
   },
 ];
 
