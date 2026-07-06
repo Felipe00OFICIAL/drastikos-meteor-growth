@@ -1,0 +1,248 @@
+import { useRef, useEffect, useState } from "react";
+import { ArrowLeft, ArrowRight, ExternalLink, Menu } from "lucide-react";
+
+type Post = {
+  category: string;
+  title: string;
+  image: string;
+  href: string;
+};
+
+const posts: Post[] = [
+  {
+    category: "ARTIGOS",
+    title: "Como criar uma estratégia de marketing digital que realmente converte",
+    image:
+      "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70",
+    href: "#",
+  },
+  {
+    category: "ARTIGOS",
+    title: "Tráfego pago: o guia essencial para escalar seu negócio em 2026",
+    image:
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70",
+    href: "#",
+  },
+  {
+    category: "ARTIGOS",
+    title: "Branding: por que a identidade da sua marca vale mais que anúncios",
+    image:
+      "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=70",
+    href: "#",
+  },
+  {
+    category: "ARTIGOS",
+    title: "SEO em 2026: as práticas que ainda funcionam (e as que já morreram)",
+    image:
+      "https://images.unsplash.com/photo-1432888622747-4eb9a8f5a70d?auto=format&fit=crop&w=800&q=70",
+    href: "#",
+  },
+  {
+    category: "ARTIGOS",
+    title: "Como transformar seguidores em clientes com social media inteligente",
+    image:
+      "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70",
+    href: "#",
+  },
+  {
+    category: "ARTIGOS",
+    title: "Landing pages de alta conversão: 7 elementos que não podem faltar",
+    image:
+      "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70",
+    href: "#",
+  },
+];
+
+const BlogContentSection = () => {
+  const scrollerRef = useRef<HTMLDivElement>(null);
+  const sectionRef = useRef<HTMLDivElement>(null);
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setVisible(true);
+          io.disconnect();
+        }
+      },
+      { threshold: 0.15 }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  const scrollByCards = (dir: 1 | -1) => {
+    const s = scrollerRef.current;
+    if (!s) return;
+    const card = s.querySelector<HTMLElement>("[data-card]");
+    const step = card ? card.offsetWidth + 24 : 320;
+    s.scrollBy({ left: dir * step, behavior: "smooth" });
+  };
+
+  // drag-to-scroll
+  useEffect(() => {
+    const s = scrollerRef.current;
+    if (!s) return;
+    let isDown = false;
+    let startX = 0;
+    let scrollLeft = 0;
+    const down = (e: PointerEvent) => {
+      isDown = true;
+      startX = e.pageX - s.offsetLeft;
+      scrollLeft = s.scrollLeft;
+      s.setPointerCapture(e.pointerId);
+    };
+    const move = (e: PointerEvent) => {
+      if (!isDown) return;
+      const x = e.pageX - s.offsetLeft;
+      s.scrollLeft = scrollLeft - (x - startX);
+    };
+    const up = () => {
+      isDown = false;
+    };
+    s.addEventListener("pointerdown", down);
+    s.addEventListener("pointermove", move);
+    s.addEventListener("pointerup", up);
+    s.addEventListener("pointerleave", up);
+    return () => {
+      s.removeEventListener("pointerdown", down);
+      s.removeEventListener("pointermove", move);
+      s.removeEventListener("pointerup", up);
+      s.removeEventListener("pointerleave", up);
+    };
+  }, []);
+
+  return (
+    <section
+      ref={sectionRef}
+      className="relative w-full overflow-hidden bg-black"
+      aria-label="Conteúdo e blog"
+    >
+      {/* Left light half with diagonal wedge */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-y-0 left-0 w-[52%] bg-[hsl(0_0%_97%)]"
+        style={{ clipPath: "polygon(0 0, 100% 0, calc(100% - 90px) 100%, 0 100%)" }}
+      />
+      {/* Subtle dot pattern on the light side */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-y-0 left-0 w-[52%] opacity-60"
+        style={{
+          clipPath: "polygon(0 0, 100% 0, calc(100% - 90px) 100%, 0 100%)",
+          backgroundImage:
+            "radial-gradient(hsl(0 0% 0% / 0.08) 1px, transparent 1px)",
+          backgroundSize: "18px 18px",
+        }}
+      />
+
+      <div className="relative grid grid-cols-12 gap-6 px-6 py-20 md:px-12 md:py-28 lg:px-16">
+        {/* LEFT CONTENT */}
+        <div className="col-span-12 lg:col-span-4 flex flex-col justify-center pr-0 lg:pr-8">
+          <div className="flex items-center gap-3 mb-6">
+            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-black text-white">
+              <Menu size={16} strokeWidth={2.5} />
+            </span>
+            <span className="text-xs uppercase tracking-[0.25em] text-neutral-500">
+              Conteúdo
+            </span>
+          </div>
+
+          <h2 className="font-heading text-4xl md:text-5xl leading-tight text-black">
+            Inspiração e estratégia para{" "}
+            <span className="text-primary">decolar</span> sua marca
+          </h2>
+
+          <p className="mt-5 text-neutral-600 text-base md:text-[17px] leading-relaxed max-w-md">
+            Artigos, cases e insights práticos sobre marketing digital, branding
+            e performance — direto do time Drastikos.
+          </p>
+
+          <div className="mt-8">
+            <a
+              href="#"
+              className="group inline-flex items-center gap-2 rounded-full border border-primary/70 px-7 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-black transition-all hover:bg-primary hover:text-white hover:border-primary"
+            >
+              Ver todos os artigos
+              <ArrowRight
+                size={14}
+                className="transition-transform group-hover:translate-x-1"
+              />
+            </a>
+          </div>
+        </div>
+
+        {/* RIGHT CAROUSEL */}
+        <div className="col-span-12 lg:col-span-8 relative">
+          {/* Nav arrows */}
+          <div className="flex justify-end gap-3 mb-6">
+            <button
+              onClick={() => scrollByCards(-1)}
+              aria-label="Anterior"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-primary/70 text-white/90 transition-all hover:bg-primary hover:border-primary"
+            >
+              <ArrowLeft size={16} />
+            </button>
+            <button
+              onClick={() => scrollByCards(1)}
+              aria-label="Próximo"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-primary/70 text-white/90 transition-all hover:bg-primary hover:border-primary"
+            >
+              <ArrowRight size={16} />
+            </button>
+          </div>
+
+          <div
+            ref={scrollerRef}
+            className="flex gap-6 overflow-x-auto pb-4 -mr-6 md:-mr-12 lg:-mr-16 pr-6 md:pr-12 lg:pr-16 snap-x snap-mandatory scroll-smooth cursor-grab active:cursor-grabbing"
+            style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
+          >
+            <style>{`
+              [data-blog-scroller]::-webkit-scrollbar { display: none; }
+            `}</style>
+            {posts.map((p, i) => (
+              <article
+                key={i}
+                data-card
+                className={`snap-start shrink-0 w-[80%] sm:w-[46%] md:w-[32%] lg:w-[24%] bg-white rounded-t-xl overflow-hidden shadow-md transition-all duration-500 ${
+                  visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+                } hover:-translate-y-1 hover:shadow-xl`}
+                style={{ transitionDelay: `${visible ? i * 80 : 0}ms` }}
+              >
+                <div className="aspect-[16/10] w-full overflow-hidden bg-neutral-100">
+                  <img
+                    src={p.image}
+                    alt={p.title}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    draggable={false}
+                  />
+                </div>
+                <div className="p-5">
+                  <p className="text-[11px] uppercase tracking-[0.2em] text-neutral-500 mb-2">
+                    {p.category}
+                  </p>
+                  <h3 className="font-heading text-lg leading-snug text-black line-clamp-2 min-h-[3.2em]">
+                    {p.title}
+                  </h3>
+                  <a
+                    href={p.href}
+                    className="mt-4 inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-primary hover:underline underline-offset-4"
+                  >
+                    Leia mais
+                    <ExternalLink size={12} />
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default BlogContentSection;

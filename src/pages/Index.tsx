@@ -4,6 +4,7 @@ import HeroSection from "@/components/HeroSection";
 import SocialProofSection from "@/components/SocialProofSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import WhatYouLookingFor from "@/components/WhatYouLookingFor";
+import BlogContentSection from "@/components/BlogContentSection";
 
 import ComparisonSection from "@/components/ComparisonSection";
 import CTASection from "@/components/CTASection";
@@ -24,6 +25,7 @@ const Index = () => {
           <div className="py-2 sm:py-4">
             <WhatYouLookingFor />
           </div>
+          <BlogContentSection />
           <TestimonialsCarousel />
           <ComparisonSection />
           <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
