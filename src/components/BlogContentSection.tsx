@@ -16,8 +16,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Websites",
-    image:
-      "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=70",
+    image: cardWebsites.url,
     href: "#",
     bullets: [
       "Seja encontrado no Google antes dos seus concorrentes",
