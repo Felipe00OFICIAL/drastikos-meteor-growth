@@ -37,7 +37,7 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
         <h3 className="text-xs sm:text-lg md:text-xl lg:text-2xl font-bold text-foreground mb-1.5 sm:mb-3 md:mb-4 font-display leading-tight">
           {title} {titleHighlight}
         </h3>
-        <p className="text-muted-foreground text-[0.65rem] sm:text-sm leading-snug sm:leading-relaxed mb-2 sm:mb-4 line-clamp-4 sm:line-clamp-none">
+        <p className="text-muted-foreground text-[0.65rem] sm:text-sm leading-snug sm:leading-relaxed mb-2 sm:mb-4 whitespace-pre-line">
           {description}
         </p>
         <Link
@@ -64,7 +64,7 @@ const WhatYouLookingFor = () => {
           </h2>
         </div>
 
-        <Banner icon={<User className="w-6 h-6" />} title="Mais Clientes e" titleHighlight="Mais Pacientes" description="Funis de conversão otimizados para transformar visitantes em clientes. Estratégias comprovadas para maximizar seu faturamento online." image={vendasOnline} imageAlt="Vendas Online - E-commerce e produtos" imageLeft={false} />
+        <Banner icon={<User className="w-6 h-6" />} title="Criação de Websites que Geram" titleHighlight="Credibilidade e Novos Clientes" description="Ter um site profissional é essencial para transmitir credibilidade, ser encontrado no Google e transformar visitantes em clientes. Enquanto as redes sociais dependem de algoritmos, seu website é um ativo próprio que trabalha para sua empresa 24 horas por dia.\n\nNa Drastikos, criamos websites e landing pages rápidos, responsivos, otimizados para SEO e desenvolvidos para gerar resultados. Mais do que um site bonito, entregamos uma ferramenta estratégica para fortalecer sua marca, aumentar sua autoridade e impulsionar suas vendas." image={vendasOnline} imageAlt="Vendas Online - E-commerce e produtos" imageLeft={false} />
         <Banner icon={<Target className="w-6 h-6" />} title="Publicidade e" titleHighlight="Divulgação" description="Gestão de Tráfego Pago, Identidade Visual, Copywriting e Estratégias de Vendas. Posicione sua marca onde seu público está." image={marketingImg} imageAlt="Publicidade e Divulgação - Mídia e publicidade" imageLeft={true} />
         <Banner icon={<TrendingUp className="w-6 h-6" />} title="Ampliação de" titleHighlight="Visitas" description="Aumente o tráfego qualificado do seu site com estratégias de SEO e mídia paga. Mais visibilidade, mais oportunidades de negócio." image={visitasImg} imageAlt="Ampliação de Visitas - SEO e tráfego qualificado" imageLeft={false} />
         <Banner icon={<Megaphone className="w-6 h-6" />} title="Gerenciamento de" titleHighlight="Conteúdo" description="Conteúdo estratégico para redes sociais que engaja e converte sua audiência. Planejamento, criação e gestão completa das suas mídias." image={conteudoImg} imageAlt="Gerenciamento de Conteúdo - Redes sociais e mídia" imageLeft={true} />
