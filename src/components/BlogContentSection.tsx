@@ -4,6 +4,8 @@ import cardWebsites from "@/assets/card-websites.png.asset.json";
 import cardIdentidade from "@/assets/card-identidade.png.asset.json";
 import cardTrafego from "@/assets/card-trafego.png.asset.json";
 import cardConteudo from "@/assets/card-conteudo.png.asset.json";
+import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
+import automacoesImg from "@/assets/automacoes-ti.jpg.asset.json";
 
 type Post = {
   category: string;
