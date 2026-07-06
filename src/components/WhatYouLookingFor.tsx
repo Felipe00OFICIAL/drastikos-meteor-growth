@@ -37,7 +37,7 @@ const Banner = ({ icon, title, titleHighlight, description, image, imageAlt, ima
         <h3 className="text-xs sm:text-lg md:text-xl lg:text-2xl font-bold text-foreground mb-1.5 sm:mb-3 md:mb-4 font-display leading-tight">
           {title} {titleHighlight}
         </h3>
-        <p className="text-muted-foreground text-[0.65rem] sm:text-sm leading-snug sm:leading-relaxed mb-2 sm:mb-4 line-clamp-4 sm:line-clamp-none">
+        <p className="text-muted-foreground text-[0.65rem] sm:text-sm leading-snug sm:leading-relaxed mb-2 sm:mb-4 whitespace-pre-line">
           {description}
         </p>
         <Link
