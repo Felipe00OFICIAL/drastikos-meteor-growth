@@ -3,8 +3,7 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Link } from "react-router-dom";
 import { useState } from "react";
 import { Menu, Moon, Sun } from "lucide-react";
-import logoWhite from "@/assets/logo-white.png";
-import logoBlack from "@/assets/logo-black.jpg";
+import logoAsset from "@/assets/logo-drastikos-wide.png";
 import { openWhatsApp } from "@/lib/tracking";
 import { useTheme } from "@/hooks/use-theme";
 
@@ -32,15 +31,14 @@ const Header = () => {
       <div className="container mx-auto sm:px-6 items-center justify-between px-[20px] flex flex-row py-[6px]">
         <Link to="/" className="flex items-center">
           <img
-            src={isDark ? logoWhite : logoBlack}
+            src={logoAsset}
             alt="DRASTIKOS Logo"
             loading="eager"
             decoding="async"
             {...({ fetchpriority: "high" } as Record<string, string>)}
-            width={140}
-            height={56}
-            className="h-10 sm:h-12 lg:h-14 object-contain"
-            style={{ aspectRatio: "2.5/1" }}
+            width={280}
+            height={60}
+            className="h-16 sm:h-20 lg:h-24 w-auto object-contain"
           />
         </Link>
 

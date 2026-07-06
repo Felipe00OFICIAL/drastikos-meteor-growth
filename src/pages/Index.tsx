@@ -28,6 +28,7 @@ import {
 import meteorHero from "@/assets/meteor-hero.png";
 import meteorFragment from "@/assets/meteor-fragment.png";
 import meteorCta from "@/assets/meteor-cta.jpg";
+import logoAsset from "@/assets/logo-drastikos-wide.png";
 
 /* ----------  Tokens locais (paleta editorial premium)  ---------- */
 const INK = "#0a0a0a";
@@ -64,13 +65,16 @@ const Header = () => {
       }}
     >
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
-        <a href="#top" className="flex items-center gap-2">
-          <span
-            className="font-serif text-2xl tracking-[0.15em] font-medium"
-            style={{ color: INK }}
-          >
-            DRASTIK<span style={{ color: TEAL }}>O</span>S
-          </span>
+        <a href="#top" className="flex items-center">
+          <img
+            src={logoAsset}
+            alt="DRASTIKOS Logo"
+            loading="eager"
+            decoding="async"
+            width={280}
+            height={60}
+            className="h-16 sm:h-20 lg:h-24 w-auto object-contain"
+          />
         </a>
         <nav className="hidden lg:flex items-center gap-9">
           {NAV.map((n) => (
