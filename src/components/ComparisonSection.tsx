@@ -27,29 +27,6 @@ const INK = "#111111";
 const MUTED = "#555555";
 const LINE = "#EAEAEA";
 
-const pillars = [
-  {
-    icon: Shield,
-    title: "Segurança",
-    desc: "Adequação às normas, LGPD, contratos e boas práticas.",
-  },
-  {
-    icon: Target,
-    title: "Estratégia",
-    desc: "Metodologia própria focada em crescimento estruturado.",
-  },
-  {
-    icon: TrendingUp,
-    title: "Resultados",
-    desc: "Foco em métricas reais, previsibilidade e crescimento.",
-  },
-  {
-    icon: Handshake,
-    title: "Parceria",
-    desc: "Acompanhamento próximo, transparência e comunicação constante.",
-  },
-];
-
 const rows: { icon: React.ElementType; criterio: string; drastikos: string; mercado: string }[] = [
   { icon: DollarSign, criterio: "Investimento", drastikos: "R$ 2.399 a R$ 35.000", mercado: "R$ 8.000 a R$ 60.000+" },
   { icon: Lock, criterio: "LGPD e Privacidade", drastikos: "Proteção de dados, sigilo de informações e projetos", mercado: "Processos de LGPD nem sempre estruturados" },
