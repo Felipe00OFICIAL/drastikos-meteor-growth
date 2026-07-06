@@ -69,6 +69,36 @@ const posts: Post[] = [
       "Construa autoridade continuamente",
     ],
   },
+  {
+    category: "SERVIÇO",
+    title: "Advisory & Consulting",
+    image: advisoryImg.url,
+    href: "#",
+    bullets: [
+      "Mapear gargalos e eliminar desperdícios",
+      "Organizar processos e padronizar operações",
+      "Aumentar lucratividade com decisões baseadas em dados",
+      "Reduzir custos operacionais",
+      "Implementar transformação digital de forma segura",
+      "Criar estratégias para crescimento sustentável",
+      "Acompanhar indicadores que realmente importam",
+    ],
+  },
+  {
+    category: "SERVIÇO",
+    title: "Automação & Inteligência Artificial",
+    image: automacoesImg.url,
+    href: "#",
+    bullets: [
+      "Reduzir tarefas repetitivas",
+      "Economizar horas de trabalho todos os dias",
+      "Diminuir falhas operacionais",
+      "Integrar sistemas e equipes",
+      "Automatizar atendimentos e processos internos",
+      "Aumentar produtividade sem contratar mais pessoas",
+      "Escalar sua operação com segurança",
+    ],
+  },
 ];
 
 const BlogContentSection = () => {
