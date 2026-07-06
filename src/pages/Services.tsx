@@ -1,7 +1,7 @@
 import Header from "@/components/Header";
 import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
-import { AuroraBackground } from "@/components/ui/aurora-background";
+
 
 import sitePersonalizado from "@/assets/servicos-cards/site-personalizado-v2.jpg";
 import brandingCompleto from "@/assets/servicos-cards/branding-completo-v2.jpg";
@@ -35,9 +35,6 @@ const Services = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
       <SEO title="Serviços de Marketing Digital | Drastikos" description="Site personalizado, branding completo, gestão de redes sociais, tráfego pago e automações com IA para escalar o seu negócio." path="/servicos" />
-      <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
-        <div />
-      </AuroraBackground>
       <div className="relative z-10">
         <Header />
         <main className="pt-32 pb-16">

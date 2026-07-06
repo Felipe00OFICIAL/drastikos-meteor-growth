@@ -6,7 +6,7 @@ import { Check } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { openWhatsApp } from "@/lib/tracking";
-import { AuroraBackground } from "@/components/ui/aurora-background";
+
 import precosAvulsos from "@/assets/precos-avulsos.png";
 
 const Pricing = () => {
@@ -17,9 +17,6 @@ const Pricing = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
       <SEO title="Planos e Investimento | Drastikos Marketing Digital" description="Planos de marketing digital a partir de ​  com time completo: gestão de redes sociais, tráfego pago, branding e site." path="/precos" />
-      <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
-        <div />
-      </AuroraBackground>
       <div className="relative z-10">
         <Header />
         <main className="container mx-auto px-4 pt-32 pb-16">

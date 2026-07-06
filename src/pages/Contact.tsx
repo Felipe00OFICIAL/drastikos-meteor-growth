@@ -5,15 +5,12 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import contatoBg from "@/assets/contato-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
-import { AuroraBackground } from "@/components/ui/aurora-background";
+
 
 const Contact = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
       <SEO title="Contato Drastikos | Fale com Nossa Agência de Marketing" description="Fale com a Drastikos pelo WhatsApp ou e-mail e receba uma consultoria estratégica gratuita para o seu negócio." path="/contato" />
-      <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
-        <div />
-      </AuroraBackground>
       <div className="relative z-10">
         <Header />
 

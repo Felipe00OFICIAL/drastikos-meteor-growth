@@ -5,7 +5,7 @@ import { Progress } from "@/components/ui/progress";
 import { Cross, Scale, Smile, Compass, Leaf, User, Briefcase, Instagram } from "lucide-react";
 import { Link } from "react-router-dom";
 
-import { AuroraBackground } from "@/components/ui/aurora-background";
+
 
 const sectors = [
   { icon: Cross, title: "Especialidades Médicas", subtitle: "Oportunidade de Mercado: Alta", description: "Design focado em agendamento e autoridade técnica, respeitando as normas do CFM.", potential: 85, image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=400&fit=crop", href: "/medicos" },
@@ -21,9 +21,6 @@ const Portfolio = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
       <SEO title="Portfólio Drastikos | Cases de Marketing Digital" description="Veja cases reais de clientes Drastikos em saúde, jurídico, estética e mais — resultados concretos em tráfego pago e branding." path="/portfolio" />
-      <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
-        <div />
-      </AuroraBackground>
       <div className="relative z-10">
         <Header />
         <main className="pt-32 pb-16">
