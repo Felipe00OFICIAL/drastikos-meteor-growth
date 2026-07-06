@@ -57,8 +57,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Gerenciamento de Conteúdo",
-    image:
-      "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70",
+    image: cardConteudo.url,
     href: "#",
     bullets: [
       "Mantenha sua marca sempre presente",
