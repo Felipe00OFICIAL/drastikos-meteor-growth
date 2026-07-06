@@ -1,5 +1,5 @@
 import { useRef, useEffect, useState } from "react";
-import { ArrowLeft, ArrowRight, ExternalLink, Menu, Check } from "lucide-react";
+import { ArrowLeft, ArrowRight, Menu, Check } from "lucide-react";
 import cardWebsites from "@/assets/card-websites.png.asset.json";
 import cardIdentidade from "@/assets/card-identidade.png.asset.json";
 import cardTrafego from "@/assets/card-trafego.png.asset.json";
@@ -228,7 +228,7 @@ const BlogContentSection = () => {
                 } hover:-translate-y-1 hover:shadow-xl`}
                 style={{ transitionDelay: `${visible ? i * 80 : 0}ms` }}
               >
-                <div className="aspect-[16/7] w-full overflow-hidden bg-neutral-100">
+                <div className="aspect-[16/5] w-full overflow-hidden bg-neutral-100">
                   <img
                     src={p.image}
                     alt={p.title}
@@ -238,20 +238,17 @@ const BlogContentSection = () => {
                   />
                 </div>
                 <div className="p-4">
-                  <p className="text-[10px] uppercase tracking-[0.2em] text-neutral-500 mb-1">
-                    {p.category}
-                  </p>
-                  <h3 className="font-heading text-base leading-snug text-black mb-3">
+                  <h3 className="font-heading text-sm leading-snug text-black mb-3">
                     {p.title}
                   </h3>
-                  <ul className="space-y-1.5 mb-4">
+                  <ul className="space-y-1.5 mb-2">
                     {p.bullets.map((b, bi) => (
                       <li
                         key={bi}
-                        className="flex gap-2 text-[12px] leading-snug text-neutral-700"
+                        className="flex gap-2 text-[11px] leading-snug text-neutral-700"
                       >
                         <Check
-                          size={12}
+                          size={11}
                           className="mt-0.5 shrink-0 text-primary"
                           strokeWidth={3}
                         />
@@ -259,13 +256,6 @@ const BlogContentSection = () => {
                       </li>
                     ))}
                   </ul>
-                  <a
-                    href={p.href}
-                    className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-primary hover:underline underline-offset-4"
-                  >
-                    Leia mais
-                    <ExternalLink size={11} />
-                  </a>
                 </div>
               </article>
             ))}
