@@ -49,22 +49,26 @@ const testimonials: Testimonial[] = [
 ];
 
 const TestimonialCard = ({ t }: { t: Testimonial }) => (
-  <div className="w-[260px] sm:w-[320px] shrink-0 bg-card border border-border rounded-xl px-4 py-3 flex flex-col items-center gap-2 shadow-sm mx-3 text-center">
-    <div className="w-8 h-8 shrink-0 rounded-full bg-gradient-to-br from-accent to-primary flex items-center justify-center text-white">
-      <User className="w-4 h-4" />
+  <div className="w-[300px] sm:w-[380px] shrink-0 bg-card border border-border rounded-xl px-5 py-5 flex flex-col gap-4 shadow-sm mx-3">
+    {/* Header: avatar left, name/profession/stars right */}
+    <div className="flex items-center gap-3">
+      <div className="w-10 h-10 shrink-0 rounded-full bg-gradient-to-br from-accent to-primary flex items-center justify-center text-white">
+        <User className="w-5 h-5" />
+      </div>
+      <div className="flex flex-col">
+        <span className="font-semibold text-foreground text-sm">{t.name}</span>
+        <span className="text-muted-foreground text-xs">{t.area}</span>
+        <div className="flex gap-0.5 mt-1">
+          {Array.from({ length: 5 }).map((_, idx) => (
+            <Star key={idx} className="w-3 h-3 fill-yellow-400 text-yellow-400" />
+          ))}
+        </div>
+      </div>
     </div>
-    <div className="flex gap-0.5">
-      {Array.from({ length: 5 }).map((_, idx) => (
-        <Star key={idx} className="w-3 h-3 fill-yellow-400 text-yellow-400" />
-      ))}
-    </div>
-    <p className="text-foreground/90 text-xs leading-snug line-clamp-2">
-      {t.quote}
+    {/* Quote below */}
+    <p className="text-foreground/90 text-sm leading-relaxed">
+      “{t.quote}”
     </p>
-    <div className="mt-0.5 flex flex-col items-center text-xs">
-      <span className="font-semibold text-foreground">{t.name}</span>
-      <span className="text-muted-foreground">{t.area}</span>
-    </div>
   </div>
 );
 
