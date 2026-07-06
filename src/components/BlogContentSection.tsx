@@ -135,7 +135,7 @@ const BlogContentSection = () => {
     <section
       ref={sectionRef}
       className="relative w-full overflow-hidden bg-black"
-      aria-label="Conteúdo e blog"
+      aria-label="Serviços"
     >
       {/* Left light half with diagonal wedge */}
       <div
@@ -163,18 +163,18 @@ const BlogContentSection = () => {
               <Menu size={16} strokeWidth={2.5} />
             </span>
             <span className="text-xs uppercase tracking-[0.25em] text-neutral-500">
-              Conteúdo
+              Serviços
             </span>
           </div>
 
           <h2 className="font-heading text-4xl md:text-5xl leading-tight text-black">
-            Inspiração e estratégia para{" "}
-            <span className="text-primary">decolar</span> sua marca
+            Nossos Serviços
           </h2>
 
           <p className="mt-5 text-neutral-600 text-base md:text-[17px] leading-relaxed max-w-md">
-            Artigos, cases e insights práticos sobre marketing digital, branding
-            e performance — direto do time Drastikos.
+            A Drastikos possui um Portifólio completo que abrange todos os
+            serviços necessários para atender a sua necessidade, conforme sua
+            estratégia e Perfil de negócio.
           </p>
 
           <div className="mt-8">
@@ -182,7 +182,7 @@ const BlogContentSection = () => {
               href="#"
               className="group inline-flex items-center gap-2 rounded-full border border-primary/70 px-7 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-black transition-all hover:bg-primary hover:text-white hover:border-primary"
             >
-              Ver todos os artigos
+              Ver todos os serviços
               <ArrowRight
                 size={14}
                 className="transition-transform group-hover:translate-x-1"
