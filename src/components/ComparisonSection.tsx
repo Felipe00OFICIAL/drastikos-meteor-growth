@@ -76,23 +76,6 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
           </p>
         </header>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-[color:var(--line)] mb-20 sm:mb-24" style={{ ["--line" as any]: LINE }}>
-          {pillars.map((p) => {
-            const Icon = p.icon;
-            return (
-              <div key={p.title} className="bg-white p-7 sm:p-8">
-                <Icon className="w-7 h-7 mb-5" strokeWidth={1.5} style={{ color: GOLD }} />
-                <h3 className="text-base sm:text-lg font-semibold mb-2" style={{ color: INK }}>
-                  {p.title}
-                </h3>
-                <p className="text-sm leading-relaxed" style={{ color: MUTED }}>
-                  {p.desc}
-                </p>
-              </div>
-            );
-          })}
-        </div>
-
         {/* SEÇÃO 2 — Comparação Estratégica */}
         <div className="mb-6 sm:mb-7 text-center">
           <span
