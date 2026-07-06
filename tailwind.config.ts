@@ -23,9 +23,10 @@ export default {
 				'3xl': '1700px'
 			},
 			fontFamily: {
-				sans: ['Inter', 'Montserrat', 'system-ui', 'sans-serif'],
+				sans: ['Montserrat', 'Inter', 'system-ui', 'sans-serif'],
 				display: ['Montserrat', 'Inter', 'sans-serif'],
 				serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+				body: ['Inter', 'system-ui', 'sans-serif'],
 			},
 			colors: {
 				border: 'hsl(var(--border))',
