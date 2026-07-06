@@ -1,35 +1,50 @@
 import Header from "@/components/Header";
-import SEO from "@/components/SEO";
-import HeroSection from "@/components/HeroSection";
-import SocialProofSection from "@/components/SocialProofSection";
-import TestimonialsCarousel from "@/components/TestimonialsCarousel";
-import WhatYouLookingFor from "@/components/WhatYouLookingFor";
-
-import ComparisonSection from "@/components/ComparisonSection";
-import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
-import { AuroraBackground } from "@/components/ui/aurora-background";
+import SEO from "@/components/SEO";
+import MeteorTrail from "@/components/home/MeteorTrail";
+import ChapterHero from "@/components/home/ChapterHero";
+import {
+  ChapterProblem,
+  ChapterDifference,
+  ChapterMethodology,
+} from "@/components/home/ChapterNarrative";
+import ChapterServices from "@/components/home/ChapterServices";
+import {
+  ChapterResults,
+  ChapterComparison,
+  ChapterCases,
+  ChapterProcess,
+  ChapterFaq,
+} from "@/components/home/ChapterEditorial";
+import ChapterCta from "@/components/home/ChapterCta";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background relative overflow-hidden">
-      <SEO title="Drastikos | Marketing Digital em São Paulo" description="Agência de marketing digital em São Paulo: site, tráfego pago, social media e branding com time completo a partir de ​ ." path="/" />
-      <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
-        <div />
-      </AuroraBackground>
+    <div className="min-h-screen bg-paper text-ink-900 relative overflow-x-hidden">
+      <SEO
+        title="Drastikos | Construímos empresas que não podem ser ignoradas"
+        description="Drastikos é uma agência de crescimento premium: estratégia, branding, website, SEO, tráfego pago, social media, automação, analytics e consultoria — como um único sistema."
+        path="/"
+      />
+
+      {/* Global visual thread — meteor fragments across the entire narrative */}
+      <MeteorTrail />
+
+      {/* Content layer */}
       <div className="relative z-10">
         <Header />
         <main>
-          <HeroSection />
-          <div className="py-2 sm:py-4 px-0">
-            <SocialProofSection className="mx-3 sm:mx-[54px]" />
-          </div>
-          <div className="py-2 sm:py-4">
-            <WhatYouLookingFor />
-          </div>
-          <TestimonialsCarousel />
-          <ComparisonSection />
-          <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
+          <ChapterHero />
+          <ChapterProblem />
+          <ChapterDifference />
+          <ChapterMethodology />
+          <ChapterServices />
+          <ChapterResults />
+          <ChapterComparison />
+          <ChapterCases />
+          <ChapterProcess />
+          <ChapterFaq />
+          <ChapterCta />
         </main>
         <Footer />
       </div>
