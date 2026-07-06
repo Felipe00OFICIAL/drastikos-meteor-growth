@@ -1,55 +1,71 @@
 import { useRef, useEffect, useState } from "react";
-import { ArrowLeft, ArrowRight, ExternalLink, Menu } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink, Menu, Check } from "lucide-react";
 
 type Post = {
   category: string;
   title: string;
   image: string;
   href: string;
+  bullets: string[];
 };
 
 const posts: Post[] = [
   {
-    category: "ARTIGOS",
-    title: "Como criar uma estratégia de marketing digital que realmente converte",
-    image:
-      "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70",
-    href: "#",
-  },
-  {
-    category: "ARTIGOS",
-    title: "Tráfego pago: o guia essencial para escalar seu negócio em 2026",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70",
-    href: "#",
-  },
-  {
-    category: "ARTIGOS",
-    title: "Branding: por que a identidade da sua marca vale mais que anúncios",
+    category: "SERVIÇO",
+    title: "Websites",
     image:
       "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=70",
     href: "#",
+    bullets: [
+      "Seja encontrado no Google antes dos seus concorrentes",
+      "Passe credibilidade desde o primeiro acesso",
+      "Transforme visitantes em clientes",
+      "Carregamento rápido em qualquer dispositivo",
+      "Estrutura otimizada para SEO",
+      "Integração com WhatsApp e redes sociais",
+    ],
   },
   {
-    category: "ARTIGOS",
-    title: "SEO em 2026: as práticas que ainda funcionam (e as que já morreram)",
+    category: "SERVIÇO",
+    title: "Identidade Visual",
     image:
-      "https://images.unsplash.com/photo-1432888622747-4eb9a8f5a70d?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1561070791-2526d30994b8?auto=format&fit=crop&w=800&q=70",
     href: "#",
+    bullets: [
+      "Seja reconhecido instantaneamente",
+      "Aumente a percepção de valor da sua empresa",
+      "Transmita profissionalismo em todos os canais",
+      "Fortaleça sua autoridade no mercado",
+      "Diferencie-se da concorrência",
+    ],
   },
   {
-    category: "ARTIGOS",
-    title: "Como transformar seguidores em clientes com social media inteligente",
+    category: "SERVIÇO",
+    title: "Tráfego Pago",
+    image:
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70",
+    href: "#",
+    bullets: [
+      "Alcance clientes no momento da decisão de compra",
+      "Gere mais contatos qualificados",
+      "Reduza desperdícios de investimento",
+      "Aumente suas oportunidades de venda",
+      "Escale seu faturamento com campanhas otimizadas",
+    ],
+  },
+  {
+    category: "SERVIÇO",
+    title: "Gerenciamento de Conteúdo",
     image:
       "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70",
     href: "#",
-  },
-  {
-    category: "ARTIGOS",
-    title: "Landing pages de alta conversão: 7 elementos que não podem faltar",
-    image:
-      "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70",
-    href: "#",
+    bullets: [
+      "Mantenha sua marca sempre presente",
+      "Gere confiança antes da primeira conversa",
+      "Aumente seu reconhecimento no mercado",
+      "Produza conteúdo estratégico sem perder tempo",
+      "Construa autoridade continuamente",
+    ],
   },
 ];
 
@@ -212,7 +228,7 @@ const BlogContentSection = () => {
                 } hover:-translate-y-1 hover:shadow-xl`}
                 style={{ transitionDelay: `${visible ? i * 80 : 0}ms` }}
               >
-                <div className="aspect-[16/10] w-full overflow-hidden bg-neutral-100">
+                <div className="aspect-[16/7] w-full overflow-hidden bg-neutral-100">
                   <img
                     src={p.image}
                     alt={p.title}
@@ -221,19 +237,34 @@ const BlogContentSection = () => {
                     draggable={false}
                   />
                 </div>
-                <div className="p-5">
-                  <p className="text-[11px] uppercase tracking-[0.2em] text-neutral-500 mb-2">
+                <div className="p-4">
+                  <p className="text-[10px] uppercase tracking-[0.2em] text-neutral-500 mb-1">
                     {p.category}
                   </p>
-                  <h3 className="font-heading text-lg leading-snug text-black line-clamp-2 min-h-[3.2em]">
+                  <h3 className="font-heading text-base leading-snug text-black mb-3">
                     {p.title}
                   </h3>
+                  <ul className="space-y-1.5 mb-4">
+                    {p.bullets.map((b, bi) => (
+                      <li
+                        key={bi}
+                        className="flex gap-2 text-[12px] leading-snug text-neutral-700"
+                      >
+                        <Check
+                          size={12}
+                          className="mt-0.5 shrink-0 text-primary"
+                          strokeWidth={3}
+                        />
+                        <span>{b}</span>
+                      </li>
+                    ))}
+                  </ul>
                   <a
                     href={p.href}
-                    className="mt-4 inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-primary hover:underline underline-offset-4"
+                    className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-primary hover:underline underline-offset-4"
                   >
                     Leia mais
-                    <ExternalLink size={12} />
+                    <ExternalLink size={11} />
                   </a>
                 </div>
               </article>
