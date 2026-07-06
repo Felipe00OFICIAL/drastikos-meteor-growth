@@ -11,7 +11,7 @@ import logoWhite from "@/assets/logo-white.png";
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
 import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
-import automacoesTI from "@/assets/advogados/automacoes-ti.jpg";
+import automacoesTI from "@/assets/automacoes-ti.jpg.asset.json";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
@@ -279,7 +279,7 @@ const Advogados = () => {
               <div className="absolute -inset-4 sm:-inset-6 bg-gradient-to-br from-accent/20 via-transparent to-primary/10 blur-2xl rounded-3xl" aria-hidden />
               <div className="relative overflow-hidden rounded-2xl border border-border/60 shadow-2xl">
                 <OptimizedImage
-                  src={automacoesTI}
+                  src={automacoesTI.url}
                   alt="Automação e inteligência artificial integrando a operação de um escritório de advocacia"
                   placeholderColor="hsl(220 40% 8%)"
                   className="w-full h-auto object-cover aspect-square"
@@ -305,7 +305,7 @@ const Advogados = () => {
                 Automações Drastikos · T.I
               </span>
               <img
-                src={automacoesTI}
+                src={automacoesTI.url}
                 alt="Automação e inteligência artificial integrando a operação de um escritório de advocacia"
                 loading="lazy"
                 className="lg:hidden w-full h-auto rounded-xl shadow-md object-cover mb-4"

@@ -4,6 +4,8 @@ import cardWebsites from "@/assets/card-websites.png.asset.json";
 import cardIdentidade from "@/assets/card-identidade.png.asset.json";
 import cardTrafego from "@/assets/card-trafego.png.asset.json";
 import cardConteudo from "@/assets/card-conteudo.png.asset.json";
+import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
+import automacoesImg from "@/assets/automacoes-ti.jpg.asset.json";
 
 type Post = {
   category: string;
@@ -65,6 +67,36 @@ const posts: Post[] = [
       "Aumente seu reconhecimento no mercado",
       "Produza conteúdo estratégico sem perder tempo",
       "Construa autoridade continuamente",
+    ],
+  },
+  {
+    category: "SERVIÇO",
+    title: "Advisory & Consulting",
+    image: advisoryImg.url,
+    href: "#",
+    bullets: [
+      "Mapear gargalos e eliminar desperdícios",
+      "Organizar processos e padronizar operações",
+      "Aumentar lucratividade com decisões baseadas em dados",
+      "Reduzir custos operacionais",
+      "Implementar transformação digital de forma segura",
+      "Criar estratégias para crescimento sustentável",
+      "Acompanhar indicadores que realmente importam",
+    ],
+  },
+  {
+    category: "SERVIÇO",
+    title: "Automação & Inteligência Artificial",
+    image: automacoesImg.url,
+    href: "#",
+    bullets: [
+      "Reduzir tarefas repetitivas",
+      "Economizar horas de trabalho todos os dias",
+      "Diminuir falhas operacionais",
+      "Integrar sistemas e equipes",
+      "Automatizar atendimentos e processos internos",
+      "Aumentar produtividade sem contratar mais pessoas",
+      "Escalar sua operação com segurança",
     ],
   },
 ];
