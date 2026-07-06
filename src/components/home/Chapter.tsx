@@ -18,10 +18,10 @@ const Chapter = ({ id, children, className = "", full = false }: ChapterProps) =
   return (
     <motion.section
       id={id}
-      initial={reduce ? { opacity: 1 } : { opacity: 0, y: 40, filter: "blur(8px)" }}
+      initial={reduce ? { opacity: 1 } : { opacity: 0, y: 30, filter: "blur(6px)" }}
       whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-      viewport={{ once: true, amount: 0.15 }}
-      transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
+      viewport={{ once: true, amount: 0.02, margin: "0px 0px -10% 0px" }}
+      transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
       className={
         (full ? "min-h-[100svh] " : "min-h-[70svh] ") +
         "relative w-full flex items-center py-24 sm:py-32 md:py-40 " +
