@@ -6,50 +6,66 @@ type Post = {
   title: string;
   image: string;
   href: string;
+  bullets: string[];
 };
 
 const posts: Post[] = [
   {
-    category: "ARTIGOS",
-    title: "Como criar uma estratégia de marketing digital que realmente converte",
-    image:
-      "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70",
-    href: "#",
-  },
-  {
-    category: "ARTIGOS",
-    title: "Tráfego pago: o guia essencial para escalar seu negócio em 2026",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70",
-    href: "#",
-  },
-  {
-    category: "ARTIGOS",
-    title: "Branding: por que a identidade da sua marca vale mais que anúncios",
+    category: "SERVIÇO",
+    title: "Websites",
     image:
       "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=70",
     href: "#",
+    bullets: [
+      "Seja encontrado no Google antes dos seus concorrentes",
+      "Passe credibilidade desde o primeiro acesso",
+      "Transforme visitantes em clientes",
+      "Carregamento rápido em qualquer dispositivo",
+      "Estrutura otimizada para SEO",
+      "Integração com WhatsApp e redes sociais",
+    ],
   },
   {
-    category: "ARTIGOS",
-    title: "SEO em 2026: as práticas que ainda funcionam (e as que já morreram)",
+    category: "SERVIÇO",
+    title: "Identidade Visual",
     image:
-      "https://images.unsplash.com/photo-1432888622747-4eb9a8f5a70d?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1561070791-2526d30994b8?auto=format&fit=crop&w=800&q=70",
     href: "#",
+    bullets: [
+      "Seja reconhecido instantaneamente",
+      "Aumente a percepção de valor da sua empresa",
+      "Transmita profissionalismo em todos os canais",
+      "Fortaleça sua autoridade no mercado",
+      "Diferencie-se da concorrência",
+    ],
   },
   {
-    category: "ARTIGOS",
-    title: "Como transformar seguidores em clientes com social media inteligente",
+    category: "SERVIÇO",
+    title: "Tráfego Pago",
+    image:
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70",
+    href: "#",
+    bullets: [
+      "Alcance clientes no momento da decisão de compra",
+      "Gere mais contatos qualificados",
+      "Reduza desperdícios de investimento",
+      "Aumente suas oportunidades de venda",
+      "Escale seu faturamento com campanhas otimizadas",
+    ],
+  },
+  {
+    category: "SERVIÇO",
+    title: "Gerenciamento de Conteúdo",
     image:
       "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70",
     href: "#",
-  },
-  {
-    category: "ARTIGOS",
-    title: "Landing pages de alta conversão: 7 elementos que não podem faltar",
-    image:
-      "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70",
-    href: "#",
+    bullets: [
+      "Mantenha sua marca sempre presente",
+      "Gere confiança antes da primeira conversa",
+      "Aumente seu reconhecimento no mercado",
+      "Produza conteúdo estratégico sem perder tempo",
+      "Construa autoridade continuamente",
+    ],
   },
 ];
 
