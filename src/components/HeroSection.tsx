@@ -5,7 +5,6 @@ import heroVideo from "@/assets/hero-video.mp4.asset.json";
 const stats = [
   { value: "+ de 7", label: "anos\nde mercado" },
   { value: "Atendimento", label: "em todo Brasil" },
-  { value: "+ de 300", label: "projetos entregues" },
   { value: "90%+", label: "de\nsatisfação" },
 ];
 
