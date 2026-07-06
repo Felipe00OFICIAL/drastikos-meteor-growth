@@ -235,7 +235,7 @@ const Dentistas = () => {
               <div className="absolute -inset-4 sm:-inset-6 bg-gradient-to-br from-accent/20 via-transparent to-primary/10 blur-2xl rounded-3xl" aria-hidden />
               <div className="relative overflow-hidden rounded-2xl border border-border/60 shadow-2xl">
                 <OptimizedImage
-                  src={automacoesTI}
+                  src={automacoesTI.url}
                   alt="Automação e inteligência artificial integrando a operação do consultório odontológico"
                   placeholderColor="hsl(220 40% 8%)"
                   className="w-full h-auto object-cover aspect-square"
@@ -259,7 +259,7 @@ const Dentistas = () => {
                 Automações Drastikos · T.I
               </span>
               <img
-                src={automacoesTI}
+                src={automacoesTI.url}
                 alt="Automação e inteligência artificial integrando a operação do consultório odontológico"
                 loading="lazy"
                 className="lg:hidden w-full h-auto rounded-xl shadow-md object-cover mb-4"
