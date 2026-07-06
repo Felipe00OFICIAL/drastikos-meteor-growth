@@ -67,7 +67,7 @@ const Header = () => {
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
         <a href="#top" className="flex items-center">
           <img
-            src={logoAsset.url}
+            src={logoAsset}
             alt="DRASTIKOS Logo"
             loading="eager"
             decoding="async"
