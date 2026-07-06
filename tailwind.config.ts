@@ -118,7 +118,35 @@ export default {
 					400: '#94a3b8',
 					500: '#64748b',
 					600: '#475569',
-				}
+				},
+				// Drastikos "Trajetória" — home palette
+				ink: {
+					DEFAULT: '#111111',
+					50: '#f7f7f7',
+					100: '#eeeeee',
+					200: '#d4d4d4',
+					300: '#a3a3a3',
+					400: '#666666',
+					500: '#3a3a3a',
+					900: '#111111',
+				},
+				paper: {
+					DEFAULT: '#FCFCFC',
+					50: '#FFFFFF',
+					100: '#FCFCFC',
+					200: '#F5F5F3',
+				},
+				petrol: {
+					DEFAULT: '#1F3B36',
+					50: '#EEF3F1',
+					100: '#D6E1DD',
+					200: '#A9C0B8',
+					300: '#7BA093',
+					400: '#4E7F6E',
+					500: '#1F3B36',
+					600: '#182E2A',
+					700: '#11201D',
+				},
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
