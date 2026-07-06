@@ -255,12 +255,12 @@ const BlogContentSection = () => {
               <article
                 key={i}
                 data-card
-                className={`snap-start shrink-0 w-[80%] sm:w-[46%] md:w-[32%] lg:w-[24%] bg-white rounded-t-xl overflow-hidden shadow-md transition-all duration-500 ${
+                className={`snap-start shrink-0 w-[88%] sm:w-[54%] md:w-[42%] lg:w-[36%] xl:w-[30%] bg-white rounded-t-xl overflow-hidden shadow-md transition-all duration-500 ${
                   visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
                 } hover:-translate-y-1 hover:shadow-xl`}
                 style={{ transitionDelay: `${visible ? i * 80 : 0}ms` }}
               >
-                <div className="aspect-[16/3] w-full overflow-hidden bg-neutral-100">
+                <div className="aspect-[16/10] w-full overflow-hidden bg-neutral-100">
                   <img
                     src={p.image}
                     alt={p.title}
@@ -269,18 +269,18 @@ const BlogContentSection = () => {
                     draggable={false}
                   />
                 </div>
-                <div className="p-4">
-                  <h3 className="font-heading text-sm leading-snug text-black mb-3">
+                <div className="p-3 pt-2">
+                  <h3 className="font-heading text-sm leading-tight text-black mb-1.5">
                     {p.title}
                   </h3>
-                  <ul className="space-y-1.5 mb-2">
+                  <ul className="space-y-0.5 mb-1">
                     {p.bullets.map((b, bi) => (
                       <li
                         key={bi}
-                        className="flex gap-2 text-[11px] leading-snug text-neutral-700"
+                        className="flex gap-2 text-[9px] leading-tight text-neutral-700"
                       >
                         <Check
-                          size={11}
+                          size={9}
                           className="mt-0.5 shrink-0 text-primary"
                           strokeWidth={3}
                         />
