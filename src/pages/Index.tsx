@@ -25,6 +25,7 @@ const Index = () => {
           <div className="py-2 sm:py-4">
             <WhatYouLookingFor />
           </div>
+          <BlogContentSection />
           <TestimonialsCarousel />
           <ComparisonSection />
           <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
