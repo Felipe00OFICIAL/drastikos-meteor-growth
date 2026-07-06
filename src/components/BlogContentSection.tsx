@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, ExternalLink, Menu, Check } from "lucide-react";
 import cardWebsites from "@/assets/card-websites.png.asset.json";
 import cardIdentidade from "@/assets/card-identidade.png.asset.json";
 import cardTrafego from "@/assets/card-trafego.png.asset.json";
+import cardConteudo from "@/assets/card-conteudo.png.asset.json";
 
 type Post = {
   category: string;
@@ -56,8 +57,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Gerenciamento de Conteúdo",
-    image:
-      "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70",
+    image: cardConteudo.url,
     href: "#",
     bullets: [
       "Mantenha sua marca sempre presente",
