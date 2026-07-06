@@ -9,7 +9,7 @@ import PromoPopup from "@/components/PromoPopup";
 import EspecialidadesNutricao from "@/components/EspecialidadesNutricao";
 import logoWhite from "@/assets/logo-white.png";
 import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
-import automacoesTI from "@/assets/advogados/automacoes-ti.jpg";
+import automacoesTI from "@/assets/automacoes-ti.jpg.asset.json";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;

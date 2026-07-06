@@ -12,7 +12,7 @@ import logoWhite from "@/assets/logo-white.png";
 import imgConsultorio from "@/assets/medicos/consultorio.webp";
 import imgBurnout from "@/assets/medicos/burnout-medico.jpg";
 import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
-import automacoesTI from "@/assets/advogados/automacoes-ti.jpg";
+import automacoesTI from "@/assets/automacoes-ti.jpg.asset.json";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
