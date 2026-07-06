@@ -61,7 +61,7 @@ const ChapterCta = () => {
               onClick={handleClick}
               className="group relative inline-flex items-center gap-4 px-10 py-5 border border-ink-900 hover:border-petrol bg-ink-900 hover:bg-petrol text-paper transition-all duration-500"
             >
-              <span className="font-body text-sm uppercase tracking-[0.26em]">
+              <span className="font-body text-sm uppercase tracking-[0.26em] whitespace-nowrap">
                 Quero transformar meu negócio
               </span>
               <span className="w-10 h-px bg-paper group-hover:w-14 transition-all duration-500" />
