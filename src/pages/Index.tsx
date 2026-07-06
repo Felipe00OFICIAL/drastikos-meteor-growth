@@ -3,7 +3,6 @@ import SEO from "@/components/SEO";
 import HeroSection from "@/components/HeroSection";
 import SocialProofSection from "@/components/SocialProofSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
-import WhatYouLookingFor from "@/components/WhatYouLookingFor";
 import BlogContentSection from "@/components/BlogContentSection";
 
 import ComparisonSection from "@/components/ComparisonSection";
@@ -21,9 +20,6 @@ const Index = () => {
           <HeroSection />
           <div className="py-2 sm:py-4 px-0">
             <SocialProofSection className="mx-3 sm:mx-[54px]" />
-          </div>
-          <div className="py-2 sm:py-4">
-            <WhatYouLookingFor />
           </div>
           <BlogContentSection />
           <TestimonialsCarousel />
