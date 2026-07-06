@@ -8,7 +8,7 @@ import WhatYouLookingFor from "@/components/WhatYouLookingFor";
 import ComparisonSection from "@/components/ComparisonSection";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
-import { AuroraBackground } from "@/components/ui/aurora-background";
+
 
 const Index = () => {
   return (

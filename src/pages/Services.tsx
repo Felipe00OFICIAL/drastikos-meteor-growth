@@ -1,7 +1,7 @@
 import Header from "@/components/Header";
 import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
-import { AuroraBackground } from "@/components/ui/aurora-background";
+
 
 import sitePersonalizado from "@/assets/servicos-cards/site-personalizado-v2.jpg";
 import brandingCompleto from "@/assets/servicos-cards/branding-completo-v2.jpg";

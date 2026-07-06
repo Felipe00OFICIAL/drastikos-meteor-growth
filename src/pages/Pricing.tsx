@@ -6,7 +6,7 @@ import { Check } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { openWhatsApp } from "@/lib/tracking";
-import { AuroraBackground } from "@/components/ui/aurora-background";
+
 import precosAvulsos from "@/assets/precos-avulsos.png";
 
 const Pricing = () => {

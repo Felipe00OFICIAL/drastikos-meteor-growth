@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import contatoBg from "@/assets/contato-bg.png";
 import OptimizedImage from "@/components/OptimizedImage";
-import { AuroraBackground } from "@/components/ui/aurora-background";
+
 
 const Contact = () => {
   return (

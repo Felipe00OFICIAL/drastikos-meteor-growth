@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
 import nossaHistoria from "@/assets/nossa-historia.jpg";
 
-import { AuroraBackground } from "@/components/ui/aurora-background";
+
 
 const About = () => {
   const authorityStats = [
