@@ -4,6 +4,7 @@ import HeroSection from "@/components/HeroSection";
 import SocialProofSection from "@/components/SocialProofSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import WhatYouLookingFor from "@/components/WhatYouLookingFor";
+import BlogContentSection from "@/components/BlogContentSection";
 
 import ComparisonSection from "@/components/ComparisonSection";
 import CTASection from "@/components/CTASection";
