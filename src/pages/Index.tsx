@@ -14,9 +14,6 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
       <SEO title="Drastikos | Marketing Digital em São Paulo" description="Agência de marketing digital em São Paulo: site, tráfego pago, social media e branding com time completo a partir de ​ ." path="/" />
-      <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
-        <div />
-      </AuroraBackground>
       <div className="relative z-10">
         <Header />
         <main>

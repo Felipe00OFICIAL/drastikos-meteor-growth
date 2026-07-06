@@ -21,9 +21,6 @@ const Portfolio = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
       <SEO title="Portfólio Drastikos | Cases de Marketing Digital" description="Veja cases reais de clientes Drastikos em saúde, jurídico, estética e mais — resultados concretos em tráfego pago e branding." path="/portfolio" />
-      <AuroraBackground className="!absolute inset-0 h-full w-full pointer-events-none" showRadialGradient={true}>
-        <div />
-      </AuroraBackground>
       <div className="relative z-10">
         <Header />
         <main className="pt-32 pb-16">
