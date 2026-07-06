@@ -1,8 +1,4 @@
 import {
-  Shield,
-  Target,
-  TrendingUp,
-  Handshake,
   Check,
   X,
   DollarSign,
