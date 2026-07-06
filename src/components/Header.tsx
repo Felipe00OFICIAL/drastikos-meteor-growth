@@ -36,9 +36,9 @@ const Header = () => {
             loading="eager"
             decoding="async"
             {...({ fetchpriority: "high" } as Record<string, string>)}
-            width={220}
-            height={48}
-            className="h-14 sm:h-16 lg:h-20 w-auto object-contain"
+            width={280}
+            height={60}
+            className="h-12 sm:h-14 lg:h-16 w-auto object-contain"
           />
         </Link>
 
