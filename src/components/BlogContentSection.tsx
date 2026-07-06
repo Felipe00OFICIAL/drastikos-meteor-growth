@@ -43,8 +43,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Tráfego Pago",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70",
+    image: cardTrafego.url,
     href: "#",
     bullets: [
       "Alcance clientes no momento da decisão de compra",
