@@ -83,7 +83,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
           </div>
           <div
             ref={nichesGrid.ref}
-            className={slideClass(nichesGrid.isVisible)}
+            className={cn(slideClass(nichesGrid.isVisible), "relative left-1/2 right-1/2 -mx-[50vw] w-screen")}
             style={{ transitionDelay: "150ms" }}
           >
             <SocialCards cards={sectorCards} />
