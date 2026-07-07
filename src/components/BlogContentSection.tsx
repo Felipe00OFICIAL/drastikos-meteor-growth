@@ -6,6 +6,7 @@ import cardTrafegoAsset from "@/assets/card-trafego.png.asset.json";
 import cardConteudoAsset from "@/assets/card-conteudo.png.asset.json";
 import advisoryAsset from "@/assets/advisory-consulting.jpg.asset.json";
 import automacoesAsset from "@/assets/automacoes-ti.jpg.asset.json";
+import edicaoVideoAsset from "@/assets/edicao-video.png.asset.json";
 
 const cardWebsites = cardWebsitesAsset.url;
 const cardIdentidade = cardIdentidadeAsset.url;
@@ -13,6 +14,7 @@ const cardTrafego = cardTrafegoAsset.url;
 const cardConteudo = cardConteudoAsset.url;
 const advisoryImg = advisoryAsset.url;
 const automacoesImg = automacoesAsset.url;
+const edicaoVideoImg = edicaoVideoAsset.url;
 
 const assetOrigin = "https://drastikos-meteor-growth.lovable.app";
 const serviceImageUrl = (url: string) =>
@@ -108,6 +110,20 @@ const posts: Post[] = [
       "Automatizar atendimentos e processos internos",
       "Aumentar produtividade sem contratar mais pessoas",
       "Escalar sua operação com segurança",
+    ],
+  },
+  {
+    category: "SERVIÇO",
+    title: "Edição de Vídeo",
+    image: serviceImageUrl(edicaoVideoImg),
+    href: "#",
+    bullets: [
+      "Prenda a atenção nos primeiros segundos e evite que seu conteúdo seja ignorado",
+      "Transmita mais autoridade com vídeos que fortalecem a imagem da sua marca",
+      "Aumente o engajamento com cortes estratégicos, ritmo e legendas profissionais",
+      "Transforme gravações simples em conteúdo de alto impacto e muito mais valor percebido",
+      "Converta mais clientes — um vídeo bem editado vende confiança",
+      "Economize tempo enquanto especialistas cuidam de toda a pós-produção",
     ],
   },
 ];
