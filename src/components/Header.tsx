@@ -23,7 +23,7 @@ const Header = () => {
     
     { to: "/portfolio", label: "Portfólio" },
     { to: "/precos", label: "Investimento" },
-    { to: "/contato", label: "Contato" },
+    
     { to: "/privacidade", label: "Privacidade" },
   ];
 
