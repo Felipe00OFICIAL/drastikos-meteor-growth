@@ -6,9 +6,9 @@ const heroVideoWebmSrc = "/videos/hero.webm?v=20260707";
 const heroVideoMp4Src = "/videos/hero.mp4?v=20260707";
 
 const stats = [
-  { value: "+ de 7", label: "anos\nde mercado" },
+  { value: "+ de 7", label: "anos de mercado" },
   { value: "Atendimento", label: "em todo Brasil" },
-  { value: "90%+", label: "de\nsatisfação" },
+  { value: "+ 90%", label: "de satisfação" },
 ];
 
 const HeroSection = () => {
