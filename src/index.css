@@ -494,3 +494,27 @@ html {
     transform: none !important;
   }
 }
+/* === GOLD GRADIENTS (brasa/fogo) === */
+.bg-gold-glow {
+  background: radial-gradient(circle, #FFE9A8 0%, #FFC94A 25%, #E8A23C 50%, #B5651D 75%, #3A1F0F 100%);
+}
+.bg-gold-stripe {
+  background: linear-gradient(90deg, #FFD966 0%, #E8A23C 40%, #7A3E12 70%, #1a1a1a 100%);
+}
+.bg-gold-stripe-light {
+  background: linear-gradient(90deg, #FFD966 0%, #E8A23C 40%, #B5651D 75%, #7A3E12 100%);
+}
+.text-gold-glow {
+  background: radial-gradient(circle, #FFE9A8 0%, #FFC94A 25%, #E8A23C 50%, #B5651D 75%, #3A1F0F 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+.text-gold-stripe {
+  background: linear-gradient(90deg, #FFD966 0%, #E8A23C 40%, #B5651D 75%, #7A3E12 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
