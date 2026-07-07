@@ -2,7 +2,7 @@ import Header from "@/components/Header";
 import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
-import nossaHistoria from "@/assets/nossa-historia.jpg";
+import nossaHistoria from "@/assets/nossa-historia.webp";
 
 
 
