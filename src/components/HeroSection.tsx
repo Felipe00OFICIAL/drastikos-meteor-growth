@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { ArrowRight, Play } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const heroVideoWebmSrc = "/videos/hero.webm?v=20260707";
@@ -57,13 +57,6 @@ const HeroSection = () => {
                 Quero transformar meu negócio
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </Button>
-
-              <button className="flex items-center gap-3 text-black hover:text-black/80 transition-colors">
-                <span className="w-10 h-10 rounded-full border border-black/20 flex items-center justify-center">
-                  <Play className="w-4 h-4 fill-black text-black ml-0.5" />
-                </span>
-                <span className="text-sm sm:text-base font-medium">Ver resultados</span>
-              </button>
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-6 gap-y-4 pt-2">
