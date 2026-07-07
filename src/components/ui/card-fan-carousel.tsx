@@ -74,13 +74,15 @@ const SocialCards = ({ cards, className }: Props) => {
             }}
           >
             <div className="relative w-full h-full">
-              <img
-                src={card.imgUrl}
-                alt={card.alt}
-                loading="lazy"
-                draggable={false}
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-              />
+              {card.imgUrl && (
+                <img
+                  src={card.imgUrl}
+                  alt={card.alt}
+                  loading="lazy"
+                  draggable={false}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              )}
               {(card.title || card.subtitle) && (
                 <div className="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/90 via-black/50 to-transparent text-white">
                   {card.title && (
