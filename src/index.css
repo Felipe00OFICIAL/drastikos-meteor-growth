@@ -38,7 +38,7 @@ html {
 
     /* Muted */
     --muted: 0 0% 96%;
-    --muted-foreground: 0 0% 40%;
+    --muted-foreground: 0 0% 32%;
 
     /* Blue-gray (Accent) - única cor além de preto/branco */
     --accent: 212 28% 45%;
@@ -98,7 +98,7 @@ html {
     --secondary-foreground: 0 0% 98%;
 
     --muted: 0 0% 8%;
-    --muted-foreground: 0 0% 60%;
+    --muted-foreground: 0 0% 72%;
 
     --accent: 212 28% 45%;
     --accent-foreground: 0 0% 100%;
