@@ -76,7 +76,7 @@ const Header = () => {
 
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" className="p-2 text-foreground" size="sm">
+              <Button variant="ghost" className="p-2 text-foreground" size="sm" aria-label="Abrir menu de navegação">
                 <Menu className="h-6 w-6" />
               </Button>
             </SheetTrigger>
