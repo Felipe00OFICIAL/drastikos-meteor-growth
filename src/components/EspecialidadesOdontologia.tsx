@@ -7,7 +7,7 @@ import imgImplante from "@/assets/dentistas/protocolos.jpg";
 import imgEndo from "@/assets/dentistas/prescricao.jpg";
 import imgPerio from "@/assets/dentistas/consulta.webp";
 import imgEstetica from "@/assets/dentistas/sorriso-perfeito.png";
-import imgOdontoped from "@/assets/dentistas/primeiros-pacientes.jpg";
+import imgOdontoped from "@/assets/dentistas/clinica.webp";
 import imgProtese from "@/assets/dentistas/tecnologia.webp";
 
 type Especialidade = {
