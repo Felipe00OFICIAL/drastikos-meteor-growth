@@ -41,6 +41,7 @@ const Estetica = () => {
         title="Marketing para Clínicas de Estética Premium | Drastikos"
         description="Posicionamento, tráfego e autoridade para clínicas de estética, harmonização facial e protocolos high ticket — sua agenda lotada de pacientes premium."
         path="/estetica"
+        jsonLd={{"@context": "https://schema.org", "@type": "Service", "name": "Marketing para Cl\u00ednicas de Est\u00e9tica", "description": "Atra\u00e7\u00e3o de pacientes premium para harmoniza\u00e7\u00e3o, bioestimulador e protocolos high ticket.", "provider": {"@type": "Organization", "name": "Drastikos", "url": "https://drastikos-meteor-growth.lovable.app"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "url": "https://drastikos-meteor-growth.lovable.app/estetica"}}
       />
 
       <Header />

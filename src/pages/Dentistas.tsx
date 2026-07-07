@@ -40,6 +40,7 @@ const Dentistas = () => {
         title="Marketing Digital para Dentistas | Drastikos"
         description="Atraia pacientes particulares de implante, ortodontia, estética e reabilitação oral — 100% ético CFO."
         path="/dentistas"
+        jsonLd={{"@context": "https://schema.org", "@type": "Service", "name": "Marketing para Dentistas e Cl\u00ednicas Odontol\u00f3gicas", "description": "Capta\u00e7\u00e3o de pacientes particulares para protocolos, implantes, ortodontia e est\u00e9tica dental.", "provider": {"@type": "Organization", "name": "Drastikos", "url": "https://drastikos-meteor-growth.lovable.app"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "url": "https://drastikos-meteor-growth.lovable.app/dentistas"}}
       />
 
       <Header />

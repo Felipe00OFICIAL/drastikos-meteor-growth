@@ -41,6 +41,7 @@ const Nutricionistas = () => {
         title="Marketing para Nutricionistas | Drastikos"
         description="Posicionamento, tráfego e autoridade para nutricionistas — agenda lotada de pacientes que valorizam acompanhamento, 100% dentro da Resolução 599 do CFN."
         path="/nutricionistas"
+        jsonLd={{"@context": "https://schema.org", "@type": "Service", "name": "Marketing para Nutricionistas", "description": "Programas high ticket e capta\u00e7\u00e3o de pacientes dentro da Resolu\u00e7\u00e3o 599 do CFN.", "provider": {"@type": "Organization", "name": "Drastikos", "url": "https://drastikos-meteor-growth.lovable.app"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "url": "https://drastikos-meteor-growth.lovable.app/nutricionistas"}}
       />
 
       <Header />
