@@ -18,25 +18,16 @@ const HeroSection = () => {
     const video = videoRef.current;
     if (!video) return;
 
-    video.muted = true;
-    video.loop = true;
-    video.autoplay = true;
-    video.playsInline = true;
-
     const tryPlay = () => {
+      if (!video.paused) return;
       video.play().catch(() => {
-        /* autoplay bloqueado — nada a fazer, o navegador tentará novamente */
+        /* autoplay bloqueado — o navegador tentará novamente */
       });
     };
 
     tryPlay();
-    video.addEventListener("canplay", tryPlay, { once: true });
     document.addEventListener("visibilitychange", tryPlay);
-
-    return () => {
-      video.removeEventListener("canplay", tryPlay);
-      document.removeEventListener("visibilitychange", tryPlay);
-    };
+    return () => document.removeEventListener("visibilitychange", tryPlay);
   }, []);
 
   return (
