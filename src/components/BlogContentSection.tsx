@@ -112,6 +112,20 @@ const posts: Post[] = [
       "Escalar sua operação com segurança",
     ],
   },
+  {
+    category: "SERVIÇO",
+    title: "Edição de Vídeo",
+    image: serviceImageUrl(edicaoVideoImg),
+    href: "#",
+    bullets: [
+      "Prenda a atenção nos primeiros segundos e evite que seu conteúdo seja ignorado",
+      "Transmita mais autoridade com vídeos que fortalecem a imagem da sua marca",
+      "Aumente o engajamento com cortes estratégicos, ritmo e legendas profissionais",
+      "Transforme gravações simples em conteúdo de alto impacto e muito mais valor percebido",
+      "Converta mais clientes — um vídeo bem editado vende confiança",
+      "Economize tempo enquanto especialistas cuidam de toda a pós-produção",
+    ],
+  },
 ];
 
 const BlogContentSection = () => {
