@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://drastikos-meteor-growth.lovable.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/sobre</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/servicos</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/precos</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/portfolio</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/contato</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/medico</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/medicos</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/advogados</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/dentistas</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/nutricionistas</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/estetica</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/arquitetos</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/mei</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://drastikos-meteor-growth.lovable.app/privacidade</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.drastikos.com.br/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.drastikos.com.br/sobre</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.drastikos.com.br/servicos</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.drastikos.com.br/precos</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.drastikos.com.br/portfolio</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.drastikos.com.br/contato</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.drastikos.com.br/medico</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.drastikos.com.br/medicos</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.drastikos.com.br/advogados</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.drastikos.com.br/dentistas</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.drastikos.com.br/nutricionistas</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.drastikos.com.br/estetica</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.drastikos.com.br/arquitetos</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.drastikos.com.br/mei</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.drastikos.com.br/privacidade</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
