@@ -17,22 +17,20 @@ const HeroSection = () => {
     if (!video) return;
 
     video.muted = true;
-    video.defaultMuted = true;
-    video.playsInline = true;
 
-    const playVideo = () => {
+    const tryPlay = () => {
       video.play().catch(() => {
-        // Alguns navegadores bloqueiam autoplay até o vídeo ficar pronto/visível.
+        /* autoplay bloqueado — nada a fazer, o navegador tentará novamente */
       });
     };
 
-    playVideo();
-    video.addEventListener("canplay", playVideo, { once: true });
-    document.addEventListener("visibilitychange", playVideo);
+    tryPlay();
+    video.addEventListener("canplay", tryPlay, { once: true });
+    document.addEventListener("visibilitychange", tryPlay);
 
     return () => {
-      video.removeEventListener("canplay", playVideo);
-      document.removeEventListener("visibilitychange", playVideo);
+      video.removeEventListener("canplay", tryPlay);
+      document.removeEventListener("visibilitychange", tryPlay);
     };
   }, []);
 
