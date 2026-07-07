@@ -12,7 +12,7 @@ import PageTracker from "./components/PageTracker";
 // Lazy load das rotas secundárias para reduzir o bundle inicial
 const About = lazy(() => import("./pages/About"));
 
-const Portfolio = lazy(() => import("./pages/Portfolio"));
+
 
 
 const NotFound = lazy(() => import("./pages/NotFound"));
