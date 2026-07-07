@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { ArrowRight, Play } from "lucide-react";
+import heroVideo from "@/assets/hero.mp4.asset.json";
 import { Button } from "@/components/ui/button";
 
 const stats = [
@@ -88,8 +89,7 @@ const HeroSection = () => {
               poster="/videos/hero-poster.jpg"
               className="w-full h-auto max-h-[80vh] object-contain rounded-lg"
             >
-              <source src="/videos/hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)" />
-              <source src="/videos/hero.mp4" type="video/mp4" />
+              <source src={heroVideo.url} type="video/mp4" />
             </video>
           </div>
         </div>
