@@ -1,7 +1,7 @@
 import { CountUp } from "@/components/ui/count-up";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
-import { Link } from "react-router-dom";
+import SocialCards, { type FanCard } from "@/components/ui/card-fan-carousel";
 
 interface StatProps {
   value: number;
@@ -23,6 +23,16 @@ const SocialProofSection = ({ className }: { className?: string }) => {
     { value: 10, label: "Estados Atendidos" },
     { value: 300, label: "Projetos Entregues" },
     { value: 150, label: "CLIENTES\u00a0 SATISFEITOS" },
+  ];
+
+  const sectorCards: FanCard[] = [
+    { title: "Especialidades Médicas", subtitle: "Marketing dentro das normas do CFM", alt: "Especialidades Médicas", href: "/medicos", imgUrl: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=800&fit=crop" },
+    { title: "Direito & Advocacia", subtitle: "Credibilidade jurídica e captação ética", alt: "Direito & Advocacia", href: "/advogados", imgUrl: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=800&fit=crop" },
+    { title: "Dentistas", subtitle: "Agenda cheia com tráfego visual", alt: "Dentistas", href: "/dentistas", imgUrl: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&h=800&fit=crop" },
+    { title: "Arquitetos", subtitle: "Portfólio visual que diferencia", alt: "Arquitetos", href: "/arquitetos", imgUrl: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600&h=800&fit=crop" },
+    { title: "Nutricionistas", subtitle: "Pacientes particulares de alto ticket", alt: "Nutricionistas", href: "/nutricionistas", imgUrl: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&h=800&fit=crop" },
+    { title: "Clínicas de Estética", subtitle: "Pacientes premium para procedimentos", alt: "Clínicas de Estética", href: "/estetica", imgUrl: "https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=600&h=800&fit=crop" },
+    { title: "Clínicas / Escritórios / Empresas", subtitle: "Marketing sob medida para MEIs", alt: "MEIs no Geral", href: "/mei", imgUrl: "https://images.unsplash.com/photo-1556761175-4b46a572b786?w=600&h=800&fit=crop" },
   ];
 
   const heading = useScrollAnimation(0.15);
@@ -67,7 +77,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
 
         <div className="mt-6 sm:mt-8 text-center">
           <div ref={nichesHeading.ref} className={slideClass(nichesHeading.isVisible)}>
-            <h2 className="text-sm sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-8 font-display">
+            <h2 className="text-sm sm:text-3xl lg:text-4xl font-bold text-foreground mb-6 sm:mb-10 font-display">
               Equipe de especialistas segmentada para:
             </h2>
           </div>
@@ -76,24 +86,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
             className={slideClass(nichesGrid.isVisible)}
             style={{ transitionDelay: "150ms" }}
           >
-            <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:justify-center gap-2 sm:gap-4 max-w-xs sm:max-w-3xl xl:max-w-5xl mx-auto">
-              {[
-                { label: "Médicos(as)", to: "/medicos" },
-                { label: "Advogados(as)", to: "/advogados" },
-                { label: "Dentistas", to: "/dentistas" },
-                { label: "Nutricionistas", to: "/nutricionistas" },
-                { label: "Clínicas de Estéticas", to: "/estetica" },
-                { label: "Clínicas/Escritórios/Empresas", to: "/mei" },
-              ].map((item) => (
-                <Link
-                  key={item.label}
-                  to={item.to}
-                  className="px-2 py-1.5 sm:px-6 sm:py-3 rounded-lg bg-foreground/5 border border-foreground/10 flex items-center justify-center hover:bg-accent/10 hover:border-accent/30 transition-colors"
-                >
-                  <span className="font-semibold text-[0.55rem] sm:text-base text-accent leading-tight text-center">{item.label}</span>
-                </Link>
-              ))}
-            </div>
+            <SocialCards cards={sectorCards} />
           </div>
         </div>
       </div>
