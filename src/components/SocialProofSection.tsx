@@ -2,6 +2,7 @@ import { CountUp } from "@/components/ui/count-up";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
 import SocialCards, { type FanCard } from "@/components/ui/card-fan-carousel";
+import consultorioMedico from "@/assets/consultorio-medico.jpg.asset.json";
 
 
 interface StatProps {
