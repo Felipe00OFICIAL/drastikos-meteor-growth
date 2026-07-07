@@ -1,91 +1,89 @@
-# Auditoria Técnica — Drastikos
+# Auditoria Técnica — Drastikos (revisão jul/2026)
 
-Antes de mexer em qualquer arquivo, aqui está o diagnóstico completo do projeto e o plano de refatoração dividido em fases seguras. Preciso da sua aprovação antes de aplicar, porque uma refatoração global sem escopo pode quebrar layout/rotas em produção.
+Fiz uma varredura atualizada. Abaixo os achados reais no código de hoje e um plano em fases para você aprovar antes de eu mexer em qualquer arquivo.
 
-## 1. Achados críticos (impacto real)
+## 1. Achados críticos
 
-**Meta viewport quebrado para mobile**
-- `index.html`: `<meta name="viewport" content="width=1280, initial-scale=1.0" />`
-- Isso força o mobile a renderizar como desktop encolhido (zoom out) — quebra acessibilidade (WCAG 1.4.10 reflow), Core Web Vitals e usabilidade real. Foi o que você pediu antes ("igual ao PC"), mas o correto é `width=device-width` + layout responsivo por CSS.
-- **Ação sugerida:** voltar para `width=device-width, initial-scale=1` e revisar breakpoints.
+**Viewport mobile forçado a desktop**
+- `index.html`: `<meta name="viewport" content="width=1280, user-scalable=yes" />`
+- Isso força o celular a renderizar 1280px encolhidos. Quebra WCAG 1.4.10 (reflow), Core Web Vitals (LCP/CLS no mobile) e acessibilidade real. Foi um pedido seu anterior, mas o correto é `width=device-width` + responsivo por CSS.
+- Ação: só mexo se você autorizar (Fase E).
 
-**Vídeo hero — event listener duplicado**
-- `HeroSection.tsx`: `addEventListener("canplay", playVideo, { once: true })` e depois `removeEventListener("canplay", playVideo)` no cleanup — inofensivo, mas o `visibilitychange` fica sem `{ once }` e é registrado no `document` a cada mount. Sem leak grave, mas pode ser simplificado.
+**5 componentes `EspecialidadesX.tsx` que só reexportam `EspecialidadesShowcase`**
+- `EspecialidadesAdvocacia / Estetica / Medicina / Nutricao / Odontologia` são wrappers finos sobre `EspecialidadesShowcase`. Podem ser consolidados: importar `EspecialidadesShowcase` direto nas pages com o dataset correspondente. Remove 5 arquivos.
 
-**5 componentes `EspecialidadesX.tsx` quase idênticos** (~1.448 linhas)
-- Advocacia / Estetica / Medicina / Nutricao / Odontologia — mesma estrutura, mudam textos e ícones.
-- **Ação:** extrair `<EspecialidadesGrid items={...} />` reutilizável. Redução estimada: ~1.000 linhas.
+**Vídeo hero — listeners duplicados**
+- `HeroSection.tsx`: `canplay` registrado com `{ once: true }` mas o cleanup faz `removeEventListener` — inofensivo. `visibilitychange` no `document` é ok, mas o `tryPlay` roda em toda troca de aba mesmo já tocando. Simplificar.
 
-## 2. Código morto / arquivos órfãos
+## 2. Código morto / órfão
 
-- `src/components/ui/aurora-background.tsx` — **0 usos**. Remover.
-- `src/assets/dentistas/primeiros-pacientes.jpg` — arquivo contém literalmente `<html><body>404</body></html>` (download falhou). Remover ou substituir.
-- `public/videos/hero-poster.jpg` — referenciado como `poster` mas os vídeos foram removidos; verificar se o poster ainda existe.
-- `screenshot.cjs` e `screenshot.js` na raiz — scripts de dev soltos. Remover.
-- `src/assets/hero-video.mp4.asset.json` — vídeo antigo, substituído por `hero.mp4.asset.json`. Remover.
-- `<link rel="preload" href="/videos/hero-poster.jpg">` em `index.html` — se o arquivo não existe mais, gera 404 e desperdiça banda.
+- `src/hooks/use-parallax.ts` — **0 usos**. Deletar.
+- `src/hooks/use-mobile.tsx` — **0 usos**. Deletar.
+- Grants em `.lovable/plan.md` mencionam `aurora-background.tsx`, `screenshot.cjs`, `screenshot.js`, `hero-video.mp4.asset.json`, `dentistas/primeiros-pacientes.jpg` — já não existem (limpeza anterior aplicada). Ok.
+- `public/videos/hero-poster.jpg` — não existe mais; conferir se algum `poster=` ou `<link rel="preload">` ainda referencia. Se sim, remover.
+- Verificar `lovable-uploads/*.png` órfãos (7 arquivos) — checar quais são referenciados de fato.
 
 ## 3. SEO / Head
 
-- `index.html` tem `<title>` e `<meta description>` fixos + `SEO.tsx` (Helmet) por rota → OK, mas `Index.tsx` passa `title="Drastikos | Marketing Digital em São Paulo"` idêntico ao estático (redundante — ok manter).
-- `og:image` aponta para `https://www.drastikos.com.br/images/og-image.png` — confirmar se existe.
-- `robots.txt` aponta sitemap para `drastikos-meteor-growth.lovable.app` mas domínio principal é `lp.drastikos.com.br` / `www.drastikos.com.br`. **Inconsistência**.
-- `SEO.tsx` usa `SITE_URL = "https://www.drastikos.com.br"` — OK, mas canonical do sitemap diverge.
-- Múltiplos H1 possíveis: `#seo-fallback` tem `<h1>` + HeroSection provavelmente também. Como o fallback é substituído pelo React no mount, não é problema real de crawler moderno, mas vale conferir.
+- `robots.txt` OK (sitemap aponta para `www.drastikos.com.br`).
+- `sitemap.xml` tem 2 linhas em branco entre `<url>` — cosmético, sem impacto.
+- `SEO.tsx` está correto (canonical + og). Verificar se todas as pages usam `<SEO>` (Privacidade, NotFound provavelmente não).
+- `og:image` aponta para `/images/og-image.png` — confirmar existência ou remover a chave `image` default.
+- Fontes carregadas 2x: Google Fonts via `<link>` no `index.html` + provavelmente `@fontsource/*` em `package.json`. Escolher **uma** fonte de origem para economizar ~50KB e evitar FOIT.
 
 ## 4. Performance
 
-- **Bundle:** `framer-motion` (~100kb gzip) — verificar se é realmente usado; se sim, tree-shake com imports diretos.
-- **Google Fonts + `@fontsource/cormorant-garamond` local:** carregando fontes por 2 caminhos. Escolher um.
-- **GTM/GA/Meta Pixel** todos com `defer` — ok, mas 3 scripts de tracking bloqueiam interatividade. Sem ação (requisito de negócio).
-- **`SocialProofSection`, `TestimonialsCarousel`, `ComparisonSection`, `BlogContentSection`** não são lazy — poderiam ser `React.lazy` para reduzir bundle inicial.
-- **Imagens grandes** (websites.png ~2MB) — converter para WebP/AVIF via `vite-imagetools`.
+- Bundle já tem `manualChunks` em `vite.config.ts` — bom.
+- `SocialProofSection` **não é lazy** (fica acima da dobra? checar). Se estiver abaixo do hero visual, virar `lazy`.
+- Imagens grandes (`websites.png`, etc.) — adicionar `vite-imagetools` ou converter manualmente para WebP/AVIF.
+- `PromoPopup` é importado eagerly em 7 pages — poderia ser `lazy` já que só aparece após delay.
+- Verificar bundle: `framer-motion` **não está em uso** (ripgrep 0 resultados). Se estiver em `package.json`, remover dependência.
 
 ## 5. Acessibilidade
 
-- Botões ícone sem `aria-label` em vários componentes (Header menu mobile, WhatsAppButton talvez).
-- Contraste `text-muted-foreground` sobre `bg-[#F9FAF8]` — verificar AA.
-- `<video>` sem `<track>` de legendas — WCAG 1.2.2 (aviso, não bloqueante em vídeo decorativo, mas adicionar `aria-hidden="true"` ou fallback).
-- `#seo-fallback` fica visível brevemente antes do React montar (FOUC) — pode confundir leitores de tela. Adicionar `aria-hidden` ou remover no boot.
+- Botões-ícone sem `aria-label` em `Header` (menu mobile tem `<Menu>` sem label — vou conferir).
+- Contraste `text-muted-foreground` sobre `bg-[#F9FAF8]` no hero — validar AA.
+- `<video>` do hero sem `aria-hidden="true"` (é decorativo) nem `<track>`. Adicionar `aria-hidden`.
+- `#seo-fallback` (se ainda existir no index.html) pode causar FOUC para leitores de tela — adicionar `aria-hidden="true"`.
 
 ## 6. Estrutura / manutenibilidade
 
-- `Especialidades*` — duplicação massiva (ver #1).
-- `src/hooks/use-theme.ts` — verificar uso (projeto é dark-only?).
-- `SEO.tsx` duplica lógica que poderia usar `<Helmet>` diretamente — ok manter pela reutilização.
-- Sem barrel exports, mas OK para projeto deste tamanho.
-- Sem testes — fora de escopo desta auditoria.
+- 5 wrappers de Especialidades (ver #1) — consolidar.
+- `use-parallax`, `use-mobile` — remover.
+- Sem barrel exports, ok para o tamanho.
+- Sem testes — fora de escopo.
 
 ## 7. Plano de execução em fases
 
-Cada fase é isolada, com validação de build entre elas. Você aprova fase a fase ou tudo de uma vez.
+Cada fase é independente e valida build antes da próxima.
 
-**Fase A — Limpeza segura (zero risco visual)**
-1. Deletar `aurora-background.tsx`, `screenshot.cjs`, `screenshot.js`, `hero-video.mp4.asset.json`, `dentistas/primeiros-pacientes.jpg` corrompido.
-2. Remover preload de `/videos/hero-poster.jpg` se o arquivo não existir.
-3. Corrigir sitemap URL no `robots.txt` para `www.drastikos.com.br`.
-4. Simplificar `useEffect` do vídeo no `HeroSection`.
+**Fase A — Limpeza zero-risco**
+1. Deletar `src/hooks/use-parallax.ts` e `src/hooks/use-mobile.tsx`.
+2. Remover dependências não usadas de `package.json` (verifico `framer-motion` e outras).
+3. Remover preload/poster órfão em `index.html` se existir.
+4. Simplificar `useEffect` do vídeo em `HeroSection`.
 
-**Fase B — SEO / Head**
-5. Auditar `og:image` (confirmar existência ou remover).
-6. Padronizar canonicals entre `SEO.tsx`, `sitemap.xml`, `robots.txt`.
+**Fase B — Refatoração Especialidades**
+5. Deletar os 5 wrappers `EspecialidadesX.tsx` e importar `EspecialidadesShowcase` direto nas pages, passando o dataset. Reduz ~1.500 linhas equivalentes de superfície.
 
-**Fase C — Refatoração `Especialidades*`** (⚠️ mudança estrutural)
-7. Criar `<EspecialidadesGrid />` genérico + 5 arquivos de dados. Reduz ~1000 linhas.
+**Fase C — SEO / Head**
+6. Auditar `og:image` real. Padronizar fontes (Google Fonts OU `@fontsource`, não os dois).
+7. Adicionar `<SEO>` nas pages que não têm (Privacidade, NotFound).
 
 **Fase D — Performance**
-8. Lazy load das seções abaixo do hero.
-9. Avaliar remoção de framer-motion se usado só em 1-2 lugares.
-10. Converter imagens pesadas para WebP.
+8. Lazy-load `PromoPopup` e `SocialProofSection` (se cabível).
+9. Converter imagens pesadas para WebP.
 
-**Fase E — Mobile viewport** (⚠️ muda comportamento visual explicitamente pedido antes)
-11. Voltar viewport para `width=device-width` e ajustar CSS mobile para manter paridade com desktop de forma responsiva (não por zoom).
+**Fase E — Acessibilidade + Viewport mobile** ⚠️ altera visual mobile
+10. `aria-label` em botões-ícone, `aria-hidden` no vídeo hero.
+11. Reverter viewport para `width=device-width, initial-scale=1` e ajustar CSS mobile responsivo real (não zoom).
 
 ## Como quer prosseguir?
 
-- **Opção 1:** Aplico só a **Fase A** agora (limpeza segura, zero risco).
-- **Opção 2:** Aplico **Fases A + B + C** (limpeza + SEO + refactor Especialidades).
-- **Opção 3:** Aplico **tudo (A–E)** de uma vez — mais rápido, mais risco de layout mexer.
-- **Opção 4:** Só quero o relatório, não altere nada agora.
+- **1)** Só Fase A (limpeza segura).
+- **2)** Fases A + B (limpeza + consolidação Especialidades).
+- **3)** Fases A + B + C + D (tudo menos viewport mobile).
+- **4)** Tudo (A–E) — inclui reverter o viewport mobile.
+- **5)** Só o relatório, não altere nada agora.
 
 Me diga o número (ou combine fases) e eu executo.
