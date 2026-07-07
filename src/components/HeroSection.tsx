@@ -83,7 +83,7 @@ const HeroSection = () => {
               muted
               playsInline
               preload="auto"
-              className="w-full h-auto max-h-[80vh] object-contain rounded-lg"
+              className="block w-full h-auto max-h-[80vh] object-cover rounded-lg [clip-path:inset(2px)]"
             >
               <source src={heroVideoWebmSrc} type="video/webm" />
               <source src={heroVideoMp4Src} type="video/mp4" />
