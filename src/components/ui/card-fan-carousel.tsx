@@ -1,4 +1,3 @@
-import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 
 export type FanCard = {
@@ -12,137 +11,94 @@ export type FanCard = {
 
 type Props = {
   cards: FanCard[];
-  autoPlay?: boolean;
-  interval?: number;
   className?: string;
 };
 
 /**
- * Card fan carousel: cards are stacked in a subtle fan.
- * Click the top card (or use arrows) to send it to the back with a smooth animation.
+ * Static fan layout: cards spread edge-to-edge in an arc, each slightly rotated
+ * and overlapping. Hover / focus lifts the card in front of its neighbors.
  */
-const SocialCards = ({ cards, autoPlay = true, interval = 3500, className }: Props) => {
-  const [order, setOrder] = useState<number[]>(() => cards.map((_, i) => i));
-  const [animating, setAnimating] = useState(false);
-
-  useEffect(() => {
-    setOrder(cards.map((_, i) => i));
-  }, [cards.length]);
-
-  const advance = () => {
-    if (animating) return;
-    setAnimating(true);
-    setTimeout(() => {
-      setOrder((prev) => {
-        const [first, ...rest] = prev;
-        return [...rest, first];
-      });
-      setAnimating(false);
-    }, 450);
-  };
-
-  useEffect(() => {
-    if (!autoPlay || cards.length < 2) return;
-    const id = setInterval(advance, interval);
-    return () => clearInterval(id);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [autoPlay, interval, animating, cards.length]);
-
-  const total = order.length;
+const SocialCards = ({ cards, className }: Props) => {
+  const n = cards.length;
+  const mid = (n - 1) / 2;
+  // Max tilt angle at the outermost cards
+  const maxAngle = 14;
+  // Vertical arc depth (px) — outer cards sit slightly lower
+  const arcDepth = 40;
 
   return (
-    <div className={cn("relative w-full flex items-center justify-center select-none", className)}>
-      <div
-        className="relative"
-        style={{
-          width: "min(320px, 78vw)",
-          height: "min(440px, 62vh)",
-          perspective: "1200px",
-        }}
-      >
-        {order.map((cardIdx, stackPos) => {
-          const card = cards[cardIdx];
-          // stackPos 0 = top card; higher = further back
-          const depth = stackPos;
-          const isTop = stackPos === 0;
-          // Fan rotation: alternate slight tilt based on stack position
-          const rot = depth === 0 ? 0 : (depth % 2 === 0 ? -1 : 1) * Math.min(depth * 4, 14);
-          const translateY = depth * 10;
-          const translateX = depth === 0 ? 0 : (depth % 2 === 0 ? -1 : 1) * depth * 6;
-          const scale = 1 - depth * 0.04;
-          const zIndex = total - depth;
-          const opacity = depth > 4 ? 0 : 1 - depth * 0.08;
+    <div
+      className={cn(
+        "relative w-full",
+        "h-[380px] sm:h-[460px] lg:h-[540px]",
+        className
+      )}
+      style={{ perspective: "1400px" }}
+    >
+      {cards.map((card, i) => {
+        const offset = i - mid; // negative = left, positive = right
+        const t = offset / mid; // -1 … 1
+        const angle = t * maxAngle;
+        // Horizontal position: spread across full width, leaving small padding
+        const leftPct = 4 + ((i) / (n - 1)) * 92; // 4% .. 96%
+        const translateY = Math.abs(t) * arcDepth;
 
-          const topExitStyle = isTop && animating
-            ? {
-                transform: `translate(-140%, -10%) rotate(-18deg) scale(0.9)`,
-                opacity: 0,
-              }
-            : {
-                transform: `translate(${translateX}px, ${translateY}px) rotate(${rot}deg) scale(${scale})`,
-                opacity,
-              };
+        const Wrapper = card.href ? "a" : "div";
+        const wrapperProps: Record<string, unknown> = card.href
+          ? { href: card.href, "aria-label": card.alt }
+          : { role: "button", "aria-label": card.alt, onClick: card.onClick };
 
-          const CardInner = (
-            <div
-              className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-muted"
-              style={{ boxShadow: "0 20px 45px -15px rgba(0,0,0,0.45)" }}
-            >
+        return (
+          <Wrapper
+            key={i}
+            {...wrapperProps}
+            className={cn(
+              "group absolute top-0",
+              "w-[38%] sm:w-[26%] md:w-[20%] lg:w-[17%] xl:w-[15%]",
+              "aspect-[3/4]",
+              "rounded-2xl overflow-hidden",
+              "shadow-[0_18px_40px_-16px_rgba(0,0,0,0.45)]",
+              "border border-white/10 bg-muted",
+              "cursor-pointer",
+              "transition-transform duration-500 ease-out",
+              "hover:!z-50 focus-visible:!z-50",
+              "hover:-translate-y-6 hover:scale-110 hover:!rotate-0",
+              "focus-visible:-translate-y-6 focus-visible:scale-110 focus-visible:!rotate-0",
+              "outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            )}
+            style={{
+              left: `${leftPct}%`,
+              transform: `translate(-50%, ${translateY}px) rotate(${angle}deg)`,
+              transformOrigin: "center bottom",
+              zIndex: 10 + (n - Math.abs(Math.round(offset))),
+            }}
+          >
+            <div className="relative w-full h-full">
               <img
                 src={card.imgUrl}
                 alt={card.alt}
                 loading="lazy"
-                className="w-full h-full object-cover"
                 draggable={false}
+                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
               {(card.title || card.subtitle) && (
-                <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent text-white">
+                <div className="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/90 via-black/50 to-transparent text-white">
                   {card.title && (
-                    <h3 className="font-display font-bold text-lg leading-tight">{card.title}</h3>
+                    <h3 className="font-display font-bold text-[13px] sm:text-base leading-tight">
+                      {card.title}
+                    </h3>
                   )}
                   {card.subtitle && (
-                    <p className="text-xs text-white/80 mt-1">{card.subtitle}</p>
+                    <p className="hidden sm:block text-[11px] text-white/80 mt-1 leading-snug">
+                      {card.subtitle}
+                    </p>
                   )}
                 </div>
               )}
             </div>
-          );
-
-          const commonProps = {
-            key: cardIdx,
-            "aria-label": card.alt,
-            className: cn(
-              "absolute inset-0 rounded-2xl transition-all duration-500 ease-out",
-              isTop ? "cursor-pointer" : "pointer-events-none"
-            ),
-            style: {
-              zIndex,
-              transformOrigin: "center bottom",
-              ...topExitStyle,
-            } as React.CSSProperties,
-            onClick: isTop
-              ? () => {
-                  if (card.href) window.location.href = card.href;
-                  else card.onClick?.();
-                  advance();
-                }
-              : undefined,
-          };
-
-          if (card.href && isTop) {
-            return (
-              <a href={card.href} {...commonProps}>
-                {CardInner}
-              </a>
-            );
-          }
-          return (
-            <div role={isTop ? "button" : undefined} {...commonProps}>
-              {CardInner}
-            </div>
-          );
-        })}
-      </div>
+          </Wrapper>
+        );
+      })}
     </div>
   );
 };
