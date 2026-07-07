@@ -1,9 +1,9 @@
 import ComparisonSection from "@/components/ComparisonSection";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, lazy, Suspense } from "react";
 import { ArrowRight, Check, MessageCircle, ChevronDown, Sparkles, X, Instagram, MapPin, Bot, TrendingUp, Wallet, Target } from "lucide-react";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
-import PromoPopup from "@/components/PromoPopup";
+const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
@@ -479,7 +479,7 @@ const Mei = () => {
       </footer>
 
       <WhatsAppButton />
-      <PromoPopup />
+      <Suspense fallback={null}><PromoPopup /></Suspense>
     </main>
   );
 };

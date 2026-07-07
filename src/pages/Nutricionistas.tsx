@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import ComparisonSection from "@/components/ComparisonSection";
 import { ArrowRight, Check, Sparkles, MessageCircle, ChevronDown, CalendarCheck, Banknote, MessageSquare, FileText, BarChart3, Plug } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -5,7 +6,7 @@ import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
-import PromoPopup from "@/components/PromoPopup";
+const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesNutricao from "@/components/EspecialidadesNutricao";
 import logoWhite from "@/assets/logo-white.png";
 import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
@@ -380,7 +381,7 @@ const Nutricionistas = () => {
         </Button>
       </div>
 
-      <PromoPopup />
+      <Suspense fallback={null}><PromoPopup /></Suspense>
     </main>
   );
 };
