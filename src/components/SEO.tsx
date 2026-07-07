@@ -8,11 +8,13 @@ interface SEOProps {
   path: string;
   image?: string;
   type?: string;
+  jsonLd?: object | object[];
 }
 
-const SEO = ({ title, description, path, image, type = "website" }: SEOProps) => {
+const SEO = ({ title, description, path, image, type = "website", jsonLd }: SEOProps) => {
   const url = `${SITE_URL}${path}`;
   const ogImage = image || `${SITE_URL}/images/og-image.png`;
+  const schemas = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
   return (
     <Helmet>
@@ -30,6 +32,12 @@ const SEO = ({ title, description, path, image, type = "website" }: SEOProps) =>
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={ogImage} />
+
+      {schemas.map((schema, i) => (
+        <script key={i} type="application/ld+json">
+          {JSON.stringify(schema)}
+        </script>
+      ))}
     </Helmet>
   );
 };

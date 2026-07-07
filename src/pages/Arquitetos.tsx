@@ -121,6 +121,7 @@ const Arquitetos = () => {
         title="Marketing para Arquitetos e Escritórios Premium | Drastikos"
         description="Posicionamento, tráfego e autoridade para arquitetos, escritórios boutique e design de interiores. Atraia clientes de alto padrão e projetos high ticket."
         path="/arquitetos"
+        jsonLd={{"@context": "https://schema.org", "@type": "Service", "name": "Marketing para Arquitetos e Escrit\u00f3rios", "description": "Capta\u00e7\u00e3o de projetos autorais de alto padr\u00e3o com posicionamento boutique.", "provider": {"@type": "Organization", "name": "Drastikos", "url": "https://drastikos-meteor-growth.lovable.app"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "url": "https://drastikos-meteor-growth.lovable.app/arquitetos"}}
       />
 
       <style>{`
