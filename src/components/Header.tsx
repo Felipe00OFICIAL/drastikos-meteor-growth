@@ -60,7 +60,7 @@ const Header = () => {
             {isDark ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
           </button>
 
-          <Button className="gradient-cta text-white border-0 font-semibold px-6" onClick={handleWhatsAppClick}>
+          <Button className="bg-gold-stripe text-white border-0 font-semibold px-6" onClick={handleWhatsAppClick}>
             Começar Agora
           </Button>
         </div>
@@ -90,7 +90,7 @@ const Header = () => {
                   ))}
                 </nav>
                 <div className="mt-auto">
-                  <Button className="w-full gradient-cta text-white border-0 py-6 text-lg font-semibold" onClick={() => { handleWhatsAppClick(); closeMenu(); }}>
+                  <Button className="w-full bg-gold-stripe text-white border-0 py-6 text-lg font-semibold" onClick={() => { handleWhatsAppClick(); closeMenu(); }}>
                     Começar Agora
                   </Button>
                 </div>
