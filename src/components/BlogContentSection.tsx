@@ -1,11 +1,18 @@
 import { useRef, useEffect, useState } from "react";
 import { ArrowLeft, ArrowRight, Menu, Check } from "lucide-react";
-import cardWebsites from "@/assets/servicos-cards/site-personalizado-v2.jpg";
-import cardIdentidade from "@/assets/servicos-cards/branding-completo-v2.jpg";
-import cardTrafego from "@/assets/servicos-cards/trafego-pago-v2.jpg";
-import cardConteudo from "@/assets/servicos-cards/gestao-redes-sociais-v2.jpg";
-import advisoryImg from "@/assets/servicos-cards/relatorio-mercadologico-v2.jpg";
-import automacoesImg from "@/assets/servicos-cards/automacoes-desktop.jpg";
+import cardWebsitesAsset from "@/assets/card-websites.png.asset.json";
+import cardIdentidadeAsset from "@/assets/card-identidade.png.asset.json";
+import cardTrafegoAsset from "@/assets/card-trafego.png.asset.json";
+import cardConteudoAsset from "@/assets/card-conteudo.png.asset.json";
+import advisoryAsset from "@/assets/advisory-consulting.jpg.asset.json";
+import automacoesAsset from "@/assets/automacoes-ti.jpg.asset.json";
+
+const cardWebsites = cardWebsitesAsset.url;
+const cardIdentidade = cardIdentidadeAsset.url;
+const cardTrafego = cardTrafegoAsset.url;
+const cardConteudo = cardConteudoAsset.url;
+const advisoryImg = advisoryAsset.url;
+const automacoesImg = automacoesAsset.url;
 
 type Post = {
   category: string;
