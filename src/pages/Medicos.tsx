@@ -82,7 +82,7 @@ const Medicos = () => {
                 <span className="sm:hidden">Ético · CODAME/CFM</span>
               </div>
               <h1 className="text-4xl leading-[1.05] sm:text-6xl lg:text-7xl xl:text-8xl font-bold mb-3 lg:mb-5 text-white">
-                Sua autoridade médica convertida em <span className="text-accent">pacientes particulares.</span>
+                Sua autoridade médica convertida em <span className="text-gold-stripe">pacientes particulares.</span>
               </h1>
             </div>
           </div>
@@ -266,7 +266,7 @@ const Medicos = () => {
                 className="lg:hidden w-full h-auto rounded-xl shadow-md object-cover mb-4"
               />
               <h2 className="text-[28px] leading-tight sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-                Pare de apagar incêndio na operação. <span className="text-accent">Automatize.</span>
+                Pare de apagar incêndio na operação. <span className="text-gold-stripe">Automatize.</span>
               </h2>
               <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed mb-5">
                 Você passou anos aprimorando sua técnica. Construiu reputação, conquistou pacientes, estruturou um consultório. Mesmo assim, boa parte do seu dia ainda é consumida por agendamentos manuais, confirmações que ninguém enviou, cobranças em aberto e prontuários que precisam de atualização.
@@ -339,7 +339,7 @@ const Medicos = () => {
 
         <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10 text-center">
           <h2 className="text-[24px] leading-snug sm:text-3xl lg:text-5xl font-bold text-white lg:leading-tight mb-3 sm:mb-5">
-            Pronto para ter a agenda cheia de <span className="text-accent">pacientes que escolhem você?</span>
+            Pronto para ter a agenda cheia de <span className="text-gold-stripe">pacientes que escolhem você?</span>
           </h2>
           <p className="text-[14px] sm:text-base lg:text-lg text-white/80 mb-6 sm:mb-10 max-w-2xl mx-auto">
             Fale agora com um estrategista Drastikos e receba um diagnóstico gratuito do seu consultório.

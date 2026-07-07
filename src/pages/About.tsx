@@ -41,7 +41,7 @@ const About = () => {
           <div className="container mx-auto px-4">
             <h2 className="text-[clamp(0.95rem,4.8vw,1.5rem)] sm:text-3xl md:text-4xl font-bold text-center mb-6 sm:mb-16 flex flex-nowrap items-baseline justify-center gap-x-1.5 sm:gap-x-3 whitespace-nowrap">
               <span className="text-foreground">Autoridade de Quem</span>
-              <span className="text-accent">Entende</span>
+              <span className="text-gold-stripe">Entende</span>
             </h2>
             <div className="grid grid-cols-4 md:grid-cols-4 gap-2 sm:gap-8">
               {authorityStats.map((stat, index) => (

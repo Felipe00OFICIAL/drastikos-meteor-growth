@@ -54,7 +54,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
           <div className="text-center mb-5 sm:mb-8">
             <h2 className="text-[clamp(0.95rem,4.8vw,1.5rem)] sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-nowrap items-baseline justify-center gap-x-1.5 sm:gap-x-3 whitespace-nowrap">
               <span>Resultados que</span>
-              <span className="text-accent">Impactam</span>
+              <span className="text-gold-stripe">Impactam</span>
             </h2>
           </div>
         </div>
@@ -70,7 +70,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
                 <div className="text-2xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-1 sm:mb-2 font-display tracking-tight">
                   <CountUp end={stat.value} suffix="+" />
                 </div>
-                <p className="text-muted-foreground font-medium text-[0.6rem] sm:text-base tracking-wide uppercase leading-tight">{stat.label}</p>
+                <p className="text-gold-stripe font-semibold text-[0.6rem] sm:text-base tracking-wide uppercase leading-tight">{stat.label}</p>
               </div>
             ))}
           </div>

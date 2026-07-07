@@ -221,7 +221,7 @@ const BlogContentSection = () => {
             <span className="flex h-9 w-9 items-center justify-center rounded-full bg-black text-white">
               <Menu size={16} strokeWidth={2.5} />
             </span>
-            <span className="text-xs uppercase tracking-[0.25em] text-neutral-500">
+            <span className="text-xs uppercase tracking-[0.25em] text-gold-stripe font-semibold">
               Serviços
             </span>
           </div>
@@ -239,7 +239,7 @@ const BlogContentSection = () => {
           <div className="mt-8">
             <a
               href="#"
-              className="group inline-flex items-center gap-2 rounded-full border border-primary/70 px-7 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-black transition-all hover:bg-primary hover:text-white hover:border-primary"
+              className="group inline-flex items-center gap-2 rounded-full px-7 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-white transition-all bg-gold-stripe hover:brightness-110 shadow-md"
             >
               Ver todos os serviços
               <ArrowRight

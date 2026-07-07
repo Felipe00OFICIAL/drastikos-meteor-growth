@@ -111,7 +111,7 @@ const Advogados = () => {
                 <span className="sm:hidden">Ético · OAB 205/21</span>
               </div>
               <h1 className="text-4xl leading-[1.05] sm:text-6xl lg:text-7xl xl:text-8xl font-bold mb-3 lg:mb-5 text-white">
-                Seu escritório no <span className="text-accent">topo do Google</span>. Todos os dias.
+                Seu escritório no <span className="text-gold-stripe">topo do Google</span>. Todos os dias.
               </h1>
             </div>
           </div>
@@ -311,7 +311,7 @@ const Advogados = () => {
                 className="lg:hidden w-full h-auto rounded-xl shadow-md object-cover mb-4"
               />
               <h2 className="text-[28px] leading-tight sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-                Pare de apagar incêndio na operação. <span className="text-accent">Automatize.</span>
+                Pare de apagar incêndio na operação. <span className="text-gold-stripe">Automatize.</span>
               </h2>
               <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed mb-5">
                 Você passou anos aprimorando sua técnica. Construiu reputação, conquistou clientes, estruturou um negócio. Mesmo assim, boa parte do seu dia ainda é consumida por agendamentos manuais, cobranças em aberto, lembretes que ninguém enviou e documentos que alguém precisa assinar.
@@ -386,7 +386,7 @@ const Advogados = () => {
 
         <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10 text-center">
           <h2 className="text-[24px] leading-snug sm:text-3xl lg:text-5xl font-bold text-white lg:leading-tight mb-3 sm:mb-5">
-            Pronto para ter <span className="text-accent">causas chegando todo dia?</span>
+            Pronto para ter <span className="text-gold-stripe">causas chegando todo dia?</span>
           </h2>
           <p className="text-[14px] sm:text-base lg:text-lg text-white/80 mb-6 sm:mb-10 max-w-2xl mx-auto">
             Fale agora com um estrategista Drastikos e receba um diagnóstico gratuito do seu escritório.
