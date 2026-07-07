@@ -46,7 +46,7 @@ const About = () => {
             <div className="grid grid-cols-4 md:grid-cols-4 gap-2 sm:gap-8">
               {authorityStats.map((stat, index) => (
                 <div key={index} className="text-center p-2 sm:p-8 bg-background/80 border border-border rounded-lg sm:rounded-2xl">
-                  <div className="text-xl sm:text-4xl md:text-5xl font-bold text-accent mb-1 sm:mb-4">{stat.value}</div>
+                  <div className="text-xl sm:text-4xl md:text-5xl font-bold text-gold-stripe mb-1 sm:mb-4">{stat.value}</div>
                   <p className="text-[0.65rem] sm:text-lg text-muted-foreground font-medium leading-tight">{stat.label}</p>
                 </div>
               ))}
@@ -64,7 +64,7 @@ const About = () => {
                 { title: "Compromissos", text: "Resultados Mensuráveis, Transparência Total e Relacionamento Duradouro com Nossos Clientes" },
               ].map((item, index) => (
                 <div key={index} className="text-center p-8 rounded-2xl bg-background/80 border border-border">
-                  <h3 className="text-2xl font-bold text-accent mb-3">{item.title}</h3>
+                  <h3 className="text-2xl font-bold text-gold-stripe mb-3">{item.title}</h3>
                   <p className="text-base leading-relaxed text-foreground">{item.text}</p>
                 </div>
               ))}
@@ -79,7 +79,7 @@ const About = () => {
                 { title: "Compromissos", text: "Resultados, transparência e relacionamento duradouro" },
               ].map((item, index) => (
                 <div key={index} className="text-center p-2 rounded-lg bg-background/80 border border-border">
-                  <h3 className="text-xs font-bold text-accent mb-1">{item.title}</h3>
+                  <h3 className="text-xs font-bold text-gold-stripe mb-1">{item.title}</h3>
                   <p className="text-[10px] leading-snug text-foreground">{item.text}</p>
                 </div>
               ))}
