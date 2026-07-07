@@ -40,7 +40,7 @@ const SocialCards = ({ cards, className }: Props) => {
         const t = offset / mid; // -1 … 1
         const angle = t * maxAngle;
         // Horizontal position: spread across full width, leaving small padding
-        const leftPct = 4 + ((i) / (n - 1)) * 92; // 4% .. 96%
+        const leftPct = 9 + (i / (n - 1)) * 82; // 9% .. 91%
         const translateY = Math.abs(t) * arcDepth;
 
         const Wrapper = card.href ? "a" : "div";
