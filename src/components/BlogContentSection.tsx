@@ -221,7 +221,7 @@ const BlogContentSection = () => {
             <span className="flex h-9 w-9 items-center justify-center rounded-full bg-black text-white">
               <Menu size={16} strokeWidth={2.5} />
             </span>
-            <span className="text-xs uppercase tracking-[0.25em] text-neutral-500">
+            <span className="text-xs uppercase tracking-[0.25em] text-gold-stripe font-semibold">
               Serviços
             </span>
           </div>
