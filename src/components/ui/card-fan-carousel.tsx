@@ -85,7 +85,7 @@ const SocialCards = ({ cards, autoPlay = true, interval = 3500, className }: Pro
 
           const CardInner = (
             <div
-              className="w-full h-full rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-muted"
+              className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-muted"
               style={{ boxShadow: "0 20px 45px -15px rgba(0,0,0,0.45)" }}
             >
               <img
