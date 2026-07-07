@@ -69,18 +69,19 @@ const HeroSection = () => {
               </Button>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-6 gap-y-4 pt-2">
+            <div className="grid grid-cols-3 sm:grid-cols-4 gap-x-2 sm:gap-x-6 gap-y-4 pt-2 w-full">
               {stats.map((stat) => (
                 <div key={stat.label} className="text-center lg:text-left">
-                  <div className="text-sm sm:text-base font-bold text-black leading-tight whitespace-nowrap">
+                  <div className="text-[10px] sm:text-base font-bold text-black leading-tight whitespace-nowrap">
                     {stat.value}
                   </div>
-                  <div className="text-xs sm:text-sm text-muted-foreground leading-tight whitespace-nowrap">
+                  <div className="text-[9px] sm:text-sm text-muted-foreground leading-tight whitespace-nowrap">
                     {stat.label}
                   </div>
                 </div>
               ))}
             </div>
+
           </div>
         </div>
       </div>
