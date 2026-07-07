@@ -1,7 +1,8 @@
 import { useEffect, useRef } from "react";
 import { ArrowRight, Play } from "lucide-react";
-import heroVideo from "@/assets/hero.mp4.asset.json";
 import { Button } from "@/components/ui/button";
+
+const heroVideoSrc = "/videos/hero.mp4?v=20260707";
 
 const stats = [
   { value: "+ de 7", label: "anos\nde mercado" },
@@ -81,7 +82,7 @@ const HeroSection = () => {
           {/* Right: looping video */}
           <div className="w-full flex justify-center lg:justify-end">
             <video
-              key={heroVideo.url}
+              key={heroVideoSrc}
               ref={videoRef}
               autoPlay
               loop
@@ -90,7 +91,7 @@ const HeroSection = () => {
               preload="auto"
               className="w-full h-auto max-h-[80vh] object-contain rounded-lg"
             >
-              <source src={heroVideo.url} type="video/mp4" />
+              <source src={heroVideoSrc} type="video/mp4" />
             </video>
           </div>
         </div>
