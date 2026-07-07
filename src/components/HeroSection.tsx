@@ -52,7 +52,7 @@ const HeroSection = () => {
             <div className="flex flex-col sm:flex-row items-center gap-4">
               <Button
                 size="lg"
-                className="rounded-full bg-black text-white hover:bg-black/90 px-6 py-6 text-sm sm:text-base font-semibold group"
+                className="rounded-full bg-gold-stripe text-white hover:brightness-110 px-6 py-6 text-sm sm:text-base font-semibold group shadow-lg"
               >
                 Quero transformar meu negócio
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
