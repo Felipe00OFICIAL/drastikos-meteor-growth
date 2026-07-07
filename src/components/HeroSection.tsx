@@ -83,7 +83,6 @@ const HeroSection = () => {
               autoPlay
               loop
               muted
-              defaultMuted
               playsInline
               preload="auto"
               poster="/videos/hero-poster.jpg"
