@@ -17,6 +17,9 @@ const HeroSection = () => {
     if (!video) return;
 
     video.muted = true;
+    video.loop = true;
+    video.autoplay = true;
+    video.playsInline = true;
 
     const tryPlay = () => {
       video.play().catch(() => {
@@ -78,13 +81,13 @@ const HeroSection = () => {
           {/* Right: looping video */}
           <div className="w-full flex justify-center lg:justify-end">
             <video
+              key={heroVideo.url}
               ref={videoRef}
               autoPlay
               loop
               muted
               playsInline
               preload="auto"
-              poster="/videos/hero-poster.jpg"
               className="w-full h-auto max-h-[80vh] object-contain rounded-lg"
             >
               <source src={heroVideo.url} type="video/mp4" />
