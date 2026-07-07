@@ -25,7 +25,7 @@ type Post = {
 const posts: Post[] = [
   {
     category: "SERVIÇO",
-    title: "Websites",
+    title: "Criação de WebSite Premium",
     image: cardWebsites,
     href: "#",
     bullets: [
