@@ -82,7 +82,7 @@ const Nutricionistas = () => {
                 <span className="sm:hidden">Nutrição · CFN Res. 599</span>
               </div>
               <h1 className="text-4xl leading-[1.05] sm:text-6xl lg:text-7xl xl:text-8xl font-bold mb-3 lg:mb-5 text-white">
-                Seu consultório não precisa de mais seguidores. Precisa de pacientes <span className="text-accent">dispostos a pagar por transformação.</span>
+                Seu consultório não precisa de mais seguidores. Precisa de pacientes <span className="text-gold-stripe">dispostos a pagar por transformação.</span>
               </h1>
             </div>
           </div>
@@ -266,7 +266,7 @@ const Nutricionistas = () => {
                 className="lg:hidden w-full h-auto rounded-xl shadow-md object-cover mb-4"
               />
               <h2 className="text-[28px] leading-tight sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-                Pare de apagar incêndio na operação. <span className="text-accent">Automatize.</span>
+                Pare de apagar incêndio na operação. <span className="text-gold-stripe">Automatize.</span>
               </h2>
               <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed mb-5">
                 Você passou anos aprimorando seu conhecimento. Construiu reputação, conquistou pacientes, estruturou um consultório. Mesmo assim, boa parte do seu dia ainda é consumida por agendamentos manuais, cobranças em aberto, lembretes que ninguém enviou e anamneses que alguém precisa preencher.
@@ -339,7 +339,7 @@ const Nutricionistas = () => {
 
         <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10 text-center">
           <h2 className="text-[24px] leading-snug sm:text-3xl lg:text-5xl font-bold text-white lg:leading-tight mb-3 sm:mb-5">
-            Pronto para encher a agenda de <span className="text-accent">pacientes que valorizam acompanhamento?</span>
+            Pronto para encher a agenda de <span className="text-gold-stripe">pacientes que valorizam acompanhamento?</span>
           </h2>
           <p className="text-[14px] sm:text-base lg:text-lg text-white/80 mb-6 sm:mb-10 max-w-2xl mx-auto">
             Fale agora com um estrategista Drastikos e receba um diagnóstico gratuito do seu consultório.
