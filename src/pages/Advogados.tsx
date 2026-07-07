@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import ComparisonSection from "@/components/ComparisonSection";
 import { ArrowRight, Check, Scale, MessageCircle, ChevronDown, CalendarCheck, Banknote, MessageSquare, FileText, BarChart3, Plug } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -5,7 +6,7 @@ import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
-import PromoPopup from "@/components/PromoPopup";
+const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
 import logoWhite from "@/assets/logo-white.png";
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
@@ -427,7 +428,7 @@ const Advogados = () => {
         </Button>
       </div>
 
-      <PromoPopup />
+      <Suspense fallback={null}><PromoPopup /></Suspense>
     </main>
   );
 };
