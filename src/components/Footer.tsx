@@ -6,15 +6,6 @@ const Footer = () => {
     window.scrollTo({ top: 0 });
   };
 
-  const quickLinks = [
-    { to: "/", label: "Início" },
-    { to: "/sobre", label: "Sobre Nós" },
-    
-    { to: "/portfolio", label: "Portfólio" },
-    { to: "/precos", label: "Investimento" },
-    
-    { to: "/privacidade", label: "Privacidade" },
-  ];
 
   const socialLinks = [
     { href: "https://www.instagram.com/drastikos/?next=%2F", icon: Instagram, label: "Instagram" },
@@ -25,7 +16,7 @@ const Footer = () => {
   return (
     <footer className="bg-foreground text-white dark:bg-white dark:text-black">
       <div className="container mx-auto px-4 sm:px-6 py-8 sm:py-16">
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-10 lg:gap-12">
           <div className="sm:col-span-2 lg:col-span-1">
             <Link to="/" onClick={handleLinkClick}>
               <div className="text-3xl font-bold text-white dark:text-black inline-block mb-4 font-display">
@@ -42,20 +33,6 @@ const Footer = () => {
             </div>
           </div>
 
-          <div>
-            <h3 className="text-lg font-bold text-white dark:text-black mb-6 font-display">
-              Links Rápidos
-            </h3>
-            <ul className="space-y-3">
-              {quickLinks.map((link) => (
-                <li key={link.to}>
-                  <Link to={link.to} onClick={handleLinkClick} className="text-white/80 dark:text-black/80 hover:text-accent text-sm">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
 
           <div>
             <h3 className="text-lg font-bold text-white dark:text-black mb-6 font-display">
