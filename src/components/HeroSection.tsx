@@ -34,8 +34,27 @@ const HeroSection = () => {
     <section className="relative w-full bg-[#F9FAF8] overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center min-h-[60vh] lg:min-h-[75vh]">
-          {/* Left: authority tagline + CTA + stats */}
-          <div className="flex flex-col items-center lg:items-start gap-6 lg:gap-8">
+          {/* Right on desktop / Top on mobile: looping video */}
+          <div className="order-1 lg:order-2 w-full flex justify-center lg:justify-end">
+            <video
+              key={heroVideoWebmSrc}
+              ref={videoRef}
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="auto"
+              aria-hidden="true"
+              tabIndex={-1}
+              className="block w-full h-auto max-h-[38vh] sm:max-h-[50vh] lg:max-h-[80vh] max-w-[280px] sm:max-w-[360px] lg:max-w-none object-cover rounded-lg [clip-path:inset(2px)]"
+            >
+              <source src={heroVideoWebmSrc} type="video/webm" />
+              <source src={heroVideoMp4Src} type="video/mp4" />
+            </video>
+          </div>
+
+          {/* Left on desktop / Bottom on mobile: authority tagline + CTA + stats */}
+          <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-6 lg:gap-8">
             <p className="font-heading text-2xl sm:text-3xl lg:text-4xl text-black leading-tight max-w-md text-center lg:text-left">
               Drastikos — Líderes na construção de autoridade e credibilidade para escritórios e consultórios de alto padrão.
             </p>
@@ -63,27 +82,8 @@ const HeroSection = () => {
               ))}
             </div>
           </div>
-
-          {/* Right: looping video */}
-          <div className="w-full flex justify-center lg:justify-end">
-            <video
-              key={heroVideoWebmSrc}
-              ref={videoRef}
-              autoPlay
-              loop
-              muted
-              playsInline
-              preload="auto"
-              aria-hidden="true"
-              tabIndex={-1}
-              className="block w-full h-auto max-h-[80vh] object-cover rounded-lg [clip-path:inset(2px)]"
-            >
-              <source src={heroVideoWebmSrc} type="video/webm" />
-              <source src={heroVideoMp4Src} type="video/mp4" />
-            </video>
-          </div>
         </div>
-      </div>
+
     </section>
   );
 };
