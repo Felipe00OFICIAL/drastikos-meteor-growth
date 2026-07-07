@@ -31,7 +31,6 @@ export default defineConfig(({ mode }) => ({
             '@radix-ui/react-toast',
             '@radix-ui/react-accordion',
           ],
-          'motion-vendor': ['framer-motion'],
           'icons-vendor': ['lucide-react'],
           'query-vendor': ['@tanstack/react-query'],
         },

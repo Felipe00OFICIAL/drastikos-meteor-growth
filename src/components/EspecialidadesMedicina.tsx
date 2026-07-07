@@ -1,6 +1,8 @@
-import { useState, useEffect, useRef } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
-import OptimizedImage from "@/components/OptimizedImage";
+import EspecialidadesShowcase, {
+  especialidadesThemes,
+  type Especialidade,
+  type EspecialidadesIntro,
+} from "@/components/especialidades/EspecialidadesShowcase";
 
 import imgCardio from "@/assets/medicos/consultorio.webp";
 import imgPediatria from "@/assets/medicos/fidelizacao-pacientes.jpg";
@@ -10,15 +12,13 @@ import imgGineco from "@/assets/medicos/pacientes-particulares.jpg";
 import imgClinica from "@/assets/medicos/jaleco.webp";
 import imgCirurgia from "@/assets/medicos/cirurgia.png";
 
-type Especialidade = {
-  id: string;
-  menu: string;
-  title: string;
-  headline: string;
-  description: string;
-  image: string;
-  alt: string;
-  ctaMsg: string;
+const intro: EspecialidadesIntro = {
+  eyebrow: "7 Especialidades Médicas",
+  title: 'O seu paciente pesquisa "cardiologista perto de mim" antes de ligar para o seu consultório.',
+  paragraphs: [
+    "HAS, FA, insuficiência cardíaca, check-up pré-operatório — a agenda do cardiologista nunca falta demanda. O problema não é a falta de pacientes: é que a maioria deles vem pelo convênio, com tabela tabelada, consulta cronometrada e repasse que não cobre o custo real do atendimento.",
+    "A Drastikos entende que o médico quer crescer no particular, sem depender do TUSS e das glosas que chegam no fim do mês. Nós posicionamos o seu consultório para atrair pacientes que valorizam o tempo do especialista — e que chegam já sabendo que o atendimento diferenciado tem um preço justo.",
+  ],
 };
 
 const especialidades: Especialidade[] = [
@@ -101,186 +101,8 @@ const especialidades: Especialidade[] = [
   },
 ];
 
-const VERDE = "#123B2F";
-const DOURADO = "#C9A45C";
-const CINZA_BG = "#F4F4F4";
-const TEXTO = "#555555";
-
-const EspecialidadesMedicina = () => {
-  const [active, setActive] = useState(0);
-  const [fade, setFade] = useState(true);
-  const menuRef = useRef<HTMLDivElement>(null);
-
-  const change = (idx: number) => {
-    if (idx === active) return;
-    setFade(false);
-    setTimeout(() => {
-      setActive(((idx % especialidades.length) + especialidades.length) % especialidades.length);
-      setFade(true);
-    }, 200);
-  };
-
-  const prev = () => change(active - 1);
-  const next = () => change(active + 1);
-
-  useEffect(() => {
-    const el = menuRef.current?.querySelector<HTMLElement>(`[data-idx="${active}"]`);
-    el?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-  }, [active]);
-
-  const item = especialidades[active];
-
-  return (
-    <section
-      id="especialidades"
-      className="w-full py-12 sm:py-16 lg:py-24 scroll-mt-24"
-      style={{ backgroundColor: CINZA_BG }}
-    >
-      {/* Intro */}
-      <div className="hidden lg:block w-full px-4 sm:px-6 lg:px-12 mb-10 sm:mb-14 lg:mb-20">
-        <span
-          className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
-          style={{ color: DOURADO }}
-        >
-          7 Especialidades Médicas
-        </span>
-        <h2
-          className="font-serif font-bold leading-tight mb-5 sm:mb-7 text-center"
-          style={{ color: VERDE, fontSize: "clamp(28px, 4vw, 48px)" }}
-        >
-          O seu paciente pesquisa "cardiologista perto de mim" antes de ligar para o seu consultório.
-        </h2>
-        <div
-          className="space-y-4 text-center max-w-5xl mx-auto"
-          style={{ color: TEXTO, fontSize: "clamp(15px, 1.1vw, 18px)", lineHeight: 1.8 }}
-        >
-          <p>
-            HAS, FA, insuficiência cardíaca, check-up pré-operatório — a agenda do cardiologista nunca falta demanda.
-            O problema não é a falta de pacientes: é que a maioria deles vem pelo convênio, com tabela tabelada,
-            consulta cronometrada e repasse que não cobre o custo real do atendimento.
-          </p>
-          <p>
-            A Drastikos entende que o médico quer crescer no particular, sem depender do TUSS e das glosas que chegam
-            no fim do mês. Nós posicionamos o seu consultório para atrair pacientes que valorizam o tempo do
-            especialista — e que chegam já sabendo que o atendimento diferenciado tem um preço justo.
-          </p>
-        </div>
-      </div>
-
-      {/* Switcher */}
-      <div className="w-full px-4 sm:px-6 lg:px-12">
-        <div className="relative flex flex-col lg:grid lg:grid-cols-[40%_60%] lg:gap-16 lg:items-center">
-          <button
-            type="button"
-            aria-label="Anterior"
-            onClick={prev}
-            className="hidden lg:flex absolute left-[-24px] top-1/2 -translate-y-1/2 z-20 w-12 h-12 items-center justify-center rounded-full bg-white border border-black/10 shadow-sm hover:bg-white transition-colors"
-            style={{ color: VERDE }}
-          >
-            <ChevronLeft className="w-6 h-6" />
-          </button>
-          <button
-            type="button"
-            aria-label="Próximo"
-            onClick={next}
-            className="hidden lg:flex absolute right-[-24px] top-1/2 -translate-y-1/2 z-20 w-12 h-12 items-center justify-center rounded-full bg-white border border-black/10 shadow-sm hover:bg-white transition-colors"
-            style={{ color: VERDE }}
-          >
-            <ChevronRight className="w-6 h-6" />
-          </button>
-
-          <div className="order-1 lg:order-none flex justify-center lg:justify-start">
-            <div
-              className={`relative w-[250px] h-[250px] sm:w-[360px] sm:h-[360px] lg:w-[460px] lg:h-[460px] rounded-full overflow-hidden border transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}
-              style={{ borderColor: "rgba(0,0,0,0.08)" }}
-            >
-              <OptimizedImage
-                src={item.image}
-                alt={item.alt}
-                placeholderColor="#e8e8e8"
-                className="w-full h-full object-cover"
-                containerClassName="w-full h-full"
-              />
-            </div>
-          </div>
-
-          <div className={`order-3 lg:order-none mt-8 lg:mt-0 text-center lg:text-left transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}>
-            <span
-              className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
-              style={{ color: DOURADO }}
-            >
-              {item.title}
-            </span>
-            <h3
-              className="font-serif font-bold leading-tight mb-5"
-              style={{ color: VERDE, fontSize: "clamp(24px, 2.6vw, 36px)" }}
-            >
-              {item.headline}
-            </h3>
-            <p
-              className="mb-7 mx-auto lg:mx-0 max-w-2xl"
-              style={{ color: TEXTO, fontSize: "clamp(15px, 1.05vw, 17px)", lineHeight: 1.8 }}
-            >
-              {item.description}
-            </p>
-          </div>
-
-          {/* Bottom menu */}
-          <div className="order-2 lg:order-none lg:col-span-2 mt-8 lg:mt-20 relative">
-            <div className="lg:hidden flex items-center gap-2 mb-3">
-              <button
-                type="button"
-                onClick={prev}
-                aria-label="Anterior"
-                className="w-9 h-9 flex items-center justify-center rounded-full bg-white border border-black/10"
-                style={{ color: VERDE }}
-              >
-                <ChevronLeft className="w-5 h-5" />
-              </button>
-              <button
-                type="button"
-                onClick={next}
-                aria-label="Próximo"
-                className="w-9 h-9 flex items-center justify-center rounded-full bg-white border border-black/10"
-                style={{ color: VERDE }}
-              >
-                <ChevronRight className="w-5 h-5" />
-              </button>
-            </div>
-            <div
-              ref={menuRef}
-              className="flex lg:justify-center overflow-x-auto rounded-xl bg-white border border-black/5 shadow-[0_1px_2px_rgba(0,0,0,0.04)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-            >
-              {especialidades.map((e, i) => {
-                const isActive = i === active;
-                return (
-                  <button
-                    key={e.id}
-                    data-idx={i}
-                    type="button"
-                    onClick={() => change(i)}
-                    className={`relative shrink-0 px-4 sm:px-5 lg:px-6 py-3.5 sm:py-4 text-[13px] sm:text-sm whitespace-nowrap transition-colors ${
-                      i < especialidades.length - 1 ? "border-r border-black/5" : ""
-                    }`}
-                    style={{
-                      color: isActive ? VERDE : TEXTO,
-                      fontWeight: isActive ? 700 : 500,
-                    }}
-                  >
-                    {e.menu}
-                    <span
-                      className="absolute left-3 right-3 bottom-1 h-[2px] rounded-full transition-opacity"
-                      style={{ backgroundColor: VERDE, opacity: isActive ? 1 : 0 }}
-                    />
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-};
+const EspecialidadesMedicina = () => (
+  <EspecialidadesShowcase theme={especialidadesThemes.classic} intro={intro} items={especialidades} />
+);
 
 export default EspecialidadesMedicina;
