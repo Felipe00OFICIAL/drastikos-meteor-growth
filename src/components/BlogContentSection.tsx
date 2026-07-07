@@ -14,6 +14,10 @@ const cardConteudo = cardConteudoAsset.url;
 const advisoryImg = advisoryAsset.url;
 const automacoesImg = automacoesAsset.url;
 
+const assetOrigin = "https://drastikos-meteor-growth.lovable.app";
+const serviceImageUrl = (url: string) =>
+  url.startsWith("/__l5e/assets-v1/") ? `${assetOrigin}${url}` : url;
+
 type Post = {
   category: string;
   title: string;
@@ -26,7 +30,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Criação de WebSite Premium",
-    image: cardWebsites,
+    image: serviceImageUrl(cardWebsites),
     href: "#",
     bullets: [
       "Seja encontrado no Google antes dos seus concorrentes",
@@ -40,7 +44,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Identidade Visual",
-    image: cardIdentidade,
+    image: serviceImageUrl(cardIdentidade),
     href: "#",
     bullets: [
       "Seja reconhecido instantaneamente",
@@ -53,7 +57,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Tráfego Pago",
-    image: cardTrafego,
+    image: serviceImageUrl(cardTrafego),
     href: "#",
     bullets: [
       "Alcance clientes no momento da decisão de compra",
@@ -66,7 +70,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Gerenciamento de Conteúdo",
-    image: cardConteudo,
+    image: serviceImageUrl(cardConteudo),
     href: "#",
     bullets: [
       "Mantenha sua marca sempre presente",
@@ -79,7 +83,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Advisory & Consulting",
-    image: advisoryImg,
+    image: serviceImageUrl(advisoryImg),
     href: "#",
     bullets: [
       "Mapear gargalos e eliminar desperdícios",
@@ -94,7 +98,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Automação & Inteligência Artificial",
-    image: automacoesImg,
+    image: serviceImageUrl(automacoesImg),
     href: "#",
     bullets: [
       "Reduzir tarefas repetitivas",
