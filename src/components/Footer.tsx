@@ -16,7 +16,7 @@ const Footer = () => {
   return (
     <footer className="bg-foreground text-white dark:bg-white dark:text-black">
       <div className="container mx-auto px-4 sm:px-6 py-8 sm:py-16">
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-10 lg:gap-12">
           <div className="sm:col-span-2 lg:col-span-1">
             <Link to="/" onClick={handleLinkClick}>
               <div className="text-3xl font-bold text-white dark:text-black inline-block mb-4 font-display">
