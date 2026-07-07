@@ -19,7 +19,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Websites",
-    image: cardWebsites.url,
+    image: cardWebsites,
     href: "#",
     bullets: [
       "Seja encontrado no Google antes dos seus concorrentes",
@@ -33,7 +33,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Identidade Visual",
-    image: cardIdentidade.url,
+    image: cardIdentidade,
     href: "#",
     bullets: [
       "Seja reconhecido instantaneamente",
@@ -46,7 +46,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Tráfego Pago",
-    image: cardTrafego.url,
+    image: cardTrafego,
     href: "#",
     bullets: [
       "Alcance clientes no momento da decisão de compra",
@@ -59,7 +59,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Gerenciamento de Conteúdo",
-    image: cardConteudo.url,
+    image: cardConteudo,
     href: "#",
     bullets: [
       "Mantenha sua marca sempre presente",
@@ -72,7 +72,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Advisory & Consulting",
-    image: advisoryImg.url,
+    image: advisoryImg,
     href: "#",
     bullets: [
       "Mapear gargalos e eliminar desperdícios",
@@ -87,7 +87,7 @@ const posts: Post[] = [
   {
     category: "SERVIÇO",
     title: "Automação & Inteligência Artificial",
-    image: automacoesImg.url,
+    image: automacoesImg,
     href: "#",
     bullets: [
       "Reduzir tarefas repetitivas",
