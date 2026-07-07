@@ -6,15 +6,6 @@ const Footer = () => {
     window.scrollTo({ top: 0 });
   };
 
-  const quickLinks = [
-    { to: "/", label: "Início" },
-    { to: "/sobre", label: "Sobre Nós" },
-    
-    { to: "/portfolio", label: "Portfólio" },
-    { to: "/precos", label: "Investimento" },
-    
-    { to: "/privacidade", label: "Privacidade" },
-  ];
 
   const socialLinks = [
     { href: "https://www.instagram.com/drastikos/?next=%2F", icon: Instagram, label: "Instagram" },
@@ -42,20 +33,6 @@ const Footer = () => {
             </div>
           </div>
 
-          <div>
-            <h3 className="text-lg font-bold text-white dark:text-black mb-6 font-display">
-              Links Rápidos
-            </h3>
-            <ul className="space-y-3">
-              {quickLinks.map((link) => (
-                <li key={link.to}>
-                  <Link to={link.to} onClick={handleLinkClick} className="text-white/80 dark:text-black/80 hover:text-accent text-sm">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
 
           <div>
             <h3 className="text-lg font-bold text-white dark:text-black mb-6 font-display">
