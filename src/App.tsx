@@ -60,8 +60,6 @@ const App = () =>
             <Route path="/mei" element={<Mei />} />
             <Route path="/mei/:anchor" element={<Mei />} />
             
-            <Route path="/portfolio" element={<Portfolio />} />
-            
             
             <Route path="/privacidade" element={<Privacidade />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
