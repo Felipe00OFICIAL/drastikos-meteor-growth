@@ -39,10 +39,10 @@ const Footer = () => {
               Contato
             </h3>
             <ul className="space-y-4">
-              <li className="flex items-center gap-3 text-white/80 dark:text-black/80 text-sm"><Mail className="w-5 h-5 text-accent flex-shrink-0" /><span className="break-all">contato@drastikos.com.br</span></li>
-              <li className="flex items-center gap-3 text-white/80 dark:text-black/80 text-sm"><Phone className="w-5 h-5 text-accent flex-shrink-0" /><span>+55 (11) 9.6543-9284</span></li>
-              <li className="flex items-start gap-3 text-white/80 dark:text-black/80 text-sm"><MapPin className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" /><span>Av. Brig. Luís Antônio, 2367 - São Paulo, SP</span></li>
-              <li className="flex items-center gap-3 text-white/80 dark:text-black/80 text-sm"><Building2 className="w-5 h-5 text-accent flex-shrink-0" /><span>CNPJ: 62.322.124/0001-40</span></li>
+              <li className="flex items-center gap-3 text-white/80 dark:text-black/80 text-sm"><Mail className="w-5 h-5 text-[#E8A23C] flex-shrink-0" /><span className="break-all">contato@drastikos.com.br</span></li>
+              <li className="flex items-center gap-3 text-white/80 dark:text-black/80 text-sm"><Phone className="w-5 h-5 text-[#E8A23C] flex-shrink-0" /><span>+55 (11) 9.6543-9284</span></li>
+              <li className="flex items-start gap-3 text-white/80 dark:text-black/80 text-sm"><MapPin className="w-5 h-5 text-[#E8A23C] flex-shrink-0 mt-0.5" /><span>Av. Brig. Luís Antônio, 2367 - São Paulo, SP</span></li>
+              <li className="flex items-center gap-3 text-white/80 dark:text-black/80 text-sm"><Building2 className="w-5 h-5 text-[#E8A23C] flex-shrink-0" /><span>CNPJ: 62.322.124/0001-40</span></li>
             </ul>
           </div>
 
@@ -52,7 +52,7 @@ const Footer = () => {
             </h3>
             <div className="space-y-3 text-white/80 dark:text-black/80 text-sm">
               <p>Segunda a Sexta</p>
-              <p className="text-2xl font-bold text-accent">09:00 - 18:00</p>
+              <p className="text-2xl font-bold text-gold-stripe">09:00 - 18:00</p>
               <p>Atendimento via WhatsApp 24h</p>
             </div>
           </div>
@@ -64,7 +64,7 @@ const Footer = () => {
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-white/75 dark:text-black/80">
             <p>© 2024 Drastikos - CNPJ: 62.322.124/0001-40. Todos os direitos reservados.</p>
             <div className="flex gap-6">
-              <Link to="/privacidade" onClick={handleLinkClick} className="hover:text-accent">Política de Privacidade</Link>
+              <Link to="/privacidade" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Política de Privacidade</Link>
               <a href="#">Termos de Uso</a>
             </div>
           </div>
