@@ -1,7 +1,9 @@
 import { useEffect, useRef } from "react";
 import { ArrowRight, Play } from "lucide-react";
-import heroVideo from "@/assets/hero.mp4.asset.json";
 import { Button } from "@/components/ui/button";
+
+const heroVideoWebmSrc = "/videos/hero.webm?v=20260707";
+const heroVideoMp4Src = "/videos/hero.mp4?v=20260707";
 
 const stats = [
   { value: "+ de 7", label: "anos\nde mercado" },
@@ -17,6 +19,9 @@ const HeroSection = () => {
     if (!video) return;
 
     video.muted = true;
+    video.loop = true;
+    video.autoplay = true;
+    video.playsInline = true;
 
     const tryPlay = () => {
       video.play().catch(() => {
@@ -78,16 +83,17 @@ const HeroSection = () => {
           {/* Right: looping video */}
           <div className="w-full flex justify-center lg:justify-end">
             <video
+              key={heroVideoWebmSrc}
               ref={videoRef}
               autoPlay
               loop
               muted
               playsInline
               preload="auto"
-              poster="/videos/hero-poster.jpg"
               className="w-full h-auto max-h-[80vh] object-contain rounded-lg"
             >
-              <source src={heroVideo.url} type="video/mp4" />
+              <source src={heroVideoWebmSrc} type="video/webm" />
+              <source src={heroVideoMp4Src} type="video/mp4" />
             </video>
           </div>
         </div>
