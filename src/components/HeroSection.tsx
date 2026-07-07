@@ -55,9 +55,9 @@ const HeroSection = () => {
 
           {/* Left on desktop / Bottom on mobile: authority tagline + CTA + stats */}
           <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-6 lg:gap-8">
-            <p className="font-heading text-2xl sm:text-3xl lg:text-4xl text-black leading-tight max-w-md text-center lg:text-left">
+            <h1 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-normal text-black leading-tight max-w-md text-center lg:text-left">
               Drastikos — Líderes na construção de autoridade e credibilidade para escritórios e consultórios de alto padrão.
-            </p>
+            </h1>
 
             <div className="flex flex-col sm:flex-row items-center gap-4">
               <Button

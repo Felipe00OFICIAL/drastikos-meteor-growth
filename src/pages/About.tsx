@@ -23,6 +23,7 @@ const About = () => {
 
         <section className="pt-16 pb-8">
           <div className="container mx-auto px-4">
+            <h1 className="sr-only">Sobre a Drastikos: Autoridade em Marketing Digital</h1>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-6 sm:mb-10 text-foreground">
               Nossa História
             </h2>
