@@ -1,11 +1,11 @@
 import { useRef, useEffect, useState } from "react";
 import { ArrowLeft, ArrowRight, Menu, Check } from "lucide-react";
-import cardWebsites from "@/assets/card-websites.png.asset.json";
-import cardIdentidade from "@/assets/card-identidade.png.asset.json";
-import cardTrafego from "@/assets/card-trafego.png.asset.json";
-import cardConteudo from "@/assets/card-conteudo.png.asset.json";
-import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
-import automacoesImg from "@/assets/automacoes-ti.jpg.asset.json";
+import cardWebsites from "@/assets/servicos-cards/site-personalizado-v2.jpg";
+import cardIdentidade from "@/assets/servicos-cards/branding-completo-v2.jpg";
+import cardTrafego from "@/assets/servicos-cards/trafego-pago-v2.jpg";
+import cardConteudo from "@/assets/servicos-cards/gestao-redes-sociais-v2.jpg";
+import advisoryImg from "@/assets/servicos-cards/relatorio-mercadologico-v2.jpg";
+import automacoesImg from "@/assets/servicos-cards/automacoes-desktop.jpg";
 
 type Post = {
   category: string;
