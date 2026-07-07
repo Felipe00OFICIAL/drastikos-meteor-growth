@@ -354,7 +354,7 @@ const Medicos = () => {
         <div className="w-full px-4 sm:px-6 lg:px-12">
           <div className="grid md:grid-cols-2 gap-6 sm:gap-8 items-center">
             <div>
-              <img src={logoWhite} alt="Drastikos" className="h-9 sm:h-10 mb-3 sm:mb-4" />
+              <img src={logoWhite} alt="Logotipo Drastikos - Marketing Digital" className="h-9 sm:h-10 mb-3 sm:mb-4" />
               <p className="text-[12px] sm:text-sm text-white/75 leading-relaxed">
                 Av. Brig. Luís Antônio, 2367 Sala 911 · Jardim Paulista · SP
                 <br />
