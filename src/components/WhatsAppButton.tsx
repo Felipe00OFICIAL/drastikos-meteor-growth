@@ -1,5 +1,4 @@
-import { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { useEffect, useState } from "react";
 import { MessageCircle, Phone, X } from "lucide-react";
 import { openWhatsApp } from "@/lib/tracking";
 
@@ -11,64 +10,66 @@ declare global {
 
 const WhatsAppButton = () => {
   const [showPopup, setShowPopup] = useState(false);
+  const [visible, setVisible] = useState(false);
 
   useEffect(() => {
     const dismissed = sessionStorage.getItem("wa_guide_popup_dismissed");
     if (dismissed) return;
-    const timer = setTimeout(() => setShowPopup(true), 10000);
+    const timer = setTimeout(() => {
+      setShowPopup(true);
+      // Deferred to next frame so the enter transition plays.
+      requestAnimationFrame(() => setVisible(true));
+    }, 10000);
     return () => clearTimeout(timer);
   }, []);
 
   const closePopup = (e?: React.MouseEvent) => {
     e?.stopPropagation();
-    setShowPopup(false);
+    setVisible(false);
     sessionStorage.setItem("wa_guide_popup_dismissed", "1");
+    // Match the CSS transition duration before unmounting.
+    setTimeout(() => setShowPopup(false), 220);
   };
 
   const handleClick = () => {
     closePopup();
-    openWhatsApp(
-      "Guia",
-      "botao_flutuante_guia"
-    );
+    openWhatsApp("Guia", "botao_flutuante_guia");
   };
 
   return (
     <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end">
-      <AnimatePresence>
-        {showPopup && (
-          <motion.div
-            key="wa-popup"
-            initial={{ opacity: 0, scale: 0.15, x: 260, y: 320 }}
-            animate={{ opacity: 1, scale: 1, x: 0, y: 0 }}
-            exit={{ opacity: 0, scale: 0.8, y: 40 }}
-            transition={{ type: "spring", stiffness: 180, damping: 18 }}
-            className="fixed inset-0 z-[9998] flex items-center justify-center p-4"
-            onClick={closePopup}
+      {showPopup && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Receba nosso Guia pelo WhatsApp"
+          onClick={closePopup}
+          className={`fixed inset-0 z-[9998] flex items-center justify-center p-4 transition-opacity duration-200 ${
+            visible ? "opacity-100" : "opacity-0"
+          }`}
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className={`relative w-full max-w-[320px] sm:max-w-[380px] rounded-2xl bg-white text-gray-900 p-5 sm:p-6 text-center shadow-2xl transition-transform duration-200 ${
+              visible ? "scale-100" : "scale-90"
+            }`}
+            style={{ boxShadow: "0 25px 60px rgba(0,0,0,0.35)" }}
           >
-            <div
-              onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-[320px] sm:max-w-[380px] rounded-2xl bg-white text-gray-900 p-5 sm:p-6 text-center shadow-2xl"
-              style={{
-                boxShadow: "0 25px 60px rgba(0,0,0,0.35)",
-              }}
+            <button
+              onClick={closePopup}
+              aria-label="Fechar"
+              className="absolute top-2.5 right-2.5 w-7 h-7 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200 transition-colors"
             >
-              <button
-                onClick={closePopup}
-                aria-label="Fechar"
-                className="absolute top-2.5 right-2.5 w-7 h-7 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200 transition-colors"
-              >
-                <X className="w-4 h-4 text-gray-600" />
-              </button>
-              <p className="text-sm sm:text-base leading-snug pr-2">
-                Mande uma mensagem agora em nosso WhatsApp com a palavra{" "}
-                <strong>"Guia"</strong> e receba um Guia de Marketing completo
-                referente à sua profissão.
-              </p>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+              <X className="w-4 h-4 text-gray-600" />
+            </button>
+            <p className="text-sm sm:text-base leading-snug pr-2">
+              Mande uma mensagem agora em nosso WhatsApp com a palavra{" "}
+              <strong>"Guia"</strong> e receba um Guia de Marketing completo
+              referente à sua profissão.
+            </p>
+          </div>
+        </div>
+      )}
 
       <a
         href="tel:+5511965439284"
@@ -96,4 +97,3 @@ const WhatsAppButton = () => {
 };
 
 export default WhatsAppButton;
-
