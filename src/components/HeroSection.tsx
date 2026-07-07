@@ -6,9 +6,9 @@ const heroVideoWebmSrc = "/videos/hero.webm?v=20260707";
 const heroVideoMp4Src = "/videos/hero.mp4?v=20260707";
 
 const stats = [
-  { value: "+ de 7", label: "anos\nde mercado" },
+  { value: "+ de 7", label: "anos de mercado" },
   { value: "Atendimento", label: "em todo Brasil" },
-  { value: "90%+", label: "de\nsatisfação" },
+  { value: "+ 90%", label: "de satisfação" },
 ];
 
 const HeroSection = () => {
@@ -62,10 +62,10 @@ const HeroSection = () => {
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-6 gap-y-4 pt-2">
               {stats.map((stat) => (
                 <div key={stat.label} className="text-center lg:text-left">
-                  <div className="text-sm sm:text-base font-bold text-black leading-tight">
+                  <div className="text-sm sm:text-base font-bold text-black leading-tight whitespace-nowrap">
                     {stat.value}
                   </div>
-                  <div className="text-xs sm:text-sm text-muted-foreground whitespace-pre-line leading-tight">
+                  <div className="text-xs sm:text-sm text-muted-foreground leading-tight whitespace-nowrap">
                     {stat.label}
                   </div>
                 </div>
