@@ -2,7 +2,7 @@ import { CountUp } from "@/components/ui/count-up";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
 import SocialCards, { type FanCard } from "@/components/ui/card-fan-carousel";
-import consultorioMedico from "@/assets/consultorio-medico.jpg.asset.json";
+import consultorioMedico from "@/assets/medicos/consultorio.webp";
 
 
 interface StatProps {
@@ -28,7 +28,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
   ];
 
   const sectorCards: FanCard[] = [
-    { title: "Especialidades Médicas", subtitle: "Marketing dentro das normas do CFM", alt: "Especialidades Médicas", href: "/medicos", imgUrl: consultorioMedico.url },
+    { title: "Especialidades Médicas", subtitle: "Marketing dentro das normas do CFM", alt: "Especialidades Médicas", href: "/medicos", imgUrl: consultorioMedico },
     { title: "Advocacia", subtitle: "Credibilidade jurídica e captação ética", alt: "Advocacia", href: "/advogados", imgUrl: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=800&fit=crop" },
     { title: "Dentistas", subtitle: "Agenda cheia com tráfego visual", alt: "Dentistas", href: "/dentistas", imgUrl: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&h=800&fit=crop" },
     { title: "Arquitetos", subtitle: "Portfólio visual que diferencia", alt: "Arquitetos", href: "/arquitetos", imgUrl: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600&h=800&fit=crop" },
