@@ -11,7 +11,7 @@ import PageTracker from "./components/PageTracker";
 
 // Lazy load das rotas secundárias para reduzir o bundle inicial
 const About = lazy(() => import("./pages/About"));
-const Services = lazy(() => import("./pages/Services"));
+
 const Portfolio = lazy(() => import("./pages/Portfolio"));
 const Pricing = lazy(() => import("./pages/Pricing"));
 const Contact = lazy(() => import("./pages/Contact"));
@@ -59,7 +59,7 @@ const App = () =>
             <Route path="/arquitetos/:anchor" element={<Arquitetos />} />
             <Route path="/mei" element={<Mei />} />
             <Route path="/mei/:anchor" element={<Mei />} />
-            <Route path="/servicos" element={<Services />} />
+            
             <Route path="/portfolio" element={<Portfolio />} />
             <Route path="/precos" element={<Pricing />} />
             <Route path="/contato" element={<Contact />} />

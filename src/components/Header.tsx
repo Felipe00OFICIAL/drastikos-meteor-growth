@@ -20,7 +20,7 @@ const Header = () => {
   const navLinks = [
     { to: "/", label: "Início" },
     { to: "/sobre", label: "Sobre Nós" },
-    { to: "/servicos", label: "Serviços" },
+    
     { to: "/portfolio", label: "Portfólio" },
     { to: "/precos", label: "Investimento" },
     { to: "/contato", label: "Contato" },
