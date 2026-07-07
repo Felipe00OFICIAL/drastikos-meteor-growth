@@ -7,7 +7,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { openWhatsApp } from "@/lib/tracking";
 
-import precosAvulsos from "@/assets/precos-avulsos.png";
+import precosAvulsos from "@/assets/precos-avulsos.webp";
 
 const Pricing = () => {
   const goldFeatures = ["BRANDING COMPLETO: Definição de identidade visual, posicionamento de mercado e arquitetura de marca de alto padrão.", "SITE PROFISSIONAL PREMIUM: Landing Page de alta conversão, totalmente otimizada para o Google Ads, com carregamento rápido e foco em captura de leads.", "REDES SOCIAIS ESTRATÉGICAS: Planejamento de conteúdo direcionado para tomadores de decisão, focando em autoridade, reputação e engajamento qualificado.", "CONSULTORIA ESTRATÉGICA: Diagnóstico inicial de canais e fornecimento de matriz de comunicação para validação de marca."];
