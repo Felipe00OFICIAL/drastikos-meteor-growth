@@ -14,7 +14,7 @@ const About = lazy(() => import("./pages/About"));
 
 const Portfolio = lazy(() => import("./pages/Portfolio"));
 const Pricing = lazy(() => import("./pages/Pricing"));
-const Contact = lazy(() => import("./pages/Contact"));
+
 const NotFound = lazy(() => import("./pages/NotFound"));
 const Medicos = lazy(() => import("./pages/Medicos"));
 const Advogados = lazy(() => import("./pages/Advogados"));
@@ -62,7 +62,7 @@ const App = () =>
             
             <Route path="/portfolio" element={<Portfolio />} />
             <Route path="/precos" element={<Pricing />} />
-            <Route path="/contato" element={<Contact />} />
+            
             <Route path="/privacidade" element={<Privacidade />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
