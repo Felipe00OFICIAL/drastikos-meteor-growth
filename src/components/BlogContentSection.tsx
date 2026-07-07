@@ -6,6 +6,7 @@ import cardTrafegoAsset from "@/assets/card-trafego.png.asset.json";
 import cardConteudoAsset from "@/assets/card-conteudo.png.asset.json";
 import advisoryAsset from "@/assets/advisory-consulting.jpg.asset.json";
 import automacoesAsset from "@/assets/automacoes-ti.jpg.asset.json";
+import edicaoVideoAsset from "@/assets/edicao-video.png.asset.json";
 
 const cardWebsites = cardWebsitesAsset.url;
 const cardIdentidade = cardIdentidadeAsset.url;
@@ -13,6 +14,7 @@ const cardTrafego = cardTrafegoAsset.url;
 const cardConteudo = cardConteudoAsset.url;
 const advisoryImg = advisoryAsset.url;
 const automacoesImg = automacoesAsset.url;
+const edicaoVideoImg = edicaoVideoAsset.url;
 
 const assetOrigin = "https://drastikos-meteor-growth.lovable.app";
 const serviceImageUrl = (url: string) =>
