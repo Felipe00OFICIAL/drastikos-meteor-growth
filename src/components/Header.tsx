@@ -45,7 +45,7 @@ const Header = () => {
 
         <nav className="hidden lg:flex items-center gap-8">
           {navLinks.map((link) => (
-            <Link key={link.to} to={link.to} className="text-foreground/70 hover:text-accent text-sm font-medium">
+            <Link key={link.to} to={link.to} className="text-foreground/70 hover:text-[#E8A23C] text-sm font-medium">
               {link.label}
             </Link>
           ))}
@@ -84,7 +84,7 @@ const Header = () => {
               <div className="flex flex-col h-full py-8">
                 <nav className="flex flex-col gap-2 mt-8">
                   {navLinks.map((link) => (
-                    <Link key={link.to} to={link.to} className="text-foreground/80 hover:text-accent text-xl font-medium py-4 px-4 rounded-lg" onClick={closeMenu}>
+                    <Link key={link.to} to={link.to} className="text-foreground/80 hover:text-[#E8A23C] text-xl font-medium py-4 px-4 rounded-lg" onClick={closeMenu}>
                       {link.label}
                     </Link>
                   ))}
