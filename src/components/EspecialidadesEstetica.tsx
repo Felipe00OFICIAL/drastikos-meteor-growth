@@ -1,17 +1,18 @@
-import { useState, useEffect, useRef } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
-import OptimizedImage from "@/components/OptimizedImage";
+import EspecialidadesShowcase, {
+  especialidadesThemes,
+  type Especialidade,
+  type EspecialidadesIntro,
+} from "@/components/especialidades/EspecialidadesShowcase";
 import harmonizacaoAsset from "@/assets/estetica/harmonizacao-facial.png.asset.json";
 
-type Especialidade = {
-  id: string;
-  menu: string;
-  title: string;
-  headline: string;
-  description: string;
-  image: string;
-  alt: string;
-  ctaMsg: string;
+const intro: EspecialidadesIntro = {
+  eyebrow: "7 Especialidades de Estética",
+  title:
+    "O Brasil é um dos maiores mercados de estética do mundo — mas isso não significa que os melhores profissionais sejam os mais encontrados.",
+  paragraphs: [
+    "Harmonização facial, estética corporal, tricologia, drenagem pós-operatória, depilação a laser e rejuvenescimento íntimo movimentam um mercado que cresce todos os anos. O desafio é que a concorrência cresce na mesma velocidade, tornando cada vez mais difícil se destacar apenas pela técnica.",
+    "A Drastikos entende que a cliente pesquisa, compara e cria confiança antes mesmo do primeiro contato. Por isso, posicionamos o seu espaço para atrair clientes que valorizam resultado, segurança e profissionalismo — não apenas preço.",
+  ],
 };
 
 const especialidades: Especialidade[] = [
@@ -57,8 +58,7 @@ const especialidades: Especialidade[] = [
     id: "drenagem",
     menu: "Drenagem & Pós-op",
     title: "Drenagem Linfática & Massagem Modeladora",
-    headline:
-      "A cliente que acabou de operar busca drenagem antes mesmo de receber a alta do cirurgião.",
+    headline: "A cliente que acabou de operar busca drenagem antes mesmo de receber a alta do cirurgião.",
     description:
       "Drenagem linfática manual, massagem modeladora, pós-operatório de lipoaspiração, abdominoplastia, mamoplastia — a esteticista especializada em drenagem não atende cliente avulso. Ela atende paciente em protocolo, com sequência definida, resultado mensurável e retorno garantido. É a especialidade com maior taxa de recorrência de toda a área estética. A Drastikos entende que parceria com cirurgiões plásticos e clínicas de cirurgia é o caminho mais lucrativo dessa especialidade — e que construir essa rede de indicação exige presença digital profissional. Posicionamos o seu espaço para ser encontrado tanto pela cliente direta quanto pelo cirurgião que precisa de uma parceira de confiança para encaminhar seus pós-ops.",
     image:
@@ -107,183 +107,8 @@ const especialidades: Especialidade[] = [
   },
 ];
 
-const TEAL_DARK = "#0d9e8a";
-const INK = "#1a1510";
-const CINZA_BG = "#faf8f4";
-const TEXTO = "#7a7060";
-
-const EspecialidadesEstetica = () => {
-  const [active, setActive] = useState(0);
-  const [fade, setFade] = useState(true);
-  const menuRef = useRef<HTMLDivElement>(null);
-
-  const change = (idx: number) => {
-    if (idx === active) return;
-    setFade(false);
-    setTimeout(() => {
-      setActive(((idx % especialidades.length) + especialidades.length) % especialidades.length);
-      setFade(true);
-    }, 200);
-  };
-
-  const prev = () => change(active - 1);
-  const next = () => change(active + 1);
-
-  useEffect(() => {
-    const el = menuRef.current?.querySelector<HTMLElement>(`[data-idx="${active}"]`);
-    el?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-  }, [active]);
-
-  const item = especialidades[active];
-
-  return (
-    <section
-      id="especialidades"
-      className="w-full py-12 sm:py-16 lg:py-24 scroll-mt-24"
-      style={{ backgroundColor: CINZA_BG }}
-    >
-      <div className="hidden lg:block w-full px-4 sm:px-6 lg:px-12 mb-10 sm:mb-14 lg:mb-20">
-        <span
-          className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
-          style={{ color: TEAL_DARK }}
-        >
-          7 Especialidades de Estética
-        </span>
-        <h2
-          className="font-serif font-bold leading-tight mb-5 sm:mb-7 text-center"
-          style={{ color: INK, fontSize: "clamp(28px, 4vw, 48px)" }}
-        >
-          O Brasil é um dos maiores mercados de estética do mundo — mas isso não significa que os melhores profissionais sejam os mais encontrados.
-        </h2>
-        <div
-          className="space-y-4 text-center max-w-5xl mx-auto"
-          style={{ color: TEXTO, fontSize: "clamp(15px, 1.1vw, 18px)", lineHeight: 1.8 }}
-        >
-          <p>
-            Harmonização facial, estética corporal, tricologia, drenagem pós-operatória, depilação a laser e
-            rejuvenescimento íntimo movimentam um mercado que cresce todos os anos. O desafio é que a concorrência
-            cresce na mesma velocidade, tornando cada vez mais difícil se destacar apenas pela técnica.
-          </p>
-          <p>
-            A Drastikos entende que a cliente pesquisa, compara e cria confiança antes mesmo do primeiro contato. Por
-            isso, posicionamos o seu espaço para atrair clientes que valorizam resultado, segurança e profissionalismo
-            — não apenas preço.
-          </p>
-        </div>
-      </div>
-
-      <div className="w-full px-4 sm:px-6 lg:px-12">
-        <div className="relative flex flex-col lg:grid lg:grid-cols-[40%_60%] lg:gap-16 lg:items-center">
-          <button
-            type="button"
-            aria-label="Anterior"
-            onClick={prev}
-            className="hidden lg:flex absolute left-[-24px] top-1/2 -translate-y-1/2 z-20 w-12 h-12 items-center justify-center rounded-full bg-white border border-black/10 shadow-sm hover:bg-white transition-colors"
-            style={{ color: TEAL_DARK }}
-          >
-            <ChevronLeft className="w-6 h-6" />
-          </button>
-          <button
-            type="button"
-            aria-label="Próximo"
-            onClick={next}
-            className="hidden lg:flex absolute right-[-24px] top-1/2 -translate-y-1/2 z-20 w-12 h-12 items-center justify-center rounded-full bg-white border border-black/10 shadow-sm hover:bg-white transition-colors"
-            style={{ color: TEAL_DARK }}
-          >
-            <ChevronRight className="w-6 h-6" />
-          </button>
-
-          <div className="order-1 lg:order-none flex justify-center lg:justify-start">
-            <div
-              className={`relative w-[250px] h-[250px] sm:w-[360px] sm:h-[360px] lg:w-[460px] lg:h-[460px] rounded-full overflow-hidden border transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}
-              style={{ borderColor: "rgba(0,0,0,0.08)" }}
-            >
-              <OptimizedImage
-                src={item.image}
-                alt={item.alt}
-                placeholderColor="#e8e8e8"
-                className="w-full h-full object-cover"
-                containerClassName="w-full h-full"
-              />
-            </div>
-          </div>
-
-          <div className={`order-3 lg:order-none mt-8 lg:mt-0 text-center lg:text-left transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}>
-            <span
-              className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
-              style={{ color: TEAL_DARK }}
-            >
-              {item.title}
-            </span>
-            <h3
-              className="font-serif font-bold leading-tight mb-5"
-              style={{ color: INK, fontSize: "clamp(24px, 2.6vw, 36px)" }}
-            >
-              {item.headline}
-            </h3>
-            <p
-              className="mb-7 mx-auto lg:mx-0 max-w-2xl"
-              style={{ color: TEXTO, fontSize: "clamp(15px, 1.05vw, 17px)", lineHeight: 1.8 }}
-            >
-              {item.description}
-            </p>
-          </div>
-
-          <div className="order-2 lg:order-none lg:col-span-2 mt-8 lg:mt-20 relative">
-            <div className="lg:hidden flex items-center gap-2 mb-3">
-              <button
-                type="button"
-                onClick={prev}
-                aria-label="Anterior"
-                className="w-9 h-9 flex items-center justify-center rounded-full bg-white border border-black/10"
-                style={{ color: TEAL_DARK }}
-              >
-                <ChevronLeft className="w-5 h-5" />
-              </button>
-              <button
-                type="button"
-                onClick={next}
-                aria-label="Próximo"
-                className="w-9 h-9 flex items-center justify-center rounded-full bg-white border border-black/10"
-                style={{ color: TEAL_DARK }}
-              >
-                <ChevronRight className="w-5 h-5" />
-              </button>
-            </div>
-            <div
-              ref={menuRef}
-              className="flex lg:justify-center overflow-x-auto rounded-xl bg-white border border-black/5 shadow-[0_1px_2px_rgba(0,0,0,0.04)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-            >
-              {especialidades.map((e, i) => {
-                const isActive = i === active;
-                return (
-                  <button
-                    key={e.id}
-                    data-idx={i}
-                    type="button"
-                    onClick={() => change(i)}
-                    className={`relative shrink-0 px-4 sm:px-5 lg:px-6 py-3.5 sm:py-4 text-[13px] sm:text-sm whitespace-nowrap transition-colors ${
-                      i < especialidades.length - 1 ? "border-r border-black/5" : ""
-                    }`}
-                    style={{
-                      color: isActive ? INK : TEXTO,
-                      fontWeight: isActive ? 700 : 500,
-                    }}
-                  >
-                    {e.menu}
-                    <span
-                      className="absolute left-3 right-3 bottom-1 h-[2px] rounded-full transition-opacity"
-                      style={{ backgroundColor: TEAL_DARK, opacity: isActive ? 1 : 0 }}
-                    />
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-};
+const EspecialidadesEstetica = () => (
+  <EspecialidadesShowcase theme={especialidadesThemes.warm} intro={intro} items={especialidades} />
+);
 
 export default EspecialidadesEstetica;
