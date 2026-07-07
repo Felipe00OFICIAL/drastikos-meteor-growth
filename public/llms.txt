@@ -9,7 +9,7 @@ A Drastikos é uma agência premium especializada em impulsionar negócios com e
 - [Home](/): Visão geral da agência, planos e diferenciais.
 - [Sobre](/sobre): Quem somos, missão e abordagem da Drastikos.
 
-- [Planos](/precos): Pacotes Gold, Diamante e Safira — fale com o time pelo WhatsApp para condições personalizadas.
+
 - [Portfólio](/portfolio): Cases e setores atendidos.
 
 

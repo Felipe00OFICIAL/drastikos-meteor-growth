@@ -13,7 +13,7 @@ import PageTracker from "./components/PageTracker";
 const About = lazy(() => import("./pages/About"));
 
 const Portfolio = lazy(() => import("./pages/Portfolio"));
-const Pricing = lazy(() => import("./pages/Pricing"));
+
 
 const NotFound = lazy(() => import("./pages/NotFound"));
 const Medicos = lazy(() => import("./pages/Medicos"));
@@ -61,7 +61,7 @@ const App = () =>
             <Route path="/mei/:anchor" element={<Mei />} />
             
             <Route path="/portfolio" element={<Portfolio />} />
-            <Route path="/precos" element={<Pricing />} />
+            
             
             <Route path="/privacidade" element={<Privacidade />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
