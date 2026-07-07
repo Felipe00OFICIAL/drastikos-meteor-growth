@@ -1,6 +1,6 @@
+import { useEffect, useRef } from "react";
 import { ArrowRight, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroVideo from "@/assets/hero-video.mp4.asset.json";
 
 const stats = [
   { value: "+ de 7", label: "anos\nde mercado" },
@@ -9,6 +9,32 @@ const stats = [
 ];
 
 const HeroSection = () => {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    video.muted = true;
+    video.defaultMuted = true;
+    video.playsInline = true;
+
+    const playVideo = () => {
+      video.play().catch(() => {
+        // Alguns navegadores bloqueiam autoplay até o vídeo ficar pronto/visível.
+      });
+    };
+
+    playVideo();
+    video.addEventListener("canplay", playVideo, { once: true });
+    document.addEventListener("visibilitychange", playVideo);
+
+    return () => {
+      video.removeEventListener("canplay", playVideo);
+      document.removeEventListener("visibilitychange", playVideo);
+    };
+  }, []);
+
   return (
     <section className="relative w-full bg-[#F9FAF8] overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
@@ -53,14 +79,18 @@ const HeroSection = () => {
           {/* Right: looping video */}
           <div className="w-full flex justify-center lg:justify-end">
             <video
-              src={heroVideo.url}
+              ref={videoRef}
               autoPlay
               loop
               muted
               playsInline
-              preload="metadata"
+              preload="auto"
+              poster="/videos/hero-poster.jpg"
               className="w-full h-auto max-h-[80vh] object-contain rounded-lg"
-            />
+            >
+              <source src="/videos/hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)" />
+              <source src="/videos/hero.mp4" type="video/mp4" />
+            </video>
           </div>
         </div>
       </div>
