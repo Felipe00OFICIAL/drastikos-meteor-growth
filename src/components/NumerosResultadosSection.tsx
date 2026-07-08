@@ -121,9 +121,9 @@ function HeroCard() {
   const C = 2 * Math.PI * R;
   return (
     <Card className="p-8 md:p-12 lg:col-span-3">
-      <div ref={ref} className="grid md:grid-cols-[auto_1fr_auto] gap-10 md:gap-14 items-center">
+      <div ref={ref} className="grid md:grid-cols-[auto_1fr] lg:grid-cols-[auto_1fr_auto] gap-8 md:gap-10 lg:gap-14 items-center">
         {/* Donut */}
-        <div className="relative w-[200px] h-[200px] mx-auto md:mx-0">
+        <div className="relative w-[180px] h-[180px] md:w-[200px] md:h-[200px] mx-auto md:mx-0 flex-none">
           <svg viewBox="0 0 200 200" className="w-full h-full -rotate-90">
             <circle cx="100" cy="100" r={R} fill="none" stroke="#F2F2F2" strokeWidth="10" />
             <circle
@@ -139,27 +139,28 @@ function HeroCard() {
             />
           </svg>
           <div className="absolute inset-0 flex flex-col items-center justify-center">
-            <div className="text-[48px] font-heading font-bold text-[#111111] leading-none tabular-nums" style={{ letterSpacing: "-0.03em" }}>
+            <div className="text-[44px] md:text-[48px] font-heading font-bold text-[#111111] leading-none tabular-nums" style={{ letterSpacing: "-0.03em" }}>
               {inView ? <CountUp end={100} duration={1600} suffix="%" /> : "0%"}
             </div>
-            <div className="mt-2 text-[13px] text-[#666] uppercase tracking-[0.16em]">
+            <div className="mt-2 text-[11px] md:text-[13px] text-[#666] uppercase tracking-[0.16em]">
               Clientes ativos
             </div>
           </div>
         </div>
 
         {/* Texto */}
-        <div>
+        <div className="min-w-0">
           <div className="text-[10px] uppercase tracking-[0.24em] mb-3" style={{ color: GOLD }}>
             Carteira consolidada
           </div>
-          <h3 className="text-[28px] md:text-[36px] font-heading text-[#111111] leading-[1.1]" style={{ letterSpacing: "-0.02em" }}>
+          <h3 className="text-[22px] md:text-[26px] lg:text-[28px] font-heading text-[#111111] leading-[1.15] break-words" style={{ letterSpacing: "-0.02em" }}>
             Todos os clientes ativos e acompanhados pela equipe Drastikos.
           </h3>
-          <p className="mt-4 text-[15px] text-[#666] leading-relaxed max-w-md">
+          <p className="mt-4 text-[14px] md:text-[15px] text-[#666] leading-relaxed max-w-md">
             Nenhum cliente ativo é deixado sem estratégia. Cada operação é monitorada, otimizada e evoluída semanalmente.
           </p>
         </div>
+
 
         {/* Mini dashboard visual */}
         <div className="hidden lg:block w-[260px]">
