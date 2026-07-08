@@ -81,20 +81,20 @@ function CardHeader({
   title: string;
 }) {
   return (
-    <div className="flex items-start justify-between gap-3 mb-5 md:mb-8">
-      <div>
+    <div className="flex items-start justify-between gap-2 md:gap-3 mb-3 md:mb-8">
+      <div className="min-w-0">
         <div
-          className="text-[9px] md:text-[10px] uppercase tracking-[0.22em] md:tracking-[0.24em] mb-1.5 md:mb-2"
+          className="text-[7px] md:text-[10px] uppercase tracking-[0.18em] md:tracking-[0.24em] mb-1 md:mb-2"
           style={{ color: GOLD }}
         >
           {eyebrow}
         </div>
-        <h3 className="text-[14px] md:text-[18px] font-heading text-[#111111] tracking-tight leading-tight">
+        <h3 className="text-[11px] md:text-[18px] font-heading text-[#111111] tracking-tight leading-tight">
           {title}
         </h3>
       </div>
       <div
-        className="relative w-8 h-8 md:w-11 md:h-11 rounded-lg md:rounded-xl flex items-center justify-center flex-none transition-transform duration-500 group-hover:-translate-y-0.5"
+        className="relative w-6 h-6 md:w-11 md:h-11 rounded-md md:rounded-xl flex items-center justify-center flex-none transition-transform duration-500 group-hover:-translate-y-0.5"
         style={{
           background:
             "linear-gradient(180deg, #FFFFFF 0%, #FAFAFA 100%)",
@@ -102,9 +102,9 @@ function CardHeader({
           boxShadow: `inset 0 -1px 0 ${GOLD}22, 0 4px 10px -6px rgba(17,17,17,0.1)`,
         }}
       >
-        <Icon className="w-3.5 h-3.5 md:w-5 md:h-5" strokeWidth={1.5} />
+        <Icon className="w-3 h-3 md:w-5 md:h-5" strokeWidth={1.5} />
         <span
-          className="absolute inset-0 rounded-lg md:rounded-xl pointer-events-none"
+          className="absolute inset-0 rounded-md md:rounded-xl pointer-events-none"
           style={{
             background: `radial-gradient(60% 60% at 50% 30%, ${GOLD}22, transparent 70%)`,
           }}
@@ -180,8 +180,8 @@ function PerfilCard() {
   return (
     <Card className="p-3 md:p-10" delay={100}>
       <CardHeader icon={Users} eyebrow="§ Perfil" title="Perfil dos clientes" />
-      <div ref={ref} className="grid grid-cols-[auto_1fr] gap-4 md:gap-8 items-center">
-        <div className="relative w-[100px] h-[100px] md:w-[160px] md:h-[160px] flex-none">
+      <div ref={ref} className="flex flex-col md:grid md:grid-cols-[auto_1fr] items-center md:items-center gap-3 md:gap-8">
+        <div className="relative w-[70px] h-[70px] md:w-[160px] md:h-[160px] flex-none">
           <svg viewBox="0 0 160 160" className="w-full h-full -rotate-90">
             <circle cx="80" cy="80" r={R} fill="none" stroke="#F2F2F2" strokeWidth="12" />
             {perfil.map((p, i) => {
@@ -205,18 +205,18 @@ function PerfilCard() {
             })}
           </svg>
         </div>
-        <ul className="space-y-2.5 md:space-y-4 min-w-0">
+        <ul className="space-y-1.5 md:space-y-4 min-w-0 w-full">
           {perfil.map((p, i) => (
-            <li key={i} className="flex items-baseline gap-2 md:gap-3">
-              <span className="w-1.5 h-1.5 rounded-full flex-none translate-y-[-2px]" style={{ background: p.color }} />
+            <li key={i} className="flex items-baseline gap-1.5 md:gap-3">
+              <span className="w-1 h-1 md:w-1.5 md:h-1.5 rounded-full flex-none translate-y-[-2px]" style={{ background: p.color }} />
               <div className="flex-1 min-w-0">
-                <div className="flex items-baseline gap-1.5 md:gap-2 flex-wrap">
-                  <span className="text-[15px] md:text-[24px] font-heading font-bold text-[#111111] tabular-nums" style={{ letterSpacing: "-0.02em" }}>
+                <div className="flex items-baseline gap-1 md:gap-2 flex-wrap">
+                  <span className="text-[12px] md:text-[24px] font-heading font-bold text-[#111111] tabular-nums" style={{ letterSpacing: "-0.02em" }}>
                     {inView ? <CountUp end={p.pct} duration={1400} suffix="%" /> : "0%"}
                   </span>
-                  <span className="text-[11px] md:text-[15px] text-[#111111] font-medium">{p.label}</span>
+                  <span className="text-[9px] md:text-[15px] text-[#111111] font-medium">{p.label}</span>
                 </div>
-                <div className="text-[10px] md:text-[13px] text-[#888] mt-0.5">{p.desc}</div>
+                <div className="text-[8px] md:text-[13px] text-[#888] mt-0.5 leading-snug">{p.desc}</div>
               </div>
             </li>
           ))}
@@ -276,13 +276,13 @@ function PerformanceCard() {
             />
           ))}
         </svg>
-        <div className="grid grid-cols-3 gap-2 md:gap-4">
+        <div className="grid grid-cols-3 gap-1.5 md:gap-4">
           {items.map((it, i) => (
-            <div key={i} className="border-t pt-2.5 md:pt-4" style={{ borderColor: BORDER }}>
-              <div className="text-[13px] md:text-[26px] font-heading font-bold text-[#111111] leading-tight" style={{ letterSpacing: "-0.02em" }}>
+            <div key={i} className="border-t pt-1.5 md:pt-4 min-w-0" style={{ borderColor: BORDER }}>
+              <div className="text-[10px] md:text-[26px] font-heading font-bold text-[#111111] leading-tight whitespace-nowrap" style={{ letterSpacing: "-0.02em" }}>
                 {it.big}
               </div>
-              <div className="text-[10px] md:text-[13px] text-[#666] mt-1 leading-snug">{it.label}</div>
+              <div className="text-[8px] md:text-[13px] text-[#666] mt-0.5 md:mt-1 leading-snug">{it.label}</div>
             </div>
           ))}
         </div>
