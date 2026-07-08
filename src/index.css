@@ -40,32 +40,33 @@ html {
     --muted: 0 0% 96%;
     --muted-foreground: 0 0% 32%;
 
-    /* Blue-gray (Accent) - única cor além de preto/branco */
-    --accent: 212 28% 45%;
+    /* Dourado (Accent) - substitui o azul-acinzentado por gradiente gold */
+    --accent: 35 80% 52%;
     --accent-foreground: 0 0% 100%;
 
     /* Destructive */
-    --destructive: 212 28% 45%;
+    --destructive: 35 80% 52%;
     --destructive-foreground: 0 0% 100%;
 
     /* Borders & Inputs */
     --border: 0 0% 90%;
     --input: 0 0% 90%;
-    --ring: 212 28% 45%;
+    --ring: 35 80% 52%;
 
-    /* Gradients — todos usando a única cor azul-acinzentada */
+    /* Gradients — paleta dourada (brasa/fogo) unificada */
     --gradient-hero: linear-gradient(165deg, hsl(0 0% 0%) 0%, hsl(0 0% 5%) 50%, hsl(0 0% 10%) 100%);
-    --gradient-cta: linear-gradient(135deg, hsl(212 28% 45%) 0%, hsl(212 28% 38%) 50%, hsl(212 28% 30%) 100%);
-    --gradient-ignition: linear-gradient(180deg, hsl(212 28% 55%) 0%, hsl(212 28% 45%) 50%, hsl(212 28% 30%) 100%);
+    --gradient-cta: linear-gradient(90deg, #FFD966 0%, #E8A23C 40%, #B5651D 75%, #7A3E12 100%);
+    --gradient-ignition: linear-gradient(180deg, #FFD966 0%, #E8A23C 45%, #B5651D 80%, #7A3E12 100%);
     --gradient-space: linear-gradient(180deg, hsl(0 0% 0%) 0%, hsl(0 0% 6%) 100%);
-    --gradient-light-trail: linear-gradient(180deg, hsl(212 28% 45% / 0.8) 0%, hsl(212 28% 45% / 0.3) 50%, transparent 100%);
+    --gradient-light-trail: linear-gradient(180deg, hsl(35 80% 52% / 0.85) 0%, hsl(35 80% 52% / 0.3) 50%, transparent 100%);
 
     /* Shadows */
     --shadow-elegant: 0 4px 24px -4px hsl(0 0% 0% / 0.12);
-    --shadow-glow: 0 0 40px hsl(212 28% 45% / 0.35);
+    --shadow-glow: 0 0 40px hsl(35 80% 52% / 0.35);
     --shadow-card: 0 8px 32px -12px hsl(0 0% 0% / 0.15);
     --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.08);
-    --shadow-ignition: 0 8px 40px hsl(212 28% 45% / 0.4);
+    --shadow-ignition: 0 8px 40px hsl(35 80% 52% / 0.4);
+
 
 
     --radius: 0.75rem;
@@ -78,7 +79,7 @@ html {
     --sidebar-accent: 0 0% 96%;
     --sidebar-accent-foreground: 0 0% 0%;
     --sidebar-border: 0 0% 90%;
-    --sidebar-ring: 212 28% 45%;
+    --sidebar-ring: 35 80% 52%;
   }
 
   .dark {
@@ -91,7 +92,7 @@ html {
     --popover: 0 0% 5%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 212 28% 45%;
+    --primary: 35 80% 52%;
     --primary-foreground: 0 0% 100%;
 
     --secondary: 0 0% 8%;
@@ -100,7 +101,7 @@ html {
     --muted: 0 0% 8%;
     --muted-foreground: 0 0% 72%;
 
-    --accent: 212 28% 45%;
+    --accent: 35 80% 52%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62% 30%;
@@ -108,16 +109,16 @@ html {
 
     --border: 0 0% 14%;
     --input: 0 0% 14%;
-    --ring: 212 28% 45%;
+    --ring: 35 80% 52%;
 
     --sidebar-background: 0 0% 2%;
     --sidebar-foreground: 0 0% 98%;
-    --sidebar-primary: 212 28% 45%;
+    --sidebar-primary: 35 80% 52%;
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 0 0% 8%;
     --sidebar-accent-foreground: 0 0% 98%;
     --sidebar-border: 0 0% 14%;
-    --sidebar-ring: 212 28% 45%;
+    --sidebar-ring: 35 80% 52%;
   }
 
   :root {
@@ -306,10 +307,10 @@ html {
 
 @keyframes glow-pulse {
   0%, 100% {
-    box-shadow: 0 0 20px hsl(212 28% 45% / 0.3);
+    box-shadow: 0 0 20px hsl(35 80% 52% / 0.3);
   }
   50% {
-    box-shadow: 0 0 50px hsl(212 28% 45% / 0.5);
+    box-shadow: 0 0 50px hsl(35 80% 52% / 0.5);
   }
 }
 
@@ -352,19 +353,19 @@ html {
 
 @keyframes meteor-glow {
   0%, 100% {
-    filter: drop-shadow(0 0 20px hsl(212 28% 45% / 0.4));
+    filter: drop-shadow(0 0 20px hsl(35 80% 52% / 0.4));
   }
   50% {
-    filter: drop-shadow(0 0 40px hsl(212 28% 45% / 0.7));
+    filter: drop-shadow(0 0 40px hsl(35 80% 52% / 0.7));
   }
 }
 
 @keyframes ignition-pulse {
   0%, 100% {
-    box-shadow: 0 0 30px hsl(212 28% 45% / 0.4), 0 0 60px hsl(212 28% 45% / 0.2);
+    box-shadow: 0 0 30px hsl(35 80% 52% / 0.4), 0 0 60px hsl(35 80% 52% / 0.2);
   }
   50% {
-    box-shadow: 0 0 50px hsl(212 28% 45% / 0.6), 0 0 100px hsl(212 28% 45% / 0.3);
+    box-shadow: 0 0 50px hsl(35 80% 52% / 0.6), 0 0 100px hsl(35 80% 52% / 0.3);
   }
 }
 
@@ -393,7 +394,7 @@ html {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: hsl(212 28% 45%);
+  background: hsl(35 80% 52%);
 }
 
 /* === SHIMMER EFFECT for titles === */
