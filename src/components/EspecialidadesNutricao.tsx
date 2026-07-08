@@ -19,9 +19,9 @@ const especialidades: Especialidade[] = [
     id: "esportiva",
     menu: "Nutrição Esportiva",
     title: "Nutrição Esportiva",
-    headline: "O atleta pesquisa nutricionista esportivo antes de pesquisar o personal. O seu nome aparece nessa busca?",
+    headline: "Menos de 5% dos nutricionistas atuam nessa área — a demanda é grande, a concorrência especializada é pequena.",
     description:
-      "Periodização nutricional, janela anabólica, cutting, bulking, suplementação estratégica — o paciente da nutrição esportiva não quer uma dieta genérica. Ele quer um protocolo personalizado para o seu treino, o seu objetivo e o seu corpo. E sabe a diferença entre um nutricionista generalista e um especialista em performance. A Drastikos entende que menos de 5% dos nutricionistas brasileiros atuam na área esportiva — o que significa que a demanda é enorme e a concorrência especializada ainda é pequena. Nós posicionamos o seu consultório para capturar esse público antes que ele encontre um concorrente: atletas amadores, crossfiteiros, corredores e praticantes que levam o treino a sério e pagam pelo profissional certo.",
+      "Menos de 5% dos nutricionistas atuam nessa área — a demanda é grande, a concorrência especializada é pequena. O atleta sabe a diferença entre dieta genérica e protocolo de performance. A Drastikos posiciona seu consultório para esse público antes que ele feche com o concorrente errado.",
     image:
       "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=80",
     alt: "Atleta preparando refeição rica em proteínas",
@@ -32,9 +32,9 @@ const especialidades: Especialidade[] = [
     menu: "Nutrição Clínica",
     title: "Nutrição Clínica",
     headline:
-      "O paciente com diabetes, colesterol alto ou sobrepeso pesquisa nutricionista antes de esperar o encaminhamento médico.",
+      "Diabetes, colesterol alto, obesidade — o paciente que deveria ter sido encaminhado antes da medicação raramente é.",
     description:
-      "Diabetes tipo 2, dislipidemia, síndrome metabólica, obesidade, hipotireoidismo, SOP — o nutricionista clínico é o profissional que o médico deveria ter encaminhado antes da medicação, mas raramente encaminhou. O paciente chega ao consultório com exames alterados, polifarmácia e hábitos que precisam mudar. E precisa de alguém que traduza tudo isso em um plano alimentar que ele consiga seguir na vida real. A Drastikos posiciona o seu consultório para esse paciente que está procurando uma solução definitiva — não mais uma dieta que dura três semanas. Construímos a sua presença digital com autoridade clínica e linguagem acessível, para que você seja encontrado no momento em que o paciente finalmente decide mudar.",
+      "Diabetes, colesterol alto, obesidade — o paciente que deveria ter sido encaminhado antes da medicação raramente é. Ele chega sozinho, buscando solução definitiva, não mais uma dieta de três semanas. A Drastikos posiciona você no momento em que ele decide mudar de verdade.",
     image:
       "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=1200&q=80",
     alt: "Consulta nutricional clínica com exames e plano alimentar",
@@ -45,9 +45,9 @@ const especialidades: Especialidade[] = [
     menu: "Nutrição Estética",
     title: "Nutrição Estética",
     headline:
-      "A paciente que quer reduzir gordura localizada, melhorar a pele e o cabelo já sabe que a nutrição faz parte da solução.",
+      "Celulite, queda de cabelo, composição corporal — a paciente já sabe que a nutrição resolve, e está disposta a pagar por resultado visível.",
     description:
-      "Nutrição ortomolecular, modulação hormonal, nutrologia estética, protocolo anti-inflamatório, suplementação para cabelo e pele — a nutrição estética vai muito além do emagrecimento. É a especialidade que une saúde e beleza com embasamento científico, num mercado que cresce ano após ano e ainda tem poucos profissionais realmente especializados. A Drastikos entende que a paciente da nutrição estética é exigente, pesquisa antes de escolher e está disposta a pagar por resultado visível. Nós posicionamos o seu consultório para ser encontrado por esse perfil — mulheres que querem tratar celulite, queda de cabelo, inchaço e composição corporal com quem realmente entende do assunto.",
+      "Celulite, queda de cabelo, composição corporal — a paciente já sabe que a nutrição resolve, e está disposta a pagar por resultado visível. A Drastikos constrói a presença que faz essa paciente exigente escolher você antes de qualquer outra.",
     image:
       "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1200&q=80",
     alt: "Mesa com alimentos saudáveis e suplementação para estética",
@@ -58,9 +58,9 @@ const especialidades: Especialidade[] = [
     menu: "Materno-Infantil",
     title: "Nutrição Materno-Infantil",
     headline:
-      "A gestante pesquisa nutricionista no primeiro trimestre. A mãe pesquisa para o filho antes mesmo do desmame.",
+      "A decisão começa no grupo de gestantes, no Instagram, antes da consulta.",
     description:
-      "Ganho de peso gestacional, náuseas do primeiro trimestre, introdução alimentar, seletividade alimentar, déficit de ferro na criança, amamentação e alimentação complementar — a nutricionista materno-infantil acompanha uma das fases mais delicadas e mais importantes da vida de uma família. Quem conquista a confiança da mãe nesse momento não perde mais. A Drastikos sabe que essa decisão começa nos grupos de gestantes, no Instagram e no Google — muito antes da consulta. Posicionamos o seu consultório como a referência de confiança para gestantes e mães que querem fazer certo desde o início: com ciência, sem terrorismo nutricional e com uma profissional que entende que cada criança come no seu tempo.",
+      "A decisão começa no grupo de gestantes, no Instagram, antes da consulta. Quem ganha a confiança da mãe nesse momento, não perde mais. A Drastikos posiciona seu consultório como a referência que ela encontra primeiro — com ciência, sem terrorismo nutricional.",
     image:
       "https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=1200&q=80",
     alt: "Gestante e família em consulta nutricional",
@@ -70,9 +70,9 @@ const especialidades: Especialidade[] = [
     id: "comportamental",
     menu: "Comportamento Alimentar",
     title: "Comportamento Alimentar",
-    headline: "O paciente que já fez todas as dietas e nenhuma funcionou não precisa de mais uma dieta. Ele precisa de você.",
+    headline: "Ele não falhou nas dietas por falta de força de vontade — falhou porque ninguém tratou o comportamento por trás da comida.",
     description:
-      "Compulsão alimentar, comer emocional, restrição cognitiva, relação disfuncional com a balança, ciclo de dieta e abandono — o paciente do comportamento alimentar não falhou nas dietas porque não tinha força de vontade. Ele falhou porque nenhum profissional tratou o comportamento por trás da comida. A Drastikos entende que nutrição comportamental é uma especialidade que resolve o que a dieta restritiva nunca resolveu — e que atrai um dos perfis mais engajados e fiéis da nutrição. Posicionamos o seu consultório para chegar até esse paciente no momento em que ele finalmente para de buscar \"a dieta certa\" e começa a buscar \"entender minha relação com a comida\".",
+      "Ele não falhou nas dietas por falta de força de vontade — falhou porque ninguém tratou o comportamento por trás da comida. É o paciente mais engajado e mais fiel da nutrição. A Drastikos posiciona você no momento exato em que ele para de buscar \"a dieta certa\".",
     image:
       "https://images.unsplash.com/photo-1543353071-10c8ba85a904?auto=format&fit=crop&w=1200&q=80",
     alt: "Consulta de nutrição comportamental e escuta atenta",
@@ -83,9 +83,9 @@ const especialidades: Especialidade[] = [
     menu: "Hospitalar & Especializada",
     title: "Nutrição Hospitalar & Clínica Especializada",
     headline:
-      "O nutricionista que atende pacientes oncológicos, renais ou em pós-operatório é um especialista que precisa ser encontrado.",
+      "Uma das formações mais técnicas da profissão — e uma das mais difíceis de encontrar fora do hospital.",
     description:
-      "Terapia nutricional enteral, suporte nutricional em oncologia, dieta renal, pré e pós-operatório bariátrico, síndrome do intestino irritável, doenças inflamatórias intestinais — o nutricionista hospitalar tem uma das formações mais completas e mais técnicas da profissão. E também um dos maiores problemas: ninguém sabe como encontrá-lo fora do hospital. A Drastikos posiciona o seu conhecimento clínico no digital — para que pacientes em tratamento oncológico, pré-bariátrico ou com doenças crônicas complexas encontrem em você o especialista que precisam. Porque esse paciente não precisa de dieta genérica: precisa de um profissional que entenda a intersecção entre nutrição e doença.",
+      "Uma das formações mais técnicas da profissão — e uma das mais difíceis de encontrar fora do hospital. Paciente oncológico, renal, pré-bariátrico não precisa de dieta genérica. A Drastikos leva seu conhecimento clínico até quem mais precisa dele.",
     image:
       "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80",
     alt: "Profissional de saúde com prontuário hospitalar",
@@ -95,9 +95,10 @@ const especialidades: Especialidade[] = [
     id: "geriatrica",
     menu: "Nutrição Geriátrica",
     title: "Nutrição Geriátrica",
-    headline: "O filho adulto pesquisa nutricionista para o pai idoso antes do pai pesquisar para si mesmo.",
+    headline: "Quem pesquisa primeiro não é o idoso — é o filho preocupado.",
     description:
-      "Sarcopenia, desnutrição oculta, polifarmácia e interações com alimentos, osteoporose, disfagia, perda de apetite — o paciente idoso tem necessidades nutricionais completamente diferentes do adulto jovem, e um nutricionista generalista raramente tem o preparo para atendê-las. Cada quilo de massa muscular perdida é funcionalidade, autonomia e qualidade de vida que não voltam facilmente. A Drastikos entende que a decisão de contratar um nutricionista geriátrico quase sempre começa com um familiar preocupado — um filho, uma filha, um cônjuge. Posicionamos o seu consultório para ser encontrado por essas famílias, com uma comunicação que transmite cuidado, competência e real compreensão das demandas do envelhecimento saudável.",
+      "Quem pesquisa primeiro não é o idoso — é o filho preocupado. Sarcopenia e desnutrição oculta custam autonomia que não volta fácil. A Drastikos posiciona seu consultório para ser encontrado por essas famílias, com cuidado e competência visíveis.",
+
     image:
       "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1200&q=80",
     alt: "Idoso recebendo orientação nutricional com a família",
