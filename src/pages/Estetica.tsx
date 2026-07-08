@@ -1,3 +1,4 @@
+import CTASection from "@/components/CTASection";
 import { lazy, Suspense } from "react";
 import ComparisonSection from "@/components/ComparisonSection";
 import { ArrowRight, Check, Sparkles, MessageCircle, ChevronDown, CalendarCheck, Banknote, MessageSquare, FileText, BarChart3, Plug } from "lucide-react";
@@ -312,6 +313,8 @@ const Estetica = () => {
           {/* CTA removido a pedido do cliente */}
         </div>
       </section>
+
+      <CTASection />
 
       {/* ===== FOOTER ===== */}
       <footer className="bg-foreground text-white py-6 sm:py-16 pb-24 lg:pb-16">

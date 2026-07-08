@@ -1,3 +1,4 @@
+import CTASection from "@/components/CTASection";
 import ComparisonSection from "@/components/ComparisonSection";
 import { useEffect, useRef, lazy, Suspense } from "react";
 import { ArrowRight, Check, MessageCircle, ChevronDown, Sparkles, X, Instagram, MapPin, Bot, TrendingUp, Wallet, Target } from "lucide-react";
@@ -459,6 +460,8 @@ const Mei = () => {
       </section>
 
       {/* FOOTER */}
+      <CTASection />
+
       <footer className="py-8 sm:py-16" style={{ background: C.ink, color: C.cream }}>
         <div className="container mx-auto px-6 sm:px-8 grid md:grid-cols-3 gap-10 items-start">
           <div>
