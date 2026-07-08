@@ -1,122 +1,43 @@
-import { useEffect, useRef, lazy, Suspense } from "react";
-import { ArrowRight, Check, MessageCircle, ChevronDown, Sparkles, X } from "lucide-react";
+import { lazy, Suspense } from "react";
+import ComparisonSection from "@/components/ComparisonSection";
+import { Check, Sparkles, MessageCircle, CalendarCheck, Banknote, MessageSquare, FileText, BarChart3, Plug } from "lucide-react";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
+import { Button } from "@/components/ui/button";
+import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
-import WhatsAppButton from "@/components/WhatsAppButton";
+import EspecialidadesArquitetura from "@/components/EspecialidadesArquitetura";
+import BlogContentSection from "@/components/BlogContentSection";
+import logoWhite from "@/assets/logo-white.png";
+import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
+import automacoesTI from "@/assets/automacoes-ti.jpg.asset.json";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
 
-const C = {
-  cream: "#f8f5ef",
-  cream2: "#f1ede6",
-  ink: "#1b1713",
-  ink2: "#2d2820",
-  mute: "#7c7265",
-  border: "#ddd6ca",
-  teal: "#2DD4BF",
-  tealDark: "#0d9e8a",
-  tealSoft: "rgba(13,158,138,0.10)",
-};
-
-const HERO_IMG = "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80";
-const TRANSF_IMG = "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1400&q=80";
-const CTA_IMG = "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1600&q=80";
-
-const dores = [
-  "Você atrai pessoas que querem desconto — não clientes de alto padrão.",
-  "Seu Instagram recebe elogios, mas não gera reuniões.",
-  "Você passa horas fazendo orçamento para clientes que desaparecem.",
-  "Seu escritório parece mais um perfil de inspiração do que uma marca premium.",
-  "Você entrega projetos sofisticados, mas compete por preço.",
-  "Enquanto você depende de indicação, outros escritórios compram autoridade diariamente.",
-];
-
-const solucoes = [
-  { t: "Google Ads para Arquitetura", d: "Campanhas para quem já procura arquiteto, reforma premium e design de interiores." },
-  { t: "Instagram de Autoridade", d: "Conteúdo editorial que vende posicionamento — não inspiração gratuita." },
-  { t: "Landing Pages de Conversão", d: "Páginas sofisticadas desenhadas para fechar projetos high ticket." },
-  { t: "Estratégia para Alto Padrão", d: "Funis e ofertas para projetos autorais de alto padrão." },
-  { t: "Google Meu Negócio", d: "Seu escritório no topo das buscas locais por arquitetura premium." },
-  { t: "CRM + Automação WhatsApp", d: "Atendimento qualificado da primeira mensagem à reunião." },
-  { t: "Posicionamento Premium", d: "Identidade, copy e percepção de marca de escritório boutique." },
-  { t: "Estratégia High Ticket", d: "Segmentação cirúrgica para atrair quem valoriza projeto autoral." },
-];
-
-const antes = [
-  "Clientes buscando preço",
-  "Reuniões improdutivas",
-  "Orçamentos ignorados",
-  "Agenda instável",
-  "Depende de indicação",
-  "Perfil genérico",
-];
-
-const depois = [
-  "Clientes premium",
-  "Reuniões qualificadas",
-  "Autoridade percebida",
-  "Projetos high ticket",
-  "Previsibilidade",
-  "Marca desejada",
-];
+const HERO_IMG = "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85";
+const AUTHORITY_IMG = "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=80";
 
 const depoimentos = [
-  { quote: "Saímos de projetos pequenos para clientes de alto padrão em poucos meses.", name: "Mariana R.", area: "Arquitetura Residencial" },
-  { quote: "Hoje recebemos contatos praticamente todos os dias de pessoas já decididas a fechar.", name: "Felipe M.", area: "Design de Interiores" },
-  { quote: "A Drastikos transformou completamente nosso posicionamento digital.", name: "Studio Horizon", area: "Arquitetura Comercial" },
+  { quote: "Em 60 dias fechei 3 projetos residenciais de alto padrão. Minha agenda deixou de depender só de indicação.", name: "Arq. Mariana R.", area: "Arquitetura Residencial · São Paulo", initial: "M" },
+  { quote: "Tinha um Instagram bonito, mas não gerava reunião. A Drastikos reposicionou o escritório e hoje recebemos leads qualificados toda semana.", name: "Arq. Felipe M.", area: "Design de Interiores · Curitiba", initial: "F" },
+  { quote: "Saímos de projetos pequenos para clientes que valorizam autoria. O ticket médio triplicou em 5 meses.", name: "Studio Horizon", area: "Arquitetura Comercial · Belo Horizonte", initial: "H" },
 ];
 
-const checklist = [
-  "Gestão de tráfego pago",
-  "Landing page premium",
-  "Social media",
-  "Estratégia de posicionamento",
-  "Google Meu Negócio",
-  "Automação WhatsApp",
-  "Scripts de conversão",
-  "Relatórios mensais",
-];
-
-function useReveal() {
-  const ref = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const els = ref.current?.querySelectorAll<HTMLElement>("[data-reveal]");
-    if (!els) return;
-    const io = new IntersectionObserver(
-      (entries) => entries.forEach((e) => {
-        if (e.isIntersecting) {
-          e.target.classList.add("opacity-100", "translate-y-0");
-          e.target.classList.remove("opacity-0", "translate-y-4");
-          io.unobserve(e.target);
-        }
-      }),
-      { threshold: 0.12 }
-    );
-    els.forEach((el) => {
-      el.classList.add("opacity-0", "translate-y-4", "transition-all", "duration-700", "ease-out");
-      io.observe(el);
-    });
-    return () => io.disconnect();
-  }, []);
-  return ref;
-}
-
-const Wave = ({ flip = false, color = C.cream2 }: { flip?: boolean; color?: string }) => (
-  <div style={{ transform: flip ? "rotate(180deg)" : undefined, lineHeight: 0 }} aria-hidden>
-    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="w-full h-12 sm:h-16 block">
+const WaveDivider = ({ flip = false, color = "hsl(var(--background))" }: { flip?: boolean; color?: string }) => (
+  <div className="w-full overflow-hidden leading-[0]" aria-hidden>
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className={`w-full h-12 sm:h-16 ${flip ? "rotate-180" : ""}`}>
       <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill={color} />
     </svg>
   </div>
 );
 
 const Arquitetos = () => {
-  const ref = useReveal();
-  const orgRadius = "24px 4px 24px 4px";
+  const handleFinalCTA = () => window.open(waLink("Olá! Quero um diagnóstico gratuito para meu escritório de arquitetura."), "_blank");
 
   return (
-    <main ref={ref} className="min-h-screen" style={{ backgroundColor: C.cream, color: C.ink, fontFamily: "'DM Sans', system-ui, sans-serif" }}>
+    <main className="min-h-screen bg-background pb-20 md:pb-0">
       <SEO
         title="Marketing para Arquitetos e Escritórios Premium | Drastikos"
         description="Posicionamento, tráfego e autoridade para arquitetos, escritórios boutique e design de interiores. Atraia clientes de alto padrão e projetos high ticket."
@@ -124,219 +45,283 @@ const Arquitetos = () => {
         jsonLd={{"@context": "https://schema.org", "@type": "Service", "name": "Marketing para Arquitetos e Escrit\u00f3rios", "description": "Capta\u00e7\u00e3o de projetos autorais de alto padr\u00e3o com posicionamento boutique.", "provider": {"@type": "Organization", "name": "Drastikos", "url": "https://drastikos-meteor-growth.lovable.app"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "url": "https://drastikos-meteor-growth.lovable.app/arquitetos"}}
       />
 
-      <style>{`
-        .font-display{font-family:'Cormorant Garamond', Georgia, serif;}
-        .img-soft{filter:saturate(0.95) contrast(1.03);}
-        .img-soft-wrap{position:relative; overflow:hidden;}
-        .img-soft-wrap::after{content:""; position:absolute; inset:0; background:${C.tealSoft}; transition:opacity .5s ease; pointer-events:none;}
-        .img-soft-wrap:hover::after{opacity:0;}
-        .img-soft-wrap img{transition:transform .8s ease;}
-        .img-soft-wrap:hover img{transform:scale(1.04);}
-        .card-lift{transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease;}
-        .card-lift:hover{transform:translateY(-4px); box-shadow:0 20px 40px -20px rgba(13,158,138,.18); border-color:${C.teal};}
-        .top-line{position:relative;}
-        .top-line::before{content:""; position:absolute; left:0; right:0; top:0; height:3px; background:${C.teal}; transform:scaleX(0); transform-origin:left; transition:transform .35s ease;}
-        .top-line:hover::before{transform:scaleX(1);}
-        .radial-cta{background: radial-gradient(80% 60% at 50% 40%, rgba(45,212,191,.18), transparent 60%), ${C.cream};}
-      `}</style>
-
       <Header />
 
-      {/* HERO */}
-      <section className="pt-28 pb-20 sm:pt-36 sm:pb-28">
-        <div className="container mx-auto px-6 sm:px-8 grid lg:grid-cols-2 gap-12 items-center">
-          <div data-reveal>
-            <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
-              Marketing para Arquitetos • Alto Padrão • Leads Qualificados
-            </span>
-            <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] mt-6" style={{ color: C.ink }}>
-              Seu escritório não precisa de mais seguidores.
-              <span className="block italic mt-2" style={{ color: C.tealDark }}>Precisa de clientes que valorizem projetos premium.</span>
-            </h1>
-            <p className="mt-6 text-base sm:text-lg leading-relaxed max-w-xl" style={{ color: C.mute }}>
-              A maioria dos arquitetos posta projetos incríveis e mesmo assim continua presa em orçamentos desvalorizados e clientes que só querem preço.
-              A Drastikos transforma seu posicionamento digital em uma máquina previsível de clientes qualificados.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a href={waLink("Olá! Quero atrair clientes premium para meu escritório de arquitetura.")} target="_blank" rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-7 py-4 rounded-full text-sm font-semibold shadow-lg"
-                style={{ background: C.tealDark, color: "#fff", boxShadow: "0 14px 30px -12px rgba(13,158,138,.55)" }}>
-                <MessageCircle className="w-4 h-4" /> Quero atrair clientes premium
-              </a>
-              <a href="#solucoes" className="inline-flex items-center gap-2 px-7 py-4 rounded-full text-sm font-medium border"
-                style={{ borderColor: C.border, color: C.ink }}>
-                Ver estratégia <ChevronDown className="w-4 h-4" />
-              </a>
-            </div>
-            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-xs uppercase tracking-wider" style={{ color: C.mute }}>
-              <span>• Sem fidelidade</span>
-              <span>• Estratégia premium</span>
-              <span>• Leads qualificados</span>
-            </div>
-          </div>
+      {/* ===== HERO ===== */}
+      <section className="relative pt-20 lg:pt-28 min-h-[88vh] sm:min-h-[90vh] lg:min-h-[90vh] flex items-center overflow-hidden bg-foreground">
+        <div
+          className="absolute inset-0 hidden lg:block"
+          style={{ clipPath: "polygon(55% 0, 100% 0, 100% 100%, 45% 100%)" }}
+        >
+          <OptimizedImage
+            src={HERO_IMG}
+            alt="Interior de projeto arquitetônico premium"
+            priority
+            placeholderColor="hsl(0 0% 5%)"
+            className="w-full h-full object-cover"
+            containerClassName="w-full h-full"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-foreground/60 via-transparent to-transparent" />
+        </div>
 
-          <div data-reveal className="relative">
-            <div className="img-soft-wrap shadow-2xl" style={{ borderRadius: orgRadius }}>
-              <img src={HERO_IMG} alt="Escritório de arquitetura premium" className="img-soft w-full h-[460px] sm:h-[560px] object-cover" loading="eager" />
-            </div>
-            <div className="absolute -bottom-8 -left-4 sm:-left-10 max-w-[280px] p-5 shadow-xl bg-white" style={{ borderRadius: "16px 4px 16px 4px", border: `1px solid ${C.border}` }}>
-              <div className="text-[10px] tracking-[0.2em] uppercase font-semibold mb-3" style={{ color: C.tealDark }}>Resultados Drastikos</div>
-              <div className="space-y-3">
-                <div>
-                  <div className="font-display text-2xl" style={{ color: C.ink }}>+368%</div>
-                  <div className="text-xs" style={{ color: C.mute }}>Mais reuniões qualificadas</div>
-                </div>
-                <div className="h-px" style={{ background: C.border }} />
-                <div>
-                  <div className="font-display text-2xl" style={{ color: C.ink }}>Alto Padrão</div>
-                  <div className="text-xs" style={{ color: C.mute }}>Projetos fechados</div>
-                </div>
-                <div className="h-px" style={{ background: C.border }} />
-                <div>
-                  <div className="font-display text-2xl" style={{ color: C.ink }}>30 dias</div>
-                  <div className="text-xs" style={{ color: C.mute }}>Para os primeiros leads</div>
-                </div>
+        <div className="absolute inset-0 lg:hidden">
+          <OptimizedImage
+            src={HERO_IMG}
+            alt=""
+            priority
+            placeholderColor="hsl(0 0% 5%)"
+            className="w-full h-full object-cover"
+            containerClassName="w-full h-full"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-foreground/80 via-foreground/70 to-foreground/90" />
+        </div>
+
+        <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10 py-5 lg:py-24">
+          <div className="grid lg:grid-cols-1 gap-5 lg:gap-10 items-center">
+            <div className="text-background">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 lg:px-4 lg:py-2 rounded-full glass-dark text-white/80 text-[10px] lg:text-xs font-medium mb-4 lg:mb-6 uppercase tracking-widest">
+                <Sparkles className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" />
+                <span className="hidden sm:inline">Arquitetura · Alto Padrão · Leads Qualificados</span>
+                <span className="sm:hidden">Arquitetura · Alto Padrão</span>
               </div>
+              <h1 className="text-4xl leading-[1.05] sm:text-6xl lg:text-7xl xl:text-8xl font-bold mb-3 lg:mb-5 text-white">
+                Seu escritório não precisa de mais seguidores. Precisa de clientes <span className="text-gold-stripe">que valorizem projeto autoral.</span>
+              </h1>
             </div>
           </div>
         </div>
       </section>
 
-      <Wave color={C.ink} />
+      <EspecialidadesArquitetura />
 
-      {/* DOR */}
-      <section className="py-10 sm:py-32" style={{ background: C.ink, color: C.cream }}>
-        <div className="container mx-auto px-6 sm:px-8">
-          <div className="max-w-3xl" data-reveal>
-            <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: "rgba(45,212,191,0.12)", color: C.teal }}>
-              O diagnóstico
+      <BlogContentSection />
+
+      <WaveDivider flip color="hsl(var(--muted))" />
+
+      <ComparisonSection />
+
+      {/* ===== PROVA SOCIAL ===== */}
+      <section className="py-8 sm:py-16 lg:py-24 bg-background">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
+          <div className="text-center mb-6 sm:mb-12 lg:mb-16 px-2">
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
+              Quem já cresceu
             </span>
-            <h2 className="font-display text-3xl sm:text-5xl leading-tight mt-5">
-              O problema não é seu projeto.
-            </h2>
-            <p className="mt-3 text-lg sm:text-xl italic" style={{ color: C.teal }}>
-              O problema é que seu posicionamento não transmite o valor que você entrega.
-            </p>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-14">
-            {dores.map((d, i) => (
-              <div key={i} data-reveal className="p-7 card-lift" style={{ borderRadius: orgRadius, background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)" }}>
-                <div className="font-display text-lg leading-snug" style={{ color: C.cream }}>{d}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <Wave flip color={C.ink} />
-
-      {/* QUEBRA DE PADRÃO */}
-      <section className="py-28 sm:py-36">
-        <div className="container mx-auto px-6 sm:px-8 text-center max-w-3xl" data-reveal>
-          <Sparkles className="w-6 h-6 mx-auto mb-6" style={{ color: C.tealDark }} />
-          <h2 className="font-display text-4xl sm:text-6xl leading-[1.05]" style={{ color: C.ink }}>
-            Arquitetos premium não vendem plantas.
-          </h2>
-          <p className="font-display italic text-2xl sm:text-3xl mt-4" style={{ color: C.tealDark }}>
-            Vendem status, experiência e exclusividade.
-          </p>
-          <p className="mt-8 text-base" style={{ color: C.mute }}>
-            A Drastikos transforma escritórios invisíveis em referências locais.
-          </p>
-        </div>
-      </section>
-
-      {/* SOLUÇÃO */}
-      <section id="solucoes" className="py-10 sm:py-32" style={{ background: C.cream2 }}>
-        <div className="container mx-auto px-6 sm:px-8">
-          <div className="max-w-3xl mx-auto text-center" data-reveal>
-            <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
-              Sistema completo
-            </span>
-            <h2 className="font-display text-3xl sm:text-5xl leading-tight mt-5" style={{ color: C.ink }}>
-              O que a Drastikos faz pelo seu escritório
-            </h2>
-            <p className="mt-4 text-base sm:text-lg" style={{ color: C.mute }}>
-              Um sistema completo de posicionamento e aquisição para arquitetos.
-            </p>
-          </div>
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-14">
-            {solucoes.map((s, i) => (
-              <div key={i} data-reveal className="p-7 bg-white card-lift top-line"
-                style={{ borderRadius: i % 2 === 0 ? "24px 4px 24px 4px" : "4px 24px 4px 24px", border: `1px solid ${C.border}` }}>
-                <div className="font-display text-lg" style={{ color: C.ink }}>{s.t}</div>
-                <p className="mt-3 text-sm leading-relaxed" style={{ color: C.mute }}>{s.d}</p>
-              </div>
-            ))}
-          </div>
-
-          <div data-reveal className="mt-10 p-10 sm:p-14 text-center" style={{ borderRadius: orgRadius, background: C.ink, color: C.cream }}>
-            <p className="font-display text-2xl sm:text-3xl leading-snug max-w-3xl mx-auto">
-              Você não precisa viralizar no Instagram.
-              <span className="block italic mt-2" style={{ color: C.teal }}>
-                Você precisa aparecer para quem já está procurando um arquiteto.
-              </span>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* ANTES VS DEPOIS */}
-      <section className="py-10 sm:py-32">
-        <div className="container mx-auto px-6 sm:px-8">
-          <div className="max-w-3xl mx-auto text-center" data-reveal>
-            <h2 className="font-display text-3xl sm:text-5xl leading-tight" style={{ color: C.ink }}>
-              Antes da Drastikos <span className="italic" style={{ color: C.tealDark }}>vs.</span> Depois da Drastikos
-            </h2>
-          </div>
-
-          <div className="relative grid md:grid-cols-2 gap-6 mt-14 max-w-5xl mx-auto">
-            <div data-reveal className="p-8 sm:p-10" style={{ borderRadius: orgRadius, background: C.cream2, border: `1px solid ${C.border}` }}>
-              <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-5" style={{ color: C.mute }}>Escritório comum</div>
-              <ul className="space-y-3">
-                {antes.map((a) => (
-                  <li key={a} className="flex items-start gap-3 text-base" style={{ color: C.ink2 }}>
-                    <X className="w-5 h-5 mt-0.5 shrink-0" style={{ color: "#b85a4a" }} />
-                    <span>{a}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div data-reveal className="p-8 sm:p-10" style={{ borderRadius: orgRadius, background: "#fff", border: `1px solid ${C.teal}`, boxShadow: "0 30px 60px -30px rgba(13,158,138,.35)" }}>
-              <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-5" style={{ color: C.tealDark }}>Escritório posicionado</div>
-              <ul className="space-y-3">
-                {depois.map((a) => (
-                  <li key={a} className="flex items-start gap-3 text-base font-medium" style={{ color: C.ink }}>
-                    <Check className="w-5 h-5 mt-0.5 shrink-0" style={{ color: C.tealDark }} />
-                    <span>{a}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* TRANSFORMAÇÃO + PROVA SOCIAL */}
-      <section className="py-10 sm:py-32" style={{ background: C.cream2 }}>
-        <div className="container mx-auto px-6 sm:px-8 grid lg:grid-cols-5 gap-12 items-center">
-          <div className="lg:col-span-2" data-reveal>
-            <div className="img-soft-wrap shadow-xl" style={{ borderRadius: orgRadius }}>
-              <img src={TRANSF_IMG} alt="Projeto arquitetônico premium" className="img-soft w-full h-[480px] object-cover" loading="lazy" />
-            </div>
-          </div>
-          <div className="lg:col-span-3 space-y-6" data-reveal>
-            <div className="text-xs uppercase tracking-[0.2em] font-semibold" style={{ color: C.tealDark }}>Histórias reais</div>
-            <h2 className="font-display text-3xl sm:text-4xl leading-tight" style={{ color: C.ink }}>
+            <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground max-w-3xl mx-auto lg:leading-tight">
               Escritórios que pararam de competir por preço — e passaram a ditar valor.
             </h2>
-            <div className="space-y-5 mt-2">
-              {depoimentos.map((d, i) => (
-                <div key={i} className="p-6 bg-white" style={{ borderRadius: "16px 4px 16px 4px", border: `1px solid ${C.border}` }}>
-                  <div className="text-sm tracking-widest mb-2" style={{ color: C.teal }}>★★★★★</div>
-                  <p className="text-base leading-relaxed" style={{ color: C.ink2 }}>"{d.quote}"</p>
-                  <div className="mt-3 text-xs" style={{ color: C.mute }}>— {d.name} • {d.area}</div>
+          </div>
+          <div className="flex md:hidden gap-3 overflow-x-auto snap-x snap-mandatory pb-4 -mx-4 px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {depoimentos.map((d) => (
+              <div key={d.name} className="bg-card border border-border rounded-xl p-5 flex flex-col shrink-0 w-[82%] snap-center">
+                <span className="font-serif text-4xl text-accent leading-none mb-1" aria-hidden>“</span>
+                <p className="italic text-foreground/85 text-[14px] leading-relaxed mb-4 flex-1">{d.quote}</p>
+                <div className="flex items-center gap-2.5 pt-3 border-t border-border">
+                  <div className="w-9 h-9 rounded-full gradient-cta text-white font-bold flex items-center justify-center text-sm">
+                    {d.initial}
+                  </div>
+                  <div>
+                    <p className="font-semibold text-foreground text-[13px] leading-tight">{d.name}</p>
+                    <p className="text-[11px] text-muted-foreground">{d.area}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="hidden md:grid md:grid-cols-3 gap-6 sm:gap-8">
+            {depoimentos.map((d) => (
+              <div key={d.name} className="bg-card border border-border rounded-2xl p-7 sm:p-8 hover:shadow-card transition-all duration-300 flex flex-col">
+                <span className="font-serif text-6xl text-accent leading-none mb-2" aria-hidden>“</span>
+                <p className="italic text-foreground/85 leading-relaxed mb-6 flex-1">{d.quote}</p>
+                <div className="flex items-center gap-3 pt-4 border-t border-border">
+                  <div className="w-11 h-11 rounded-full gradient-cta text-white font-bold flex items-center justify-center">
+                    {d.initial}
+                  </div>
+                  <div>
+                    <p className="font-semibold text-foreground text-sm">{d.name}</p>
+                    <p className="text-xs text-muted-foreground">{d.area}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== CONSULTORIA DRASTIKOS ===== */}
+      <section id="consultoria" className="py-12 sm:py-16 lg:py-24 bg-muted scroll-mt-24">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-8 sm:gap-10 lg:gap-16 items-center">
+            <div>
+              <span className="inline-block text-[9px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
+                Consultoria Drastikos
+              </span>
+              <img
+                src={advisoryImg.url}
+                alt="Advisory & Consulting Drastikos"
+                loading="lazy"
+                className="lg:hidden w-full h-auto rounded-xl shadow-md object-cover mb-4"
+              />
+              <h2 className="text-[16px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight mb-3 sm:mb-5">
+                Você domina o projeto. Mas ninguém te ensinou a gerir um escritório.
+              </h2>
+              <div className="space-y-3 sm:space-y-5 text-[12px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
+                <p>
+                  É por isso que tantos arquitetos altamente talentosos enfrentam os mesmos problemas: agenda oscilante, faturamento abaixo do potencial, orçamentos desvalorizados e clientes que somem depois do primeiro contato. Decisões tomadas no feeling, sem dados.
+                </p>
+                <p>
+                  A Drastikos oferece consultoria especializada para arquitetos que querem transformar o escritório em um negócio sólido — sem perder o foco no que realmente importa: o projeto autoral e a experiência do cliente.
+                </p>
+              </div>
+
+              <div className="mt-6 sm:mt-10">
+                <h3 className="text-[14px] sm:text-xl lg:text-2xl font-bold text-foreground mb-3 sm:mb-5">
+                  O que fazemos pelo seu escritório
+                </h3>
+                <Accordion type="single" collapsible className="w-full">
+                  {[
+                    {
+                      title: "Mapeamento de processos",
+                      text: "Identificamos gargalos na operação do escritório: do primeiro contato ao pós-obra, passando por orçamento, gerenciamento de obra e financeiro. Mais previsibilidade, menos retrabalho e mais tempo para você projetar.",
+                    },
+                    {
+                      title: "Performance e rentabilidade",
+                      text: "Revisamos sua estrutura de custos por projeto, analisamos a margem real de cada modalidade (consultoria, projeto executivo, gerenciamento) e apresentamos caminhos concretos para aumentar a rentabilidade — sem comprometer a autoria.",
+                    },
+                    {
+                      title: "Transformação digital",
+                      text: "Mapeamos as ferramentas certas para integrar CRM, agenda, orçamento, gerenciamento de obra e financeiro em um único fluxo — reduzindo o retrabalho que consome o tempo da equipe todos os dias.",
+                    },
+                    {
+                      title: "Estratégia de negócios",
+                      text: "Planejamento personalizado com metas claras, indicadores reais e acompanhamento próximo — para que as decisões do seu escritório sejam tomadas com dados, não com intuição.",
+                    },
+                  ].map((item, i) => (
+                    <AccordionItem key={item.title} value={`item-${i}`} className="border-border">
+                      <AccordionTrigger className="text-left text-[13px] sm:text-base lg:text-lg font-semibold text-foreground hover:no-underline py-3 sm:py-4">
+                        {item.title}
+                      </AccordionTrigger>
+                      <AccordionContent className="text-[12px] sm:text-base text-muted-foreground leading-relaxed">
+                        {item.text}
+                      </AccordionContent>
+                    </AccordionItem>
+                  ))}
+                </Accordion>
+
+                <div className="mt-5 sm:mt-8 space-y-3 sm:space-y-4 text-[12px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
+                  <p>
+                    A consultoria Drastikos não entrega relatórios que ficam na gaveta. Trabalhamos lado a lado com você, do diagnóstico à implementação, medindo resultados em cada etapa.
+                  </p>
+                  <p className="font-semibold text-foreground">
+                    Se o seu escritório tem potencial, mas os números ainda não refletem isso — é hora de conversar.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="hidden lg:flex justify-end">
+              <img
+                src={advisoryImg.url}
+                alt="Advisory & Consulting Drastikos"
+                loading="lazy"
+                className="w-full max-w-[860px] h-auto rounded-xl lg:rounded-2xl shadow-lg object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      {/* ===== AUTOMAÇÕES DRASTIKOS T.I ===== */}
+      <section className="py-14 sm:py-24 lg:py-32 bg-muted">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
+
+          <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-16 items-center mb-16 sm:mb-24">
+            <div className="relative order-2 lg:order-1 hidden lg:block">
+              <div className="absolute -inset-4 sm:-inset-6 bg-gradient-to-br from-accent/20 via-transparent to-primary/10 blur-2xl rounded-3xl" aria-hidden />
+              <div className="relative overflow-hidden rounded-2xl border border-border/60 shadow-2xl">
+                <OptimizedImage
+                  src={automacoesTI.url}
+                  alt="Automação e inteligência artificial integrando a operação do escritório de arquitetura"
+                  placeholderColor="hsl(220 40% 8%)"
+                  className="w-full h-auto object-cover aspect-square"
+                  containerClassName="w-full"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent pointer-events-none" />
+              </div>
+              <div className="hidden sm:flex absolute -bottom-6 -right-4 lg:-right-8 bg-card border border-border rounded-2xl shadow-xl px-5 py-4 items-center gap-3 max-w-[260px]">
+                <div className="w-10 h-10 rounded-xl gradient-cta flex items-center justify-center shrink-0">
+                  <Check className="w-5 h-5 text-white" />
+                </div>
+                <div>
+                  <p className="text-[11px] uppercase tracking-widest text-muted-foreground">Implementação</p>
+                  <p className="text-sm font-semibold text-foreground leading-tight">Sob medida, sem travar a operação</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="order-1 lg:order-2">
+              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-4">
+                Automações Drastikos · T.I
+              </span>
+              <img
+                src={automacoesTI.url}
+                alt="Automação e inteligência artificial integrando a operação do escritório de arquitetura"
+                loading="lazy"
+                className="lg:hidden w-full h-auto rounded-xl shadow-md object-cover mb-4"
+              />
+              <h2 className="text-[28px] leading-tight sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
+                Pare de apagar incêndio na operação. <span className="text-gold-stripe">Automatize.</span>
+              </h2>
+              <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed mb-5">
+                Você passou anos aprimorando sua autoria e construindo reputação. Mesmo assim, boa parte do seu dia é consumida por orçamentos manuais, cobranças em aberto, lembretes de reunião e planilhas de acompanhamento de obra que alguém precisa atualizar.
+              </p>
+              <p className="text-[15px] sm:text-base lg:text-lg text-foreground font-semibold mb-5">
+                Isso não é falta de organização. É falta de tecnologia certa.
+              </p>
+              <p className="text-[14px] sm:text-base text-muted-foreground leading-relaxed">
+                A Drastikos implementa automações sob medida para escritórios de arquitetura que querem voltar a focar no que gera resultado: projetar bem, crescer com consistência e ter controle real do negócio — sem departamento de T.I interno, sem contratos complexos e sem treinamentos intermináveis.
+              </p>
+            </div>
+          </div>
+
+          <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-px bg-border/60 border border-border/60 rounded-2xl overflow-hidden mb-16 sm:mb-24">
+            {[
+              { stat: "55%", label: "dos profissionais já usam IA na rotina diária" },
+              { stat: "30%", label: "do tempo de trabalho é gasto em tarefas automatizáveis" },
+              { stat: "3×", label: "mais produtividade média após implementação" },
+            ].map((s) => (
+              <div key={s.stat} className="bg-card p-8 sm:p-10 text-center">
+                <div className="text-5xl sm:text-6xl font-bold gradient-text mb-3 leading-none">{s.stat}</div>
+                <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed max-w-[220px] mx-auto">{s.label}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="max-w-6xl mx-auto mb-16 sm:mb-24">
+            <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">
+                Escopo
+              </span>
+              <h3 className="text-[22px] sm:text-3xl lg:text-4xl font-bold text-foreground leading-tight">
+                O que automatizamos
+              </h3>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border/60 border border-border/60 rounded-2xl overflow-hidden">
+              {[
+                { Icon: CalendarCheck, title: "Atendimento e reuniões", text: "Confirmações automáticas, lembretes por WhatsApp, reagendamentos sem intervenção humana e briefing pré-reunião preenchido pelo cliente antes do primeiro contato." },
+                { Icon: Banknote, title: "Orçamento e financeiro", text: "Geração automática de propostas, parcelamento de projetos, régua de cobrança, alertas de inadimplência e relatórios de fluxo de caixa sem planilha manual." },
+                { Icon: MessageSquare, title: "Relacionamento e follow-up", text: "Sequências automáticas de acompanhamento de proposta, pesquisas de satisfação pós-entrega e reativação de leads que ainda não fecharam o projeto." },
+                { Icon: FileText, title: "Briefing e documentação", text: "Formulários de briefing, contratos, termos de aprovação de projeto e envio de entregáveis — organizados por cliente, sem retrabalho." },
+                { Icon: BarChart3, title: "Gestão e indicadores", text: "Dashboards em tempo real com o que importa: taxa de conversão de propostas, ticket médio, prazo real por obra e rentabilidade por projeto." },
+                { Icon: Plug, title: "Integrações sob medida", text: "Conectamos as ferramentas que você já usa — CRM, agenda, WhatsApp, e-mail, financeiro e gerenciamento de obra — em um único fluxo sem retrabalho." },
+              ].map((item) => (
+                <div key={item.title} className="bg-card p-7 sm:p-8 hover:bg-card/80 transition-colors duration-300">
+                  <div className="w-10 h-10 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center mb-5">
+                    <item.Icon className="w-5 h-5 text-accent" strokeWidth={1.75} />
+                  </div>
+                  <h4 className="font-bold text-foreground text-[16px] sm:text-lg mb-2">{item.title}</h4>
+                  <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed">{item.text}</p>
                 </div>
               ))}
             </div>
@@ -344,97 +329,61 @@ const Arquitetos = () => {
         </div>
       </section>
 
-      {/* OFERTA */}
-      <section className="py-10 sm:py-32" style={{ background: "#fff" }}>
-        <div className="container mx-auto px-6 sm:px-8">
-          <div className="max-w-3xl mx-auto text-center" data-reveal>
-            <span className="inline-block text-[11px] tracking-[0.18em] uppercase font-medium px-3 py-1.5 rounded-full" style={{ background: C.tealSoft, color: C.tealDark }}>
-              Plano Arquitetura
-            </span>
-            <h2 className="font-display text-3xl sm:text-5xl leading-tight mt-5" style={{ color: C.ink }}>
-              Um time inteiro de marketing pelo preço de uma contratação.
-            </h2>
-            <p className="mt-5 text-base sm:text-lg" style={{ color: C.mute }}>
-              Enquanto você desenvolve projetos incríveis, a Drastikos trabalha diariamente no crescimento do seu escritório.
-            </p>
-          </div>
-
-          <div data-reveal className="mt-14 max-w-xl mx-auto p-8 sm:p-10 relative"
-            style={{ borderRadius: orgRadius, background: C.cream, border: `1px solid ${C.teal}`, boxShadow: "0 40px 80px -40px rgba(13,158,138,.45)" }}>
-            <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1.5 rounded-full text-[10px] font-semibold uppercase tracking-[0.18em]"
-              style={{ background: C.tealDark, color: "#fff" }}>Mais escolhido</div>
-            <div className="text-xs uppercase tracking-[0.2em] font-semibold" style={{ color: C.tealDark }}>Plano Arquitetura</div>
-            <div className="mt-3 flex items-baseline gap-2">
-              <span className="font-display text-5xl sm:text-6xl" style={{ color: C.ink }}>​</span>
-              <span className="text-sm" style={{ color: C.mute }}> </span>
-            </div>
-            <ul className="mt-7 space-y-3">
-              {checklist.map((c) => (
-                <li key={c} className="flex items-start gap-3 text-sm" style={{ color: C.ink2 }}>
-                  <Check className="w-4 h-4 mt-0.5 shrink-0" style={{ color: C.tealDark }} />
-                  <span>{c}</span>
-                </li>
-              ))}
-            </ul>
-            <a href={waLink("Olá! Quero começar agora com o Plano Arquitetura da Drastikos.")} target="_blank" rel="noopener noreferrer"
-              className="mt-8 w-full inline-flex items-center justify-center gap-2 py-4 rounded-full text-sm font-semibold"
-              style={{ background: C.tealDark, color: "#fff", boxShadow: "0 14px 30px -12px rgba(13,158,138,.55)" }}>
-              <MessageCircle className="w-4 h-4" /> Quero começar agora
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* CTA FINAL */}
-      <section className="relative py-28 sm:py-36 overflow-hidden">
+      {/* ===== CTA FINAL ===== */}
+      <section className="relative py-10 sm:py-20 lg:py-28 overflow-hidden">
         <div className="absolute inset-0">
-          <img src={CTA_IMG} alt="" className="w-full h-full object-cover opacity-25" loading="lazy" />
-          <div className="absolute inset-0 radial-cta" />
+          <OptimizedImage
+            src={AUTHORITY_IMG}
+            alt=""
+            placeholderColor="hsl(0 0% 5%)"
+            className="w-full h-full object-cover"
+            containerClassName="w-full h-full"
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-foreground/95 via-foreground/85 to-accent/70" />
         </div>
-        <div className="container mx-auto px-6 sm:px-8 relative text-center max-w-3xl" data-reveal>
-          <h2 className="font-display text-4xl sm:text-6xl leading-[1.05]" style={{ color: C.ink }}>
-            Seu escritório pode continuar disputando orçamento…
+
+        <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10 text-center">
+          <h2 className="text-[24px] leading-snug sm:text-3xl lg:text-5xl font-bold text-white lg:leading-tight mb-3 sm:mb-5">
+            Pronto para encher a agenda de <span className="text-gold-stripe">clientes que valorizam projeto autoral?</span>
           </h2>
-          <p className="font-display italic text-2xl sm:text-3xl mt-3" style={{ color: C.tealDark }}>
-            ou começar a ser desejado.
+          <p className="text-[14px] sm:text-base lg:text-lg text-white/80 mb-6 sm:mb-10 max-w-2xl mx-auto">
+            Fale agora com um estrategista Drastikos e receba um diagnóstico gratuito do seu escritório.
           </p>
-          <p className="mt-6 text-base sm:text-lg" style={{ color: C.mute }}>
-            Receba um diagnóstico gratuito da sua presença digital e descubra exatamente o que impede seu escritório de atrair clientes premium.
-          </p>
-          <a href={waLink("Olá! Quero o diagnóstico gratuito do meu escritório de arquitetura com um estrategista da Drastikos.")} target="_blank" rel="noopener noreferrer"
-            className="mt-9 inline-flex items-center gap-2 px-8 py-4 rounded-full text-sm font-semibold"
-            style={{ background: C.tealDark, color: "#fff", boxShadow: "0 16px 32px -10px rgba(13,158,138,.55)" }}>
-            <MessageCircle className="w-4 h-4" /> Falar com estrategista
-            <ArrowRight className="w-4 h-4" />
-          </a>
-          <div className="mt-5 text-xs tracking-wider" style={{ color: C.mute }}>
-            Diagnóstico e orçamento gratuito • Resposta rápida
-          </div>
         </div>
       </section>
 
-      {/* FOOTER */}
-      <footer className="py-8 sm:py-16" style={{ background: C.ink, color: C.cream }}>
-        <div className="container mx-auto px-6 sm:px-8 grid md:grid-cols-3 gap-10 items-start">
-          <div>
-            <div className="font-display text-2xl tracking-wide" style={{ color: C.teal }}>DRASTIKOS</div>
-            <p className="mt-4 text-sm leading-relaxed" style={{ color: "rgba(248,245,239,0.65)" }}>
-              Marketing para arquitetos que querem ser referência — não apenas mais uma opção.
-            </p>
-          </div>
-          <div className="text-sm space-y-1" style={{ color: "rgba(248,245,239,0.75)" }}>
-            <div className="text-[11px] uppercase tracking-[0.2em] mb-2" style={{ color: C.teal }}>Endereço</div>
-            <div>Av. Brig. Luís Antônio, 2367</div>
-            <div>Jardim Paulista • São Paulo</div>
-          </div>
-          <div className="text-sm" style={{ color: "rgba(248,245,239,0.75)" }}>
-            <div className="text-[11px] uppercase tracking-[0.2em] mb-2" style={{ color: C.teal }}>CNPJ</div>
-            <div>62.322.124/0001-40</div>
+      {/* ===== FOOTER ===== */}
+      <footer className="bg-foreground text-white py-6 sm:py-16 pb-24 lg:pb-16">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
+          <div className="grid md:grid-cols-2 gap-6 sm:gap-8 items-center">
+            <div>
+              <img src={logoWhite} alt="Logotipo Drastikos - Marketing Digital" className="h-9 sm:h-10 mb-3 sm:mb-4" />
+              <p className="text-[12px] sm:text-sm text-white/75 leading-relaxed">
+                Av. Brig. Luís Antônio, 2367 Sala 911 · Jardim Paulista · SP
+                <br />
+                CNPJ: 62.322.124/0001-40
+              </p>
+            </div>
+            <div className="md:text-right">
+              <p className="text-accent font-semibold text-[13px] sm:text-base">
+                Marketing para arquitetos · Posicionamento premium
+              </p>
+            </div>
           </div>
         </div>
       </footer>
 
-      <WhatsAppButton />
+      {/* Sticky CTA mobile */}
+      <div className="lg:hidden fixed bottom-0 left-0 right-0 z-40 px-4 pb-[max(env(safe-area-inset-bottom),12px)] pt-3 bg-gradient-to-t from-background via-background/95 to-transparent pointer-events-none">
+        <Button
+          onClick={handleFinalCTA}
+          className="pointer-events-auto w-full bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 shadow-ignition py-5 text-[15px] font-semibold rounded-full"
+        >
+          <MessageCircle className="w-5 h-5 mr-2" />
+          Falar com Especialista
+        </Button>
+      </div>
+
       <Suspense fallback={null}><PromoPopup /></Suspense>
     </main>
   );
