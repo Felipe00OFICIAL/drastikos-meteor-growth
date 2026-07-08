@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
+import TrajetoriaSection from "@/components/TrajetoriaSection";
 import nossaHistoria from "@/assets/nossa-historia.webp";
 
 
@@ -87,6 +88,8 @@ const About = () => {
             </div>
           </div>
         </section>
+
+        <TrajetoriaSection />
         </main>
 
         <Footer />
