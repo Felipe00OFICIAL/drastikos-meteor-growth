@@ -161,61 +161,8 @@ function HeroCard() {
           </p>
         </div>
       </div>
-
-
-
-        {/* Mini dashboard visual */}
-        <div className="hidden lg:block w-[260px]">
-          <div
-            className="rounded-2xl p-5"
-            style={{
-              background: "linear-gradient(180deg, #FAFAFA 0%, #FFFFFF 100%)",
-              border: `1px solid ${BORDER}`,
-            }}
-          >
-            <div className="flex items-center justify-between mb-4">
-              <span className="text-[11px] text-[#888] uppercase tracking-[0.18em]">Growth</span>
-              <span className="text-[11px] font-medium" style={{ color: GOLD }}>+38%</span>
-            </div>
-            <svg viewBox="0 0 220 80" className="w-full h-16">
-              <defs>
-                <linearGradient id="heroLine" x1="0" x2="1">
-                  <stop offset="0" stopColor={GOLD} stopOpacity="0.1" />
-                  <stop offset="1" stopColor={GOLD} stopOpacity="0.6" />
-                </linearGradient>
-                <linearGradient id="heroFill" x1="0" x2="0" y1="0" y2="1">
-                  <stop offset="0" stopColor={GOLD} stopOpacity="0.18" />
-                  <stop offset="1" stopColor={GOLD} stopOpacity="0" />
-                </linearGradient>
-              </defs>
-              <path
-                d="M0,60 C30,55 50,50 70,45 C95,38 115,42 140,30 C165,20 185,18 220,10 L220,80 L0,80 Z"
-                fill="url(#heroFill)"
-                style={{
-                  opacity: inView ? 1 : 0,
-                  transition: "opacity 1200ms ease-out 600ms",
-                }}
-              />
-              <path
-                d="M0,60 C30,55 50,50 70,45 C95,38 115,42 140,30 C165,20 185,18 220,10"
-                fill="none"
-                stroke="url(#heroLine)"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeDasharray="400"
-                strokeDashoffset={inView ? 0 : 400}
-                style={{ transition: "stroke-dashoffset 1800ms ease-out" }}
-              />
-            </svg>
-            <div className="mt-3 grid grid-cols-3 gap-2 text-center">
-              {["Q1", "Q2", "Q3"].map((q) => (
-                <div key={q} className="text-[10px] text-[#999]">{q}</div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
     </Card>
+
   );
 }
 
