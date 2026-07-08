@@ -72,8 +72,18 @@ const TestimonialCard = ({ t }: { t: Testimonial }) => (
   </div>
 );
 
-const TestimonialsCarousel = () => {
-  const loop = [...testimonials, ...testimonials];
+interface TestimonialsCarouselProps {
+  testimonials?: Testimonial[];
+  heading?: React.ReactNode;
+  eyebrow?: string;
+}
+
+const TestimonialsCarousel = ({
+  testimonials: items = testimonials,
+  heading,
+  eyebrow,
+}: TestimonialsCarouselProps = {}) => {
+  const loop = [...items, ...items];
   const autoplay = useRef(
     Autoplay({ delay: 10000, stopOnInteraction: false, stopOnMouseEnter: true })
   );
@@ -82,10 +92,21 @@ const TestimonialsCarousel = () => {
     <section className="py-8 sm:py-12 relative overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 mb-6">
         <div className="text-center">
-        <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground font-display flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-3">
-          <span>O que dizem nossos</span>
-          <span className="text-gold-stripe">Clientes</span>
-        </h2>
+          {eyebrow && (
+            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
+              {eyebrow}
+            </span>
+          )}
+          {heading ? (
+            <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground font-display">
+              {heading}
+            </h2>
+          ) : (
+            <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground font-display flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-3">
+              <span>O que dizem nossos</span>
+              <span className="text-gold-stripe">Clientes</span>
+            </h2>
+          )}
         </div>
       </div>
 
@@ -114,7 +135,7 @@ const TestimonialsCarousel = () => {
           className="w-full max-w-sm mx-auto"
         >
           <CarouselContent>
-            {testimonials.map((t, i) => (
+            {items.map((t, i) => (
               <CarouselItem key={i} className="flex justify-center">
                 <TestimonialCard t={t} />
               </CarouselItem>
@@ -129,3 +150,4 @@ const TestimonialsCarousel = () => {
 };
 
 export default TestimonialsCarousel;
+
