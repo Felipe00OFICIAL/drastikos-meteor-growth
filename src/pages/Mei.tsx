@@ -1,4 +1,5 @@
 import CTASection from "@/components/CTASection";
+import NumerosResultadosSection from "@/components/NumerosResultadosSection";
 import ComparisonSection from "@/components/ComparisonSection";
 import { useEffect, useRef, lazy, Suspense } from "react";
 import { ArrowRight, Check, MessageCircle, ChevronDown, Sparkles, X, Instagram, MapPin, Bot, TrendingUp, Wallet, Target } from "lucide-react";

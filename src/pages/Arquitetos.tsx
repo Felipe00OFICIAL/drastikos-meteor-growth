@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesArquitetura from "@/components/EspecialidadesArquitetura";
+import NumerosResultadosSection from "@/components/NumerosResultadosSection";
 import BlogContentSection from "@/components/BlogContentSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import logoWhite from "@/assets/logo-white.png";
