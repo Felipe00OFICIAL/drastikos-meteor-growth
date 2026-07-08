@@ -86,7 +86,7 @@ const SocialCards = ({ cards, className }: Props) => {
               {(card.title || card.subtitle) && (
                 <div className="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/90 via-black/50 to-transparent text-white">
                   {card.title && (
-                    <h3 className="font-display font-bold text-[13px] sm:text-base leading-tight">
+                    <h3 className="font-display font-bold text-[9px] sm:text-base leading-tight">
                       {card.title}
                     </h3>
                   )}
