@@ -417,29 +417,29 @@ function FaturamentoCard() {
 /* ---------- Seção principal ---------- */
 export default function NumerosResultadosSection() {
   return (
-    <section className="relative py-12 md:py-28 bg-white">
-      <div className="container mx-auto px-4 sm:px-6">
+    <section className="relative py-10 md:py-28 bg-white">
+      <div className="container mx-auto px-3 sm:px-6">
         {/* Header */}
-        <div className="max-w-3xl mb-8 md:mb-20">
-          <div className="flex items-center gap-2 md:gap-3 mb-3 md:mb-5">
-            <div className="h-px w-6 md:w-10" style={{ background: GOLD }} />
-            <span className="text-[9px] md:text-[11px] uppercase tracking-[0.22em] md:tracking-[0.28em]" style={{ color: GOLD }}>
+        <div className="max-w-3xl mb-6 md:mb-20">
+          <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-5">
+            <div className="h-px w-5 md:w-10" style={{ background: GOLD }} />
+            <span className="text-[8px] md:text-[11px] uppercase tracking-[0.2em] md:tracking-[0.28em]" style={{ color: GOLD }}>
               Performance Report · 2026
             </span>
           </div>
           <h2
             className="font-heading text-[#111111] leading-[1.05]"
-            style={{ fontSize: "clamp(1.5rem, 5.5vw, 4rem)", letterSpacing: "-0.03em" }}
+            style={{ fontSize: "clamp(1.25rem, 5.5vw, 4rem)", letterSpacing: "-0.03em" }}
           >
             Resultados em <span style={{ color: GOLD }}>Números</span>
           </h2>
-          <p className="mt-3 md:mt-5 text-[13px] md:text-[18px] text-[#666] max-w-xl leading-relaxed">
+          <p className="mt-2 md:mt-5 text-[11px] md:text-[18px] text-[#666] max-w-xl leading-relaxed">
             Estratégia não é promessa. É construção, acompanhamento e resultado mensurável.
           </p>
         </div>
 
-        {/* Grid assimétrico dashboard */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6">
+        {/* Grid assimétrico dashboard - mesma estrutura em mobile */}
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-2 md:gap-6">
           <HeroCard />
           <PerfilCard />
           <PerformanceCard />
