@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
+import BlogContentSection from "@/components/BlogContentSection";
 import logoWhite from "@/assets/logo-white.png";
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
@@ -122,6 +123,7 @@ const Advogados = () => {
 
       <EspecialidadesAdvocacia />
 
+      <BlogContentSection />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 

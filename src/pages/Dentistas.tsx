@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesOdontologia from "@/components/EspecialidadesOdontologia";
+import BlogContentSection from "@/components/BlogContentSection";
 import logoWhite from "@/assets/logo-white.png";
 import imgClinica from "@/assets/dentistas/clinica.webp";
 import imgAutoridade from "@/assets/dentistas/sorriso-escala.png";
@@ -91,6 +92,8 @@ const Dentistas = () => {
       </section>
 
       <EspecialidadesOdontologia />
+
+      <BlogContentSection />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 

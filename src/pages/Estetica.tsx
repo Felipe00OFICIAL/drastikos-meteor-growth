@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesEstetica from "@/components/EspecialidadesEstetica";
+import BlogContentSection from "@/components/BlogContentSection";
 import logoWhite from "@/assets/logo-white.png";
 import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
 import automacoesTI from "@/assets/automacoes-ti.jpg.asset.json";
@@ -92,6 +93,8 @@ const Estetica = () => {
       </section>
 
       <EspecialidadesEstetica />
+
+      <BlogContentSection />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
