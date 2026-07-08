@@ -475,8 +475,7 @@ const TrajetoriaSection = () => {
             }}
           >
             +R${" "}
-            <CountUp end={3.6} duration={2400} suffix="" prefix="" />
-            <span style={{ color: GOLD }}>.</span>
+            <DecimalCount end={3.6} />
             <span className="whitespace-nowrap"> Mi</span>
           </div>
         </div>
