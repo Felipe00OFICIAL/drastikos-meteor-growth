@@ -21,9 +21,9 @@ const especialidades: Especialidade[] = [
     menu: "Harmonização Facial",
     title: "Harmonização Facial",
     headline:
-      'A cliente pesquisa "harmonização facial" no Instagram antes de pesquisar qualquer coisa no Google. Você aparece nos dois?',
+      "Nessa área, a imagem é o currículo. A cliente não contrata diploma — contrata resultado e confiança à primeira vista.",
     description:
-      "Toxina botulínica, preenchimento com ácido hialurônico, bioestimuladores de colágeno, rinomodelação, lip flip — a harmonização facial é hoje a área da estética que mais cresce, mais fatura e mais atrai clientes dispostos a investir em resultado. O Brasil é o segundo país que mais realiza procedimentos estéticos no mundo — e a harmonização é o carro-chefe dessa demanda. A Drastikos entende que nessa área, a imagem é o currículo. A cliente não contrata diploma — ela contrata resultado, confiança e a sensação de que está em boas mãos. Construímos a sua presença digital para que quando ela pesquisar harmonização na sua cidade, o seu portfólio seja a primeira coisa que ela veja — e a que ela não consiga ignorar.",
+      "Nessa área, a imagem é o currículo. A cliente não contrata diploma — contrata resultado e confiança à primeira vista. Brasil é o 2º país que mais faz procedimentos estéticos do mundo, e harmonização lidera essa demanda. A Drastikos posiciona seu portfólio para ser a primeira coisa que ela vê — e a que ela não ignora.",
     image: harmonizacaoAsset.url,
     alt: "Rosto feminino com linhas de harmonização facial",
     ctaMsg: "Olá! Faço harmonização facial e quero atrair pacientes premium.",
@@ -33,9 +33,9 @@ const especialidades: Especialidade[] = [
     menu: "Estética Facial",
     title: "Estética Facial",
     headline:
-      "A cliente que tem acne, mancha ou flacidez pesquisa solução antes de pesquisar profissional. Você é a solução que ela encontra?",
+      "Cliente satisfeita com a própria pele não troca de profissional — vira retorno mensal e indicação garantida.",
     description:
-      "Limpeza de pele profunda, peeling químico, microagulhamento, LED terapia, radiofrequência facial, tratamento para melasma, acne e manchas — a estética facial é a base da recorrência em qualquer clínica. A cliente que encontra um profissional de confiança para cuidar da pele não troca por nada — e volta todo mês, indica para as amigas e se torna o ativo mais valioso do seu negócio. A Drastikos entende que fidelização começa antes da primeira sessão. Construímos a sua presença digital para que a cliente que está insatisfeita com a própria pele chegue até você já com confiança — não como mais uma cliente de trial, mas como alguém pronta para iniciar um protocolo completo.",
+      "Cliente satisfeita com a própria pele não troca de profissional — vira retorno mensal e indicação garantida. É o ativo mais valioso de qualquer clínica. A Drastikos constrói sua presença para que ela chegue já decidida a iniciar protocolo completo, não uma sessão avulsa.",
     image:
       "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80",
     alt: "Sessão de limpeza e tratamento facial",
@@ -46,9 +46,9 @@ const especialidades: Especialidade[] = [
     menu: "Estética Corporal",
     title: "Estética Corporal",
     headline:
-      "A cliente que quer reduzir medidas pesquisa resultado — não procedimento. Você aparece com a resposta certa?",
+      "Maior ticket médio da área, cliente que já pesquisou e sabe o que quer.",
     description:
-      "Criolipólise, ultrassom cavitacional, endermologia, HIFEM, radiofrequência corporal, carboxiterapia — a estética corporal tem hoje os equipamentos mais avançados e os resultados mais rápidos da área. É também onde está o maior ticket médio e o cliente mais disposto a pagar por protocolo completo — quando confia no profissional. A Drastikos posiciona o seu espaço para atrair esse perfil: cliente que já pesquisou, já sabe o que quer e está comparando quem vai entregar resultado de verdade. Construímos a sua presença digital com cases reais, autoridade técnica e a comunicação certa para converter pesquisa em agendamento.",
+      "Maior ticket médio da área, cliente que já pesquisou e sabe o que quer. Ela não busca procedimento — busca resultado, e está comparando quem entrega de verdade. A Drastikos posiciona seu espaço com cases reais e autoridade técnica, convertendo pesquisa em agendamento.",
     image:
       "https://images.unsplash.com/photo-1591343395082-e120087004b4?auto=format&fit=crop&w=1200&q=80",
     alt: "Tratamento de estética corporal em clínica",
@@ -58,9 +58,9 @@ const especialidades: Especialidade[] = [
     id: "drenagem",
     menu: "Drenagem & Pós-op",
     title: "Drenagem Linfática & Massagem Modeladora",
-    headline: "A cliente que acabou de operar busca drenagem antes mesmo de receber a alta do cirurgião.",
+    headline: "A maior taxa de recorrência da estética: aqui não existe cliente avulsa, existe protocolo com retorno garantido.",
     description:
-      "Drenagem linfática manual, massagem modeladora, pós-operatório de lipoaspiração, abdominoplastia, mamoplastia — a esteticista especializada em drenagem não atende cliente avulso. Ela atende paciente em protocolo, com sequência definida, resultado mensurável e retorno garantido. É a especialidade com maior taxa de recorrência de toda a área estética. A Drastikos entende que parceria com cirurgiões plásticos e clínicas de cirurgia é o caminho mais lucrativo dessa especialidade — e que construir essa rede de indicação exige presença digital profissional. Posicionamos o seu espaço para ser encontrado tanto pela cliente direta quanto pelo cirurgião que precisa de uma parceira de confiança para encaminhar seus pós-ops.",
+      "A maior taxa de recorrência da estética: aqui não existe cliente avulsa, existe protocolo com retorno garantido. O caminho mais lucrativo é a parceria com cirurgiões plásticos. A Drastikos posiciona você para ser encontrada tanto pela paciente quanto pelo cirurgião que precisa de uma indicação de confiança.",
     image:
       "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80",
     alt: "Drenagem linfática e massagem modeladora pós-operatório",
@@ -71,9 +71,9 @@ const especialidades: Especialidade[] = [
     menu: "Depilação a Laser",
     title: "Depilação a Laser & Definitiva",
     headline:
-      "A cliente que quer se livrar da depilação mensal pesquisa laser antes de pesquisar preço. Você aparece primeiro?",
+      "Protocolo de 8 a 12 sessões cria vínculo de meses — e quem faz, indica.",
     description:
-      "Laser Alexandrite, Nd:YAG, diodo, luz pulsada intensa — a depilação definitiva é um dos serviços com maior ticket recorrente da estética e um dos que mais geram indicação orgânica. Quem faz, indica. Quem indica, volta. E o protocolo completo — que dura de 8 a 12 sessões — cria um vínculo de meses entre profissional e cliente. A Drastikos posiciona o seu espaço para atrair a cliente que já está decidida a fazer, mas ainda está escolhendo onde. Construímos a presença digital certa para que quando ela pesquisar laser na sua cidade, o seu nome apareça com credibilidade, cases reais e os argumentos que convencem antes mesmo da avaliação gratuita.",
+      "Protocolo de 8 a 12 sessões cria vínculo de meses — e quem faz, indica. A cliente já decidiu fazer, só está escolhendo onde. A Drastikos posiciona seu nome com credibilidade e cases reais, para convencer antes mesmo da avaliação gratuita.",
     image:
       "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80",
     alt: "Sessão de depilação a laser em clínica de estética",
@@ -84,9 +84,9 @@ const especialidades: Especialidade[] = [
     menu: "Tricologia Capilar",
     title: "Estética Capilar & Tricologia",
     headline:
-      "A cliente que está perdendo cabelo pesquisa solução com urgência — e está disposta a pagar por quem entende de verdade.",
+      "Queda de cabelo é dor emocional, não só física — e quem descobre um profissional que resolve de verdade, não vai embora.",
     description:
-      "Alopecia androgenética, eflúvio telógeno, dermatite seborreica, tricoscopia, laser capilar de baixa intensidade, plasma rico em plaquetas, microinfusão capilar — a tricologia e a estética capilar avançada resolvem o que o xampu medicado e o suplemento de biotina da farmácia nunca vão resolver. E o cliente que descobre isso não vai embora. A Drastikos entende que queda de cabelo é uma dor emocional, não só física — e que quem busca solução está disposto a investir em quem transmite conhecimento real. Posicionamos o seu consultório ou espaço para ser a referência técnica que esse cliente encontra quando finalmente decide parar de tentar sozinho e buscar um especialista.",
+      "Queda de cabelo é dor emocional, não só física — e quem descobre um profissional que resolve de verdade, não vai embora. O xampu da farmácia já falhou; ela quer conhecimento real. A Drastikos posiciona você como a referência técnica que ela procura quando decide parar de tentar sozinha.",
     image:
       "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1200&q=80",
     alt: "Avaliação capilar e tratamento de tricologia",
@@ -97,9 +97,10 @@ const especialidades: Especialidade[] = [
     menu: "Estética Íntima",
     title: "Estética Íntima",
     headline:
-      "A cliente que busca estética íntima não comenta com ninguém — ela pesquisa sozinha, em silêncio, e escolhe quem transmite mais segurança.",
+      "Esse público não pesquisa em voz alta — pesquisa em silêncio, lê tudo, só agenda quando sente segurança total.",
     description:
-      "Rejuvenescimento vaginal, radiofrequência íntima, clareamento da região, laser íntimo, tratamento de incontinência urinária leve, estética pós-parto — a estética íntima é uma das áreas que mais cresce no Brasil e ainda tem poucos profissionais especializados e bem posicionados digitalmente. O mercado está aberto — mas exige comunicação impecável. A Drastikos entende que esse público não pesquisa em voz alta: ele pesquisa com cuidado, lê tudo antes de ligar e só agenda quando sente segurança total no profissional. Construímos a sua presença digital com a linguagem certa — técnica, acolhedora e discreta — para que a cliente que precisa desse serviço encontre em você a profissional de confiança que estava procurando.",
+      "Esse público não pesquisa em voz alta — pesquisa em silêncio, lê tudo, só agenda quando sente segurança total. Mercado em forte crescimento, com poucos profissionais bem posicionados. A Drastikos constrói a comunicação certa — técnica, acolhedora, discreta — para ser a escolha de confiança dessa cliente.",
+
     image:
       "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80",
     alt: "Ambiente de clínica de estética íntima discreto e acolhedor",
