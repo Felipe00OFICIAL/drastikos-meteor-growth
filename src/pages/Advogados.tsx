@@ -9,6 +9,7 @@ import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
 import BlogContentSection from "@/components/BlogContentSection";
+import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import logoWhite from "@/assets/logo-white.png";
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
@@ -130,59 +131,11 @@ const Advogados = () => {
       <ComparisonSection />
 
       {/* ===== PROVA SOCIAL ===== */}
-      <section className="py-8 sm:py-16 lg:py-24 bg-background">
-        <div className="w-full px-4 sm:px-6 lg:px-12">
-          <div className="text-center mb-6 sm:mb-12 lg:mb-16 px-2">
-            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
-              Quem já escalonou
-            </span>
-            <h2 className="text-[22px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground max-w-3xl mx-auto lg:leading-tight">
-              Advogados que saíram da espera para a estratégia.
-            </h2>
-          </div>
-          {/* Mobile: scroll horizontal — Desktop: grid */}
-          <div className="flex md:hidden gap-3 overflow-x-auto snap-x snap-mandatory pb-4 -mx-4 px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-            {depoimentos.map((d) => (
-              <div
-                key={d.name}
-                className="bg-card border border-border rounded-xl p-5 flex flex-col shrink-0 w-[82%] snap-center"
-              >
-                <span className="font-serif text-4xl text-accent leading-none mb-1" aria-hidden>“</span>
-                <p className="italic text-foreground/85 text-[14px] leading-relaxed mb-4 flex-1">{d.quote}</p>
-                <div className="flex items-center gap-2.5 pt-3 border-t border-border">
-                  <div className="w-9 h-9 rounded-full gradient-cta text-white font-bold flex items-center justify-center text-sm">
-                    {d.initial}
-                  </div>
-                  <div>
-                    <p className="font-semibold text-foreground text-[13px] leading-tight">{d.name}</p>
-                    <p className="text-[11px] text-muted-foreground">{d.area}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-          <div className="hidden md:grid md:grid-cols-3 gap-6 sm:gap-8">
-            {depoimentos.map((d) => (
-              <div
-                key={d.name}
-                className="bg-card border border-border rounded-2xl p-7 sm:p-8 hover:shadow-card transition-all duration-300 flex flex-col"
-              >
-                <span className="font-serif text-6xl text-accent leading-none mb-2" aria-hidden>“</span>
-                <p className="italic text-foreground/85 leading-relaxed mb-6 flex-1">{d.quote}</p>
-                <div className="flex items-center gap-3 pt-4 border-t border-border">
-                  <div className="w-11 h-11 rounded-full gradient-cta text-white font-bold flex items-center justify-center">
-                    {d.initial}
-                  </div>
-                  <div>
-                    <p className="font-semibold text-foreground text-sm">{d.name}</p>
-                    <p className="text-xs text-muted-foreground">{d.area}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <TestimonialsCarousel
+        testimonials={depoimentos}
+        eyebrow="Quem já escalonou"
+        heading={<span>Advogados que saíram da espera para a estratégia.</span>}
+      />
 
       {/* ===== CONSULTORIA DRASTIKOS ===== */}
       <section id="consultoria" className="py-12 sm:py-16 lg:py-24 bg-muted scroll-mt-24">
