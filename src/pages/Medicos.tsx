@@ -340,17 +340,6 @@ const Medicos = () => {
         </div>
       </footer>
 
-      {/* ===== STICKY MOBILE CTA ===== */}
-      <div className="lg:hidden fixed bottom-0 left-0 right-0 z-40 px-4 pb-[max(env(safe-area-inset-bottom),12px)] pt-3 bg-gradient-to-t from-background via-background/95 to-transparent pointer-events-none">
-        <Button
-          onClick={handleFinalCTA}
-          className="pointer-events-auto w-full bg-[#25D366] hover:bg-[#1fbb59] text-white border-0 shadow-ignition py-5 text-[15px] font-semibold rounded-full"
-        >
-          <MessageCircle className="w-5 h-5 mr-2" />
-          Falar com Especialista
-        </Button>
-      </div>
-
       <WhatsAppButton />
       <Suspense fallback={null}><PromoPopup /></Suspense>
     </main>
