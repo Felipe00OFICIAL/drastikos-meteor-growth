@@ -10,6 +10,7 @@ import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
 import NumerosResultadosSection from "@/components/NumerosResultadosSection";
+import NicheHero from "@/components/NicheHero";
 import BlogContentSection from "@/components/BlogContentSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import logoWhite from "@/assets/logo-white.png";
@@ -77,52 +78,12 @@ const Advogados = () => {
 
       <Header />
 
-      {/* ===== HERO — Diagonal Split ===== */}
-      <section className="relative pt-20 lg:pt-28 min-h-[88vh] sm:min-h-[90vh] lg:min-h-[90vh] flex items-center overflow-hidden bg-foreground">
-        {/* Right photo half with duotone teal */}
-        <div
-          className="absolute inset-0 hidden lg:block"
-          style={{ clipPath: "polygon(55% 0, 100% 0, 100% 100%, 45% 100%)" }}
-        >
-          <OptimizedImage
-            src={imgEscritorio}
-            alt="Escritório de advocacia moderno"
-            priority
-            placeholderColor="hsl(0 0% 5%)"
-            className="w-full h-full object-cover"
-            containerClassName="w-full h-full"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-foreground/60 via-transparent to-transparent" />
-        </div>
+      {/* ===== HERO ===== */}
+      <NicheHero
+        phrase={<>Seu escritório no <span className="text-gold-stripe">topo do Google</span>. Todos os dias.</>}
+        ctaMessage="Olá! Sou advogado(a) e quero atrair mais clientes com a Drastikos."
+      />
 
-        {/* Mobile background */}
-        <div className="absolute inset-0 lg:hidden">
-          <OptimizedImage
-            src={imgEscritorio}
-            alt=""
-            priority
-            placeholderColor="hsl(0 0% 5%)"
-            className="w-full h-full object-cover"
-            containerClassName="w-full h-full"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-foreground/80 via-foreground/70 to-foreground/90" />
-        </div>
-
-        <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10 py-5 lg:py-24">
-          <div className="grid lg:grid-cols-1 gap-5 lg:gap-10 items-center">
-            <div className="text-background">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 lg:px-4 lg:py-2 rounded-full glass-dark text-white/80 text-[10px] lg:text-xs font-medium mb-4 lg:mb-6 uppercase tracking-widest">
-                <Scale className="w-3.5 h-3.5 lg:w-4 lg:h-4 text-accent" />
-                <span className="hidden sm:inline">Marketing Jurídico Ético · OAB 205/21</span>
-                <span className="sm:hidden">Ético · OAB 205/21</span>
-              </div>
-              <h1 className="text-4xl leading-[1.05] sm:text-6xl lg:text-7xl xl:text-8xl font-bold mb-3 lg:mb-5 text-white">
-                Seu escritório no <span className="text-gold-stripe">topo do Google</span>. Todos os dias.
-              </h1>
-            </div>
-          </div>
-        </div>
-      </section>
 
       <EspecialidadesAdvocacia />
 
