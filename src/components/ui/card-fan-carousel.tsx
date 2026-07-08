@@ -54,7 +54,7 @@ const SocialCards = ({ cards, className }: Props) => {
             {...wrapperProps}
             className={cn(
               "group absolute top-0",
-              "w-[38%] sm:w-[26%] md:w-[20%] lg:w-[17%] xl:w-[15%]",
+              "w-[20%] sm:w-[26%] md:w-[20%] lg:w-[17%] xl:w-[15%]",
               "aspect-[3/4]",
               "rounded-2xl overflow-hidden",
               "shadow-[0_18px_40px_-16px_rgba(0,0,0,0.45)]",
