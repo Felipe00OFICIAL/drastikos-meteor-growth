@@ -22,9 +22,9 @@ const StatItem = ({ value, suffix = "+", label }: StatProps) => (
 
 const SocialProofSection = ({ className }: { className?: string }) => {
   const stats = [
-    { value: 10, label: "Estados Atendidos" },
-    { value: 300, label: "Projetos Entregues" },
-    { value: 150, label: "CLIENTES\u00a0 SATISFEITOS" },
+    { value: 10, label: "Estados Atendidos", prefix: "+", suffix: "" },
+    { value: 1500, label: "Projetos Entregues", prefix: "+", suffix: "" },
+    { value: 150, label: "CLIENTES\u00a0 SATISFEITOS", prefix: "", suffix: "+" },
   ];
 
   const sectorCards: FanCard[] = [
@@ -69,7 +69,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
             {stats.map((stat, index) => (
               <div key={index} className="text-center">
                 <div className="text-2xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-1 sm:mb-2 font-display tracking-tight">
-                  <CountUp end={stat.value} suffix="+" />
+                  <CountUp end={stat.value} prefix={stat.prefix} suffix={stat.suffix} />
                 </div>
                 <p className="text-gold-stripe font-semibold text-[0.6rem] sm:text-base tracking-wide uppercase leading-tight">{stat.label}</p>
               </div>
