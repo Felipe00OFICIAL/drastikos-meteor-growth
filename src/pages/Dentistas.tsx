@@ -312,6 +312,8 @@ const Dentistas = () => {
         </div>
       </section>
 
+      <CTASection />
+
       {/* ===== FOOTER ===== */}
       <footer className="bg-foreground text-white py-6 sm:py-16 pb-24 lg:pb-16">
         <div className="w-full px-4 sm:px-6 lg:px-12">

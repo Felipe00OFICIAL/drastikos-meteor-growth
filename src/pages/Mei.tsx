@@ -459,6 +459,8 @@ const Mei = () => {
       </section>
 
       {/* FOOTER */}
+      <CTASection />
+
       <footer className="py-8 sm:py-16" style={{ background: C.ink, color: C.cream }}>
         <div className="container mx-auto px-6 sm:px-8 grid md:grid-cols-3 gap-10 items-start">
           <div>
