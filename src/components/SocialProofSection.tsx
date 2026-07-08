@@ -22,9 +22,9 @@ const StatItem = ({ value, suffix = "+", label }: StatProps) => (
 
 const SocialProofSection = ({ className }: { className?: string }) => {
   const stats = [
-    { value: 10, label: "Estados Atendidos" },
-    { value: 300, label: "Projetos Entregues" },
-    { value: 150, label: "CLIENTES\u00a0 SATISFEITOS" },
+    { value: 10, label: "Estados Atendidos", suffix: "" },
+    { value: 1500, label: "Projetos Entregues", suffix: "+" },
+    { value: 150, label: "CLIENTES\u00a0 SATISFEITOS", suffix: "+" },
   ];
 
   const sectorCards: FanCard[] = [
