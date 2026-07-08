@@ -350,7 +350,7 @@ function EficienciaCard() {
       <div ref={ref} className="grid md:grid-cols-[1.2fr_1fr] gap-8 items-center">
         <div>
           <div className="text-[48px] md:text-[64px] font-heading font-bold text-[#111111] leading-none" style={{ letterSpacing: "-0.03em" }}>
-            +R$ {inView ? <CountUp end={3.6} duration={1600} decimals={1} /> : "0"} <span style={{ color: GOLD }}>Mi</span>
+            +R$ 3,6 <span style={{ color: GOLD }}>Mi</span>
           </div>
           <div className="mt-3 text-[15px] text-[#666] max-w-md leading-relaxed">
             Economizados através de estratégia, otimização e realocação inteligente de investimento.
