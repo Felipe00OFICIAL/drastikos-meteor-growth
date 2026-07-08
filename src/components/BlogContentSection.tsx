@@ -236,18 +236,6 @@ const BlogContentSection = () => {
             estratégia e Perfil de negócio.
           </p>
 
-          <div className="mt-8">
-            <a
-              href="#"
-              className="group inline-flex items-center gap-2 rounded-full px-7 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-white transition-all bg-gold-stripe hover:brightness-110 shadow-md"
-            >
-              Ver todos os serviços
-              <ArrowRight
-                size={14}
-                className="transition-transform group-hover:translate-x-1"
-              />
-            </a>
-          </div>
         </div>
 
         {/* RIGHT CAROUSEL */}
