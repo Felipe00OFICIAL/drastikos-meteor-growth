@@ -1,4 +1,6 @@
+import { useState } from "react";
 import {
+  ChevronDown,
   Check,
   X,
   DollarSign,
@@ -191,66 +193,87 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
           </table>
         </div>
 
-        {/* Cards — mobile */}
-        <div className="md:hidden space-y-3 mx-auto" style={{ maxWidth: "440px" }}>
-          {rows.map((r) => {
-            const Icon = r.icon;
-            return (
-              <article
-                key={r.criterio}
-                className="border bg-white p-3 text-center"
-                style={{ borderColor: LINE, borderTop: `2px solid ${GOLD}` }}
-              >
-                <div className="flex items-center justify-center gap-2 mb-2 pb-2" style={{ borderBottom: `1px solid ${LINE}` }}>
-                  <Icon className="w-3 h-3 shrink-0" strokeWidth={1.5} style={{ color: GOLD }} />
-                  <h4 className="text-[10px] font-semibold uppercase tracking-wider" style={{ color: INK }}>
-                    {r.criterio}
-                  </h4>
-                </div>
-                <div className="space-y-2">
-                  <div className="flex flex-col items-center gap-1">
-                    <span
-                      className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0"
-                      style={{ backgroundColor: GOLD }}
-                      aria-hidden
-                    >
-                      <Check className="w-2 h-2 text-white" strokeWidth={3} />
-                    </span>
-                    <div>
-                      <div className="text-[9px] font-semibold uppercase tracking-[0.16em] mb-0.5" style={{ color: GOLD }}>
-                        Drastikos
-                      </div>
-                      <p className="text-[10px] leading-snug" style={{ color: INK }}>
-                        {r.drastikos}
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex flex-col items-center gap-1">
-                    <span
-                      className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0"
-                      style={{ backgroundColor: RED }}
-                      aria-hidden
-                    >
-                      <X className="w-2 h-2 text-white" strokeWidth={3} />
-                    </span>
-                    <div>
-                      <div className="text-[9px] font-semibold uppercase tracking-[0.16em] mb-0.5" style={{ color: MUTED }}>
-                        Mercado Tradicional
-                      </div>
-                      <p className="text-[10px] leading-snug" style={{ color: MUTED }}>
-                        {r.mercado}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </article>
-            );
-          })}
-        </div>
+        {/* Lista colapsável — mobile */}
+        <MobileComparisonList rows={rows} />
+
 
       </div>
     </section>
   );
 };
 
+type Row = { icon: React.ElementType; criterio: string; drastikos: string; mercado: string };
+
+const MobileComparisonList = ({ rows }: { rows: Row[] }) => {
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
+  return (
+    <div className="md:hidden mx-auto border-t" style={{ borderColor: LINE, maxWidth: "440px" }}>
+      {rows.map((r, i) => {
+        const Icon = r.icon;
+        const isOpen = openIndex === i;
+        return (
+          <div key={r.criterio} className="border-b" style={{ borderColor: LINE }}>
+            <button
+              type="button"
+              onClick={() => setOpenIndex(isOpen ? null : i)}
+              aria-expanded={isOpen}
+              className="w-full flex items-center justify-between gap-2 py-3 px-2 text-left"
+            >
+              <span className="flex items-center gap-2">
+                <Icon className="w-3.5 h-3.5 shrink-0" strokeWidth={1.5} style={{ color: GOLD }} />
+                <span className="text-[11px] font-semibold uppercase tracking-wider" style={{ color: INK }}>
+                  {r.criterio}
+                </span>
+              </span>
+              <ChevronDown
+                className={`w-4 h-4 shrink-0 transition-transform ${isOpen ? "rotate-180" : ""}`}
+                style={{ color: GOLD }}
+              />
+            </button>
+            {isOpen && (
+              <div className="px-2 pb-3 space-y-2">
+                <div className="flex items-start gap-2">
+                  <span
+                    className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0 mt-0.5"
+                    style={{ backgroundColor: GOLD }}
+                    aria-hidden
+                  >
+                    <Check className="w-2 h-2 text-white" strokeWidth={3} />
+                  </span>
+                  <div>
+                    <div className="text-[9px] font-semibold uppercase tracking-[0.16em] mb-0.5" style={{ color: GOLD }}>
+                      Drastikos
+                    </div>
+                    <p className="text-[11px] leading-snug" style={{ color: INK }}>
+                      {r.drastikos}
+                    </p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-2">
+                  <span
+                    className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0 mt-0.5"
+                    style={{ backgroundColor: RED }}
+                    aria-hidden
+                  >
+                    <X className="w-2 h-2 text-white" strokeWidth={3} />
+                  </span>
+                  <div>
+                    <div className="text-[9px] font-semibold uppercase tracking-[0.16em] mb-0.5" style={{ color: MUTED }}>
+                      Mercado Tradicional
+                    </div>
+                    <p className="text-[11px] leading-snug" style={{ color: MUTED }}>
+                      {r.mercado}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            )}
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
 export default ComparisonSection;
+
