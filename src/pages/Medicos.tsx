@@ -9,6 +9,7 @@ import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import WhatsAppButton from "@/components/WhatsAppButton";
 import EspecialidadesMedicina from "@/components/EspecialidadesMedicina";
+import BlogContentSection from "@/components/BlogContentSection";
 import logoWhite from "@/assets/logo-white.png";
 import imgConsultorio from "@/assets/medicos/consultorio.webp";
 import imgBurnout from "@/assets/medicos/burnout-medico.jpg";
@@ -92,6 +93,8 @@ const Medicos = () => {
       </section>
 
       <EspecialidadesMedicina />
+
+      <BlogContentSection />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
