@@ -30,7 +30,7 @@ const SocialCards = ({ cards, className }: Props) => {
     <div
       className={cn(
         "relative w-full",
-        "h-[380px] sm:h-[460px] lg:h-[540px]",
+        "h-[220px] sm:h-[460px] lg:h-[540px]",
         className
       )}
       style={{ perspective: "1400px" }}
