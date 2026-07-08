@@ -180,8 +180,8 @@ function PerfilCard() {
   return (
     <Card className="p-3 md:p-10" delay={100}>
       <CardHeader icon={Users} eyebrow="§ Perfil" title="Perfil dos clientes" />
-      <div ref={ref} className="grid grid-cols-[auto_1fr] gap-4 md:gap-8 items-center">
-        <div className="relative w-[100px] h-[100px] md:w-[160px] md:h-[160px] flex-none">
+      <div ref={ref} className="flex flex-col md:grid md:grid-cols-[auto_1fr] items-center md:items-center gap-3 md:gap-8">
+        <div className="relative w-[70px] h-[70px] md:w-[160px] md:h-[160px] flex-none">
           <svg viewBox="0 0 160 160" className="w-full h-full -rotate-90">
             <circle cx="80" cy="80" r={R} fill="none" stroke="#F2F2F2" strokeWidth="12" />
             {perfil.map((p, i) => {
@@ -205,18 +205,18 @@ function PerfilCard() {
             })}
           </svg>
         </div>
-        <ul className="space-y-2.5 md:space-y-4 min-w-0">
+        <ul className="space-y-1.5 md:space-y-4 min-w-0 w-full">
           {perfil.map((p, i) => (
-            <li key={i} className="flex items-baseline gap-2 md:gap-3">
-              <span className="w-1.5 h-1.5 rounded-full flex-none translate-y-[-2px]" style={{ background: p.color }} />
+            <li key={i} className="flex items-baseline gap-1.5 md:gap-3">
+              <span className="w-1 h-1 md:w-1.5 md:h-1.5 rounded-full flex-none translate-y-[-2px]" style={{ background: p.color }} />
               <div className="flex-1 min-w-0">
-                <div className="flex items-baseline gap-1.5 md:gap-2 flex-wrap">
-                  <span className="text-[15px] md:text-[24px] font-heading font-bold text-[#111111] tabular-nums" style={{ letterSpacing: "-0.02em" }}>
+                <div className="flex items-baseline gap-1 md:gap-2 flex-wrap">
+                  <span className="text-[12px] md:text-[24px] font-heading font-bold text-[#111111] tabular-nums" style={{ letterSpacing: "-0.02em" }}>
                     {inView ? <CountUp end={p.pct} duration={1400} suffix="%" /> : "0%"}
                   </span>
-                  <span className="text-[11px] md:text-[15px] text-[#111111] font-medium">{p.label}</span>
+                  <span className="text-[9px] md:text-[15px] text-[#111111] font-medium">{p.label}</span>
                 </div>
-                <div className="text-[10px] md:text-[13px] text-[#888] mt-0.5">{p.desc}</div>
+                <div className="text-[8px] md:text-[13px] text-[#888] mt-0.5 leading-snug">{p.desc}</div>
               </div>
             </li>
           ))}
