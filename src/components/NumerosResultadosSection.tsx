@@ -276,13 +276,13 @@ function PerformanceCard() {
             />
           ))}
         </svg>
-        <div className="grid grid-cols-3 gap-2 md:gap-4">
+        <div className="grid grid-cols-3 gap-1.5 md:gap-4">
           {items.map((it, i) => (
-            <div key={i} className="border-t pt-2.5 md:pt-4" style={{ borderColor: BORDER }}>
-              <div className="text-[13px] md:text-[26px] font-heading font-bold text-[#111111] leading-tight" style={{ letterSpacing: "-0.02em" }}>
+            <div key={i} className="border-t pt-1.5 md:pt-4 min-w-0" style={{ borderColor: BORDER }}>
+              <div className="text-[10px] md:text-[26px] font-heading font-bold text-[#111111] leading-tight whitespace-nowrap" style={{ letterSpacing: "-0.02em" }}>
                 {it.big}
               </div>
-              <div className="text-[10px] md:text-[13px] text-[#666] mt-1 leading-snug">{it.label}</div>
+              <div className="text-[8px] md:text-[13px] text-[#666] mt-0.5 md:mt-1 leading-snug">{it.label}</div>
             </div>
           ))}
         </div>
