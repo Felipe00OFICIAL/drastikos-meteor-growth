@@ -82,28 +82,15 @@ const EspecialidadesShowcase = ({ theme, intro, items }: Props) => {
       style={{ backgroundColor: theme.background }}
     >
       {/* Intro */}
-      <div className="hidden lg:block w-full px-4 sm:px-6 lg:px-12 mb-10 sm:mb-14 lg:mb-20">
-        <span
-          className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
-          style={{ color: theme.accent }}
-        >
-          {intro.eyebrow}
-        </span>
+      <div className="w-full px-4 sm:px-6 lg:px-12 mb-8 sm:mb-12 lg:mb-16 text-center">
         <h2
-          className="font-serif font-bold leading-tight mb-5 sm:mb-7 text-center"
-          style={{ color: theme.primary, fontSize: "clamp(28px, 4vw, 48px)" }}
+          className="font-serif font-bold leading-tight"
+          style={{ color: theme.primary, fontSize: "clamp(22px, 4vw, 48px)" }}
         >
-          {intro.title}
+          Segmentos que já atuamos:
         </h2>
-        <div
-          className="space-y-4 text-center max-w-5xl mx-auto"
-          style={{ color: theme.text, fontSize: "clamp(15px, 1.1vw, 18px)", lineHeight: 1.8 }}
-        >
-          {intro.paragraphs.map((p, i) => (
-            <p key={i}>{p}</p>
-          ))}
-        </div>
       </div>
+
 
       {/* Switcher */}
       <div className="w-full px-4 sm:px-6 lg:px-12">
