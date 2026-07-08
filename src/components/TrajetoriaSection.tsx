@@ -68,6 +68,54 @@ const GrowBar = ({
   );
 };
 
+/* Decimal count-up (e.g. 3.6) — renders BR locale with comma */
+const DecimalCount = ({
+  end,
+  duration = 2200,
+  decimals = 1,
+}: {
+  end: number;
+  duration?: number;
+  decimals?: number;
+}) => {
+  const ref = useRef<HTMLSpanElement>(null);
+  const [val, setVal] = useState(0);
+  const [started, setStarted] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || started) return;
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) {
+          setStarted(true);
+          io.disconnect();
+        }
+      },
+      { threshold: 0.35 }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [started]);
+  useEffect(() => {
+    if (!started) return;
+    let raf = 0;
+    const start = performance.now();
+    const tick = (now: number) => {
+      const p = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      setVal(eased * end);
+      if (p < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [started, end, duration]);
+  return (
+    <span ref={ref}>
+      {val.toFixed(decimals).replace(".", ",")}
+    </span>
+  );
+};
+
 /* Animated SVG path (draw-in) */
 const DrawPath = ({
   d,
