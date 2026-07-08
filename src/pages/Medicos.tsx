@@ -11,6 +11,7 @@ const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import WhatsAppButton from "@/components/WhatsAppButton";
 import EspecialidadesMedicina from "@/components/EspecialidadesMedicina";
 import NumerosResultadosSection from "@/components/NumerosResultadosSection";
+import NicheHero from "@/components/NicheHero";
 import BlogContentSection from "@/components/BlogContentSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import logoWhite from "@/assets/logo-white.png";
