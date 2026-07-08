@@ -349,11 +349,11 @@ function EficienciaCard() {
     <Card className="p-8 md:p-10 lg:col-span-2" delay={300}>
       <CardHeader icon={Coins} eyebrow="§ Eficiência" title="Eficiência Estratégica" />
       <div ref={ref} className="grid md:grid-cols-[1.2fr_1fr] gap-8 items-center">
-        <div>
-          <div className="text-[48px] md:text-[64px] font-heading font-bold text-[#111111] leading-none" style={{ letterSpacing: "-0.03em" }}>
+        <div className="min-w-0">
+          <div className="text-[40px] md:text-[52px] lg:text-[60px] font-heading font-bold text-[#111111] leading-none whitespace-nowrap" style={{ letterSpacing: "-0.03em" }}>
             +R$ 3,6 <span style={{ color: GOLD }}>Mi</span>
           </div>
-          <div className="mt-3 text-[15px] text-[#666] max-w-md leading-relaxed">
+          <div className="mt-3 text-[14px] md:text-[15px] text-[#666] max-w-md leading-relaxed">
             Economizados através de estratégia, otimização e realocação inteligente de investimento.
           </div>
         </div>
