@@ -81,20 +81,20 @@ function CardHeader({
   title: string;
 }) {
   return (
-    <div className="flex items-start justify-between gap-3 mb-5 md:mb-8">
-      <div>
+    <div className="flex items-start justify-between gap-2 md:gap-3 mb-3 md:mb-8">
+      <div className="min-w-0">
         <div
-          className="text-[9px] md:text-[10px] uppercase tracking-[0.22em] md:tracking-[0.24em] mb-1.5 md:mb-2"
+          className="text-[7px] md:text-[10px] uppercase tracking-[0.18em] md:tracking-[0.24em] mb-1 md:mb-2"
           style={{ color: GOLD }}
         >
           {eyebrow}
         </div>
-        <h3 className="text-[14px] md:text-[18px] font-heading text-[#111111] tracking-tight leading-tight">
+        <h3 className="text-[11px] md:text-[18px] font-heading text-[#111111] tracking-tight leading-tight">
           {title}
         </h3>
       </div>
       <div
-        className="relative w-8 h-8 md:w-11 md:h-11 rounded-lg md:rounded-xl flex items-center justify-center flex-none transition-transform duration-500 group-hover:-translate-y-0.5"
+        className="relative w-6 h-6 md:w-11 md:h-11 rounded-md md:rounded-xl flex items-center justify-center flex-none transition-transform duration-500 group-hover:-translate-y-0.5"
         style={{
           background:
             "linear-gradient(180deg, #FFFFFF 0%, #FAFAFA 100%)",
@@ -102,9 +102,9 @@ function CardHeader({
           boxShadow: `inset 0 -1px 0 ${GOLD}22, 0 4px 10px -6px rgba(17,17,17,0.1)`,
         }}
       >
-        <Icon className="w-3.5 h-3.5 md:w-5 md:h-5" strokeWidth={1.5} />
+        <Icon className="w-3 h-3 md:w-5 md:h-5" strokeWidth={1.5} />
         <span
-          className="absolute inset-0 rounded-lg md:rounded-xl pointer-events-none"
+          className="absolute inset-0 rounded-md md:rounded-xl pointer-events-none"
           style={{
             background: `radial-gradient(60% 60% at 50% 30%, ${GOLD}22, transparent 70%)`,
           }}
