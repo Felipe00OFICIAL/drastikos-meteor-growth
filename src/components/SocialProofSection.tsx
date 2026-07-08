@@ -69,7 +69,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
             {stats.map((stat, index) => (
               <div key={index} className="text-center">
                 <div className="text-2xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-1 sm:mb-2 font-display tracking-tight">
-                  <CountUp end={stat.value} suffix="+" />
+                  <CountUp end={stat.value} prefix="+" suffix={stat.suffix} />
                 </div>
                 <p className="text-gold-stripe font-semibold text-[0.6rem] sm:text-base tracking-wide uppercase leading-tight">{stat.label}</p>
               </div>
