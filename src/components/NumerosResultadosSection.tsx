@@ -76,7 +76,7 @@ function CardHeader({
   eyebrow,
   title,
 }: {
-  icon: React.ComponentType<{ className?: string; strokeWidth?: number }>;
+  icon: React.ComponentType<any>;
   eyebrow: string;
   title: string;
 }) {
