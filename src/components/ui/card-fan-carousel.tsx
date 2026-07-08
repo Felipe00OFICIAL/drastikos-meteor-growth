@@ -30,7 +30,7 @@ const SocialCards = ({ cards, className }: Props) => {
     <div
       className={cn(
         "relative w-full",
-        "h-[380px] sm:h-[460px] lg:h-[540px]",
+        "h-[220px] sm:h-[460px] lg:h-[540px]",
         className
       )}
       style={{ perspective: "1400px" }}
@@ -54,7 +54,7 @@ const SocialCards = ({ cards, className }: Props) => {
             {...wrapperProps}
             className={cn(
               "group absolute top-0",
-              "w-[38%] sm:w-[26%] md:w-[20%] lg:w-[17%] xl:w-[15%]",
+              "w-[20%] sm:w-[26%] md:w-[20%] lg:w-[17%] xl:w-[15%]",
               "aspect-[3/4]",
               "rounded-2xl overflow-hidden",
               "shadow-[0_18px_40px_-16px_rgba(0,0,0,0.45)]",
@@ -84,9 +84,9 @@ const SocialCards = ({ cards, className }: Props) => {
                 />
               )}
               {(card.title || card.subtitle) && (
-                <div className="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/90 via-black/50 to-transparent text-white">
+                <div className="absolute inset-x-0 bottom-0 p-1.5 sm:p-4 bg-gradient-to-t from-black/90 via-black/50 to-transparent text-white">
                   {card.title && (
-                    <h3 className="font-display font-bold text-[13px] sm:text-base leading-tight">
+                    <h3 className="font-display font-bold text-[9px] sm:text-base leading-tight">
                       {card.title}
                     </h3>
                   )}
