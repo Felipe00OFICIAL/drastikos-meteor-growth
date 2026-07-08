@@ -27,9 +27,9 @@ const especialidades: Especialidade[] = [
     menu: "Ortodontia",
     title: "Ortodontia",
     headline:
-      "O maior número de especialistas do Brasil — e ainda assim, o paciente certo não encontra o seu consultório.",
+      "A especialidade com maior LTV da odontologia — e a mais lotada de concorrentes.",
     description:
-      "Aparelho fixo, alinhador, contenção, retentor — o tratamento ortodôntico dura em média dois anos. É o tipo de serviço que fideliza o paciente, gera indicação natural e tem o maior LTV da odontologia. O problema é que a Ortodontia também é a especialidade com mais profissionais registrados no Brasil, e se destacar nesse mar de opções exige muito mais do que um bom bracket. A Drastikos entende que o ortodontista não precisa de mais volume — precisa dos pacientes certos: adultos que querem alinhador, casos multidisciplinares com bom honorário e famílias que colocam os filhos e depois ficam para se tratar também. Nós posicionamos o seu consultório para atrair exatamente esse perfil.",
+      "A especialidade com maior LTV da odontologia — e a mais lotada de concorrentes. Ter um bom bracket não te diferencia mais. Ter o paciente certo, sim: adulto que quer alinhador, caso multi com bom honorário, família que fideliza. É isso que a Drastikos traz até você.",
     image: imgOrto,
     alt: "Ortodontia",
     ctaMsg: "Olá! Sou ortodontista e quero atrair os pacientes certos.",
@@ -39,9 +39,9 @@ const especialidades: Especialidade[] = [
     menu: "Implantodontia",
     title: "Implantodontia",
     headline:
-      "Implante é a decisão de maior valor na odontologia. O paciente pesquisa por meses antes de escolher o dentista.",
+      "Protocolo de implante é o ticket mais alto da sua agenda — e o que mais some para o concorrente com melhor marketing.",
     description:
-      "Carga imediata, protocolo total, all-on-four, all-on-six — o paciente que busca implante já chegou na internet muito antes de ligar para o seu consultório. Ele comparou preços, assistiu vídeos, leu avaliações e formou uma opinião. A questão é: o seu nome apareceu nessa pesquisa, ou apareceu o do concorrente? A Drastikos entende que implantodontia não se vende com promoção de preço — se vende com autoridade, confiança e resultado demonstrado. Construímos a presença digital do seu consultório para que quando o paciente estiver pronto para decidir, a sua credibilidade já tenha sido construída antes mesmo do primeiro contato.",
+      "Protocolo de implante é o ticket mais alto da sua agenda — e o que mais some para o concorrente com melhor marketing. Não é sobre fazer mais implantes. É sobre ser encontrado antes que o paciente pesquise \"dentista implante perto de mim\" e caia na página de outro.",
     image: imgImplante,
     alt: "Implantodontia",
     ctaMsg: "Olá! Sou implantodontista e quero atrair pacientes de alto valor.",
@@ -50,9 +50,9 @@ const especialidades: Especialidade[] = [
     id: "endodontia",
     menu: "Endodontia",
     title: "Endodontia",
-    headline: "Ninguém acorda querendo fazer canal. Mas quando a dor chega, o paciente precisa de você agora.",
+    headline: "Ninguém pesquisa canal com calma. Quem aparece primeiro na dor, fecha a consulta.",
     description:
-      "Dor de dente de madrugada, pulpite irreversível, reintervenção de canal malfeito, retratamento de dente com lesão periapical — o paciente endodôntico não está pesquisando com calma. Ele está com dor, com medo e precisando de uma resposta agora. Quem aparece primeiro, fecha a consulta. Mas a Endodontia também tem seu lado nobre: retratamentos complexos, casos multirradiculares, dentes que outros dentistas desistiram de salvar. A Drastikos posiciona o seu consultório para ser encontrado tanto na urgência quanto como referência técnica para os casos que exigem um especialista de verdade.",
+      "Ninguém pesquisa canal com calma. Quem aparece primeiro na dor, fecha a consulta. Quem não aparece, perde o paciente para sempre. A Drastikos posiciona seu consultório nos dois momentos que importam: a urgência de madrugada e a referência técnica para o caso que os outros desistiram.",
     image: imgEndo,
     alt: "Endodontia",
     ctaMsg: "Olá! Sou endodontista e quero ser encontrado no momento da urgência.",
@@ -61,9 +61,9 @@ const especialidades: Especialidade[] = [
     id: "periodontia",
     menu: "Periodontia",
     title: "Periodontia",
-    headline: "O paciente não sente dor até perder o dente. O periodontista precisa chegar antes disso.",
+    headline: "Paciente com periodontite não sabe que tem periodontite. Ele acha que é \"sensibilidade\" e adia.",
     description:
-      "Gengivite, periodontite crônica, recessão gengival, cirurgia mucogengival, aumento de coroa clínica — o periodontista lida com a base que sustenta tudo o mais na boca. Mas o paciente não sabe o que é periodontia, não sente dor até o estágio avançado e raramente busca o especialista por conta própria. Por isso, a maioria dos pacientes chega via encaminhamento — e quem controla o encaminhamento controla a agenda do periodontista. A Drastikos muda esse jogo: construímos uma presença digital que educa o paciente, gera busca direta pelo especialista e posiciona o seu consultório como referência da região em saúde gengival.",
+      "Paciente com periodontite não sabe que tem periodontite. Ele acha que é \"sensibilidade\" e adia. Enquanto isso, o quadro piora — e o caso que seria simples vira cirúrgico. Nós criamos a comunicação que faz esse paciente reconhecer a dor antes que ela se torne urgência.",
     image: imgPerio,
     alt: "Periodontia",
     ctaMsg: "Olá! Sou periodontista e quero atrair pacientes diretos.",
@@ -72,9 +72,9 @@ const especialidades: Especialidade[] = [
     id: "estetica",
     menu: "Dentística & Estética",
     title: "Dentística & Estética",
-    headline: "Faceta, lente de contato dental, clareamento — o paciente quer resultado antes de qualquer coisa.",
+    headline: "Faceta e clareamento não vendem tratamento. Vendem autoestima, casamento, entrevista de emprego, foto de formatura.",
     description:
-      "Lente de contato dental, faceta de porcelana, resina direta, clareamento a laser, design de sorriso — a Dentística Estética é hoje a especialidade que mais cresce nas redes sociais, mais gera busca ativa e mais atrai o perfil de paciente que paga bem e indica muito. O problema é que também é a mais saturada de antes e depois e de promoção de clareamento. A Drastikos entende que dentista esteta não se vende com desconto — se vende com resultado, confiança e autoridade visual. Construímos a sua presença digital para que o paciente que quer transformar o sorriso chegue até o seu consultório já convencido de que você é o profissional certo para isso.",
+      "Faceta e clareamento não vendem tratamento. Vendem autoestima, casamento, entrevista de emprego, foto de formatura. Quem entende isso vende R$ 15 mil sem esforço. Quem trata como \"procedimento\" compete por preço. A Drastikos posiciona sua estética pelo desejo, não pela tabela.",
     image: imgEstetica,
     alt: "Dentística e Estética",
     ctaMsg: "Olá! Atuo com estética dental e quero atrair pacientes de alto ticket.",
@@ -83,9 +83,9 @@ const especialidades: Especialidade[] = [
     id: "odontopediatria",
     menu: "Odontopediatria",
     title: "Odontopediatria",
-    headline: "Os pais escolhem o dentista do filho com mais cuidado do que o deles. Seja essa escolha óbvia.",
+    headline: "A criança que você atende hoje é o paciente que vai te indicar a família inteira por 20 anos.",
     description:
-      "Primeira consulta do bebê, selante, extração de dente de leite, criança com medo, adolescente que nunca foi ao dentista — o odontopediatra não trata só o dente, trata o comportamento, a ansiedade e a relação da criança com a saúde bucal para o resto da vida. Quem ganha a confiança dos pais no início, acompanha a família por décadas. A Drastikos sabe que a decisão começa nos grupos de mães, no Instagram e no Google — muito antes da consulta. Posicionamos o seu consultório nesses canais com uma comunicação que transmite segurança, acolhimento e especialidade — para que os pais sintam que encontraram o lugar certo antes mesmo de entrar no consultório.",
+      "A criança que você atende hoje é o paciente que vai te indicar a família inteira por 20 anos. Mas se o primeiro consultório dela for o de outro dentista, você perdeu não um paciente — perdeu uma geração. Fidelização começa na primeira infância, não na propaganda.",
     image: imgOdontoped,
     alt: "Odontopediatria",
     ctaMsg: "Olá! Sou odontopediatra e quero atrair famílias para o consultório.",
@@ -95,13 +95,14 @@ const especialidades: Especialidade[] = [
     menu: "Prótese Dentária",
     title: "Prótese Dentária",
     headline:
-      "Reabilitação oral completa é uma das decisões mais importantes — e mais pesquisadas — da vida do paciente.",
+      "Reabilitação total é o caso que muda o faturamento do mês — e o que mais fica \"pensando\" antes de fechar.",
     description:
-      "Prótese total, protocolo sobre implante, coroa unitária, prótese parcial removível, overdenture — a reabilitação oral transforma não só a mastigação, mas a autoestima, a fala e a qualidade de vida do paciente. É o tipo de tratamento que muda vidas — e que o paciente leva meses pesquisando antes de decidir. O protesista que tem presença digital bem construída captura esse paciente no momento em que ele ainda está pesquisando — antes de ele chegar à clínica do concorrente. A Drastikos posiciona o seu consultório como a referência em reabilitação oral da sua região, com comunicação que demonstra expertise técnica e resultados reais.",
+      "Reabilitação total é o caso que muda o faturamento do mês — e o que mais fica \"pensando\" antes de fechar. Esse paciente não precisa de mais informação técnica, precisa de confiança. A Drastikos constrói a autoridade que faz ele decidir com você, e não pesquisar mais três orçamentos.",
     image: imgProtese,
     alt: "Prótese Dentária",
     ctaMsg: "Olá! Sou protesista e quero atrair pacientes de reabilitação oral.",
   },
+
 ];
 
 const EspecialidadesOdontologia = () => (
