@@ -120,7 +120,7 @@ function HeroCard() {
   const R = 78;
   const C = 2 * Math.PI * R;
   return (
-    <Card className="p-5 md:p-12 lg:col-span-3">
+    <Card className="p-4 md:p-12 col-span-2 lg:col-span-3">
       <div ref={ref} className="flex flex-col items-center text-center max-w-2xl mx-auto">
         {/* Donut centralizado no topo */}
         <div className="relative w-[130px] h-[130px] md:w-[200px] md:h-[200px] flex-none">
@@ -178,7 +178,7 @@ function PerfilCard() {
   const C = 2 * Math.PI * R;
   let offset = 0;
   return (
-    <Card className="p-5 md:p-10" delay={100}>
+    <Card className="p-3 md:p-10" delay={100}>
       <CardHeader icon={Users} eyebrow="§ Perfil" title="Perfil dos clientes" />
       <div ref={ref} className="grid grid-cols-[auto_1fr] gap-4 md:gap-8 items-center">
         <div className="relative w-[100px] h-[100px] md:w-[160px] md:h-[160px] flex-none">
@@ -235,7 +235,7 @@ function PerformanceCard() {
     { big: "+R$ 2 Mi", label: "Retorno gerado aos clientes" },
   ];
   return (
-    <Card className="p-5 md:p-10" delay={200}>
+    <Card className="p-3 md:p-10" delay={200}>
       <CardHeader icon={TrendingUp} eyebrow="§ Performance" title="Performance Gerenciada" />
       <div ref={ref}>
         <svg viewBox="0 0 400 100" className="w-full h-16 md:h-24 mb-5 md:mb-8">
@@ -295,7 +295,7 @@ function PerformanceCard() {
 function EficienciaCard() {
   const { ref, inView } = useInView(0.3);
   return (
-    <Card className="p-5 md:p-10 lg:col-span-2" delay={300}>
+    <Card className="p-3 md:p-10 col-span-2" delay={300}>
       <CardHeader icon={Coins} eyebrow="§ Eficiência" title="Eficiência Estratégica" />
       <div ref={ref} className="grid grid-cols-[1.2fr_1fr] gap-4 md:gap-8 items-center">
         <div className="min-w-0">
@@ -333,7 +333,7 @@ function EficienciaCard() {
 function RetornoCard() {
   const { ref, inView } = useInView(0.3);
   return (
-    <Card className="p-5 md:p-10" delay={400}>
+    <Card className="p-3 md:p-10" delay={400}>
       <CardHeader icon={BarChart3} eyebrow="§ Retorno" title="Retorno Médio" />
       <div ref={ref}>
         <div className="flex items-baseline gap-2 md:gap-3">
@@ -372,7 +372,7 @@ function FaturamentoCard() {
   const C = Math.PI * R;
   const pct = 0.85;
   return (
-    <Card className="p-5 md:p-10" delay={500}>
+    <Card className="p-3 md:p-10" delay={500}>
       <CardHeader icon={Gauge} eyebrow="§ Faturamento" title="Impacto no faturamento" />
       <div ref={ref}>
         <div className="relative mx-auto w-[150px] md:w-[200px] h-[85px] md:h-[110px]">
@@ -417,29 +417,29 @@ function FaturamentoCard() {
 /* ---------- Seção principal ---------- */
 export default function NumerosResultadosSection() {
   return (
-    <section className="relative py-12 md:py-28 bg-white">
-      <div className="container mx-auto px-4 sm:px-6">
+    <section className="relative py-10 md:py-28 bg-white">
+      <div className="container mx-auto px-3 sm:px-6">
         {/* Header */}
-        <div className="max-w-3xl mb-8 md:mb-20">
-          <div className="flex items-center gap-2 md:gap-3 mb-3 md:mb-5">
-            <div className="h-px w-6 md:w-10" style={{ background: GOLD }} />
-            <span className="text-[9px] md:text-[11px] uppercase tracking-[0.22em] md:tracking-[0.28em]" style={{ color: GOLD }}>
+        <div className="max-w-3xl mb-6 md:mb-20">
+          <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-5">
+            <div className="h-px w-5 md:w-10" style={{ background: GOLD }} />
+            <span className="text-[8px] md:text-[11px] uppercase tracking-[0.2em] md:tracking-[0.28em]" style={{ color: GOLD }}>
               Performance Report · 2026
             </span>
           </div>
           <h2
             className="font-heading text-[#111111] leading-[1.05]"
-            style={{ fontSize: "clamp(1.5rem, 5.5vw, 4rem)", letterSpacing: "-0.03em" }}
+            style={{ fontSize: "clamp(1.25rem, 5.5vw, 4rem)", letterSpacing: "-0.03em" }}
           >
             Resultados em <span style={{ color: GOLD }}>Números</span>
           </h2>
-          <p className="mt-3 md:mt-5 text-[13px] md:text-[18px] text-[#666] max-w-xl leading-relaxed">
+          <p className="mt-2 md:mt-5 text-[11px] md:text-[18px] text-[#666] max-w-xl leading-relaxed">
             Estratégia não é promessa. É construção, acompanhamento e resultado mensurável.
           </p>
         </div>
 
-        {/* Grid assimétrico dashboard */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6">
+        {/* Grid assimétrico dashboard - mesma estrutura em mobile */}
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-2 md:gap-6">
           <HeroCard />
           <PerfilCard />
           <PerformanceCard />
