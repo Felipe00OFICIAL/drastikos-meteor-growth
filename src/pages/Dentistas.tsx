@@ -95,6 +95,8 @@ const Dentistas = () => {
 
       <EspecialidadesOdontologia />
 
+      <NumerosResultadosSection />
+
       <BlogContentSection />
 
       <WaveDivider flip color="hsl(var(--muted))" />

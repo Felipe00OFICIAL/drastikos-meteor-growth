@@ -96,6 +96,8 @@ const Nutricionistas = () => {
 
       <EspecialidadesNutricao />
 
+      <NumerosResultadosSection />
+
       <BlogContentSection />
 
       <WaveDivider flip color="hsl(var(--muted))" />

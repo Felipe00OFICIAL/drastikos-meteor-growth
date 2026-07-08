@@ -304,6 +304,9 @@ const Mei = () => {
         </div>
       </section>
 
+      <NumerosResultadosSection />
+
+
       {/* ANTES VS DEPOIS */}
       <section className="py-10 sm:py-32">
         <div className="container mx-auto px-6 sm:px-8">

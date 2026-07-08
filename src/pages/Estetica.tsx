@@ -96,6 +96,8 @@ const Estetica = () => {
 
       <EspecialidadesEstetica />
 
+      <NumerosResultadosSection />
+
       <BlogContentSection />
 
       <WaveDivider flip color="hsl(var(--muted))" />

@@ -96,6 +96,8 @@ const Arquitetos = () => {
 
       <EspecialidadesArquitetura />
 
+      <NumerosResultadosSection />
+
       <BlogContentSection />
 
       <WaveDivider flip color="hsl(var(--muted))" />
