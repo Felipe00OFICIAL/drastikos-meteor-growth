@@ -226,11 +226,11 @@ const BlogContentSection = () => {
             </span>
           </div>
 
-          <h2 className="font-heading text-4xl md:text-5xl leading-tight text-black">
+          <h2 className="font-heading text-4xl md:text-5xl leading-tight text-gold-stripe lg:text-black">
             Nossos Serviços
           </h2>
 
-          <p className="mt-5 text-neutral-600 text-base md:text-[17px] leading-relaxed max-w-md">
+          <p className="mt-5 text-white/90 lg:text-neutral-600 text-base md:text-[17px] leading-relaxed max-w-md">
             A Drastikos possui um Portifólio completo que abrange todos os
             serviços necessários para atender a sua necessidade, conforme sua
             estratégia e Perfil de negócio.
