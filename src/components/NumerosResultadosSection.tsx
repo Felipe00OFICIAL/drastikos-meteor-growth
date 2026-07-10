@@ -257,7 +257,7 @@ function EficienciaBlock() {
             fontWeight: 400,
           }}
         >
-          +R$ 3,6 <span style={{ color: GOLD }}>Mi</span>
+          +R$ 3,6 <span style={{ color: GOLD }}>Milhões</span>
         </div>
         <p
           className="mt-6 text-[13px] md:text-[15px] leading-[1.7] max-w-sm"
@@ -288,9 +288,9 @@ function EficienciaBlock() {
 function PerformanceBlock() {
   const { ref, inView } = useInView(0.25);
   const items = [
-    { big: "+R$ 7 Mi", label: "Gerenciados em mídia paga" },
+    { big: "+R$ 7 Milhões", label: "Gerenciados em mídia paga" },
     { big: "200 Mil", label: "Campanhas analisadas" },
-    { big: "R$ 2 Mi", label: "Retorno gerado" },
+    { big: "R$ 2 Milhões", label: "Retorno gerado" },
   ];
   return (
     <Reveal className="col-span-12" delay={100}>
