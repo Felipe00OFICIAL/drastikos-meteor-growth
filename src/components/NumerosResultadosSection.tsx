@@ -1,16 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import { CountUp } from "@/components/ui/count-up";
-import {
-  TrendingUp,
-  Users,
-  Wallet,
-  Coins,
-  BarChart3,
-  Gauge,
-} from "lucide-react";
 
 const GOLD = "#C6A86A";
-const BORDER = "#ECECEC";
+const HAIRLINE = "#EAEAEA";
+const INK = "#111111";
+const MUTED = "#6B6B6B";
 
 /* ---------- Hook ---------- */
 function useInView(threshold = 0.2) {
@@ -34,419 +28,495 @@ function useInView(threshold = 0.2) {
   return { ref, inView };
 }
 
-/* ---------- Card wrapper ---------- */
-function Card({
+/* ---------- Reveal wrapper (fade + translateY) ---------- */
+function Reveal({
   children,
-  className = "",
   delay = 0,
+  className = "",
+  as: Tag = "div",
 }: {
   children: React.ReactNode;
-  className?: string;
   delay?: number;
+  className?: string;
+  as?: any;
 }) {
   const { ref, inView } = useInView(0.15);
   return (
-    <div
-      ref={ref}
-      className={`group relative bg-white transition-all duration-700 ease-out
-        hover:-translate-y-1 ${className}`}
+    <Tag
+      ref={ref as any}
+      className={className}
       style={{
-        borderRadius: 18,
-        border: `1px solid ${BORDER}`,
-        boxShadow:
-          "0 1px 2px rgba(17,17,17,0.03), 0 8px 24px -12px rgba(17,17,17,0.06)",
         opacity: inView ? 1 : 0,
-        transform: inView ? "translateY(0)" : "translateY(16px)",
-        transitionDelay: `${delay}ms`,
+        transform: inView ? "translateY(0)" : "translateY(18px)",
+        transition: `opacity 900ms ease-out ${delay}ms, transform 900ms cubic-bezier(0.22,1,0.36,1) ${delay}ms`,
       }}
     >
+      {children}
+    </Tag>
+  );
+}
+
+/* Small editorial section label */
+function Kicker({ children }: { children: React.ReactNode }) {
+  return (
+    <div
+      className="text-[10px] md:text-[11px] uppercase mb-4 md:mb-6"
+      style={{ color: GOLD, letterSpacing: "0.28em", fontWeight: 500 }}
+    >
+      {children}
+    </div>
+  );
+}
+
+/* Hairline divider between editorial blocks */
+function Rule() {
+  return <div className="h-px w-full" style={{ background: HAIRLINE }} />;
+}
+
+/* ---------- HERO EDITORIAL CARD ---------- */
+function HeroBlock() {
+  const { ref, inView } = useInView(0.25);
+  return (
+    <div
+      ref={ref}
+      className="relative overflow-hidden col-span-12"
+      style={{
+        background: INK,
+        borderRadius: 4,
+      }}
+    >
+      {/* Editorial line texture */}
       <div
-        className="pointer-events-none absolute inset-0 rounded-[18px] opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+        className="absolute inset-0 pointer-events-none opacity-[0.06]"
         style={{
-          boxShadow: `0 0 0 1px ${GOLD}22, 0 20px 60px -20px ${GOLD}33`,
+          backgroundImage:
+            "repeating-linear-gradient(90deg, #ffffff 0, #ffffff 1px, transparent 1px, transparent 84px)",
         }}
       />
-      <div className="relative">{children}</div>
-    </div>
-  );
-}
-
-function CardHeader({
-  icon: Icon,
-  eyebrow,
-  title,
-}: {
-  icon: React.ComponentType<any>;
-  eyebrow: string;
-  title: string;
-}) {
-  return (
-    <div className="flex items-start justify-between gap-2 md:gap-3 mb-3 md:mb-8">
-      <div className="min-w-0">
-        <div
-          className="text-[7px] md:text-[10px] uppercase tracking-[0.18em] md:tracking-[0.24em] mb-1 md:mb-2"
-          style={{ color: GOLD }}
-        >
-          {eyebrow}
-        </div>
-        <h3 className="text-[11px] md:text-[18px] font-heading text-[#111111] tracking-tight leading-tight">
-          {title}
-        </h3>
-      </div>
+      {/* Gold accent bar */}
       <div
-        className="relative w-6 h-6 md:w-11 md:h-11 rounded-md md:rounded-xl flex items-center justify-center flex-none transition-transform duration-500 group-hover:-translate-y-0.5"
+        className="absolute top-0 left-0 h-[2px]"
         style={{
-          background:
-            "linear-gradient(180deg, #FFFFFF 0%, #FAFAFA 100%)",
-          border: `1px solid ${BORDER}`,
-          boxShadow: `inset 0 -1px 0 ${GOLD}22, 0 4px 10px -6px rgba(17,17,17,0.1)`,
+          background: GOLD,
+          width: inView ? "18%" : "0%",
+          transition: "width 1600ms cubic-bezier(0.22,1,0.36,1) 200ms",
         }}
-      >
-        <Icon className="w-3 h-3 md:w-5 md:h-5" strokeWidth={1.5} />
-        <span
-          className="absolute inset-0 rounded-md md:rounded-xl pointer-events-none"
-          style={{
-            background: `radial-gradient(60% 60% at 50% 30%, ${GOLD}22, transparent 70%)`,
-          }}
-        />
-      </div>
-    </div>
-  );
-}
+      />
 
-/* ---------- CARD 1 — Hero: Carteira Consolidada ---------- */
-function HeroCard() {
-  const { ref, inView } = useInView(0.2);
-  const R = 78;
-  const C = 2 * Math.PI * R;
-  return (
-    <Card className="p-4 md:p-12 col-span-2 lg:col-span-3">
-      <div ref={ref} className="flex flex-col items-center text-center max-w-2xl mx-auto">
-        {/* Donut centralizado no topo */}
-        <div className="relative w-[130px] h-[130px] md:w-[200px] md:h-[200px] flex-none">
-          <svg viewBox="0 0 200 200" className="w-full h-full -rotate-90">
-            <circle cx="100" cy="100" r={R} fill="none" stroke="#F2F2F2" strokeWidth="10" />
-            <circle
-              cx="100"
-              cy="100"
-              r={R}
-              fill="none"
-              stroke={GOLD}
-              strokeWidth="10"
-              strokeLinecap="round"
-              strokeDasharray={`${inView ? C : 0} ${C}`}
-              style={{ transition: "stroke-dasharray 1600ms cubic-bezier(0.22,1,0.36,1)" }}
-            />
-          </svg>
-          <div className="absolute inset-0 flex flex-col items-center justify-center">
-            <div className="text-[28px] md:text-[44px] font-heading font-bold text-[#111111] leading-none tabular-nums" style={{ letterSpacing: "-0.03em" }}>
-              {inView ? <CountUp end={100} duration={1600} suffix="%" /> : "0%"}
-            </div>
-            <div className="mt-1.5 md:mt-2 text-[9px] md:text-[12px] text-[#666] uppercase tracking-[0.14em] md:tracking-[0.16em]">
-              Clientes ativos
-            </div>
+      <div className="relative px-6 py-14 md:px-20 md:py-24 lg:py-32 grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-center">
+        <div className="md:col-span-5">
+          <div
+            className="text-[10px] md:text-[11px] uppercase mb-5"
+            style={{ color: GOLD, letterSpacing: "0.32em" }}
+          >
+            § 01 — Carteira
           </div>
-        </div>
-
-        {/* Texto abaixo */}
-        <div className="mt-5 md:mt-8">
-          <div className="text-[9px] md:text-[10px] uppercase tracking-[0.22em] md:tracking-[0.24em] mb-2 md:mb-3" style={{ color: GOLD }}>
-            Carteira consolidada
-          </div>
-          <h3 className="text-[14px] md:text-[22px] font-heading text-[#111111] leading-[1.25]" style={{ letterSpacing: "-0.01em" }}>
-            Todos os clientes ativos e acompanhados pela equipe Drastikos.
+          <h3
+            className="font-heading text-white leading-[1.1]"
+            style={{ fontSize: "clamp(1.5rem, 3vw, 2.5rem)", letterSpacing: "-0.02em" }}
+          >
+            Nenhum cliente fica sem estratégia.
           </h3>
-          <p className="mt-2 md:mt-3 text-[11px] md:text-[14px] text-[#666] leading-relaxed max-w-lg mx-auto">
-            Nenhum cliente ativo é deixado sem estratégia. Cada operação é monitorada, otimizada e evoluída semanalmente.
+          <p
+            className="mt-6 md:mt-8 text-[13px] md:text-[15px] leading-[1.7] max-w-md"
+            style={{ color: "rgba(255,255,255,0.62)" }}
+          >
+            Todos os projetos são acompanhados semanalmente, com otimizações
+            constantes, indicadores de desempenho e evolução contínua.
           </p>
         </div>
-      </div>
-    </Card>
 
+        <div className="md:col-span-7 flex md:justify-end">
+          <div className="text-left md:text-right">
+            <div
+              className="font-heading text-white leading-none tabular-nums"
+              style={{
+                fontSize: "clamp(6rem, 16vw, 14rem)",
+                letterSpacing: "-0.06em",
+                fontWeight: 400,
+              }}
+            >
+              {inView ? <CountUp end={100} duration={2000} suffix="%" /> : "0%"}
+            </div>
+            <div
+              className="mt-4 md:mt-6 uppercase text-[10px] md:text-[12px]"
+              style={{ color: GOLD, letterSpacing: "0.32em" }}
+            >
+              Clientes Ativos
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   );
 }
 
-/* ---------- CARD 2 — Perfil dos clientes ---------- */
+/* ---------- PERFIL DOS CLIENTES ---------- */
 const perfil = [
-  { pct: 45, label: "Abrangente", desc: "Operações multi-serviço", color: GOLD },
-  { pct: 35, label: "Segmentado", desc: "Foco em um nicho vertical", color: "#111111" },
-  { pct: 20, label: "Boutique", desc: "Especializado · Ticket alto", color: "#D9C9A3" },
+  { pct: 45, label: "Empresas com operações multi-serviço" },
+  { pct: 35, label: "Negócios especializados" },
+  { pct: 20, label: "Empresas Premium" },
 ];
-function PerfilCard() {
+function PerfilBlock() {
   const { ref, inView } = useInView(0.25);
-  const R = 60;
+  const R = 70;
   const C = 2 * Math.PI * R;
   let offset = 0;
+  const shades = [GOLD, INK, "#D9D9D9"];
+
   return (
-    <Card className="p-3 md:p-10" delay={100}>
-      <CardHeader icon={Users} eyebrow="§ Perfil" title="Perfil dos clientes" />
-      <div ref={ref} className="flex flex-col md:grid md:grid-cols-[auto_1fr] items-center md:items-center gap-3 md:gap-8">
-        <div className="relative w-[70px] h-[70px] md:w-[160px] md:h-[160px] flex-none">
-          <svg viewBox="0 0 160 160" className="w-full h-full -rotate-90">
-            <circle cx="80" cy="80" r={R} fill="none" stroke="#F2F2F2" strokeWidth="12" />
-            {perfil.map((p, i) => {
-              const len = (p.pct / 100) * C;
-              const el = (
-                <circle
-                  key={i}
-                  cx="80"
-                  cy="80"
-                  r={R}
-                  fill="none"
-                  stroke={p.color}
-                  strokeWidth="12"
-                  strokeDasharray={`${inView ? len : 0} ${C}`}
-                  strokeDashoffset={-offset}
-                  style={{ transition: `stroke-dasharray 1400ms cubic-bezier(0.22,1,0.36,1) ${i * 200}ms` }}
-                />
-              );
-              offset += len;
-              return el;
-            })}
-          </svg>
-        </div>
-        <ul className="space-y-1.5 md:space-y-4 min-w-0 w-full">
-          {perfil.map((p, i) => (
-            <li key={i} className="flex items-baseline gap-1.5 md:gap-3">
-              <span className="w-1 h-1 md:w-1.5 md:h-1.5 rounded-full flex-none translate-y-[-2px]" style={{ background: p.color }} />
-              <div className="flex-1 min-w-0">
-                <div className="flex items-baseline gap-1 md:gap-2 flex-wrap">
-                  <span className="text-[12px] md:text-[24px] font-heading font-bold text-[#111111] tabular-nums" style={{ letterSpacing: "-0.02em" }}>
+    <Reveal className="col-span-12 md:col-span-7" delay={100}>
+      <div ref={ref} className="px-2 md:px-4 py-10 md:py-16">
+        <Kicker>§ 02 — Perfil</Kicker>
+        <h3
+          className="font-heading text-[#111111] leading-[1.15]"
+          style={{ fontSize: "clamp(1.4rem, 2.4vw, 2rem)", letterSpacing: "-0.02em" }}
+        >
+          Quem confia na Drastikos.
+        </h3>
+
+        <div className="mt-10 md:mt-14 grid grid-cols-1 md:grid-cols-[auto_1fr] gap-10 md:gap-16 items-center">
+          <div className="relative w-[180px] h-[180px] md:w-[220px] md:h-[220px] mx-auto md:mx-0">
+            <svg viewBox="0 0 200 200" className="w-full h-full -rotate-90">
+              <circle cx="100" cy="100" r={R} fill="none" stroke="#F4F4F4" strokeWidth="2" />
+              {perfil.map((p, i) => {
+                const len = (p.pct / 100) * C;
+                const el = (
+                  <circle
+                    key={i}
+                    cx="100"
+                    cy="100"
+                    r={R}
+                    fill="none"
+                    stroke={shades[i]}
+                    strokeWidth="2"
+                    strokeDasharray={`${inView ? len : 0} ${C}`}
+                    strokeDashoffset={-offset}
+                    style={{
+                      transition: `stroke-dasharray 1600ms cubic-bezier(0.22,1,0.36,1) ${i * 260}ms`,
+                    }}
+                  />
+                );
+                offset += len;
+                return el;
+              })}
+            </svg>
+          </div>
+
+          <ul className="space-y-6 md:space-y-8">
+            {perfil.map((p, i) => (
+              <li key={i}>
+                <div className="flex items-baseline gap-4">
+                  <span
+                    className="font-heading tabular-nums text-[#111111]"
+                    style={{
+                      fontSize: "clamp(2rem, 3.5vw, 3rem)",
+                      letterSpacing: "-0.03em",
+                      fontWeight: 400,
+                    }}
+                  >
                     {inView ? <CountUp end={p.pct} duration={1400} suffix="%" /> : "0%"}
                   </span>
-                  <span className="text-[9px] md:text-[15px] text-[#111111] font-medium">{p.label}</span>
+                  <span
+                    className="h-px flex-1"
+                    style={{ background: HAIRLINE }}
+                  />
                 </div>
-                <div className="text-[8px] md:text-[13px] text-[#888] mt-0.5 leading-snug">{p.desc}</div>
-              </div>
-            </li>
-          ))}
-        </ul>
+                <div
+                  className="mt-2 text-[13px] md:text-[14px]"
+                  style={{ color: MUTED, letterSpacing: "0.01em" }}
+                >
+                  {p.label}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
-    </Card>
+    </Reveal>
   );
 }
 
-/* ---------- CARD 3 — Performance Gerenciada ---------- */
-function PerformanceCard() {
+/* ---------- EFICIÊNCIA ESTRATÉGICA ---------- */
+function EficienciaBlock() {
+  const { ref, inView } = useInView(0.3);
+  const bars = [40, 62, 78, 92, 58, 70];
+  return (
+    <Reveal className="col-span-12 md:col-span-5" delay={200}>
+      <div
+        ref={ref}
+        className="px-6 md:px-10 py-10 md:py-16 h-full"
+        style={{ background: "#FAFAFA", borderRadius: 4 }}
+      >
+        <Kicker>§ 03 — Eficiência</Kicker>
+        <div
+          className="font-heading text-[#111111] leading-none tabular-nums"
+          style={{
+            fontSize: "clamp(3.5rem, 7vw, 6rem)",
+            letterSpacing: "-0.05em",
+            fontWeight: 400,
+          }}
+        >
+          +R$ 3,6 <span style={{ color: GOLD }}>Mi</span>
+        </div>
+        <p
+          className="mt-6 text-[13px] md:text-[15px] leading-[1.7] max-w-sm"
+          style={{ color: MUTED }}
+        >
+          Economizados através de estratégia, otimização e inteligência operacional.
+        </p>
+
+        <div className="mt-10 md:mt-14 flex items-end gap-3 md:gap-4 h-20 md:h-24">
+          {bars.map((h, i) => (
+            <div
+              key={i}
+              className="flex-1"
+              style={{
+                height: inView ? `${h}%` : "0%",
+                background: i === 3 ? GOLD : "#E2E2E2",
+                transition: `height 1200ms cubic-bezier(0.22,1,0.36,1) ${i * 120}ms`,
+              }}
+            />
+          ))}
+        </div>
+      </div>
+    </Reveal>
+  );
+}
+
+/* ---------- PERFORMANCE GERENCIADA ---------- */
+function PerformanceBlock() {
   const { ref, inView } = useInView(0.25);
   const items = [
-    { big: "+R$ 7 Mi", label: "Gerenciados em ADS" },
-    { big: "+200 mil", label: "Campanhas criadas, otimizadas ou acompanhadas" },
-    { big: "+R$ 2 Mi", label: "Retorno gerado aos clientes" },
+    { big: "+R$ 7 Mi", label: "Gerenciados em mídia paga" },
+    { big: "200 Mil", label: "Campanhas analisadas" },
+    { big: "R$ 2 Mi", label: "Retorno gerado" },
   ];
   return (
-    <Card className="p-3 md:p-10" delay={200}>
-      <CardHeader icon={TrendingUp} eyebrow="§ Performance" title="Performance Gerenciada" />
-      <div ref={ref}>
-        <svg viewBox="0 0 400 100" className="w-full h-16 md:h-24 mb-5 md:mb-8">
-          <defs>
-            <linearGradient id="perfFill" x1="0" x2="0" y1="0" y2="1">
-              <stop offset="0" stopColor={GOLD} stopOpacity="0.2" />
-              <stop offset="1" stopColor={GOLD} stopOpacity="0" />
-            </linearGradient>
-          </defs>
-          <path
-            d="M0,80 C60,70 100,72 150,55 C200,40 240,45 290,30 C340,18 370,15 400,10 L400,100 L0,100 Z"
-            fill="url(#perfFill)"
-            style={{ opacity: inView ? 1 : 0, transition: "opacity 1200ms ease-out 500ms" }}
-          />
-          <path
-            d="M0,80 C60,70 100,72 150,55 C200,40 240,45 290,30 C340,18 370,15 400,10"
-            fill="none"
-            stroke={GOLD}
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeDasharray="600"
-            strokeDashoffset={inView ? 0 : 600}
-            style={{ transition: "stroke-dashoffset 1800ms ease-out" }}
-          />
-          {[0, 150, 290, 400].map((x, i) => (
-            <circle
-              key={i}
-              cx={x}
-              cy={[80, 55, 30, 10][i]}
-              r="3"
-              fill="#fff"
-              stroke={GOLD}
-              strokeWidth="1.5"
-              style={{
-                opacity: inView ? 1 : 0,
-                transition: `opacity 400ms ease-out ${1200 + i * 150}ms`,
-              }}
-            />
-          ))}
-        </svg>
-        <div className="grid grid-cols-3 gap-1.5 md:gap-4">
-          {items.map((it, i) => (
-            <div key={i} className="border-t pt-1.5 md:pt-4 min-w-0" style={{ borderColor: BORDER }}>
-              <div className="text-[10px] md:text-[26px] font-heading font-bold text-[#111111] leading-tight whitespace-nowrap" style={{ letterSpacing: "-0.02em" }}>
-                {it.big}
+    <Reveal className="col-span-12" delay={100}>
+      <div ref={ref} className="px-2 md:px-4 py-10 md:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-end">
+          <div className="md:col-span-4">
+            <Kicker>§ 04 — Performance</Kicker>
+            <h3
+              className="font-heading text-[#111111] leading-[1.15]"
+              style={{ fontSize: "clamp(1.4rem, 2.4vw, 2rem)", letterSpacing: "-0.02em" }}
+            >
+              Performance gerenciada.
+            </h3>
+            <p
+              className="mt-6 text-[13px] md:text-[14px] leading-[1.7] max-w-sm"
+              style={{ color: MUTED }}
+            >
+              Cada número representa decisões orientadas por dados.
+            </p>
+          </div>
+
+          <div className="md:col-span-8">
+            <svg viewBox="0 0 600 140" className="w-full h-24 md:h-32">
+              {/* baseline */}
+              <line x1="0" y1="120" x2="600" y2="120" stroke={HAIRLINE} strokeWidth="1" />
+              {/* horizontal grid */}
+              {[30, 60, 90].map((y) => (
+                <line
+                  key={y}
+                  x1="0"
+                  y1={y}
+                  x2="600"
+                  y2={y}
+                  stroke={HAIRLINE}
+                  strokeDasharray="2 4"
+                  strokeWidth="1"
+                />
+              ))}
+              {/* line */}
+              <path
+                d="M0,105 C90,95 150,90 220,72 C290,55 340,60 410,42 C480,26 530,20 600,12"
+                fill="none"
+                stroke={INK}
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeDasharray="900"
+                strokeDashoffset={inView ? 0 : 900}
+                style={{ transition: "stroke-dashoffset 2200ms ease-out 200ms" }}
+              />
+              {/* end dot */}
+              <circle
+                cx="600"
+                cy="12"
+                r="3"
+                fill={GOLD}
+                style={{
+                  opacity: inView ? 1 : 0,
+                  transition: "opacity 400ms ease-out 2200ms",
+                }}
+              />
+            </svg>
+          </div>
+        </div>
+
+        <div className="mt-12 md:mt-16">
+          <Rule />
+          <div className="grid grid-cols-1 md:grid-cols-3">
+            {items.map((it, i) => (
+              <div
+                key={i}
+                className="py-8 md:py-12 md:px-10"
+                style={{
+                  borderLeft:
+                    i > 0 ? `1px solid ${HAIRLINE}` : "none",
+                  borderTop:
+                    i > 0 ? `1px solid ${HAIRLINE}` : "none",
+                }}
+              >
+                <div
+                  className="font-heading text-[#111111] leading-none tabular-nums"
+                  style={{
+                    fontSize: "clamp(2.5rem, 5vw, 4rem)",
+                    letterSpacing: "-0.04em",
+                    fontWeight: 400,
+                  }}
+                >
+                  {it.big}
+                </div>
+                <div
+                  className="mt-4 text-[12px] md:text-[13px] uppercase"
+                  style={{ color: MUTED, letterSpacing: "0.16em" }}
+                >
+                  {it.label}
+                </div>
               </div>
-              <div className="text-[8px] md:text-[13px] text-[#666] mt-0.5 md:mt-1 leading-snug">{it.label}</div>
-            </div>
-          ))}
+            ))}
+          </div>
+          <Rule />
         </div>
       </div>
-    </Card>
+    </Reveal>
   );
 }
 
-/* ---------- CARD 4 — Eficiência Estratégica ---------- */
-function EficienciaCard() {
+/* ---------- RETORNO MÉDIO ---------- */
+function RetornoBlock() {
   const { ref, inView } = useInView(0.3);
   return (
-    <Card className="p-3 md:p-10 col-span-2" delay={300}>
-      <CardHeader icon={Coins} eyebrow="§ Eficiência" title="Eficiência Estratégica" />
-      <div ref={ref} className="grid grid-cols-[1.2fr_1fr] gap-4 md:gap-8 items-center">
-        <div className="min-w-0">
-          <div className="text-[24px] md:text-[52px] lg:text-[60px] font-heading font-bold text-[#111111] leading-none whitespace-nowrap" style={{ letterSpacing: "-0.03em" }}>
-            +R$ 3,6 <span style={{ color: GOLD }}>Mi</span>
-          </div>
-          <div className="mt-2 md:mt-3 text-[11px] md:text-[15px] text-[#666] max-w-md leading-relaxed">
-            Economizados através de estratégia, otimização e realocação inteligente de investimento.
-          </div>
+    <Reveal className="col-span-12" delay={100}>
+      <div
+        ref={ref}
+        className="px-6 md:px-16 py-14 md:py-24 grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-center"
+      >
+        <div className="md:col-span-5">
+          <Kicker>§ 05 — Retorno</Kicker>
+          <h3
+            className="font-heading text-[#111111] leading-[1.15]"
+            style={{ fontSize: "clamp(1.4rem, 2.4vw, 2rem)", letterSpacing: "-0.02em" }}
+          >
+            ROI médio observado.
+          </h3>
+          <p
+            className="mt-6 text-[13px] md:text-[15px] leading-[1.7] max-w-md"
+            style={{ color: MUTED }}
+          >
+            Resultados variam conforme cada segmento, mas nossa metodologia
+            busca maximizar o potencial de cada operação.
+          </p>
         </div>
-        {/* Ilustração moedas empilhadas */}
-        <div className="relative h-[90px] md:h-[140px] flex items-end justify-center gap-1.5 md:gap-3">
-          {[70, 100, 130, 90].map((h, i) => (
-            <div
-              key={i}
-              className="w-6 md:w-10 rounded-t-md"
+
+        <div className="md:col-span-7">
+          <div className="flex items-baseline gap-6 md:gap-10 justify-start md:justify-end flex-wrap">
+            <span
+              className="font-heading tabular-nums leading-none"
               style={{
-                height: inView ? `${(h / 130) * 100}%` : 0,
-                background: i % 2 === 0
-                  ? "linear-gradient(180deg, #F4E7C7 0%, #C6A86A 100%)"
-                  : "linear-gradient(180deg, #FAFAFA 0%, #E5E5E5 100%)",
-                border: `1px solid ${BORDER}`,
-                boxShadow: "0 4px 10px -6px rgba(17,17,17,0.15)",
-                transition: `height 1200ms cubic-bezier(0.22,1,0.36,1) ${i * 150}ms`,
+                fontSize: "clamp(3rem, 6vw, 5rem)",
+                color: "#BFBFBF",
+                letterSpacing: "-0.04em",
+                fontWeight: 400,
               }}
-            />
-          ))}
-        </div>
-      </div>
-    </Card>
-  );
-}
-
-/* ---------- CARD 5 — Retorno Médio ---------- */
-function RetornoCard() {
-  const { ref, inView } = useInView(0.3);
-  return (
-    <Card className="p-3 md:p-10" delay={400}>
-      <CardHeader icon={BarChart3} eyebrow="§ Retorno" title="Retorno Médio" />
-      <div ref={ref}>
-        <div className="flex items-baseline gap-2 md:gap-3">
-          <span className="text-[18px] md:text-[28px] font-heading text-[#999] tabular-nums">
-            {inView ? <CountUp end={30} duration={1200} suffix="%" /> : "0%"}
-          </span>
-          <span className="text-[#C6A86A]">→</span>
-          <span className="text-[30px] md:text-[48px] font-heading font-bold text-[#111111] tabular-nums" style={{ letterSpacing: "-0.03em" }}>
-            {inView ? <CountUp end={75} duration={1600} suffix="%" /> : "0%"}
-          </span>
-        </div>
-        <div className="text-[11px] md:text-[13px] text-[#666] mt-1">Retorno médio observado</div>
-        <div className="mt-4 md:mt-6 flex items-end gap-1.5 md:gap-2 h-12 md:h-16">
-          {[30, 42, 55, 60, 68, 75].map((v, i) => (
-            <div
-              key={i}
-              className="flex-1 rounded-t-sm"
+            >
+              {inView ? <CountUp end={30} duration={1200} suffix="%" /> : "0%"}
+            </span>
+            <span
+              style={{ color: GOLD }}
+              className="text-2xl md:text-3xl"
+            >
+              ⟶
+            </span>
+            <span
+              className="font-heading tabular-nums leading-none text-[#111111]"
               style={{
-                height: inView ? `${v}%` : "0%",
-                background: i === 5 ? GOLD : "#E8E8E8",
-                transition: `height 900ms cubic-bezier(0.22,1,0.36,1) ${i * 100}ms`,
+                fontSize: "clamp(5rem, 11vw, 9rem)",
+                letterSpacing: "-0.05em",
+                fontWeight: 400,
               }}
-            />
-          ))}
-        </div>
-      </div>
-    </Card>
-  );
-}
-
-/* ---------- CARD 6 — Impacto no faturamento ---------- */
-function FaturamentoCard() {
-  const { ref, inView } = useInView(0.3);
-  // velocímetro semicírculo
-  const R = 70;
-  const C = Math.PI * R;
-  const pct = 0.85;
-  return (
-    <Card className="p-3 md:p-10" delay={500}>
-      <CardHeader icon={Gauge} eyebrow="§ Faturamento" title="Impacto no faturamento" />
-      <div ref={ref}>
-        <div className="relative mx-auto w-[150px] md:w-[200px] h-[85px] md:h-[110px]">
-          <svg viewBox="0 0 200 110" className="w-full h-full">
-            <path
-              d={`M 20 100 A ${R} ${R} 0 0 1 180 100`}
-              fill="none"
-              stroke="#F2F2F2"
-              strokeWidth="10"
-              strokeLinecap="round"
-            />
-            <path
-              d={`M 20 100 A ${R} ${R} 0 0 1 180 100`}
-              fill="none"
-              stroke={GOLD}
-              strokeWidth="10"
-              strokeLinecap="round"
-              strokeDasharray={C}
-              strokeDashoffset={inView ? C * (1 - pct) : C}
-              style={{ transition: "stroke-dashoffset 1600ms cubic-bezier(0.22,1,0.36,1)" }}
-            />
-          </svg>
-          <div className="absolute inset-x-0 bottom-0 text-center">
-            <div className="text-[9px] md:text-[11px] text-[#888] uppercase tracking-[0.16em] md:tracking-[0.18em]">Aumento potencial</div>
+            >
+              {inView ? <CountUp end={75} duration={1800} suffix="%" /> : "0%"}
+            </span>
           </div>
         </div>
-        <div className="mt-3 md:mt-4 flex items-baseline justify-center gap-2 md:gap-3">
-          <span className="text-[14px] md:text-[20px] font-heading text-[#999]">+R$ 5k</span>
-          <span style={{ color: GOLD }}>→</span>
-          <span className="text-[22px] md:text-[32px] font-heading font-bold text-[#111111]" style={{ letterSpacing: "-0.02em" }}>
-            R$ 25k
-          </span>
-        </div>
-        <div className="text-center text-[11px] md:text-[13px] text-[#666] mt-1.5 md:mt-2">
-          Aumento potencial do faturamento mensal
-        </div>
       </div>
-    </Card>
+    </Reveal>
   );
 }
 
 /* ---------- Seção principal ---------- */
 export default function NumerosResultadosSection() {
   return (
-    <section className="relative py-10 md:py-28 bg-white">
-      <div className="container mx-auto px-3 sm:px-6">
-        {/* Header */}
-        <div className="max-w-3xl mb-6 md:mb-20">
-          <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-5">
-            <div className="h-px w-5 md:w-10" style={{ background: GOLD }} />
-            <span className="text-[8px] md:text-[11px] uppercase tracking-[0.2em] md:tracking-[0.28em]" style={{ color: GOLD }}>
-              Performance Report · 2026
-            </span>
+    <section className="relative bg-white py-20 md:py-40">
+      <div className="container mx-auto px-6 md:px-10 max-w-[1240px]">
+        {/* Editorial header */}
+        <Reveal>
+          <div className="max-w-3xl mb-16 md:mb-28">
+            <div className="flex items-center gap-4 mb-8">
+              <div className="h-px w-10" style={{ background: GOLD }} />
+              <span
+                className="text-[10px] md:text-[11px] uppercase"
+                style={{ color: GOLD, letterSpacing: "0.34em" }}
+              >
+                Performance Report · 2026
+              </span>
+            </div>
+            <h2
+              className="font-heading text-[#111111]"
+              style={{
+                fontSize: "clamp(2.25rem, 6vw, 5rem)",
+                letterSpacing: "-0.035em",
+                lineHeight: 1.02,
+                fontWeight: 400,
+              }}
+            >
+              Resultados construídos.
+              <br />
+              <span style={{ color: MUTED }}>Não prometidos.</span>
+            </h2>
+            <p
+              className="mt-8 md:mt-10 text-[14px] md:text-[16px] leading-[1.75] max-w-xl"
+              style={{ color: MUTED }}
+            >
+              Enquanto muitas agências vendem expectativas, nós acompanhamos
+              métricas, processos e crescimento real. Cada projeto é
+              monitorado continuamente para gerar previsibilidade,
+              eficiência e retorno mensurável.
+            </p>
           </div>
-          <h2
-            className="font-heading text-[#111111] leading-[1.05]"
-            style={{ fontSize: "clamp(1.25rem, 5.5vw, 4rem)", letterSpacing: "-0.03em" }}
-          >
-            Resultados em <span style={{ color: GOLD }}>Números</span>
-          </h2>
-          <p className="mt-2 md:mt-5 text-[11px] md:text-[18px] text-[#666] max-w-xl leading-relaxed">
-            Estratégia não é promessa. É construção, acompanhamento e resultado mensurável.
-          </p>
+        </Reveal>
+
+        {/* Editorial composition */}
+        <div className="grid grid-cols-12 gap-6 md:gap-10">
+          <HeroBlock />
+          <PerfilBlock />
+          <EficienciaBlock />
         </div>
 
-        {/* Grid assimétrico dashboard - mesma estrutura em mobile */}
-        <div className="grid grid-cols-2 lg:grid-cols-3 gap-2 md:gap-6">
-          <HeroCard />
-          <PerfilCard />
-          <PerformanceCard />
-          <EficienciaCard />
-          <RetornoCard />
-          <FaturamentoCard />
+        <div className="my-14 md:my-24">
+          <Rule />
         </div>
+
+        <PerformanceBlock />
+
+        <div className="my-8 md:my-16">
+          <Rule />
+        </div>
+
+        <RetornoBlock />
       </div>
     </section>
   );
