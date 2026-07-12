@@ -164,6 +164,16 @@ const Mei = () => {
               Sua empresa não precisa parecer pequena
               <span className="block italic mt-2" style={{ color: C.tealDark }}>só porque começou como MEI.</span>
             </h1>
+
+            <div className="mt-5 inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-[#1b1713] border border-[#C6A86A]/40 shadow-md">
+              <span className="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-white/80 font-medium">
+                Marketing especialista para
+              </span>
+              <span className="w-px h-3 bg-[#C6A86A]/60" aria-hidden />
+              <span className="text-[13px] sm:text-sm font-bold text-[#C6A86A]">
+                MEIs
+              </span>
+            </div>
             <p className="mt-6 text-base sm:text-lg leading-relaxed max-w-xl" style={{ color: C.mute }}>
               A Drastikos ajuda microempreendedores a transformarem serviços simples em marcas fortes, organizadas e lucrativas — com marketing, automação e gestão de verdade.
             </p>
