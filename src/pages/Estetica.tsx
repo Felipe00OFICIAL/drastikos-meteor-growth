@@ -53,6 +53,7 @@ const Estetica = () => {
 
       {/* ===== HERO ===== */}
       <NicheHero
+        specialty="Estética"
         phrase={<>Sua clínica não precisa de mais seguidores. Precisa de pacientes <span className="text-gold-stripe">dispostos a pagar por transformação.</span></>}
         ctaMessage="Olá! Atuo com estética e quero atrair mais pacientes premium com a Drastikos."
       />

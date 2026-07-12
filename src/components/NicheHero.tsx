@@ -15,12 +15,14 @@ const stats = [
 
 interface NicheHeroProps {
   phrase: ReactNode;
+  specialty?: string;
   ctaLabel?: string;
   ctaMessage?: string;
 }
 
 const NicheHero = ({
   phrase,
+  specialty,
   ctaLabel = "Quero transformar meu negócio",
   ctaMessage = "Olá! Quero transformar meu negócio com a Drastikos.",
 }: NicheHeroProps) => {
@@ -60,11 +62,24 @@ const NicheHero = ({
             </video>
           </div>
 
-          <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-6 lg:gap-8">
+          <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-5 lg:gap-7">
             <h1 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-normal text-black leading-tight max-w-md text-center lg:text-left">
               Drastikos — Agência de Marketing Digital
             </h1>
-            <h3 className="font-heading text-base sm:text-lg lg:text-xl font-normal text-black/80 leading-snug max-w-md text-center lg:text-left -mt-2">
+
+            {specialty && (
+              <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-black border border-[#C6A86A]/40 shadow-md -mt-1">
+                <span className="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-white/80 font-medium">
+                  Marketing especialista para
+                </span>
+                <span className="w-px h-3 bg-[#C6A86A]/60" aria-hidden />
+                <span className="text-[13px] sm:text-sm font-bold text-[#C6A86A]">
+                  {specialty}
+                </span>
+              </div>
+            )}
+
+            <h3 className="font-heading text-base sm:text-lg lg:text-xl font-normal text-black/80 leading-snug max-w-md text-center lg:text-left -mt-1">
               {phrase}
             </h3>
 

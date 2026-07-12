@@ -53,6 +53,7 @@ const Arquitetos = () => {
 
       {/* ===== HERO ===== */}
       <NicheHero
+        specialty="Arquitetos"
         phrase={<>Seu escritório não precisa de mais seguidores. Precisa de clientes <span className="text-gold-stripe">que valorizem projeto autoral.</span></>}
         ctaMessage="Olá! Sou arquiteto(a) e quero atrair clientes de alto padrão com a Drastikos."
       />
