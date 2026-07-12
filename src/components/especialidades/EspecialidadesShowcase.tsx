@@ -68,9 +68,18 @@ const EspecialidadesShowcase = ({ theme, intro, items }: Props) => {
   const prev = () => change(active - 1);
   const next = () => change(active + 1);
 
+  const didMountRef = useRef(false);
   useEffect(() => {
-    const el = menuRef.current?.querySelector<HTMLElement>(`[data-idx="${active}"]`);
-    el?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+    if (!didMountRef.current) {
+      didMountRef.current = true;
+      return;
+    }
+    const container = menuRef.current;
+    const el = container?.querySelector<HTMLElement>(`[data-idx="${active}"]`);
+    if (!container || !el) return;
+    // Scroll only the horizontal menu container, never the page.
+    const offset = el.offsetLeft - container.offsetLeft - (container.clientWidth - el.clientWidth) / 2;
+    container.scrollTo({ left: offset, behavior: "smooth" });
   }, [active]);
 
   const item = items[active];
