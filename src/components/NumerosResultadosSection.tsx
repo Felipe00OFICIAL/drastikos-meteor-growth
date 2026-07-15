@@ -82,7 +82,7 @@ function HeroBlock() {
     <div
       ref={ref}
       className="relative overflow-hidden col-span-12"
-      style={{ background: INK, borderRadius: 4 }}
+      style={{ background: INK }}
     >
       <div
         className="absolute inset-0 pointer-events-none opacity-[0.06]"
@@ -255,7 +255,7 @@ function EficienciaBlock() {
       <div
         ref={ref}
         className="relative overflow-hidden px-6 md:px-10 py-10 md:py-16 h-full"
-        style={{ background: INK, borderRadius: 4 }}
+        style={{ background: INK }}
       >
         <Kicker>§ 03 — Eficiência</Kicker>
         <div
@@ -320,7 +320,7 @@ function PerformanceBlock() {
       <div
         ref={ref}
         className="relative overflow-hidden px-6 md:px-16 py-14 md:py-20"
-        style={{ background: INK, borderRadius: 4 }}
+        style={{ background: INK }}
       >
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-end">
           <div className="md:col-span-5">
@@ -443,9 +443,9 @@ function RetornoBlock() {
     <Reveal className="col-span-12" delay={100}>
       <div
         ref={ref}
-        className="px-6 md:px-16 py-14 md:py-24 grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-center"
+        className="px-6 md:px-16 pb-14 md:pb-24 pt-0 grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-center"
       >
-        <div className="md:col-span-5">
+        <div className="md:col-span-5 pt-14 md:pt-24">
           <Kicker>§ 05 — Retorno</Kicker>
           <h3
             className="font-heading text-[#111111] leading-[1.15]"
@@ -462,7 +462,7 @@ function RetornoBlock() {
           </p>
         </div>
 
-        <div className="md:col-span-7">
+        <div className="md:col-span-7 pt-14 md:pt-24">
           <div className="flex items-center gap-4 md:gap-6 justify-start md:justify-end flex-wrap">
             {/* Círculo cinza — inicial */}
             <div
@@ -599,21 +599,13 @@ export default function NumerosResultadosSection() {
         </Reveal>
 
         {/* Editorial composition */}
-        <div className="grid grid-cols-12 gap-6 md:gap-10">
+        <div className="grid grid-cols-12 gap-0">
           <HeroBlock />
           <PerfilBlock />
           <EficienciaBlock />
         </div>
 
-        <div className="my-14 md:my-24">
-          <Rule />
-        </div>
-
         <PerformanceBlock />
-
-        <div className="my-8 md:my-16">
-          <Rule />
-        </div>
 
         <RetornoBlock />
       </div>
