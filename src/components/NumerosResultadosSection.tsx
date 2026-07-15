@@ -250,19 +250,18 @@ function PerfilBlock() {
 /* ---------- EFICIÊNCIA ESTRATÉGICA ---------- */
 function EficienciaBlock() {
   const { ref, inView } = useInView(0.3);
-  const bars = [40, 62, 78, 92, 58, 70];
   return (
     <Reveal className="col-span-12 md:col-span-5" delay={200}>
       <div
         ref={ref}
-        className="px-6 md:px-10 py-10 md:py-16 h-full"
-        style={{ background: "#FAFAFA", borderRadius: 4 }}
+        className="relative overflow-hidden px-6 md:px-10 py-10 md:py-16 h-full"
+        style={{ background: INK, borderRadius: 4 }}
       >
         <Kicker>§ 03 — Eficiência</Kicker>
         <div
-          className="font-heading text-[#111111] leading-none tabular-nums"
+          className="font-heading text-white leading-none tabular-nums"
           style={{
-            fontSize: "clamp(3.5rem, 7vw, 6rem)",
+            fontSize: "clamp(3rem, 6vw, 5rem)",
             letterSpacing: "-0.05em",
             fontWeight: 400,
           }}
@@ -271,23 +270,28 @@ function EficienciaBlock() {
         </div>
         <p
           className="mt-6 text-[13px] md:text-[15px] leading-[1.7] max-w-sm"
-          style={{ color: MUTED }}
+          style={{ color: "rgba(255,255,255,0.62)" }}
         >
           Economizados através de estratégia, otimização e inteligência operacional.
         </p>
 
-        <div className="mt-10 md:mt-14 flex items-end gap-3 md:gap-4 h-20 md:h-24">
-          {bars.map((h, i) => (
-            <div
-              key={i}
-              className="flex-1"
-              style={{
-                height: inView ? `${h}%` : "0%",
-                background: i === 3 ? GOLD : "#E2E2E2",
-                transition: `height 1200ms cubic-bezier(0.22,1,0.36,1) ${i * 120}ms`,
-              }}
-            />
-          ))}
+        <div
+          className="mt-10 md:mt-14 relative w-full overflow-hidden rounded-sm"
+          style={{
+            aspectRatio: "16 / 10",
+            opacity: inView ? 1 : 0,
+            transform: inView ? "translateY(0)" : "translateY(16px)",
+            transition: "opacity 1200ms ease-out 300ms, transform 1200ms cubic-bezier(0.22,1,0.36,1) 300ms",
+          }}
+        >
+          <img
+            src={goldenBars}
+            alt="Barras douradas representando eficiência"
+            loading="lazy"
+            width={1024}
+            height={1024}
+            className="w-full h-full object-cover"
+          />
         </div>
       </div>
     </Reveal>
