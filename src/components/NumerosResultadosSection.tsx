@@ -302,35 +302,45 @@ function EficienciaBlock() {
 function PerformanceBlock() {
   const { ref, inView } = useInView(0.25);
   const items = [
-    { big: "+R$ 7 Milhões", label: "Gerenciados em mídia paga" },
-    { big: "200 Mil", label: "Campanhas analisadas" },
-    { big: "R$ 2 Milhões", label: "Retorno gerado" },
+    { big: "+R$ 7 Milhões", label: "Gerenciados em mídia paga", Icon: Megaphone },
+    { big: "200 Mil", label: "Campanhas analisadas", Icon: Target },
+    { big: "R$ 2 Milhões", label: "Retorno gerado", Icon: TrendingUp },
+  ];
+  // dots along the line path
+  const dots = [
+    { cx: 60, cy: 100 },
+    { cx: 160, cy: 88 },
+    { cx: 260, cy: 66 },
+    { cx: 360, cy: 52 },
+    { cx: 460, cy: 34 },
+    { cx: 560, cy: 18 },
   ];
   return (
     <Reveal className="col-span-12" delay={100}>
-      <div ref={ref} className="px-2 md:px-4 py-10 md:py-16">
+      <div
+        ref={ref}
+        className="relative overflow-hidden px-6 md:px-16 py-14 md:py-20"
+        style={{ background: INK, borderRadius: 4 }}
+      >
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-end">
-          <div className="md:col-span-4">
-            <Kicker>§ 04 — Performance</Kicker>
+          <div className="md:col-span-5">
+            <div
+              className="text-[10px] md:text-[11px] uppercase mb-4 md:mb-6"
+              style={{ color: GOLD, letterSpacing: "0.28em", fontWeight: 500 }}
+            >
+              § 04 — Performance
+            </div>
             <h3
-              className="font-heading text-[#111111] leading-[1.15]"
-              style={{ fontSize: "clamp(1.4rem, 2.4vw, 2rem)", letterSpacing: "-0.02em" }}
+              className="font-heading text-white leading-[1.15]"
+              style={{ fontSize: "clamp(1.6rem, 2.8vw, 2.4rem)", letterSpacing: "-0.02em" }}
             >
-              Performance gerenciada.
+              Performance que se vê nos números.
             </h3>
-            <p
-              className="mt-6 text-[13px] md:text-[14px] leading-[1.7] max-w-sm"
-              style={{ color: MUTED }}
-            >
-              Cada número representa decisões orientadas por dados.
-            </p>
           </div>
 
-          <div className="md:col-span-8">
-            <svg viewBox="0 0 600 140" className="w-full h-24 md:h-32">
-              {/* baseline */}
-              <line x1="0" y1="120" x2="600" y2="120" stroke={HAIRLINE} strokeWidth="1" />
-              {/* horizontal grid */}
+          <div className="md:col-span-7">
+            <svg viewBox="0 0 600 140" className="w-full h-28 md:h-36">
+              <line x1="0" y1="120" x2="600" y2="120" stroke="rgba(255,255,255,0.08)" strokeWidth="1" />
               {[30, 60, 90].map((y) => (
                 <line
                   key={y}
@@ -338,71 +348,88 @@ function PerformanceBlock() {
                   y1={y}
                   x2="600"
                   y2={y}
-                  stroke={HAIRLINE}
+                  stroke="rgba(255,255,255,0.06)"
                   strokeDasharray="2 4"
                   strokeWidth="1"
                 />
               ))}
-              {/* line */}
               <path
-                d="M0,105 C90,95 150,90 220,72 C290,55 340,60 410,42 C480,26 530,20 600,12"
+                d="M0,110 C90,100 150,92 220,78 C290,60 340,58 410,42 C480,26 530,20 600,10"
                 fill="none"
-                stroke={INK}
+                stroke={GOLD}
                 strokeWidth="1.5"
                 strokeLinecap="round"
                 strokeDasharray="900"
                 strokeDashoffset={inView ? 0 : 900}
                 style={{ transition: "stroke-dashoffset 2200ms ease-out 200ms" }}
               />
-              {/* end dot */}
-              <circle
-                cx="600"
-                cy="12"
-                r="3"
-                fill={GOLD}
-                style={{
-                  opacity: inView ? 1 : 0,
-                  transition: "opacity 400ms ease-out 2200ms",
-                }}
-              />
+              {dots.map((d, i) => (
+                <circle
+                  key={i}
+                  cx={d.cx}
+                  cy={d.cy}
+                  r="4"
+                  fill={INK}
+                  stroke={GOLD}
+                  strokeWidth="1.5"
+                  style={{
+                    opacity: inView ? 1 : 0,
+                    transition: `opacity 400ms ease-out ${800 + i * 220}ms`,
+                  }}
+                />
+              ))}
             </svg>
           </div>
         </div>
 
         <div className="mt-12 md:mt-16">
-          <Rule />
-          <div className="grid grid-cols-1 md:grid-cols-3">
-            {items.map((it, i) => (
-              <div
-                key={i}
-                className="py-8 md:py-12 md:px-10"
-                style={{
-                  borderLeft:
-                    i > 0 ? `1px solid ${HAIRLINE}` : "none",
-                  borderTop:
-                    i > 0 ? `1px solid ${HAIRLINE}` : "none",
-                }}
-              >
+          <div
+            className="grid grid-cols-1 md:grid-cols-3"
+            style={{ borderTop: "1px solid rgba(255,255,255,0.08)" }}
+          >
+            {items.map((it, i) => {
+              const Icon = it.Icon;
+              return (
                 <div
-                  className="font-heading text-[#111111] leading-none tabular-nums"
+                  key={i}
+                  className="py-10 md:py-14 md:px-10 flex flex-col items-center text-center"
                   style={{
-                    fontSize: "clamp(2.5rem, 5vw, 4rem)",
-                    letterSpacing: "-0.04em",
-                    fontWeight: 400,
+                    borderLeft:
+                      i > 0 ? "1px solid rgba(255,255,255,0.08)" : "none",
+                    borderTop:
+                      i > 0 ? "1px solid rgba(255,255,255,0.08)" : "none",
                   }}
                 >
-                  {it.big}
+                  <div
+                    className="flex items-center justify-center rounded-full mb-6"
+                    style={{
+                      width: 56,
+                      height: 56,
+                      border: `1px solid ${GOLD}`,
+                    }}
+                  >
+                    <Icon size={22} color={GOLD} strokeWidth={1.4} />
+                  </div>
+                  <div
+                    className="font-heading text-white leading-none tabular-nums"
+                    style={{
+                      fontSize: "clamp(2.25rem, 4.5vw, 3.5rem)",
+                      letterSpacing: "-0.04em",
+                      fontWeight: 400,
+                    }}
+                  >
+                    {it.big}
+                  </div>
+                  <div
+                    className="mt-4 text-[11px] md:text-[12px] uppercase"
+                    style={{ color: GOLD, letterSpacing: "0.22em" }}
+                  >
+                    {it.label}
+                  </div>
                 </div>
-                <div
-                  className="mt-4 text-[12px] md:text-[13px] uppercase"
-                  style={{ color: MUTED, letterSpacing: "0.16em" }}
-                >
-                  {it.label}
-                </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
-          <Rule />
         </div>
       </div>
     </Reveal>
@@ -436,34 +463,92 @@ function RetornoBlock() {
         </div>
 
         <div className="md:col-span-7">
-          <div className="flex items-baseline gap-6 md:gap-10 justify-start md:justify-end flex-wrap">
-            <span
-              className="font-heading tabular-nums leading-none"
+          <div className="flex items-center gap-4 md:gap-6 justify-start md:justify-end flex-wrap">
+            {/* Círculo cinza — inicial */}
+            <div
+              className="relative flex items-center justify-center rounded-full"
               style={{
-                fontSize: "clamp(3rem, 6vw, 5rem)",
-                color: "#BFBFBF",
-                letterSpacing: "-0.04em",
-                fontWeight: 400,
+                width: "clamp(140px, 18vw, 200px)",
+                height: "clamp(140px, 18vw, 200px)",
+                border: `1px solid ${HAIRLINE}`,
+                background: "#F5F5F5",
               }}
             >
-              {inView ? <CountUp end={30} duration={1200} suffix="%" /> : "0%"}
-            </span>
-            <span
-              style={{ color: GOLD }}
-              className="text-2xl md:text-3xl"
-            >
-              ⟶
-            </span>
-            <span
-              className="font-heading tabular-nums leading-none text-[#111111]"
+              <div className="text-center">
+                <div
+                  className="font-heading tabular-nums leading-none"
+                  style={{
+                    fontSize: "clamp(2rem, 3.5vw, 3rem)",
+                    color: "#9A9A9A",
+                    letterSpacing: "-0.03em",
+                    fontWeight: 400,
+                  }}
+                >
+                  {inView ? <CountUp end={30} duration={1200} suffix="%" /> : "0%"}
+                </div>
+                <div
+                  className="mt-2 text-[9px] md:text-[10px] uppercase"
+                  style={{ color: MUTED, letterSpacing: "0.24em" }}
+                >
+                  Médio Inicial
+                </div>
+              </div>
+            </div>
+
+            {/* Seta */}
+            <div
+              className="flex items-center justify-center rounded-full"
               style={{
-                fontSize: "clamp(5rem, 11vw, 9rem)",
-                letterSpacing: "-0.05em",
-                fontWeight: 400,
+                width: 36,
+                height: 36,
+                background: GOLD,
+                color: INK,
+                fontSize: 18,
               }}
             >
-              {inView ? <CountUp end={75} duration={1800} suffix="%" /> : "0%"}
-            </span>
+              →
+            </div>
+
+            {/* Círculo preto — potencial */}
+            <div
+              className="relative flex items-center justify-center rounded-full"
+              style={{
+                width: "clamp(170px, 22vw, 240px)",
+                height: "clamp(170px, 22vw, 240px)",
+                background: INK,
+                boxShadow: inView
+                  ? `0 0 0 10px rgba(198,168,106,0.06)`
+                  : "none",
+                transition: "box-shadow 1200ms ease-out 400ms",
+              }}
+            >
+              <div className="text-center">
+                <div
+                  className="font-heading tabular-nums leading-none"
+                  style={{
+                    fontSize: "clamp(2.6rem, 4.5vw, 4rem)",
+                    color: GOLD,
+                    letterSpacing: "-0.04em",
+                    fontWeight: 400,
+                  }}
+                >
+                  {inView ? <CountUp end={75} duration={1800} suffix="%" /> : "0%"}
+                </div>
+                <div
+                  className="mt-2 text-[9px] md:text-[10px] uppercase"
+                  style={{ color: "rgba(255,255,255,0.6)", letterSpacing: "0.24em" }}
+                >
+                  Médio Potencial
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            className="mt-6 md:text-right text-[12px] md:text-[13px]"
+            style={{ color: GOLD, letterSpacing: "0.02em" }}
+          >
+            Aumento potencial <span style={{ borderBottom: `1px solid ${GOLD}` }}>de retorno.</span>
           </div>
         </div>
       </div>
