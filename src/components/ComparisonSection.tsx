@@ -31,19 +31,18 @@ const LINE = "#EAEAEA";
 
 const rows: { icon: React.ElementType; criterio: string; drastikos: string; mercado: string }[] = [
   { icon: DollarSign, criterio: "Investimento", drastikos: "R$ 2.399 a R$ 35.000", mercado: "R$ 8.000 a R$ 60.000+" },
-  { icon: Lock, criterio: "LGPD e Privacidade", drastikos: "Proteção de dados, sigilo de informações e projetos", mercado: "Processos de LGPD nem sempre estruturados" },
-  { icon: Clock, criterio: "Prazo de Entrega", drastikos: "20 a 75 dias com cronograma estruturado", mercado: "30 a 90 dias ou mais" },
-  { icon: Star, criterio: "Índice de Satisfação", drastikos: "91% a 98% de satisfação", mercado: "Média de mercado inferior (30% a 55%)" },
-  { icon: MapPin, criterio: "Atendimento Nacional", drastikos: "Atendimento em todo o Brasil", mercado: "Atuação geralmente regional" },
-  { icon: FileText, criterio: "Contrato e Nota Fiscal", drastikos: "Contrato digital + emissão de NF", mercado: "Formalização variável ou sem emissão de NF" },
-  { icon: Users, criterio: "Equipe de Projeto", drastikos: "Continuidade e acompanhamento da mesma equipe", mercado: "Trocas frequentes de equipe" },
-  { icon: Eye, criterio: "Transparência", drastikos: "Tudo documentado: etapas, processos e entregas", mercado: "Baixo nível de transparência e documentação" },
-  { icon: MessageCircle, criterio: "Comunicação", drastikos: "Suporte humanizado e acompanhamento próximo", mercado: "Atendimento demorado e genérico" },
-  { icon: Lightbulb, criterio: "Estratégia Personalizada", drastikos: "Projetos adaptados para cada nicho e objetivo", mercado: "Estratégias padronizadas e pouco personalizadas" },
-  { icon: Cpu, criterio: "Tecnologia e Automação", drastikos: "Integrações, automações e otimização de processos", mercado: "Dependência de processos manuais" },
-  { icon: Scale, criterio: "Segurança Jurídica e Compliance", drastikos: "Adequação às normas, boas práticas e conselhos profissionais", mercado: "Pouca preocupação com compliance e boas práticas" },
-  { icon: BarChart3, criterio: "Foco em Resultado", drastikos: "Crescimento, autoridade e previsibilidade", mercado: "Foco limitado em execução operacional" },
-  { icon: Rocket, criterio: "Visão de Crescimento", drastikos: "Estratégia pensada para expansão da marca", mercado: "Execução limitada ao curto prazo" },
+  { icon: Lock, criterio: "LGPD e privacidade", drastikos: "Proteção de dados e sigilo total", mercado: "Processos nem sempre estruturados" },
+  { icon: Clock, criterio: "Prazo de entrega", drastikos: "20 a 75 dias, cronograma claro", mercado: "30 a 90 dias ou mais" },
+  { icon: Star, criterio: "Índice de satisfação", drastikos: "91% a 98%", mercado: "Média de mercado: 30% a 55%" },
+  { icon: MapPin, criterio: "Atendimento nacional", drastikos: "Em todo o Brasil", mercado: "Atuação geralmente regional" },
+  { icon: FileText, criterio: "Contrato e nota fiscal", drastikos: "Contrato digital + emissão de NF", mercado: "Formalização variável" },
+  { icon: Users, criterio: "Equipe de projeto", drastikos: "Mesma equipe do início ao fim", mercado: "Trocas frequentes de equipe" },
+  { icon: Eye, criterio: "Transparência", drastikos: "Etapas e entregas documentadas", mercado: "Baixo nível de documentação" },
+  { icon: MessageCircle, criterio: "Comunicação", drastikos: "Suporte próximo e humanizado", mercado: "Atendimento demorado e genérico" },
+  { icon: Lightbulb, criterio: "Estratégia personalizada", drastikos: "Projetos por nicho e objetivo", mercado: "Estratégias padronizadas" },
+  { icon: Cpu, criterio: "Tecnologia e automação", drastikos: "Integrações e otimização de processos", mercado: "Dependência de processos manuais" },
+  { icon: Scale, criterio: "Compliance", drastikos: "Alinhado a normas e boas práticas", mercado: "Pouca atenção a compliance" },
+  { icon: Rocket, criterio: "Visão de crescimento", drastikos: "Estratégia pensada para expansão", mercado: "Execução limitada ao curto prazo" },
 ];
 
 const ComparisonSection = ({ className = "" }: { className?: string }) => {
