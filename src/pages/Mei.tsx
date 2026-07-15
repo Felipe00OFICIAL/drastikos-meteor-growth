@@ -5,6 +5,7 @@ import { useEffect, useRef, lazy, Suspense } from "react";
 import { ArrowRight, Check, MessageCircle, ChevronDown, Sparkles, X, Instagram, MapPin, Bot, TrendingUp, Wallet, Target } from "lucide-react";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import WhatsAppButton from "@/components/WhatsAppButton";
 
@@ -476,25 +477,7 @@ const Mei = () => {
       {/* FOOTER */}
       <CTASection />
 
-      <footer className="py-8 sm:py-16" style={{ background: C.ink, color: C.cream }}>
-        <div className="container mx-auto px-6 sm:px-8 grid md:grid-cols-3 gap-10 items-start">
-          <div>
-            <div className="font-display text-2xl tracking-wide" style={{ color: C.teal }}>DRASTIKOS</div>
-            <p className="mt-4 text-sm leading-relaxed" style={{ color: "rgba(248,245,239,0.65)" }}>
-              Marketing, automação e crescimento para quem quer sair do básico.
-            </p>
-          </div>
-          <div className="text-sm space-y-1" style={{ color: "rgba(248,245,239,0.75)" }}>
-            <div className="text-[11px] uppercase tracking-[0.2em] mb-2" style={{ color: C.teal }}>Endereço</div>
-            <div>Av. Brig. Luís Antônio, 2367</div>
-            <div>Jardim Paulista • São Paulo</div>
-          </div>
-          <div className="text-sm" style={{ color: "rgba(248,245,239,0.75)" }}>
-            <div className="text-[11px] uppercase tracking-[0.2em] mb-2" style={{ color: C.teal }}>CNPJ</div>
-            <div>62.322.124/0001-40</div>
-          </div>
-        </div>
-      </footer>
+      <Footer />
 
       <WhatsAppButton />
       <Suspense fallback={null}><PromoPopup /></Suspense>

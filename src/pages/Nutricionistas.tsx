@@ -5,6 +5,7 @@ import { ArrowRight, Check, Sparkles, MessageCircle, ChevronDown, CalendarCheck,
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
@@ -13,7 +14,6 @@ import NumerosResultadosSection from "@/components/NumerosResultadosSection";
 import NicheHero from "@/components/NicheHero";
 import BlogContentSection from "@/components/BlogContentSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
-import logoWhite from "@/assets/logo-white.png";
 import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
 import automacoesTI from "@/assets/automacoes-ti.jpg.asset.json";
 
@@ -283,26 +283,7 @@ const Nutricionistas = () => {
 
       <CTASection />
 
-      {/* ===== FOOTER ===== */}
-      <footer className="bg-foreground text-white py-6 sm:py-16 pb-24 lg:pb-16">
-        <div className="w-full px-4 sm:px-6 lg:px-12">
-          <div className="grid md:grid-cols-2 gap-6 sm:gap-8 items-center">
-            <div>
-              <img src={logoWhite} alt="Logotipo Drastikos - Marketing Digital" className="h-9 sm:h-10 mb-3 sm:mb-4" />
-              <p className="text-[12px] sm:text-sm text-white/75 leading-relaxed">
-                Av. Brig. Luís Antônio, 2367 Sala 911 · Jardim Paulista · SP
-                <br />
-                CNPJ: 62.322.124/0001-40
-              </p>
-            </div>
-            <div className="md:text-right">
-              <p className="text-accent font-semibold text-[13px] sm:text-base">
-                Marketing para nutricionistas · 100% CFN Res. 599
-              </p>
-            </div>
-          </div>
-        </div>
-      </footer>
+      <Footer />
 
       <Suspense fallback={null}><PromoPopup /></Suspense>
     </main>
