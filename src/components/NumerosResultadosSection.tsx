@@ -82,12 +82,8 @@ function HeroBlock() {
     <div
       ref={ref}
       className="relative overflow-hidden col-span-12"
-      style={{
-        background: INK,
-        borderRadius: 4,
-      }}
+      style={{ background: INK, borderRadius: 4 }}
     >
-      {/* Editorial line texture */}
       <div
         className="absolute inset-0 pointer-events-none opacity-[0.06]"
         style={{
@@ -95,7 +91,6 @@ function HeroBlock() {
             "repeating-linear-gradient(90deg, #ffffff 0, #ffffff 1px, transparent 1px, transparent 84px)",
         }}
       />
-      {/* Gold accent bar */}
       <div
         className="absolute top-0 left-0 h-[2px]"
         style={{
@@ -105,8 +100,8 @@ function HeroBlock() {
         }}
       />
 
-      <div className="relative px-6 py-14 md:px-20 md:py-24 lg:py-32 grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-center">
-        <div className="md:col-span-5">
+      <div className="relative px-6 py-14 md:px-20 md:py-24 lg:py-28 grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-center">
+        <div className="md:col-span-6">
           <div
             className="text-[10px] md:text-[11px] uppercase mb-5"
             style={{ color: GOLD, letterSpacing: "0.32em" }}
@@ -128,23 +123,36 @@ function HeroBlock() {
           </p>
         </div>
 
-        <div className="md:col-span-7 flex md:justify-end">
-          <div className="text-left md:text-right">
-            <div
-              className="font-heading text-white leading-none tabular-nums"
-              style={{
-                fontSize: "clamp(6rem, 16vw, 14rem)",
-                letterSpacing: "-0.06em",
-                fontWeight: 400,
-              }}
-            >
-              {inView ? <CountUp end={100} duration={2000} suffix="%" /> : "0%"}
-            </div>
-            <div
-              className="mt-4 md:mt-6 uppercase text-[10px] md:text-[12px]"
-              style={{ color: GOLD, letterSpacing: "0.32em" }}
-            >
-              Clientes Ativos
+        <div className="md:col-span-6 flex md:justify-end justify-center">
+          <div
+            className="relative flex items-center justify-center rounded-full"
+            style={{
+              width: "clamp(240px, 32vw, 380px)",
+              height: "clamp(240px, 32vw, 380px)",
+              border: `1px solid ${GOLD}`,
+              boxShadow: inView
+                ? `0 0 0 12px rgba(198,168,106,0.06), inset 0 0 0 1px rgba(198,168,106,0.25)`
+                : "none",
+              transition: "box-shadow 1400ms ease-out 400ms",
+            }}
+          >
+            <div className="text-center px-6">
+              <div
+                className="font-heading text-white leading-none tabular-nums"
+                style={{
+                  fontSize: "clamp(3.5rem, 7vw, 6rem)",
+                  letterSpacing: "-0.05em",
+                  fontWeight: 400,
+                }}
+              >
+                {inView ? <CountUp end={100} duration={2000} suffix="%" /> : "0%"}
+              </div>
+              <div
+                className="mt-4 uppercase text-[10px] md:text-[11px]"
+                style={{ color: GOLD, letterSpacing: "0.32em" }}
+              >
+                Clientes Ativos
+              </div>
             </div>
           </div>
         </div>
