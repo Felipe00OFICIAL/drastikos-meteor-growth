@@ -31,19 +31,18 @@ const LINE = "#EAEAEA";
 
 const rows: { icon: React.ElementType; criterio: string; drastikos: string; mercado: string }[] = [
   { icon: DollarSign, criterio: "Investimento", drastikos: "R$ 2.399 a R$ 35.000", mercado: "R$ 8.000 a R$ 60.000+" },
-  { icon: Lock, criterio: "LGPD e Privacidade", drastikos: "Proteção de dados, sigilo de informações e projetos", mercado: "Processos de LGPD nem sempre estruturados" },
-  { icon: Clock, criterio: "Prazo de Entrega", drastikos: "20 a 75 dias com cronograma estruturado", mercado: "30 a 90 dias ou mais" },
-  { icon: Star, criterio: "Índice de Satisfação", drastikos: "91% a 98% de satisfação", mercado: "Média de mercado inferior (30% a 55%)" },
-  { icon: MapPin, criterio: "Atendimento Nacional", drastikos: "Atendimento em todo o Brasil", mercado: "Atuação geralmente regional" },
-  { icon: FileText, criterio: "Contrato e Nota Fiscal", drastikos: "Contrato digital + emissão de NF", mercado: "Formalização variável ou sem emissão de NF" },
-  { icon: Users, criterio: "Equipe de Projeto", drastikos: "Continuidade e acompanhamento da mesma equipe", mercado: "Trocas frequentes de equipe" },
-  { icon: Eye, criterio: "Transparência", drastikos: "Tudo documentado: etapas, processos e entregas", mercado: "Baixo nível de transparência e documentação" },
-  { icon: MessageCircle, criterio: "Comunicação", drastikos: "Suporte humanizado e acompanhamento próximo", mercado: "Atendimento demorado e genérico" },
-  { icon: Lightbulb, criterio: "Estratégia Personalizada", drastikos: "Projetos adaptados para cada nicho e objetivo", mercado: "Estratégias padronizadas e pouco personalizadas" },
-  { icon: Cpu, criterio: "Tecnologia e Automação", drastikos: "Integrações, automações e otimização de processos", mercado: "Dependência de processos manuais" },
-  { icon: Scale, criterio: "Segurança Jurídica e Compliance", drastikos: "Adequação às normas, boas práticas e conselhos profissionais", mercado: "Pouca preocupação com compliance e boas práticas" },
-  { icon: BarChart3, criterio: "Foco em Resultado", drastikos: "Crescimento, autoridade e previsibilidade", mercado: "Foco limitado em execução operacional" },
-  { icon: Rocket, criterio: "Visão de Crescimento", drastikos: "Estratégia pensada para expansão da marca", mercado: "Execução limitada ao curto prazo" },
+  { icon: Lock, criterio: "LGPD e privacidade", drastikos: "Proteção de dados e sigilo total", mercado: "Processos nem sempre estruturados" },
+  { icon: Clock, criterio: "Prazo de entrega", drastikos: "20 a 75 dias, cronograma claro", mercado: "30 a 90 dias ou mais" },
+  { icon: Star, criterio: "Índice de satisfação", drastikos: "91% a 98%", mercado: "Média de mercado: 30% a 55%" },
+  { icon: MapPin, criterio: "Atendimento nacional", drastikos: "Em todo o Brasil", mercado: "Atuação geralmente regional" },
+  { icon: FileText, criterio: "Contrato e nota fiscal", drastikos: "Contrato digital + emissão de NF", mercado: "Formalização variável" },
+  { icon: Users, criterio: "Equipe de projeto", drastikos: "Mesma equipe do início ao fim", mercado: "Trocas frequentes de equipe" },
+  { icon: Eye, criterio: "Transparência", drastikos: "Etapas e entregas documentadas", mercado: "Baixo nível de documentação" },
+  { icon: MessageCircle, criterio: "Comunicação", drastikos: "Suporte próximo e humanizado", mercado: "Atendimento demorado e genérico" },
+  { icon: Lightbulb, criterio: "Estratégia personalizada", drastikos: "Projetos por nicho e objetivo", mercado: "Estratégias padronizadas" },
+  { icon: Cpu, criterio: "Tecnologia e automação", drastikos: "Integrações e otimização de processos", mercado: "Dependência de processos manuais" },
+  { icon: Scale, criterio: "Compliance", drastikos: "Alinhado a normas e boas práticas", mercado: "Pouca atenção a compliance" },
+  { icon: Rocket, criterio: "Visão de crescimento", drastikos: "Estratégia pensada para expansão", mercado: "Execução limitada ao curto prazo" },
 ];
 
 const ComparisonSection = ({ className = "" }: { className?: string }) => {
@@ -97,19 +96,19 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
         {/* Tabela — desktop / tablet */}
         <div
           className="hidden md:block rounded-sm overflow-hidden border mx-auto"
-          style={{ borderColor: LINE, maxWidth: "880px" }}
+          style={{ borderColor: LINE, maxWidth: "1200px" }}
         >
           <table className="w-full border-collapse text-center">
             <thead>
               <tr style={{ backgroundColor: "#FAFAFA" }}>
                 <th
-                  className="text-[10px] font-semibold uppercase tracking-[0.18em] py-2 px-2 text-center"
+                  className="text-xs font-semibold uppercase tracking-[0.18em] py-5 px-4 text-center"
                   style={{ color: MUTED, width: "28%" }}
                 >
                   Critério
                 </th>
                 <th
-                  className="text-[10px] font-semibold py-2 px-2 relative text-center"
+                  className="text-xs font-semibold py-5 px-4 relative text-center"
                   style={{
                     color: INK,
                     backgroundColor: "#FFFFFF",
@@ -119,16 +118,16 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                     boxShadow: "0 1px 2px rgba(0,0,0,0.04)",
                   }}
                 >
-                  <span className="inline-flex items-center justify-center gap-1.5">
+                  <span className="inline-flex items-center justify-center gap-2 tracking-[0.18em] uppercase">
                     <span
-                      className="inline-block w-1 h-1 rounded-full"
+                      className="inline-block w-1.5 h-1.5 rounded-full"
                       style={{ backgroundColor: GOLD }}
                     />
                     Drastikos
                   </span>
                 </th>
                 <th
-                  className="text-[10px] font-semibold py-2 px-2 text-center"
+                  className="text-xs font-semibold uppercase tracking-[0.18em] py-5 px-4 text-center"
                   style={{ color: MUTED }}
                 >
                   Mercado Tradicional
@@ -141,16 +140,16 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                 const last = i === rows.length - 1;
                 return (
                   <tr key={r.criterio} style={{ borderTop: `1px solid ${LINE}` }}>
-                    <td className="py-2 px-2 align-middle text-center">
-                      <div className="flex items-center justify-center gap-1.5">
-                        <Icon className="w-3 h-3 shrink-0" strokeWidth={1.5} style={{ color: GOLD }} />
-                        <span className="text-[10px] font-medium" style={{ color: INK }}>
+                    <td className="py-6 px-4 align-middle text-center">
+                      <div className="flex flex-col items-center justify-center gap-2">
+                        <Icon className="w-6 h-6 shrink-0" strokeWidth={1.5} style={{ color: GOLD }} />
+                        <span className="text-sm font-medium leading-snug" style={{ color: INK }}>
                           {r.criterio}
                         </span>
                       </div>
                     </td>
                     <td
-                      className="py-2 px-2 align-middle text-center"
+                      className="py-6 px-4 align-middle text-center"
                       style={{
                         borderLeft: `1px solid ${GOLD}`,
                         borderRight: `1px solid ${GOLD}`,
@@ -159,29 +158,29 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                         boxShadow: last ? "0 2px 4px rgba(0,0,0,0.04)" : undefined,
                       }}
                     >
-                      <div className="flex items-center justify-center gap-1.5">
+                      <div className="flex flex-col items-center justify-center gap-2">
                         <span
-                          className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0"
+                          className="inline-flex items-center justify-center w-6 h-6 rounded-full shrink-0"
                           style={{ backgroundColor: GOLD }}
                           aria-hidden
                         >
-                          <Check className="w-2 h-2 text-white" strokeWidth={3} />
+                          <Check className="w-3.5 h-3.5 text-white" strokeWidth={3} />
                         </span>
-                        <span className="text-[10px] leading-snug" style={{ color: INK }}>
+                        <span className="text-sm leading-snug max-w-[240px]" style={{ color: INK }}>
                           {r.drastikos}
                         </span>
                       </div>
                     </td>
-                    <td className="py-2 px-2 align-middle text-center">
-                      <div className="flex items-center justify-center gap-1.5">
+                    <td className="py-6 px-4 align-middle text-center">
+                      <div className="flex flex-col items-center justify-center gap-2">
                         <span
-                          className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full shrink-0"
+                          className="inline-flex items-center justify-center w-6 h-6 rounded-full shrink-0"
                           style={{ backgroundColor: RED }}
                           aria-hidden
                         >
-                          <X className="w-2 h-2 text-white" strokeWidth={3} />
+                          <X className="w-3.5 h-3.5 text-white" strokeWidth={3} />
                         </span>
-                        <span className="text-[10px] leading-snug" style={{ color: MUTED }}>
+                        <span className="text-sm leading-snug max-w-[240px]" style={{ color: MUTED }}>
                           {r.mercado}
                         </span>
                       </div>
@@ -192,6 +191,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
             </tbody>
           </table>
         </div>
+
 
         {/* Lista colapsável — mobile */}
         <MobileComparisonList rows={rows} />
