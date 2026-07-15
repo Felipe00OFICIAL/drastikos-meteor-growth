@@ -93,8 +93,8 @@ const EspecialidadesShowcase = ({ theme, intro, items }: Props) => {
       {/* Intro */}
       <div className="w-full px-4 sm:px-6 lg:px-12 mb-8 sm:mb-12 lg:mb-16 text-center">
         <h2
-          className="font-serif font-bold leading-tight"
-          style={{ color: theme.primary, fontSize: "clamp(22px, 4vw, 48px)" }}
+          className="font-serif font-bold leading-tight text-black"
+          style={{ fontSize: "clamp(22px, 4vw, 48px)" }}
         >
           Segmentos que já atuamos:
         </h2>
@@ -142,14 +142,13 @@ const EspecialidadesShowcase = ({ theme, intro, items }: Props) => {
             className={`order-3 lg:order-none mt-8 lg:mt-0 text-center lg:text-left transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}
           >
             <span
-              className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3"
-              style={{ color: theme.accent }}
+              className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3 text-black"
             >
               {item.title}
             </span>
             <h3
-              className="font-serif font-bold leading-tight mb-5"
-              style={{ color: theme.primary, fontSize: "clamp(24px, 2.6vw, 36px)" }}
+              className="font-serif font-bold leading-tight mb-5 text-black"
+              style={{ fontSize: "clamp(24px, 2.6vw, 36px)" }}
             >
               {item.headline}
             </h3>
