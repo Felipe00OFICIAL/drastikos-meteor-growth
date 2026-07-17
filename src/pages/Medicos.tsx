@@ -55,6 +55,7 @@ const Medicos = () => {
       {/* ===== HERO ===== */}
       <NicheHero
         specialty="Médicos"
+        authorityText={<>Líderes na construção de autoridade e credibilidade para consultórios de alto padrão.</>}
         phrase={<>Sua autoridade médica convertida em <span className="text-gold-stripe">pacientes particulares.</span></>}
         ctaMessage="Olá! Sou médico(a) e quero atrair pacientes particulares com a Drastikos."
       />
