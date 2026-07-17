@@ -105,6 +105,32 @@ const Advogados = () => {
         heading={<span>Advogados que saíram da espera para a estratégia.</span>}
       />
 
+      {/* ===== TRUST INDICATORS ===== */}
+      <section className="py-10 sm:py-14 lg:py-20 bg-background">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
+          <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
+            {[
+              { stat: "16", label: "Escritórios Atendidos" },
+              { stat: "360", label: "Advogados Atuantes" },
+              { stat: "1", label: "Escritório Atuando Internacionalmente" },
+            ].map((item) => (
+              <div
+                key={item.label}
+                className="group relative flex flex-col items-center justify-center text-center rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-md px-6 py-8 sm:py-10 transition-all duration-300 hover:bg-white/[0.06] hover:border-white/20"
+              >
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-gold-stripe/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" aria-hidden />
+                <span className="relative text-4xl sm:text-5xl lg:text-6xl font-bold text-gold-stripe mb-2 leading-none">
+                  {item.stat}
+                </span>
+                <span className="relative text-[13px] sm:text-sm lg:text-base font-medium text-white/80 tracking-wide">
+                  {item.label}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ===== CONSULTORIA DRASTIKOS ===== */}
       <section id="consultoria" className="py-12 sm:py-16 lg:py-24 bg-muted scroll-mt-24">
         <div className="w-full px-4 sm:px-6 lg:px-12">
