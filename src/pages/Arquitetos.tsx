@@ -1,4 +1,5 @@
 import CTASection from "@/components/CTASection";
+import AutomationsScope from "@/components/AutomationsScope";
 import { lazy, Suspense } from "react";
 import ComparisonSection from "@/components/ComparisonSection";
 import { Check, Sparkles, MessageCircle, CalendarCheck, Banknote, MessageSquare, FileText, BarChart3, Plug } from "lucide-react";
