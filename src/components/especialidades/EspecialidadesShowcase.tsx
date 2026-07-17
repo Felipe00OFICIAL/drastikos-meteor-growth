@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
+import SectionCTA from "@/components/SectionCTA";
+
 
 export type Especialidade = {
   id: string;
@@ -213,9 +215,16 @@ const EspecialidadesShowcase = ({ theme, intro, items }: Props) => {
             </div>
           </div>
         </div>
+
+        <SectionCTA
+          label="Falar com um especialista da minha área"
+          message="Olá! Quero falar com um especialista da Drastikos sobre marketing para a minha área."
+          trackLabel="cta_segmentos"
+        />
       </div>
     </section>
   );
 };
+
 
 export default EspecialidadesShowcase;

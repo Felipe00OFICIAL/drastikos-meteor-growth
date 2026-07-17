@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { CountUp } from "@/components/ui/count-up";
 import { Megaphone, Target, TrendingUp } from "lucide-react";
 import goldenBars from "@/assets/golden-bars-3d.jpg";
+import SectionCTA from "@/components/SectionCTA";
+
 
 const GOLD = "#C6A86A";
 const HAIRLINE = "#EAEAEA";
