@@ -103,6 +103,7 @@ const Advogados = () => {
         testimonials={depoimentos}
         eyebrow="Quem já escalonou"
         heading={<span>Advogados que saíram da espera para a estratégia.</span>}
+        showCta={false}
       />
 
       {/* ===== TRUST INDICATORS — ligados aos depoimentos ===== */}
