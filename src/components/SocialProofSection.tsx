@@ -2,7 +2,9 @@ import { CountUp } from "@/components/ui/count-up";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
 import SocialCards, { type FanCard } from "@/components/ui/card-fan-carousel";
+import SectionCTA from "@/components/SectionCTA";
 import consultorioMedico from "@/assets/medicos/consultorio.webp";
+
 
 
 interface StatProps {
@@ -91,9 +93,16 @@ const SocialProofSection = ({ className }: { className?: string }) => {
             <SocialCards cards={sectorCards} />
           </div>
         </div>
+
+        <SectionCTA
+          label="Quero esses resultados no meu negócio"
+          message="Olá! Vi os números e segmentos da Drastikos e quero conquistar resultados assim no meu negócio."
+          trackLabel="cta_social_proof"
+        />
       </div>
     </section>
   );
 };
+
 
 export default SocialProofSection;

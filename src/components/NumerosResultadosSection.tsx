@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { CountUp } from "@/components/ui/count-up";
 import { Megaphone, Target, TrendingUp } from "lucide-react";
 import goldenBars from "@/assets/golden-bars-3d.jpg";
+import SectionCTA from "@/components/SectionCTA";
+
 
 const GOLD = "#C6A86A";
 const HAIRLINE = "#EAEAEA";
@@ -608,7 +610,14 @@ export default function NumerosResultadosSection() {
         <PerformanceBlock />
 
         <RetornoBlock />
+
+        <SectionCTA
+          label="Construir meus resultados"
+          message="Olá! Quero construir resultados reais e mensuráveis com a Drastikos."
+          trackLabel="cta_resultados"
+        />
       </div>
     </section>
   );
 }
+

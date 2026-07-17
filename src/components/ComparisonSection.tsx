@@ -1,4 +1,6 @@
 import { useState } from "react";
+import SectionCTA from "@/components/SectionCTA";
+
 import {
   ChevronDown,
   Check,
@@ -196,11 +198,16 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
         {/* Lista colapsável — mobile */}
         <MobileComparisonList rows={rows} />
 
-
+        <SectionCTA
+          label="Falar com um especialista Drastikos"
+          message="Olá! Quero entender por que a Drastikos é diferente das agências tradicionais."
+          trackLabel="cta_comparativo"
+        />
       </div>
     </section>
   );
 };
+
 
 type Row = { icon: React.ElementType; criterio: string; drastikos: string; mercado: string };
 

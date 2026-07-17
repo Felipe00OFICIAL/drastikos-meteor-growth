@@ -8,6 +8,8 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
+import SectionCTA from "@/components/SectionCTA";
+
 
 interface Testimonial {
   quote: string;
@@ -145,9 +147,16 @@ const TestimonialsCarousel = ({
           <CarouselNext className="-right-2" />
         </Carousel>
       </div>
+
+      <SectionCTA
+        label="Quero ser o próximo case"
+        message="Olá! Li os depoimentos e quero ser o próximo case de sucesso da Drastikos."
+        trackLabel="cta_depoimentos"
+      />
     </section>
   );
 };
+
 
 export default TestimonialsCarousel;
 

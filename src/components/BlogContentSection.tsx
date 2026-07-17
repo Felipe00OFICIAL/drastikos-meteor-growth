@@ -1,5 +1,7 @@
 import { useRef, useEffect, useState } from "react";
 import { ArrowLeft, ArrowRight, Menu, Check } from "lucide-react";
+import SectionCTA from "@/components/SectionCTA";
+
 import cardWebsitesAsset from "@/assets/card-websites.png.asset.json";
 import cardIdentidadeAsset from "@/assets/card-identidade.png.asset.json";
 import cardTrafegoAsset from "@/assets/card-trafego.png.asset.json";
@@ -307,10 +309,18 @@ const BlogContentSection = () => {
               </article>
             ))}
           </div>
+
+          <SectionCTA
+            label="Quero um serviço sob medida"
+            message="Olá! Vi os serviços da Drastikos e quero uma proposta personalizada para o meu negócio."
+            trackLabel="cta_servicos"
+            variant="dark"
+          />
         </div>
       </div>
     </section>
   );
 };
+
 
 export default BlogContentSection;
