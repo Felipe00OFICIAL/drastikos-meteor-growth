@@ -43,7 +43,7 @@ const SectionCTA = ({
       >
         <span className="whitespace-nowrap">{label}</span>
         <ArrowRight
-          size={14}
+          size={12}
           strokeWidth={2.5}
           className="transition-transform duration-300 group-hover:translate-x-1"
         />
