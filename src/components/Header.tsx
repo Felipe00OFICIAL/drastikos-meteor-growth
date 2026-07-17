@@ -12,6 +12,15 @@ const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
   const closeMenu = () => setIsOpen(false);
   const { isDark, toggle } = useTheme();
+  const location = useLocation();
+  const isHome = location.pathname === "/";
+
+  const handleLogoClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (!isHome) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
 
   const handleWhatsAppClick = () => {
     openWhatsApp("Olá! Gostaria de saber mais sobre os serviços da Drastikos.", "header_cta");
