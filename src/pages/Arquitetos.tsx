@@ -1,21 +1,15 @@
 import CTASection from "@/components/CTASection";
-import AutomationsScope from "@/components/AutomationsScope";
 import { lazy, Suspense } from "react";
 import ComparisonSection from "@/components/ComparisonSection";
-import { Check, Sparkles, MessageCircle, CalendarCheck, Banknote, MessageSquare, FileText, BarChart3, Plug } from "lucide-react";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesArquitetura from "@/components/EspecialidadesArquitetura";
 import NicheHero from "@/components/NicheHero";
 import BlogContentSection from "@/components/BlogContentSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
-import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
-import automacoesTI from "@/assets/automacoes-ti.jpg.asset.json";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
@@ -74,169 +68,6 @@ const Arquitetos = () => {
         eyebrow="Quem já cresceu"
         heading={<span>Escritórios que pararam de competir por preço — e passaram a ditar valor.</span>}
       />
-
-      {/* ===== CONSULTORIA DRASTIKOS ===== */}
-      <section id="consultoria" className="py-12 sm:py-16 lg:py-24 bg-muted scroll-mt-24">
-        <div className="w-full px-4 sm:px-6 lg:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-8 sm:gap-10 lg:gap-16 items-center">
-            <div>
-              <span className="inline-block text-[9px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
-                Consultoria Drastikos
-              </span>
-              <img
-                src={advisoryImg.url}
-                alt="Advisory & Consulting Drastikos"
-                loading="lazy"
-                className="lg:hidden w-full h-auto rounded-xl shadow-md object-cover mb-4"
-              />
-              <h2 className="text-[16px] leading-snug sm:text-3xl lg:text-5xl font-bold text-foreground lg:leading-tight mb-3 sm:mb-5">
-                Você domina o projeto. Mas ninguém te ensinou a gerir um escritório.
-              </h2>
-              <div className="space-y-3 sm:space-y-5 text-[12px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
-                <p>
-                  É por isso que tantos arquitetos altamente talentosos enfrentam os mesmos problemas: agenda oscilante, faturamento abaixo do potencial, orçamentos desvalorizados e clientes que somem depois do primeiro contato. Decisões tomadas no feeling, sem dados.
-                </p>
-                <p>
-                  A Drastikos oferece consultoria especializada para arquitetos que querem transformar o escritório em um negócio sólido — sem perder o foco no que realmente importa: o projeto autoral e a experiência do cliente.
-                </p>
-              </div>
-
-              <div className="mt-6 sm:mt-10">
-                <h3 className="text-[14px] sm:text-xl lg:text-2xl font-bold text-foreground mb-3 sm:mb-5">
-                  O que fazemos pelo seu escritório
-                </h3>
-                <Accordion type="single" collapsible className="w-full">
-                  {[
-                    {
-                      title: "Mapeamento de processos",
-                      text: "Identificamos gargalos na operação do escritório: do primeiro contato ao pós-obra, passando por orçamento, gerenciamento de obra e financeiro. Mais previsibilidade, menos retrabalho e mais tempo para você projetar.",
-                    },
-                    {
-                      title: "Performance e rentabilidade",
-                      text: "Revisamos sua estrutura de custos por projeto, analisamos a margem real de cada modalidade (consultoria, projeto executivo, gerenciamento) e apresentamos caminhos concretos para aumentar a rentabilidade — sem comprometer a autoria.",
-                    },
-                    {
-                      title: "Transformação digital",
-                      text: "Mapeamos as ferramentas certas para integrar CRM, agenda, orçamento, gerenciamento de obra e financeiro em um único fluxo — reduzindo o retrabalho que consome o tempo da equipe todos os dias.",
-                    },
-                    {
-                      title: "Estratégia de negócios",
-                      text: "Planejamento personalizado com metas claras, indicadores reais e acompanhamento próximo — para que as decisões do seu escritório sejam tomadas com dados, não com intuição.",
-                    },
-                  ].map((item, i) => (
-                    <AccordionItem key={item.title} value={`item-${i}`} className="border-border">
-                      <AccordionTrigger className="text-left text-[13px] sm:text-base lg:text-lg font-semibold text-foreground hover:no-underline py-3 sm:py-4">
-                        {item.title}
-                      </AccordionTrigger>
-                      <AccordionContent className="text-[12px] sm:text-base text-muted-foreground leading-relaxed">
-                        {item.text}
-                      </AccordionContent>
-                    </AccordionItem>
-                  ))}
-                </Accordion>
-
-                <div className="mt-5 sm:mt-8 space-y-3 sm:space-y-4 text-[12px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
-                  <p>
-                    A consultoria Drastikos não entrega relatórios que ficam na gaveta. Trabalhamos lado a lado com você, do diagnóstico à implementação, medindo resultados em cada etapa.
-                  </p>
-                  <p className="font-semibold text-foreground">
-                    Se o seu escritório tem potencial, mas os números ainda não refletem isso — é hora de conversar.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="hidden lg:flex justify-end">
-              <img
-                src={advisoryImg.url}
-                alt="Advisory & Consulting Drastikos"
-                loading="lazy"
-                className="w-full max-w-[860px] h-auto rounded-xl lg:rounded-2xl shadow-lg object-cover"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-      {/* ===== AUTOMAÇÕES DRASTIKOS T.I ===== */}
-      <section className="py-14 sm:py-24 lg:py-32 bg-muted">
-        <div className="w-full px-4 sm:px-6 lg:px-12">
-
-          <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-16 items-center mb-16 sm:mb-24">
-            <div className="relative order-2 lg:order-1 hidden lg:block">
-              <div className="absolute -inset-4 sm:-inset-6 bg-gradient-to-br from-accent/20 via-transparent to-primary/10 blur-2xl rounded-3xl" aria-hidden />
-              <div className="relative overflow-hidden rounded-2xl border border-border/60 shadow-2xl">
-                <OptimizedImage
-                  src={automacoesTI.url}
-                  alt="Automação e inteligência artificial integrando a operação do escritório de arquitetura"
-                  placeholderColor="hsl(220 40% 8%)"
-                  className="w-full h-auto object-cover aspect-square"
-                  containerClassName="w-full"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent pointer-events-none" />
-              </div>
-              <div className="hidden sm:flex absolute -bottom-6 -right-4 lg:-right-8 bg-card border border-border rounded-2xl shadow-xl px-5 py-4 items-center gap-3 max-w-[260px]">
-                <div className="w-10 h-10 rounded-xl gradient-cta flex items-center justify-center shrink-0">
-                  <Check className="w-5 h-5 text-white" />
-                </div>
-                <div>
-                  <p className="text-[11px] uppercase tracking-widest text-muted-foreground">Implementação</p>
-                  <p className="text-sm font-semibold text-foreground leading-tight">Sob medida, sem travar a operação</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="order-1 lg:order-2">
-              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-4">
-                Automações Drastikos · T.I
-              </span>
-              <img
-                src={automacoesTI.url}
-                alt="Automação e inteligência artificial integrando a operação do escritório de arquitetura"
-                loading="lazy"
-                className="lg:hidden w-full h-auto rounded-xl shadow-md object-cover mb-4"
-              />
-              <h2 className="text-[28px] leading-tight sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-                Pare de apagar incêndio na operação. <span className="text-gold-stripe">Automatize.</span>
-              </h2>
-              <p className="text-[15px] sm:text-base lg:text-lg text-muted-foreground leading-relaxed mb-5">
-                Você passou anos aprimorando sua autoria e construindo reputação. Mesmo assim, boa parte do seu dia é consumida por orçamentos manuais, cobranças em aberto, lembretes de reunião e planilhas de acompanhamento de obra que alguém precisa atualizar.
-              </p>
-              <p className="text-[15px] sm:text-base lg:text-lg text-foreground font-semibold mb-5">
-                Isso não é falta de organização. É falta de tecnologia certa.
-              </p>
-              <p className="text-[14px] sm:text-base text-muted-foreground leading-relaxed">
-                A Drastikos implementa automações sob medida para escritórios de arquitetura que querem voltar a focar no que gera resultado: projetar bem, crescer com consistência e ter controle real do negócio — sem departamento de T.I interno, sem contratos complexos e sem treinamentos intermináveis.
-              </p>
-            </div>
-          </div>
-
-          <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-px bg-border/60 border border-border/60 rounded-2xl overflow-hidden mb-16 sm:mb-24">
-            {[
-              { stat: "55%", label: "dos profissionais já usam IA na rotina diária" },
-              { stat: "30%", label: "do tempo de trabalho é gasto em tarefas automatizáveis" },
-              { stat: "3×", label: "mais produtividade média após implementação" },
-            ].map((s) => (
-              <div key={s.stat} className="bg-card p-8 sm:p-10 text-center">
-                <div className="text-5xl sm:text-6xl font-bold gradient-text mb-3 leading-none">{s.stat}</div>
-                <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed max-w-[220px] mx-auto">{s.label}</p>
-              </div>
-            ))}
-          </div>
-
-          <AutomationsScope
-            items={[
-              { Icon: CalendarCheck, title: "Atendimento e reuniões", text: "Confirmações automáticas, lembretes por WhatsApp, reagendamentos sem intervenção humana e briefing pré-reunião preenchido pelo cliente antes do primeiro contato." },
-              { Icon: Banknote, title: "Orçamento e financeiro", text: "Geração automática de propostas, parcelamento de projetos, régua de cobrança, alertas de inadimplência e relatórios de fluxo de caixa sem planilha manual." },
-              { Icon: MessageSquare, title: "Relacionamento e follow-up", text: "Sequências automáticas de acompanhamento de proposta, pesquisas de satisfação pós-entrega e reativação de leads que ainda não fecharam o projeto." },
-              { Icon: FileText, title: "Briefing e documentação", text: "Formulários de briefing, contratos, termos de aprovação de projeto e envio de entregáveis — organizados por cliente, sem retrabalho." },
-              { Icon: BarChart3, title: "Gestão e indicadores", text: "Dashboards em tempo real com o que importa: taxa de conversão de propostas, ticket médio, prazo real por obra e rentabilidade por projeto." },
-              { Icon: Plug, title: "Integrações sob medida", text: "Conectamos as ferramentas que você já usa — CRM, agenda, WhatsApp, e-mail, financeiro e gerenciamento de obra — em um único fluxo sem retrabalho." },
-            ]}
-          />
-        </div>
-      </section>
 
       {/* ===== CTA FINAL ===== */}
       <section className="relative py-10 sm:py-20 lg:py-28 overflow-hidden">
