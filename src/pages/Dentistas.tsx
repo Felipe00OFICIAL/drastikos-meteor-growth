@@ -1,13 +1,9 @@
 import CTASection from "@/components/CTASection";
-import AutomationsScope from "@/components/AutomationsScope";
 import { lazy, Suspense } from "react";
 import ComparisonSection from "@/components/ComparisonSection";
-import { ArrowRight, Check, Smile, MessageCircle, ChevronDown, CalendarCheck, Banknote, MessageSquare, FileText, BarChart3, Plug } from "lucide-react";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesOdontologia from "@/components/EspecialidadesOdontologia";
@@ -16,8 +12,6 @@ import BlogContentSection from "@/components/BlogContentSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import imgClinica from "@/assets/dentistas/clinica.webp";
 import imgAutoridade from "@/assets/dentistas/sorriso-escala.png";
-import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
-import automacoesTI from "@/assets/automacoes-ti.jpg.asset.json";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
