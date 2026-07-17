@@ -27,7 +27,9 @@ const NicheHero = ({
   specialty,
   ctaLabel = "Quero transformar meu negócio",
   ctaMessage = "Olá! Quero transformar meu negócio com a Drastikos.",
+  authorityText,
 }: NicheHeroProps) => {
+
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
