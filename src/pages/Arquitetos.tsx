@@ -1,4 +1,5 @@
 import CTASection from "@/components/CTASection";
+import AutomationsScope from "@/components/AutomationsScope";
 import { lazy, Suspense } from "react";
 import ComparisonSection from "@/components/ComparisonSection";
 import { Check, Sparkles, MessageCircle, CalendarCheck, Banknote, MessageSquare, FileText, BarChart3, Plug } from "lucide-react";
@@ -226,34 +227,16 @@ const Arquitetos = () => {
             ))}
           </div>
 
-          <div className="max-w-6xl mx-auto mb-16 sm:mb-24">
-            <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
-              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">
-                Escopo
-              </span>
-              <h3 className="text-[22px] sm:text-3xl lg:text-4xl font-bold text-foreground leading-tight">
-                O que automatizamos
-              </h3>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border/60 border border-border/60 rounded-2xl overflow-hidden">
-              {[
-                { Icon: CalendarCheck, title: "Atendimento e reuniões", text: "Confirmações automáticas, lembretes por WhatsApp, reagendamentos sem intervenção humana e briefing pré-reunião preenchido pelo cliente antes do primeiro contato." },
-                { Icon: Banknote, title: "Orçamento e financeiro", text: "Geração automática de propostas, parcelamento de projetos, régua de cobrança, alertas de inadimplência e relatórios de fluxo de caixa sem planilha manual." },
-                { Icon: MessageSquare, title: "Relacionamento e follow-up", text: "Sequências automáticas de acompanhamento de proposta, pesquisas de satisfação pós-entrega e reativação de leads que ainda não fecharam o projeto." },
-                { Icon: FileText, title: "Briefing e documentação", text: "Formulários de briefing, contratos, termos de aprovação de projeto e envio de entregáveis — organizados por cliente, sem retrabalho." },
-                { Icon: BarChart3, title: "Gestão e indicadores", text: "Dashboards em tempo real com o que importa: taxa de conversão de propostas, ticket médio, prazo real por obra e rentabilidade por projeto." },
-                { Icon: Plug, title: "Integrações sob medida", text: "Conectamos as ferramentas que você já usa — CRM, agenda, WhatsApp, e-mail, financeiro e gerenciamento de obra — em um único fluxo sem retrabalho." },
-              ].map((item) => (
-                <div key={item.title} className="bg-card p-7 sm:p-8 hover:bg-card/80 transition-colors duration-300">
-                  <div className="w-10 h-10 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center mb-5">
-                    <item.Icon className="w-5 h-5 text-accent" strokeWidth={1.75} />
-                  </div>
-                  <h4 className="font-bold text-foreground text-[16px] sm:text-lg mb-2">{item.title}</h4>
-                  <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed">{item.text}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+          <AutomationsScope
+            items={[
+              { Icon: CalendarCheck, title: "Atendimento e reuniões", text: "Confirmações automáticas, lembretes por WhatsApp, reagendamentos sem intervenção humana e briefing pré-reunião preenchido pelo cliente antes do primeiro contato." },
+              { Icon: Banknote, title: "Orçamento e financeiro", text: "Geração automática de propostas, parcelamento de projetos, régua de cobrança, alertas de inadimplência e relatórios de fluxo de caixa sem planilha manual." },
+              { Icon: MessageSquare, title: "Relacionamento e follow-up", text: "Sequências automáticas de acompanhamento de proposta, pesquisas de satisfação pós-entrega e reativação de leads que ainda não fecharam o projeto." },
+              { Icon: FileText, title: "Briefing e documentação", text: "Formulários de briefing, contratos, termos de aprovação de projeto e envio de entregáveis — organizados por cliente, sem retrabalho." },
+              { Icon: BarChart3, title: "Gestão e indicadores", text: "Dashboards em tempo real com o que importa: taxa de conversão de propostas, ticket médio, prazo real por obra e rentabilidade por projeto." },
+              { Icon: Plug, title: "Integrações sob medida", text: "Conectamos as ferramentas que você já usa — CRM, agenda, WhatsApp, e-mail, financeiro e gerenciamento de obra — em um único fluxo sem retrabalho." },
+            ]}
+          />
         </div>
       </section>
 

@@ -1,4 +1,5 @@
 import CTASection from "@/components/CTASection";
+import AutomationsScope from "@/components/AutomationsScope";
 import { lazy, Suspense } from "react";
 import ComparisonSection from "@/components/ComparisonSection";
 import { ArrowRight, Check, Scale, MessageCircle, ChevronDown, CalendarCheck, Banknote, MessageSquare, FileText, BarChart3, Plug } from "lucide-react";
@@ -305,35 +306,16 @@ const Advogados = () => {
             ))}
           </div>
 
-          {/* O que automatizamos */}
-          <div className="max-w-6xl mx-auto mb-16 sm:mb-24">
-            <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
-              <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">
-                Escopo
-              </span>
-              <h3 className="text-[22px] sm:text-3xl lg:text-4xl font-bold text-foreground leading-tight">
-                O que automatizamos
-              </h3>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border/60 border border-border/60 rounded-2xl overflow-hidden">
-              {[
-                { Icon: CalendarCheck, title: "Atendimento e agendamento", text: "Confirmações automáticas, lembretes por WhatsApp, reagendamentos sem intervenção humana e triagem de novos clientes antes do primeiro contato." },
-                { Icon: Banknote, title: "Cobrança e financeiro", text: "Régua de cobrança automatizada, emissão de boletos e notas fiscais, alertas de inadimplência e relatórios de fluxo de caixa sem planilha manual." },
-                { Icon: MessageSquare, title: "Comunicação e relacionamento", text: "Sequências automáticas de pós-atendimento, pesquisas de satisfação, reativação de clientes inativos e nutrição de leads que ainda não fecharam." },
-                { Icon: FileText, title: "Documentos e contratos", text: "Geração automática de contratos, procurações e termos — preenchidos e assinados pelo próprio cliente antes da reunião." },
-                { Icon: BarChart3, title: "Gestão e indicadores", text: "Dashboards em tempo real com os números que importam: taxa de retorno, ticket médio, no-show, conversão de novos contatos e rentabilidade por área." },
-                { Icon: Plug, title: "Integrações sob medida", text: "Conectamos as ferramentas que você já usa — CRM, agenda, WhatsApp, e-mail e ERP — em um único fluxo sem retrabalho." },
-              ].map((item) => (
-                <div key={item.title} className="bg-card p-7 sm:p-8 hover:bg-card/80 transition-colors duration-300">
-                  <div className="w-10 h-10 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center mb-5">
-                    <item.Icon className="w-5 h-5 text-accent" strokeWidth={1.75} />
-                  </div>
-                  <h4 className="font-bold text-foreground text-[16px] sm:text-lg mb-2">{item.title}</h4>
-                  <p className="text-[13px] sm:text-sm text-muted-foreground leading-relaxed">{item.text}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+          <AutomationsScope
+            items={[
+              { Icon: CalendarCheck, title: "Atendimento e agendamento", text: "Confirmações automáticas, lembretes por WhatsApp, reagendamentos sem intervenção humana e triagem de novos clientes antes do primeiro contato." },
+              { Icon: Banknote, title: "Cobrança e financeiro", text: "Régua de cobrança automatizada, emissão de boletos e notas fiscais, alertas de inadimplência e relatórios de fluxo de caixa sem planilha manual." },
+              { Icon: MessageSquare, title: "Comunicação e relacionamento", text: "Sequências automáticas de pós-atendimento, pesquisas de satisfação, reativação de clientes inativos e nutrição de leads que ainda não fecharam." },
+              { Icon: FileText, title: "Documentos e contratos", text: "Geração automática de contratos, procurações e termos — preenchidos e assinados pelo próprio cliente antes da reunião." },
+              { Icon: BarChart3, title: "Gestão e indicadores", text: "Dashboards em tempo real com os números que importam: taxa de retorno, ticket médio, no-show, conversão de novos contatos e rentabilidade por área." },
+              { Icon: Plug, title: "Integrações sob medida", text: "Conectamos as ferramentas que você já usa — CRM, agenda, WhatsApp, e-mail e ERP — em um único fluxo sem retrabalho." },
+            ]}
+          />
         </div>
       </section>
 
