@@ -608,7 +608,14 @@ export default function NumerosResultadosSection() {
         <PerformanceBlock />
 
         <RetornoBlock />
+
+        <SectionCTA
+          label="Construir meus resultados"
+          message="Olá! Quero construir resultados reais e mensuráveis com a Drastikos."
+          trackLabel="cta_resultados"
+        />
       </div>
     </section>
   );
 }
+
