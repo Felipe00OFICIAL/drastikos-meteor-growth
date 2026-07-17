@@ -11,7 +11,6 @@ import { Button } from "@/components/ui/button";
 import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesOdontologia from "@/components/EspecialidadesOdontologia";
-import NumerosResultadosSection from "@/components/NumerosResultadosSection";
 import NicheHero from "@/components/NicheHero";
 import BlogContentSection from "@/components/BlogContentSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
@@ -61,8 +60,6 @@ const Dentistas = () => {
 
 
       <EspecialidadesOdontologia />
-
-      <NumerosResultadosSection />
 
       <BlogContentSection />
 

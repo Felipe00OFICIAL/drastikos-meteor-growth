@@ -10,7 +10,6 @@ const BlogContentSection = lazy(() => import("@/components/BlogContentSection"))
 const TestimonialsCarousel = lazy(() => import("@/components/TestimonialsCarousel"));
 const ComparisonSection = lazy(() => import("@/components/ComparisonSection"));
 const CTASection = lazy(() => import("@/components/CTASection"));
-const NumerosResultadosSection = lazy(() => import("@/components/NumerosResultadosSection"));
 
 const SectionFallback = () => <div className="min-h-[200px]" aria-hidden="true" />;
 
@@ -31,7 +30,6 @@ const Index = () => {
           </div>
           <Suspense fallback={<SectionFallback />}>
             <BlogContentSection />
-            <NumerosResultadosSection />
             <TestimonialsCarousel />
             <ComparisonSection />
             <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
