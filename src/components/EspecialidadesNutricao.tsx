@@ -8,10 +8,7 @@ const intro: EspecialidadesIntro = {
   eyebrow: "7 Especialidades de Nutrição",
   title:
     "A nutrição brasileira tem milhares de profissionais — mas o paciente certo só encontra quem se posiciona como especialista.",
-  paragraphs: [
-    "Nutrição esportiva, clínica, estética, materno-infantil, comportamental, hospitalar e geriátrica movimentam um mercado em expansão. O problema é que a maioria dos nutricionistas continua sendo encontrada apenas por indicação — enquanto o paciente já pesquisa, compara e decide no digital.",
-    "A Drastikos entende que o paciente da nutrição contrata transformação, não consulta avulsa. Posicionamos o seu consultório para atrair quem busca acompanhamento sério, valoriza ciência e está disposto a investir em quem realmente domina a sua especialidade.",
-  ],
+  paragraphs: [],
 };
 
 const especialidades: Especialidade[] = [

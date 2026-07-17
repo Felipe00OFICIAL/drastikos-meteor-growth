@@ -149,17 +149,11 @@ const EspecialidadesShowcase = ({ theme, intro, items }: Props) => {
               {item.title}
             </span>
             <h3
-              className="font-serif font-bold leading-tight mb-5 text-black"
+              className="font-serif font-bold leading-tight text-black"
               style={{ fontSize: "clamp(24px, 2.6vw, 36px)" }}
             >
               {item.headline}
             </h3>
-            <p
-              className="mb-7 mx-auto lg:mx-0 max-w-2xl"
-              style={{ color: theme.text, fontSize: "clamp(15px, 1.05vw, 17px)", lineHeight: 1.8 }}
-            >
-              {item.description}
-            </p>
           </div>
 
           {/* Bottom menu */}

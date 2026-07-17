@@ -15,10 +15,7 @@ import imgCirurgia from "@/assets/medicos/cirurgia.png";
 const intro: EspecialidadesIntro = {
   eyebrow: "7 Especialidades Médicas",
   title: 'O seu paciente pesquisa "cardiologista perto de mim" antes de ligar para o seu consultório.',
-  paragraphs: [
-    "HAS, FA, insuficiência cardíaca, check-up pré-operatório — a agenda do cardiologista nunca falta demanda. O problema não é a falta de pacientes: é que a maioria deles vem pelo convênio, com tabela tabelada, consulta cronometrada e repasse que não cobre o custo real do atendimento.",
-    "A Drastikos entende que o médico quer crescer no particular, sem depender do TUSS e das glosas que chegam no fim do mês. Nós posicionamos o seu consultório para atrair pacientes que valorizam o tempo do especialista — e que chegam já sabendo que o atendimento diferenciado tem um preço justo.",
-  ],
+  paragraphs: [],
 };
 
 const especialidades: Especialidade[] = [

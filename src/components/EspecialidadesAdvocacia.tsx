@@ -15,10 +15,7 @@ import imgCriminal from "@/assets/advogados/especialidades/criminal.jpg";
 const intro: EspecialidadesIntro = {
   eyebrow: "7 Especialidades de Advocacia",
   title: "O cliente pesquisa no Google antes de procurar um advogado.",
-  paragraphs: [
-    "Divórcio, inventário, revisão contratual, ação trabalhista, aposentadoria, defesa criminal — a necessidade jurídica surge de forma urgente, mas a escolha do advogado acontece muito antes da primeira ligação. O problema não é a falta de pessoas precisando de ajuda: é que a maioria dos escritórios ainda depende apenas de indicação, enquanto os clientes pesquisam, comparam e decidem online.",
-    "A Drastikos entende que o advogado não precisa apenas de mais visibilidade — precisa ser encontrado pelas pessoas certas, no momento exato em que elas procuram uma solução jurídica. Nós posicionamos o seu escritório para atrair clientes que valorizam atendimento especializado, autoridade profissional e segurança na tomada de decisão.",
-  ],
+  paragraphs: [],
 };
 
 const especialidades: Especialidade[] = [
