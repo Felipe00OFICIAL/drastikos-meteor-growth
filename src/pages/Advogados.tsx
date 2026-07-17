@@ -134,6 +134,15 @@ const Advogados = () => {
               </div>
             ))}
           </div>
+
+          {/* CTA ligado aos depoimentos e números */}
+          <div className="max-w-7xl mx-auto pb-10 sm:pb-14 lg:pb-16">
+            <SectionCTA
+              label="Quero ser o próximo case"
+              message="Olá! Vi os resultados de escritórios de advocacia com a Drastikos e quero ser o próximo case."
+              trackLabel="cta_depoimentos_advogados"
+            />
+          </div>
         </div>
       </section>
 
