@@ -18,14 +18,18 @@ interface NicheHeroProps {
   specialty?: string;
   ctaLabel?: string;
   ctaMessage?: string;
+  authorityText?: ReactNode;
 }
+
 
 const NicheHero = ({
   phrase,
   specialty,
   ctaLabel = "Quero transformar meu negócio",
   ctaMessage = "Olá! Quero transformar meu negócio com a Drastikos.",
+  authorityText,
 }: NicheHeroProps) => {
+
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -85,6 +89,14 @@ const NicheHero = ({
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#C6A86A]" aria-hidden />
               <span>Resultado</span>
             </h1>
+
+            {authorityText && (
+              <p className="text-[12px] sm:text-sm lg:text-base font-medium text-black/70 leading-snug max-w-md text-center lg:text-left -mt-2">
+                {authorityText}
+              </p>
+            )}
+
+
 
             {/* Desktop: mantém o badge inline */}
             {specialty && (

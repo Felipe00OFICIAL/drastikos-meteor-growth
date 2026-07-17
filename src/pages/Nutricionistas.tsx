@@ -55,6 +55,7 @@ const Nutricionistas = () => {
       {/* ===== HERO ===== */}
       <NicheHero
         specialty="Nutricionistas"
+        authorityText={<>Líderes na construção de autoridade e credibilidade para consultórios de alto padrão.</>}
         phrase={<>Seu consultório não precisa de mais seguidores. Precisa de pacientes <span className="text-gold-stripe">dispostos a pagar por transformação.</span></>}
         ctaMessage="Olá! Sou nutricionista e quero atrair pacientes particulares com a Drastikos."
       />
