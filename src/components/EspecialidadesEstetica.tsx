@@ -9,10 +9,7 @@ const intro: EspecialidadesIntro = {
   eyebrow: "7 Especialidades de Estética",
   title:
     "O Brasil é um dos maiores mercados de estética do mundo — mas isso não significa que os melhores profissionais sejam os mais encontrados.",
-  paragraphs: [
-    "Harmonização facial, estética corporal, tricologia, drenagem pós-operatória, depilação a laser e rejuvenescimento íntimo movimentam um mercado que cresce todos os anos. O desafio é que a concorrência cresce na mesma velocidade, tornando cada vez mais difícil se destacar apenas pela técnica.",
-    "A Drastikos entende que a cliente pesquisa, compara e cria confiança antes mesmo do primeiro contato. Por isso, posicionamos o seu espaço para atrair clientes que valorizam resultado, segurança e profissionalismo — não apenas preço.",
-  ],
+  paragraphs: [],
 };
 
 const especialidades: Especialidade[] = [
