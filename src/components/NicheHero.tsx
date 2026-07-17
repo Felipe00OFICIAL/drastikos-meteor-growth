@@ -18,7 +18,9 @@ interface NicheHeroProps {
   specialty?: string;
   ctaLabel?: string;
   ctaMessage?: string;
+  authorityText?: ReactNode;
 }
+
 
 const NicheHero = ({
   phrase,
