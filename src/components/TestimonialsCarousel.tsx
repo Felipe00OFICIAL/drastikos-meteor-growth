@@ -150,11 +150,13 @@ const TestimonialsCarousel = ({
         </Carousel>
       </div>
 
-      <SectionCTA
-        label="Quero ser o próximo case"
-        message="Olá! Li os depoimentos e quero ser o próximo case de sucesso da Drastikos."
-        trackLabel="cta_depoimentos"
-      />
+      {showCta && (
+        <SectionCTA
+          label="Quero ser o próximo case"
+          message="Olá! Li os depoimentos e quero ser o próximo case de sucesso da Drastikos."
+          trackLabel="cta_depoimentos"
+        />
+      )}
     </section>
   );
 };
