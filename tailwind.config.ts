@@ -23,9 +23,9 @@ export default {
 				'3xl': '1700px'
 			},
 			fontFamily: {
-				sans: ['Inter', 'system-ui', 'sans-serif'],
-				display: ['Cormorant Garamond', 'Georgia', 'serif'],
-				heading: ['Cormorant Garamond', 'Georgia', 'serif'],
+				sans: ['Montserrat', 'system-ui', 'sans-serif'],
+				display: ['Montserrat', 'system-ui', 'sans-serif'],
+				heading: ['Montserrat', 'system-ui', 'sans-serif'],
 			},
 			colors: {
 				border: 'hsl(var(--border))',
