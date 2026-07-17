@@ -315,8 +315,6 @@ const Mei = () => {
         </div>
       </section>
 
-      <NumerosResultadosSection />
-
 
       {/* ANTES VS DEPOIS */}
       <section className="py-10 sm:py-32">
