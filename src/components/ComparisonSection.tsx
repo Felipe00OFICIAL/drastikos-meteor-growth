@@ -70,13 +70,6 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
           >
             Por que escolher a Drastikos?
           </h2>
-          <p
-            className="leading-relaxed"
-            style={{ color: MUTED, fontSize: "clamp(15px, 1.1vw, 18px)" }}
-          >
-            Enquanto muitas agências apenas executam tarefas, a Drastikos constrói
-            posicionamento, previsibilidade e crescimento.
-          </p>
         </header>
 
         {/* SEÇÃO 2 — Comparação Estratégica */}
