@@ -42,8 +42,23 @@ const NicheHero = ({
 
   return (
     <section className="relative w-full bg-[#F9FAF8] overflow-hidden pt-16 lg:pt-20">
+      {/* Mobile: badge fixo no canto superior esquerdo, sobre o vídeo */}
+      {specialty && (
+        <div className="lg:hidden absolute top-[68px] left-3 z-20">
+          <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/90 border border-[#C6A86A]/40 shadow-md backdrop-blur-sm">
+            <span className="text-[8px] uppercase tracking-[0.15em] text-white/80 font-medium">
+              Marketing especialista para
+            </span>
+            <span className="w-px h-2.5 bg-[#C6A86A]/60" aria-hidden />
+            <span className="text-[10px] font-bold text-[#C6A86A]">
+              {specialty}
+            </span>
+          </div>
+        </div>
+      )}
+
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center min-h-[60vh] lg:min-h-[75vh]">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-center min-h-[60vh] lg:min-h-[75vh]">
           <div className="order-1 lg:order-2 w-full flex justify-center lg:justify-end">
             <video
               key={heroVideoWebmSrc}
@@ -62,24 +77,29 @@ const NicheHero = ({
             </video>
           </div>
 
-          <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-5 lg:gap-7">
-            <h1 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-normal text-black leading-tight max-w-md text-center lg:text-left">
-              Drastikos — Agência de Marketing Digital
+          <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-4 lg:gap-7">
+            <h1 className="font-heading text-xl sm:text-2xl lg:text-4xl font-normal text-black leading-tight max-w-md text-center lg:text-left flex items-center flex-wrap justify-center lg:justify-start gap-x-2 gap-y-1">
+              <span>Estratégia</span>
+              <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#C6A86A]" aria-hidden />
+              <span>Inovação</span>
+              <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#C6A86A]" aria-hidden />
+              <span>Resultado</span>
             </h1>
 
+            {/* Desktop: mantém o badge inline */}
             {specialty && (
-              <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-black border border-[#C6A86A]/40 shadow-md -mt-1">
-                <span className="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-white/80 font-medium">
+              <div className="hidden lg:inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-black border border-[#C6A86A]/40 shadow-md -mt-1">
+                <span className="text-xs uppercase tracking-[0.2em] text-white/80 font-medium">
                   Marketing especialista para
                 </span>
                 <span className="w-px h-3 bg-[#C6A86A]/60" aria-hidden />
-                <span className="text-[13px] sm:text-sm font-bold text-[#C6A86A]">
+                <span className="text-sm font-bold text-[#C6A86A]">
                   {specialty}
                 </span>
               </div>
             )}
 
-            <h3 className="font-heading text-base sm:text-lg lg:text-xl font-normal text-black/80 leading-snug max-w-md text-center lg:text-left -mt-1">
+            <h3 className="font-heading text-sm sm:text-base lg:text-xl font-normal text-black/80 leading-snug max-w-md text-center lg:text-left">
               {phrase}
             </h3>
 
@@ -88,7 +108,7 @@ const NicheHero = ({
               <a href={waLink(ctaMessage)} target="_blank" rel="noopener noreferrer">
                 <Button
                   size="lg"
-                  className="rounded-full bg-gold-stripe text-white hover:brightness-110 px-6 py-6 text-sm sm:text-base font-semibold group shadow-lg"
+                  className="rounded-full bg-gold-stripe text-white hover:brightness-110 px-5 py-5 sm:px-6 sm:py-6 text-[13px] sm:text-base font-semibold group shadow-lg whitespace-nowrap"
                 >
                   {ctaLabel}
                   <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
