@@ -38,7 +38,7 @@ const Header = () => {
   return (
     <header className="w-full fixed top-0 z-50 bg-background border-b border-border">
       <div className="container mx-auto sm:px-6 items-center justify-between px-[20px] flex flex-row py-[6px]">
-        <Link to="/" className="flex items-center">
+        <Link to="/" className="flex items-center" onClick={handleLogoClick}>
           <img
             src={isDark ? logoWhite : logoBlack}
             alt="DRASTIKOS Logo"
