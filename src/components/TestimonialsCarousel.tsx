@@ -78,12 +78,14 @@ interface TestimonialsCarouselProps {
   testimonials?: Testimonial[];
   heading?: React.ReactNode;
   eyebrow?: string;
+  showCta?: boolean;
 }
 
 const TestimonialsCarousel = ({
   testimonials: items = testimonials,
   heading,
   eyebrow,
+  showCta = true,
 }: TestimonialsCarouselProps = {}) => {
   const loop = [...items, ...items];
   const autoplay = useRef(
