@@ -2,7 +2,9 @@ import { CountUp } from "@/components/ui/count-up";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
 import SocialCards, { type FanCard } from "@/components/ui/card-fan-carousel";
+import SectionCTA from "@/components/SectionCTA";
 import consultorioMedico from "@/assets/medicos/consultorio.webp";
+
 
 
 interface StatProps {
