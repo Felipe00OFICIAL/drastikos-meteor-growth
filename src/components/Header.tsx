@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useState } from "react";
 import { Menu, Moon, Sun } from "lucide-react";
 import logoWhite from "@/assets/logo-white.png";
@@ -12,6 +12,15 @@ const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
   const closeMenu = () => setIsOpen(false);
   const { isDark, toggle } = useTheme();
+  const location = useLocation();
+  const isHome = location.pathname === "/";
+
+  const handleLogoClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (!isHome) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
 
   const handleWhatsAppClick = () => {
     openWhatsApp("Olá! Gostaria de saber mais sobre os serviços da Drastikos.", "header_cta");
@@ -29,7 +38,7 @@ const Header = () => {
   return (
     <header className="w-full fixed top-0 z-50 bg-background border-b border-border">
       <div className="container mx-auto sm:px-6 items-center justify-between px-[20px] flex flex-row py-[6px]">
-        <Link to="/" className="flex items-center">
+        <Link to="/" className="flex items-center" onClick={handleLogoClick}>
           <img
             src={isDark ? logoWhite : logoBlack}
             alt="DRASTIKOS Logo"
