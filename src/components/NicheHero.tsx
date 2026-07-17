@@ -90,6 +90,14 @@ const NicheHero = ({
               <span>Resultado</span>
             </h1>
 
+            {authorityText && (
+              <p className="text-[12px] sm:text-sm lg:text-base font-medium text-black/70 leading-snug max-w-md text-center lg:text-left -mt-2">
+                {authorityText}
+              </p>
+            )}
+
+
+
             {/* Desktop: mantém o badge inline */}
             {specialty && (
               <div className="hidden lg:inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-black border border-[#C6A86A]/40 shadow-md -mt-1">
