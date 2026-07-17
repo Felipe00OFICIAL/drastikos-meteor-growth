@@ -125,6 +125,42 @@
     <noscript><img height="1" width="1" style="display:none"
     src="https://www.facebook.com/tr?id=3852447758379359&ev=PageView&noscript=1"
     /></noscript>
+
+    <!-- Preloader: evita "flash" de texto sem estilo até a página estar pronta -->
+    <style>
+      #app-preloader{position:fixed;inset:0;z-index:99999;background:#000;display:flex;align-items:center;justify-content:center;transition:opacity .5s ease;opacity:1}
+      #app-preloader.is-hidden{opacity:0;pointer-events:none}
+      #app-preloader .ring{width:44px;height:44px;border-radius:50%;border:2px solid rgba(198,168,106,.25);border-top-color:#C6A86A;animation:apl-spin .9s linear infinite}
+      @keyframes apl-spin{to{transform:rotate(360deg)}}
+      body.app-loading{overflow:hidden}
+      #seo-fallback{display:none}
+    </style>
+    <div id="app-preloader" aria-hidden="true"><div class="ring"></div></div>
+    <script>
+      (function(){
+        document.body.classList.add('app-loading');
+        var hidden = false;
+        function hide(){
+          if(hidden) return; hidden = true;
+          var el = document.getElementById('app-preloader');
+          if(!el) return;
+          el.classList.add('is-hidden');
+          document.body.classList.remove('app-loading');
+          setTimeout(function(){ el && el.parentNode && el.parentNode.removeChild(el); }, 600);
+        }
+        // Espera window.load (imagens, vídeos, CSS) + fontes; fallback 4s
+        window.addEventListener('load', function(){
+          var fontsReady = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+          Promise.race([
+            fontsReady,
+            new Promise(function(r){ setTimeout(r, 1500); })
+          ]).then(function(){ requestAnimationFrame(hide); });
+        });
+        // Fallback duro
+        setTimeout(hide, 4000);
+      })();
+    </script>
+
     <div id="root">
       <!-- Conteúdo estático para SEO/LLMs (substituído pelo React no carregamento) -->
       <div id="seo-fallback" aria-hidden="true" style="max-width:960px;margin:0 auto;padding:24px;font-family:Inter,system-ui,sans-serif;color:#111;line-height:1.6;">
