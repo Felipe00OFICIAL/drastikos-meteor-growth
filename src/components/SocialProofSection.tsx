@@ -93,9 +93,16 @@ const SocialProofSection = ({ className }: { className?: string }) => {
             <SocialCards cards={sectorCards} />
           </div>
         </div>
+
+        <SectionCTA
+          label="Quero esses resultados no meu negócio"
+          message="Olá! Vi os números e segmentos da Drastikos e quero conquistar resultados assim no meu negócio."
+          trackLabel="cta_social_proof"
+        />
       </div>
     </section>
   );
 };
+
 
 export default SocialProofSection;
