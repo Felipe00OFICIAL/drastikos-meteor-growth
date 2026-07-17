@@ -14,6 +14,7 @@ import NumerosResultadosSection from "@/components/NumerosResultadosSection";
 import NicheHero from "@/components/NicheHero";
 import BlogContentSection from "@/components/BlogContentSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
+import SectionCTA from "@/components/SectionCTA";
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
 import advisoryImg from "@/assets/advisory-consulting.jpg.asset.json";
@@ -103,6 +104,7 @@ const Advogados = () => {
         testimonials={depoimentos}
         eyebrow="Quem já escalonou"
         heading={<span>Advogados que saíram da espera para a estratégia.</span>}
+        showCta={false}
       />
 
       {/* ===== TRUST INDICATORS — ligados aos depoimentos ===== */}
@@ -131,6 +133,15 @@ const Advogados = () => {
                 </span>
               </div>
             ))}
+          </div>
+
+          {/* CTA ligado aos depoimentos e números */}
+          <div className="max-w-7xl mx-auto pb-10 sm:pb-14 lg:pb-16">
+            <SectionCTA
+              label="Quero ser o próximo case"
+              message="Olá! Vi os resultados de escritórios de advocacia com a Drastikos e quero ser o próximo case."
+              trackLabel="cta_depoimentos_advogados"
+            />
           </div>
         </div>
       </section>

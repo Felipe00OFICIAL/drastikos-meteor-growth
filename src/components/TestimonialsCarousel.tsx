@@ -78,12 +78,14 @@ interface TestimonialsCarouselProps {
   testimonials?: Testimonial[];
   heading?: React.ReactNode;
   eyebrow?: string;
+  showCta?: boolean;
 }
 
 const TestimonialsCarousel = ({
   testimonials: items = testimonials,
   heading,
   eyebrow,
+  showCta = true,
 }: TestimonialsCarouselProps = {}) => {
   const loop = [...items, ...items];
   const autoplay = useRef(
@@ -148,11 +150,13 @@ const TestimonialsCarousel = ({
         </Carousel>
       </div>
 
-      <SectionCTA
-        label="Quero ser o próximo case"
-        message="Olá! Li os depoimentos e quero ser o próximo case de sucesso da Drastikos."
-        trackLabel="cta_depoimentos"
-      />
+      {showCta && (
+        <SectionCTA
+          label="Quero ser o próximo case"
+          message="Olá! Li os depoimentos e quero ser o próximo case de sucesso da Drastikos."
+          trackLabel="cta_depoimentos"
+        />
+      )}
     </section>
   );
 };
