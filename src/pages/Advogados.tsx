@@ -105,25 +105,28 @@ const Advogados = () => {
         heading={<span>Advogados que saíram da espera para a estratégia.</span>}
       />
 
-      {/* ===== TRUST INDICATORS ===== */}
-      <section className="relative py-12 sm:py-16 lg:py-24 overflow-hidden bg-[#0a0a0a]">
-        <div className="absolute inset-0 bg-gradient-to-br from-gold-stripe/5 via-transparent to-primary/5" aria-hidden />
-        <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10">
-          <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
+      {/* ===== TRUST INDICATORS — ligados aos depoimentos ===== */}
+      <section className="relative overflow-hidden bg-[#0a0a0a] border-t border-white/[0.08]">
+        <div className="w-full px-4 sm:px-6 lg:px-12">
+          <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-white/[0.08]">
             {[
-              { stat: "16", label: "Escritórios Atendidos" },
-              { stat: "360", label: "Advogados Atuantes" },
-              { stat: "1", label: "Escritório Atuando Internacionalmente" },
+              { stat: "16", suffix: "+", label: "Escritórios Atendidos" },
+              { stat: "360", suffix: "+", label: "Advogados Atuantes" },
+              { stat: "1", suffix: "º", label: "Escritório Atuando Internacionalmente" },
             ].map((item) => (
               <div
                 key={item.label}
-                className="group relative flex flex-col items-center justify-center text-center rounded-2xl border border-white/[0.12] bg-white/[0.04] backdrop-blur-xl px-6 py-10 sm:py-12 transition-all duration-300 hover:bg-white/[0.08] hover:border-white/25 hover:-translate-y-1"
+                className="group flex flex-col items-center justify-center text-center py-10 sm:py-14 lg:py-16 px-4 transition-colors duration-300 hover:bg-white/[0.03]"
               >
-                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-gold-stripe/15 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" aria-hidden />
-                <span className="relative text-4xl sm:text-5xl lg:text-6xl font-bold text-gold-stripe mb-3 leading-none">
-                  {item.stat}
-                </span>
-                <span className="relative text-[13px] sm:text-sm lg:text-base font-medium text-white/90 tracking-wide">
+                <div className="flex items-baseline gap-0.5 leading-none mb-3">
+                  <span className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white tracking-tight">
+                    {item.stat}
+                  </span>
+                  <span className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gold-stripe">
+                    {item.suffix}
+                  </span>
+                </div>
+                <span className="text-[13px] sm:text-sm lg:text-base font-medium text-white/70 tracking-wide text-center max-w-[260px]">
                   {item.label}
                 </span>
               </div>
