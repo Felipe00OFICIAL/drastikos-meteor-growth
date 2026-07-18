@@ -9,7 +9,7 @@ const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import WhatsAppButton from "@/components/WhatsAppButton";
 import EspecialidadesMedicina from "@/components/EspecialidadesMedicina";
 import NicheHero from "@/components/NicheHero";
-import BlogContentSection from "@/components/BlogContentSection";
+
 import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
@@ -57,8 +57,6 @@ const Medicos = () => {
 
 
       <EspecialidadesMedicina />
-
-      <BlogContentSection />
 
       <ResultadosSection />
 
