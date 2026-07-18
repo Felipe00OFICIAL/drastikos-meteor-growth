@@ -8,7 +8,7 @@ import OptimizedImage from "@/components/OptimizedImage";
 const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesNutricao from "@/components/EspecialidadesNutricao";
 import NicheHero from "@/components/NicheHero";
-import BlogContentSection from "@/components/BlogContentSection";
+
 import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
@@ -57,8 +57,6 @@ const Nutricionistas = () => {
 
 
       <EspecialidadesNutricao />
-
-      <BlogContentSection />
 
       <ResultadosSection />
 
