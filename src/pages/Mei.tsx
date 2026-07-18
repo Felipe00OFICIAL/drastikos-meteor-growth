@@ -130,7 +130,7 @@ const Mei = () => {
         title="Marketing e Automação para MEIs | Drastikos"
         description="Transforme seu MEI em uma marca forte, organizada e lucrativa. Tráfego, Instagram, Google e automação no WhatsApp para microempreendedores que querem crescer."
         path="/mei"
-        jsonLd={{"@context": "https://schema.org", "@type": "Service", "name": "Marketing e Automa\u00e7\u00e3o para MEIs", "description": "Presen\u00e7a digital profissional, tr\u00e1fego, Instagram, Google e automa\u00e7\u00e3o de WhatsApp para MEIs.", "provider": {"@type": "Organization", "name": "Drastikos", "url": "https://drastikos-meteor-growth.lovable.app"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "url": "https://drastikos-meteor-growth.lovable.app/mei"}}
+        jsonLd={{"@context": "https://schema.org", "@type": "Service", "name": "Marketing e Automa\u00e7\u00e3o para MEIs", "description": "Presen\u00e7a digital profissional, tr\u00e1fego, Instagram, Google e automa\u00e7\u00e3o de WhatsApp para MEIs.", "provider": {"@type": "Organization", "name": "Drastikos", "url": "https://lp.drastikos.com.br"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "url": "https://lp.drastikos.com.br/mei"}}
       />
 
       <style>{`
