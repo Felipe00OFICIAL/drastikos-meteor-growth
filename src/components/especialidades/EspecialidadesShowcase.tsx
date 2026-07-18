@@ -95,10 +95,14 @@ const EspecialidadesShowcase = ({ theme, intro, items }: Props) => {
       {/* Intro */}
       <div className="w-full px-4 sm:px-6 lg:px-12 mb-8 sm:mb-12 lg:mb-16 text-center">
         <h2
-          className="font-serif font-bold leading-tight text-black"
-          style={{ fontSize: "clamp(22px, 4vw, 48px)" }}
+          className="font-serif font-bold leading-tight text-black text-2xl sm:text-3xl lg:text-[34px]"
         >
-          Segmentos que já atuamos:
+          <span className="lg:hidden">Segmentos que já atuamos:</span>
+          <span className="hidden lg:inline">
+            Segmentos que
+            <br />
+            já atuamos:
+          </span>
         </h2>
       </div>
 
