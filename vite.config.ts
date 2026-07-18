@@ -4,16 +4,108 @@ import path from "path";
 import fs from "fs";
 import { componentTagger } from "lovable-tagger";
 
-const PRERENDER_ROUTES = [
-  "/",
-  "/advogados",
-  "/medicos",
-  "/dentistas",
-  "/nutricionistas",
-  "/estetica",
-  "/arquitetos",
-  "/mei",
-];
+const SITE_URL = "https://www.drastikos.com.br";
+
+// Per-route head metadata. Kept in sync with each page's <SEO /> component.
+// Prerender injects these deterministically so head content never depends on
+// react-helmet-async running successfully inside puppeteer.
+const ROUTE_META: Record<
+  string,
+  { title: string; description: string }
+> = {
+  "/": {
+    title: "Drastikos | Marketing Digital em São Paulo",
+    description:
+      "Agência de marketing digital em São Paulo: site, tráfego pago, social media e branding com time completo dedicado ao seu negócio.",
+  },
+  "/advogados": {
+    title: "Marketing Digital para Advogados | Drastikos",
+    description:
+      "Capte clientes qualificados para o seu escritório com tráfego pago, Google Meu Negócio e estratégias 100% dentro do Provimento 205/21 da OAB.",
+  },
+  "/medicos": {
+    title: "Marketing Digital para Médicos | Drastikos",
+    description:
+      "Atraia pacientes particulares e construa autoridade médica com estratégias 100% dentro do CODAME/CFM.",
+  },
+  "/dentistas": {
+    title: "Marketing Digital para Dentistas | Drastikos",
+    description:
+      "Atraia pacientes particulares de implante, ortodontia, estética e reabilitação oral — 100% ético CFO.",
+  },
+  "/nutricionistas": {
+    title: "Marketing para Nutricionistas | Drastikos",
+    description:
+      "Posicionamento, tráfego e autoridade para nutricionistas — agenda lotada de pacientes que valorizam acompanhamento, 100% dentro da Resolução 599 do CFN.",
+  },
+  "/estetica": {
+    title: "Marketing para Clínicas de Estética Premium | Drastikos",
+    description:
+      "Posicionamento, tráfego e autoridade para clínicas de estética, harmonização facial e protocolos high ticket — sua agenda lotada de pacientes premium.",
+  },
+  "/arquitetos": {
+    title: "Marketing para Arquitetos e Escritórios Premium | Drastikos",
+    description:
+      "Posicionamento, tráfego e autoridade para arquitetos, escritórios boutique e design de interiores. Atraia clientes de alto padrão e projetos high ticket.",
+  },
+  "/mei": {
+    title: "Marketing e Automação para MEIs | Drastikos",
+    description:
+      "Transforme seu MEI em uma marca forte, organizada e lucrativa. Tráfego, Instagram, Google e automação no WhatsApp para microempreendedores que querem crescer.",
+  },
+};
+
+const PRERENDER_ROUTES = Object.keys(ROUTE_META);
+
+function esc(s: string) {
+  return s
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+// Rewrites <head> so every prerendered route ends up with its own
+// title/description/canonical/og:* — no matter what Helmet did (or didn't do)
+// inside puppeteer during snapshot.
+function rewriteHead(html: string, route: string): string {
+  const meta = ROUTE_META[route];
+  if (!meta) return html;
+  const url = `${SITE_URL}${route === "/" ? "" : route}`;
+  const t = esc(meta.title);
+  const d = esc(meta.description);
+
+  let out = html;
+
+  // Ensure a single <title> with the correct text.
+  out = out.replace(/<title[^>]*>[\s\S]*?<\/title>/gi, "");
+  out = out.replace(/<head([^>]*)>/i, `<head$1>\n    <title>${t}</title>`);
+
+  // Drop existing meta description / canonical / og:* / twitter:* tags,
+  // then re-inject a clean canonical set.
+  const stripPatterns: RegExp[] = [
+    /<meta[^>]+name=["']description["'][^>]*>\s*/gi,
+    /<link[^>]+rel=["']canonical["'][^>]*>\s*/gi,
+    /<meta[^>]+property=["']og:(?:title|description|url|type)["'][^>]*>\s*/gi,
+    /<meta[^>]+name=["']twitter:(?:title|description|card)["'][^>]*>\s*/gi,
+  ];
+  for (const re of stripPatterns) out = out.replace(re, "");
+
+  const injected = [
+    `<meta name="description" content="${d}">`,
+    `<link rel="canonical" href="${url}">`,
+    `<meta property="og:title" content="${t}">`,
+    `<meta property="og:description" content="${d}">`,
+    `<meta property="og:url" content="${url}">`,
+    `<meta property="og:type" content="website">`,
+    `<meta name="twitter:card" content="summary_large_image">`,
+    `<meta name="twitter:title" content="${t}">`,
+    `<meta name="twitter:description" content="${d}">`,
+  ].join("\n    ");
+
+  out = out.replace(/<\/head>/i, `    ${injected}\n  </head>`);
+  return out;
+}
 
 async function safePrerenderPlugin() {
   try {
@@ -43,8 +135,15 @@ async function safePrerenderPlugin() {
 
     return prerender({
       routes: PRERENDER_ROUTES,
+      postProcess(renderedRoute: { route: string; html: string }) {
+        renderedRoute.html = rewriteHead(
+          renderedRoute.html,
+          renderedRoute.route,
+        );
+        return renderedRoute;
+      },
       renderer: new PuppeteerRenderer({
-        renderAfterTime: 4000,
+        renderAfterTime: 3500,
         headless: true,
         ...(executablePath ? { executablePath } : {}),
         args: ["--no-sandbox", "--disable-setuid-sandbox"],
