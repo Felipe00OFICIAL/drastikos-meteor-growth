@@ -9,6 +9,7 @@ const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesArquitetura from "@/components/EspecialidadesArquitetura";
 import NicheHero from "@/components/NicheHero";
 import BlogContentSection from "@/components/BlogContentSection";
+import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
@@ -57,6 +58,8 @@ const Arquitetos = () => {
       <EspecialidadesArquitetura />
 
       <BlogContentSection />
+
+      <ResultadosSection />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 

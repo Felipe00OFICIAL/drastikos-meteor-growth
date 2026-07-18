@@ -10,6 +10,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import EspecialidadesMedicina from "@/components/EspecialidadesMedicina";
 import NicheHero from "@/components/NicheHero";
 import BlogContentSection from "@/components/BlogContentSection";
+import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import imgConsultorio from "@/assets/medicos/consultorio.webp";
 import imgBurnout from "@/assets/medicos/burnout-medico.jpg";
@@ -57,6 +58,8 @@ const Medicos = () => {
       <EspecialidadesMedicina />
 
       <BlogContentSection />
+
+      <ResultadosSection />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 

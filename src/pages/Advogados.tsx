@@ -9,6 +9,7 @@ const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
 import NicheHero from "@/components/NicheHero";
 import BlogContentSection from "@/components/BlogContentSection";
+import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import SectionCTA from "@/components/SectionCTA";
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
@@ -87,6 +88,8 @@ const Advogados = () => {
       <EspecialidadesAdvocacia />
 
       <BlogContentSection />
+
+      <ResultadosSection />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
