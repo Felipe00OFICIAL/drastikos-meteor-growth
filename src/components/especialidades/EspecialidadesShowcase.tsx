@@ -145,7 +145,7 @@ const EspecialidadesShowcase = ({ theme, intro, items }: Props) => {
           </div>
 
           <div
-            className={`order-3 lg:order-none mt-8 lg:mt-0 text-center lg:text-left transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}
+            className={`order-3 lg:order-none mt-8 lg:mt-0 text-center transition-opacity duration-500 ${fade ? "opacity-100" : "opacity-0"}`}
           >
             <span
               className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-3 text-black"
@@ -153,8 +153,8 @@ const EspecialidadesShowcase = ({ theme, intro, items }: Props) => {
               {item.title}
             </span>
             <h3
-              className="font-serif font-bold leading-tight text-black"
-              style={{ fontSize: "clamp(24px, 2.6vw, 36px)" }}
+              className="font-serif font-bold leading-tight text-black text-balance lg:mx-auto lg:max-w-[90%]"
+              style={{ fontSize: "clamp(22px, 2.4vw, 30px)" }}
             >
               {item.headline}
             </h3>
