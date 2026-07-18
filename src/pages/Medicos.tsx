@@ -13,6 +13,7 @@ import NicheHero from "@/components/NicheHero";
 import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
+import BlogContentSection from "@/components/BlogContentSection";
 import imgConsultorio from "@/assets/medicos/consultorio.webp";
 import imgBurnout from "@/assets/medicos/burnout-medico.jpg";
 
@@ -57,6 +58,8 @@ const Medicos = () => {
 
 
       <EspecialidadesMedicina />
+
+      <BlogContentSection />
 
       <ResultadosSection />
 

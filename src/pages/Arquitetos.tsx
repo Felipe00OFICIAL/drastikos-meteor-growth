@@ -12,6 +12,7 @@ import NicheHero from "@/components/NicheHero";
 import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
+import BlogContentSection from "@/components/BlogContentSection";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
 const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
@@ -57,6 +58,8 @@ const Arquitetos = () => {
 
 
       <EspecialidadesArquitetura />
+
+      <BlogContentSection />
 
       <ResultadosSection />
 
