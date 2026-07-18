@@ -11,6 +11,7 @@ import NicheHero from "@/components/NicheHero";
 import BlogContentSection from "@/components/BlogContentSection";
 import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
+import ComplianceSection from "@/components/ComplianceSection";
 import SectionCTA from "@/components/SectionCTA";
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
