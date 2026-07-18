@@ -159,10 +159,35 @@ async function safePrerenderPlugin() {
   }
 }
 
+// Post-build: for each route, emit dist/<route>/index.html cloned from
+// the base index.html but with a rewritten <head>. This lets crawlers
+// and social scrapers (which don't run JS) see the correct per-route
+// title/description/canonical/og:* — no Chromium, no SSR, no hydration.
+function headPerRoutePlugin() {
+  return {
+    name: "head-per-route",
+    apply: "build" as const,
+    async closeBundle() {
+      const outDir = path.resolve(__dirname, "dist");
+      const basePath = path.join(outDir, "index.html");
+      if (!fs.existsSync(basePath)) return;
+      const base = fs.readFileSync(basePath, "utf8");
+
+      for (const route of PRERENDER_ROUTES) {
+        const html = rewriteHead(base, route);
+        if (route === "/") {
+          fs.writeFileSync(basePath, html);
+          continue;
+        }
+        const dir = path.join(outDir, route.replace(/^\//, ""));
+        fs.mkdirSync(dir, { recursive: true });
+        fs.writeFileSync(path.join(dir, "index.html"), html);
+      }
+    },
+  };
+}
+
 export default defineConfig(async ({ mode }) => {
-  // Prerender disabled: Vercel build environment lacks Chromium and the
-  // hydration path was breaking niche pages in production. Keep the helper
-  // code above for future use, but do not run it during build.
   const prerenderPlugin = null;
   void safePrerenderPlugin;
 
@@ -176,6 +201,7 @@ export default defineConfig(async ({ mode }) => {
       react(),
       mode === "development" && componentTagger(),
       prerenderPlugin,
+      mode !== "development" && headPerRoutePlugin(),
     ].filter(Boolean),
     resolve: {
       alias: {
