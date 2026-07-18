@@ -42,7 +42,7 @@ const Medicos = () => {
         title="Marketing Digital para Médicos | Drastikos"
         description="Atraia pacientes particulares e construa autoridade médica com estratégias 100% dentro do CODAME/CFM."
         path="/medicos"
-        jsonLd={{"@context": "https://schema.org", "@type": "Service", "name": "Marketing Digital para M\u00e9dicos", "description": "Estrat\u00e9gias de marketing m\u00e9dico dentro do CODAME/CFM para atrair pacientes particulares e construir autoridade.", "provider": {"@type": "Organization", "name": "Drastikos", "url": "https://drastikos-meteor-growth.lovable.app"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "url": "https://drastikos-meteor-growth.lovable.app/medicos"}}
+        jsonLd={{"@context": "https://schema.org", "@type": "Service", "name": "Marketing Digital para M\u00e9dicos", "description": "Estrat\u00e9gias de marketing m\u00e9dico dentro do CODAME/CFM para atrair pacientes particulares e construir autoridade.", "provider": {"@type": "Organization", "name": "Drastikos", "url": "https://lp.drastikos.com.br"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "url": "https://lp.drastikos.com.br/medicos"}}
       />
 
       <Header />
