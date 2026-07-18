@@ -12,7 +12,7 @@ import BlogContentSection from "@/components/BlogContentSection";
 import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
-import SectionCTA from "@/components/SectionCTA";
+
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
 
@@ -104,44 +104,6 @@ const Advogados = () => {
         showCta={false}
       />
 
-      {/* ===== TRUST INDICATORS — ligados aos depoimentos ===== */}
-      <section className="relative overflow-hidden bg-[#0a0a0a] border-t border-white/[0.08]">
-        <div className="w-full px-4 sm:px-6 lg:px-12">
-          <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-white/[0.08]">
-            {[
-              { stat: "16", suffix: "+", label: "Escritórios Atendidos" },
-              { stat: "360", suffix: "+", label: "Advogados Atuantes" },
-              { stat: "1", suffix: "º", label: "Escritório Atuando Internacionalmente" },
-            ].map((item) => (
-              <div
-                key={item.label}
-                className="group flex flex-col items-center justify-center text-center py-10 sm:py-14 lg:py-16 px-4 transition-colors duration-300 hover:bg-white/[0.03]"
-              >
-                <div className="flex items-baseline gap-0.5 leading-none mb-3">
-                  <span className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white tracking-tight">
-                    {item.stat}
-                  </span>
-                  <span className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gold-stripe">
-                    {item.suffix}
-                  </span>
-                </div>
-                <span className="text-[13px] sm:text-sm lg:text-base font-medium text-white/70 tracking-wide text-center max-w-[260px]">
-                  {item.label}
-                </span>
-              </div>
-            ))}
-          </div>
-
-          {/* CTA ligado aos depoimentos e números */}
-          <div className="max-w-7xl mx-auto pb-10 sm:pb-14 lg:pb-16">
-            <SectionCTA
-              label="Quero ser o próximo case"
-              message="Olá! Vi os resultados de escritórios de advocacia com a Drastikos e quero ser o próximo case."
-              trackLabel="cta_depoimentos_advogados"
-            />
-          </div>
-        </div>
-      </section>
 
       {/* ===== COMPLIANCE ===== */}
       <ComplianceSection niche="advogados" />
