@@ -160,8 +160,12 @@ async function safePrerenderPlugin() {
 }
 
 export default defineConfig(async ({ mode }) => {
-  const prerenderPlugin =
-    mode !== "development" ? await safePrerenderPlugin() : null;
+  // Prerender disabled: Vercel build environment lacks Chromium and the
+  // hydration path was breaking niche pages in production. Keep the helper
+  // code above for future use, but do not run it during build.
+  const prerenderPlugin = null;
+  void safePrerenderPlugin;
+
 
   return {
     server: {
