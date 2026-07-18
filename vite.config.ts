@@ -201,6 +201,7 @@ export default defineConfig(async ({ mode }) => {
       react(),
       mode === "development" && componentTagger(),
       prerenderPlugin,
+      mode !== "development" && headPerRoutePlugin(),
     ].filter(Boolean),
     resolve: {
       alias: {
