@@ -179,9 +179,13 @@ function headPerRoutePlugin() {
           fs.writeFileSync(basePath, html);
           continue;
         }
-        const dir = path.join(outDir, route.replace(/^\//, ""));
+        const slug = route.replace(/^\//, "");
+        const dir = path.join(outDir, slug);
         fs.mkdirSync(dir, { recursive: true });
         fs.writeFileSync(path.join(dir, "index.html"), html);
+        // Also emit dist/<slug>.html as a flat file for hosts that map
+        // /<slug> → <slug>.html instead of resolving directory indexes.
+        fs.writeFileSync(path.join(outDir, `${slug}.html`), html);
       }
     },
   };
