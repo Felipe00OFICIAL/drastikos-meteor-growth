@@ -12,6 +12,7 @@ import NicheHero from "@/components/NicheHero";
 import BlogContentSection from "@/components/BlogContentSection";
 import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
+import ComplianceSection from "@/components/ComplianceSection";
 import imgConsultorio from "@/assets/medicos/consultorio.webp";
 import imgBurnout from "@/assets/medicos/burnout-medico.jpg";
 
