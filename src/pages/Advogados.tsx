@@ -89,6 +89,9 @@ const Advogados = () => {
 
       <EspecialidadesAdvocacia />
 
+      <BlogContentSection />
+
+
       <ResultadosSection />
 
       <WaveDivider flip color="hsl(var(--muted))" />
