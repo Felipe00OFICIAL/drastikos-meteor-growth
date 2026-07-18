@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 
-const SITE_URL = "https://www.drastikos.com.br";
+const SITE_URL = "https://lp.drastikos.com.br";
 
 interface SEOProps {
   title: string;
