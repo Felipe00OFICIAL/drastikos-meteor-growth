@@ -15,18 +15,16 @@ const PRERENDER_ROUTES = [
   "/mei",
 ];
 
-// Load the prerender plugin lazily. If puppeteer/chromium is not available
-// in the build environment (e.g. some hosting builders), we skip prerender
-// instead of failing the whole build.
-function safePrerenderPlugin() {
+async function safePrerenderPlugin() {
   try {
-    // eslint-disable-next-line @typescript-eslint/no-require-imports
-    const prerender = require("@prerenderer/rollup-plugin");
-    // eslint-disable-next-line @typescript-eslint/no-require-imports
-    const PuppeteerRenderer = require("@prerenderer/renderer-puppeteer");
+    const prerenderMod: any = await import("@prerenderer/rollup-plugin");
+    const puppeteerRendererMod: any = await import(
+      "@prerenderer/renderer-puppeteer"
+    );
+    const prerender = prerenderMod.default ?? prerenderMod;
+    const PuppeteerRenderer =
+      puppeteerRendererMod.default ?? puppeteerRendererMod;
 
-    // Prefer a locally available Chromium binary when the puppeteer download
-    // was skipped (sandbox / restricted CI).
     const candidatePaths = [
       process.env.PUPPETEER_EXECUTABLE_PATH,
       "/chromium-1194/chrome-linux/chrome",
@@ -43,10 +41,10 @@ function safePrerenderPlugin() {
       }
     });
 
-    return (prerender.default || prerender)({
+    return prerender({
       routes: PRERENDER_ROUTES,
-      renderer: new (PuppeteerRenderer.default || PuppeteerRenderer)({
-        renderAfterTime: 1200,
+      renderer: new PuppeteerRenderer({
+        renderAfterTime: 1500,
         headless: true,
         ...(executablePath ? { executablePath } : {}),
         args: ["--no-sandbox", "--disable-setuid-sandbox"],
@@ -62,37 +60,41 @@ function safePrerenderPlugin() {
   }
 }
 
-// https://vitejs.dev/config/
-export default defineConfig(({ mode }) => ({
-  server: {
-    host: "::",
-    port: 8080,
-  },
-  plugins: [
-    react(),
-    mode === "development" && componentTagger(),
-    mode !== "development" && safePrerenderPlugin(),
-  ].filter(Boolean),
-  resolve: {
-    alias: {
-      "@": path.resolve(__dirname, "./src"),
+export default defineConfig(async ({ mode }) => {
+  const prerenderPlugin =
+    mode !== "development" ? await safePrerenderPlugin() : null;
+
+  return {
+    server: {
+      host: "::",
+      port: 8080,
     },
-  },
-  build: {
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          "react-vendor": ["react", "react-dom", "react-router-dom"],
-          "ui-vendor": [
-            "@radix-ui/react-dialog",
-            "@radix-ui/react-tooltip",
-            "@radix-ui/react-toast",
-            "@radix-ui/react-accordion",
-          ],
-          "icons-vendor": ["lucide-react"],
-          "query-vendor": ["@tanstack/react-query"],
+    plugins: [
+      react(),
+      mode === "development" && componentTagger(),
+      prerenderPlugin,
+    ].filter(Boolean),
+    resolve: {
+      alias: {
+        "@": path.resolve(__dirname, "./src"),
+      },
+    },
+    build: {
+      rollupOptions: {
+        output: {
+          manualChunks: {
+            "react-vendor": ["react", "react-dom", "react-router-dom"],
+            "ui-vendor": [
+              "@radix-ui/react-dialog",
+              "@radix-ui/react-tooltip",
+              "@radix-ui/react-toast",
+              "@radix-ui/react-accordion",
+            ],
+            "icons-vendor": ["lucide-react"],
+            "query-vendor": ["@tanstack/react-query"],
+          },
         },
       },
     },
-  },
-}));
+  };
+});
