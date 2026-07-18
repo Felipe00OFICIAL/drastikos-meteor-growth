@@ -11,6 +11,7 @@ import NicheHero from "@/components/NicheHero";
 import BlogContentSection from "@/components/BlogContentSection";
 import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
+import ComplianceSection from "@/components/ComplianceSection";
 import imgClinica from "@/assets/dentistas/clinica.webp";
 import imgAutoridade from "@/assets/dentistas/sorriso-escala.png";
 
