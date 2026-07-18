@@ -142,29 +142,8 @@ const Advogados = () => {
         </div>
       </section>
 
-      {/* ===== CTA FINAL — bg image ===== */}
-      <section className="relative py-10 sm:py-20 lg:py-28 overflow-hidden">
-        <div className="absolute inset-0">
-          <OptimizedImage
-            src={imgReuniao}
-            alt=""
-            placeholderColor="hsl(0 0% 5%)"
-            className="w-full h-full object-cover"
-            containerClassName="w-full h-full"
-          />
-          <div className="absolute inset-0 bg-gradient-to-br from-foreground/95 via-foreground/85 to-accent/70" />
-        </div>
-
-        <div className="w-full px-4 sm:px-6 lg:px-12 relative z-10 text-center">
-          <h2 className="text-[24px] leading-snug sm:text-3xl lg:text-5xl font-bold text-white lg:leading-tight mb-3 sm:mb-5">
-            Pronto para ter <span className="text-gold-stripe">causas chegando todo dia?</span>
-          </h2>
-          <p className="text-[14px] sm:text-base lg:text-lg text-white/80 mb-6 sm:mb-10 max-w-2xl mx-auto">
-            Fale agora com um estrategista Drastikos e receba um diagnóstico gratuito do seu escritório.
-          </p>
-          {/* CTA removido a pedido do cliente */}
-        </div>
-      </section>
+      {/* ===== COMPLIANCE ===== */}
+      <ComplianceSection niche="advogados" />
 
       <CTASection />
 
