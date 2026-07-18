@@ -44,7 +44,7 @@ async function safePrerenderPlugin() {
     return prerender({
       routes: PRERENDER_ROUTES,
       renderer: new PuppeteerRenderer({
-        renderAfterTime: 1500,
+        renderAfterTime: 4000,
         headless: true,
         ...(executablePath ? { executablePath } : {}),
         args: ["--no-sandbox", "--disable-setuid-sandbox"],
