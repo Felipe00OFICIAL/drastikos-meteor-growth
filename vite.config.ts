@@ -4,7 +4,7 @@ import path from "path";
 import fs from "fs";
 import { componentTagger } from "lovable-tagger";
 
-const SITE_URL = "https://www.drastikos.com.br";
+const SITE_URL = "https://lp.drastikos.com.br";
 
 // Per-route head metadata. Kept in sync with each page's <SEO /> component.
 // Prerender injects these deterministically so head content never depends on
