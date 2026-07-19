@@ -5,7 +5,6 @@ import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
-const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesNutricao from "@/components/EspecialidadesNutricao";
 import NicheHero from "@/components/NicheHero";
 
@@ -81,7 +80,6 @@ const Nutricionistas = () => {
 
       <Footer />
 
-      <Suspense fallback={null}><PromoPopup /></Suspense>
     </main>
   );
 };
