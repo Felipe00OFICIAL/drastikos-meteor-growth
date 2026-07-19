@@ -6,21 +6,92 @@ const stats = [
   { value: "R$ 2M", label: "Retorno Gerado" },
 ];
 
-const perfil = [
-  { label: "Escritório Abrangente", pct: 55 },
-  { label: "Escritório Especializado", pct: 35 },
-  { label: "Escritório Full Service", pct: 10 },
-];
+type Item = { value: string; label: string };
+type Perfil = { label: string; pct: number };
 
-const trust = [
-  { value: "16", label: "Escritórios Atendidos" },
-  { value: "360", label: "Advogados Atuantes" },
-  { value: "1", label: "Escritório Internacional" },
-];
+const NICHE_DATA: Record<string, { trust: Item[]; perfil: Perfil[] }> = {
+  advogados: {
+    trust: [
+      { value: "16", label: "Escritórios Atendidos" },
+      { value: "360", label: "Advogados Atuantes" },
+      { value: "1", label: "Escritório Internacional" },
+    ],
+    perfil: [
+      { label: "Escritório Abrangente", pct: 55 },
+      { label: "Escritório Especializado", pct: 35 },
+      { label: "Escritório Full Service", pct: 10 },
+    ],
+  },
+  medicos: {
+    trust: [
+      { value: "22", label: "Consultórios Atendidos" },
+      { value: "127", label: "Médicos Atuantes" },
+      { value: "3", label: "Franquias Médicas" },
+    ],
+    perfil: [
+      { label: "Clínica Multidisciplinar", pct: 35 },
+      { label: "Consultório Especializado", pct: 60 },
+      { label: "Clínica com Laboratório", pct: 5 },
+    ],
+  },
+  dentistas: {
+    trust: [
+      { value: "31", label: "Consultórios Atendidos" },
+      { value: "308", label: "Doutores Atuantes" },
+      { value: "10", label: "Consultórios de Alto Padrão" },
+    ],
+    perfil: [
+      { label: "Clínica Multidisciplinar", pct: 35 },
+      { label: "Consultório Especializado", pct: 60 },
+      { label: "Clínica com Laboratório", pct: 5 },
+    ],
+  },
+  nutricionistas: {
+    trust: [
+      { value: "12", label: "Consultórios Atendidos" },
+      { value: "29", label: "Doutores Atuantes" },
+      { value: "1", label: "Clínica Médica" },
+    ],
+    perfil: [
+      { label: "Consultório Próprio", pct: 70 },
+      { label: "Consultório Online", pct: 25 },
+      { label: "Personal Diet", pct: 5 },
+    ],
+  },
+  estetica: {
+    trust: [
+      { value: "12", label: "Cons. Estética Facial" },
+      { value: "7", label: "Cons. Estética Corporal" },
+      { value: "3", label: "Cons. Pós Operatório" },
+    ],
+    perfil: [
+      { label: "Clínica Multidisciplinar", pct: 35 },
+      { label: "Consultório Especializado", pct: 60 },
+      { label: "Clínica com Laboratório", pct: 5 },
+    ],
+  },
+  arquitetos: {
+    trust: [
+      { value: "3", label: "Escritórios Proj. Residencial" },
+      { value: "1", label: "Escritório Proj. Comercial" },
+      { value: "1", label: "Escritório Proj. Interiores" },
+    ],
+    perfil: [
+      { label: "Escritório Particular", pct: 80 },
+      { label: "Escritório Especializado", pct: 10 },
+      { label: "Escritório Boutique", pct: 10 },
+    ],
+  },
+};
 
-const ResultadosSection = () => {
+interface Props {
+  niche?: keyof typeof NICHE_DATA;
+}
+
+const ResultadosSection = ({ niche = "advogados" }: Props) => {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
+  const { trust, perfil } = NICHE_DATA[niche] ?? NICHE_DATA.advogados;
 
   useEffect(() => {
     const obs = new IntersectionObserver(

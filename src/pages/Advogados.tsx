@@ -92,7 +92,7 @@ const Advogados = () => {
       <BlogContentSection />
 
 
-      <ResultadosSection />
+      <ResultadosSection niche="advogados" />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 

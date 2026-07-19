@@ -61,7 +61,7 @@ const Nutricionistas = () => {
 
       <BlogContentSection />
 
-      <ResultadosSection />
+      <ResultadosSection niche="nutricionistas" />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
