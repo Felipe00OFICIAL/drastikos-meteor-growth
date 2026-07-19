@@ -5,7 +5,6 @@ import { ArrowRight, Check, MessageCircle, ChevronDown, Sparkles, X, Instagram, 
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 const WHATSAPP_BASE = "https://wa.me/5511965439284";
@@ -477,7 +476,6 @@ const Mei = () => {
       <Footer />
 
       <WhatsAppButton />
-      <Suspense fallback={null}><PromoPopup /></Suspense>
     </main>
   );
 };

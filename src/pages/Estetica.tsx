@@ -5,7 +5,6 @@ import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
-const PromoPopup = lazy(() => import("@/components/PromoPopup"));
 import EspecialidadesEstetica from "@/components/EspecialidadesEstetica";
 import NicheHero from "@/components/NicheHero";
 
@@ -81,7 +80,6 @@ const Estetica = () => {
 
       <Footer />
 
-      <Suspense fallback={null}><PromoPopup /></Suspense>
     </main>
   );
 };
