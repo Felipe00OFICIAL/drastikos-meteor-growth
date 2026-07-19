@@ -61,7 +61,7 @@ const Estetica = () => {
 
       <BlogContentSection />
 
-      <ResultadosSection />
+      <ResultadosSection niche="estetica" />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 

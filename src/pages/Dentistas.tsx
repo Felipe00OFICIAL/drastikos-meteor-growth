@@ -60,7 +60,7 @@ const Dentistas = () => {
 
       <BlogContentSection />
 
-      <ResultadosSection />
+      <ResultadosSection niche="dentistas" />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
