@@ -19,7 +19,7 @@ const WhatsAppButton = () => {
       setShowPopup(true);
       // Deferred to next frame so the enter transition plays.
       requestAnimationFrame(() => setVisible(true));
-    }, 10000);
+    }, 45000);
     return () => clearTimeout(timer);
   }, []);
 
