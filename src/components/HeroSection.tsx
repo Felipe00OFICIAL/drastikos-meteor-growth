@@ -66,6 +66,12 @@ const HeroSection = () => {
             <div className="flex flex-col sm:flex-row items-center gap-4">
               <Button
                 size="lg"
+                onClick={() =>
+                  openWhatsApp(
+                    "Olá! Quero transformar meu negócio com a Drastikos.",
+                    "hero_cta_home"
+                  )
+                }
                 className="rounded-full bg-gold-stripe text-white hover:brightness-110 px-6 py-6 text-sm sm:text-base font-semibold group shadow-lg"
               >
                 Quero transformar meu negócio
