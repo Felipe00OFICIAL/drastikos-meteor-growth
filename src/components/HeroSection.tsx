@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { openWhatsApp } from "@/lib/tracking";
 
 const heroVideoWebmSrc = "/videos/hero.webm?v=20260707";
 const heroVideoMp4Src = "/videos/hero.mp4?v=20260707";
