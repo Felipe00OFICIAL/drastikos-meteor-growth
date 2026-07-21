@@ -1,3 +1,8 @@
+import { useState } from "react";
+import { ChevronDown } from "lucide-react";
+
+const GOLD = "#C89B3C";
+
 const faqs = [
   {
     q: "Vocês têm contrato e emitem Nota Fiscal?",
@@ -38,6 +43,8 @@ const faqs = [
 ];
 
 const FAQSection = () => {
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
+
   return (
     <section className="bg-background py-16 sm:py-24 px-4 sm:px-6">
       <div className="max-w-4xl mx-auto">
@@ -51,19 +58,40 @@ const FAQSection = () => {
         </div>
 
         <div className="w-full space-y-4">
-          {faqs.map((item, i) => (
-            <div
-              key={i}
-              className="rounded-2xl border border-white/[0.12] bg-white/[0.06] backdrop-blur-xl shadow-[0_8px_32px_-12px_rgba(0,0,0,0.5)] px-5 sm:px-7 py-5 sm:py-6"
-            >
-              <h3 className="text-white text-[13px] sm:text-base md:text-lg font-semibold leading-snug mb-3">
-                {item.q}
-              </h3>
-              <p className="text-black bg-white/90 rounded-xl px-4 py-3 text-sm sm:text-base leading-relaxed whitespace-pre-line">
-                {item.a}
-              </p>
-            </div>
-          ))}
+          {faqs.map((item, i) => {
+            const isOpen = openIndex === i;
+            return (
+              <div
+                key={i}
+                className="rounded-2xl border border-white/[0.12] bg-white/[0.06] backdrop-blur-xl shadow-[0_8px_32px_-12px_rgba(0,0,0,0.5)] overflow-hidden transition-all"
+              >
+                <button
+                  type="button"
+                  onClick={() => setOpenIndex(isOpen ? null : i)}
+                  aria-expanded={isOpen}
+                  className="w-full flex items-center justify-between gap-3 px-5 sm:px-7 py-5 sm:py-6 text-left"
+                >
+                  <h3
+                    className="text-[13px] sm:text-base md:text-lg font-semibold leading-snug"
+                    style={{ color: GOLD }}
+                  >
+                    {item.q}
+                  </h3>
+                  <ChevronDown
+                    className={`w-5 h-5 shrink-0 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
+                    style={{ color: GOLD }}
+                  />
+                </button>
+                {isOpen && (
+                  <div className="px-5 sm:px-7 pb-5 sm:pb-6 animate-accordion-down">
+                    <p className="text-black bg-white/90 rounded-xl px-4 py-3 text-sm sm:text-base leading-relaxed whitespace-pre-line">
+                      {item.a}
+                    </p>
+                  </div>
+                )}
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>
