@@ -79,17 +79,29 @@ const HeroSection = () => {
               </Button>
             </div>
 
-            <div className="grid grid-cols-3 sm:grid-cols-4 gap-x-2 sm:gap-x-6 gap-y-4 pt-2 w-full">
-              {stats.map((stat) => (
-                <div key={stat.label} className="text-center lg:text-left">
-                  <div className="text-[10px] sm:text-base font-bold text-black leading-tight whitespace-nowrap">
-                    {stat.value}
+            <div className="grid grid-cols-3 gap-x-1 sm:gap-x-4 gap-y-3 pt-2 w-full max-w-md lg:max-w-none mx-auto lg:mx-0">
+              {stats.map((stat) => {
+                const Icon = stat.icon;
+                return (
+                  <div
+                    key={stat.label}
+                    className="flex items-center justify-center gap-1 sm:gap-2"
+                  >
+                    <Icon
+                      className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-gold-stripe shrink-0"
+                      strokeWidth={2.5}
+                    />
+                    <div className="text-center leading-none">
+                      <div className="text-[8px] sm:text-sm md:text-base font-bold text-black whitespace-nowrap">
+                        {stat.value}
+                      </div>
+                      <div className="text-[7px] sm:text-[10px] md:text-xs text-muted-foreground whitespace-nowrap">
+                        {stat.label}
+                      </div>
+                    </div>
                   </div>
-                  <div className="text-[9px] sm:text-sm text-muted-foreground leading-tight whitespace-nowrap">
-                    {stat.label}
-                  </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
 
           </div>
