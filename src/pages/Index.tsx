@@ -9,6 +9,7 @@ import Footer from "@/components/Footer";
 const BlogContentSection = lazy(() => import("@/components/BlogContentSection"));
 const TestimonialsCarousel = lazy(() => import("@/components/TestimonialsCarousel"));
 const ComparisonSection = lazy(() => import("@/components/ComparisonSection"));
+const FundadoresSection = lazy(() => import("@/components/FundadoresSection"));
 const CTASection = lazy(() => import("@/components/CTASection"));
 
 const SectionFallback = () => <div className="min-h-[200px]" aria-hidden="true" />;
