@@ -46,17 +46,27 @@ const baseFaqs: FAQItem[] = [
   },
   // index 7 → áreas de atuação (varia por nicho)
   {
-    q: "A Drastikos atende qualquer área do Direito?",
-    a: "Sim. Temos expertise para atuar com diversas especialidades jurídicas, como: Direito Previdenciário, Criminal, de Família, Tributário, Trabalhista, Cível, Empresarial, Saúde Suplementar, ESG, entre outras.",
+    q: "A Drastikos atende qualquer área do Direito e da Medicina?",
+    a: "Sim. Possuímos expertise para atuar com as mais diversas especialidades jurídicas e médicas.\n\nPara garantir a máxima precisão, contamos com equipes segmentadas e profissionais parceiros atuantes em cada setor. Eles nos trazem os bastidores, as dores reais dos pacientes/clientes e as novidades de cada mercado. Assim, desenvolvemos projetos de altíssima qualidade, perfeitamente alinhados à realidade do seu segmento e respeitando rigorosamente as normas dos órgãos reguladores.",
   },
   // index 8 → código de ética / normas do conselho (varia por nicho)
   {
-    q: "O trabalho da Drastikos respeita o Código de Ética e as normas da OAB?",
-    a: "Sim, rigorosamente. Todas as nossas estratégias de marketing e posicionamento são desenvolvidas em conformidade com o Provimento nº 205/2021 e as diretrizes éticas da OAB, garantindo um crescimento seguro e sem riscos ao seu registro profissional.",
+    q: "O trabalho da Drastikos respeita o Código de Ética e as normas da OAB e do CFM?",
+    a: "Sim, rigorosamente. Entendemos a responsabilidade que envolve o marketing para advogados e médicos. Por isso, todas as nossas estratégias de posicionamento, anúncios e conteúdo são construídas em estrita conformidade com o Provimento nº 205/2021 da OAB e a Resolução CFM nº 2.336/2023 (nova resolução de publicidade médica).\n\nGarantimos um crescimento expressivo e elegante, protegendo sempre a sua reputação e o seu registro profissional.",
   },
 ];
 
-const overrides: Record<Exclude<FAQNiche, "default" | "advogados">, Partial<Record<number, FAQItem>>> = {
+const overrides: Record<Exclude<FAQNiche, "default">, Partial<Record<number, FAQItem>>> = {
+  advogados: {
+    7: {
+      q: "A Drastikos atende qualquer área do Direito?",
+      a: "Sim. Temos expertise para atuar com diversas especialidades jurídicas, como: Direito Previdenciário, Criminal, de Família, Tributário, Trabalhista, Cível, Empresarial, Saúde Suplementar, ESG, entre outras.",
+    },
+    8: {
+      q: "O trabalho da Drastikos respeita o Código de Ética e as normas da OAB?",
+      a: "Sim, rigorosamente. Todas as nossas estratégias de marketing e posicionamento são desenvolvidas em conformidade com o Provimento nº 205/2021 e as diretrizes éticas da OAB, garantindo um crescimento seguro e sem riscos ao seu registro profissional.",
+    },
+  },
   medicos: {
     5: {
       q: "Preciso ter faturamento mínimo ou CNPJ para contratar a Drastikos?",
@@ -130,7 +140,7 @@ const overrides: Record<Exclude<FAQNiche, "default" | "advogados">, Partial<Reco
 };
 
 function buildFaqs(niche: FAQNiche): FAQItem[] {
-  if (niche === "default" || niche === "advogados") return baseFaqs;
+  if (niche === "default") return baseFaqs;
   const map = overrides[niche];
   return baseFaqs.map((item, idx) => map[idx] ?? item);
 }
