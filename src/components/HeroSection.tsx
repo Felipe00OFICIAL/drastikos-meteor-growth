@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Star, Handshake, Trophy } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 
@@ -7,9 +7,9 @@ const heroVideoWebmSrc = "/videos/hero.webm?v=20260707";
 const heroVideoMp4Src = "/videos/hero.mp4?v=20260707";
 
 const stats = [
-  { value: "+ de 7", label: "anos de mercado" },
-  { value: "Atendimento", label: "em todo Brasil" },
-  { value: "+ 90%", label: "de satisfação" },
+  { value: "+ de 7", label: "anos de mercado", icon: Star },
+  { value: "Atendimento", label: "em todo Brasil", icon: Handshake },
+  { value: "+ 90%", label: "de satisfação", icon: Trophy },
 ];
 
 const HeroSection = () => {
