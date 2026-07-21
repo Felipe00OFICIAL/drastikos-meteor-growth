@@ -65,8 +65,6 @@ const Nutricionistas = () => {
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
-      <ComparisonSection />
-      <FundadoresSection />
 
       {/* ===== PROVA SOCIAL ===== */}
       <TestimonialsCarousel
@@ -74,6 +72,9 @@ const Nutricionistas = () => {
         eyebrow="Quem já cresceu"
         heading={<span>Nutricionistas que pararam de competir por preço — e passaram a vender programas.</span>}
       />
+
+      <ComparisonSection />
+      <FundadoresSection />
 
       {/* ===== CTA FINAL ===== */}
       <ComplianceSection niche="nutricionistas" />

@@ -65,8 +65,6 @@ const Medicos = () => {
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
-      <ComparisonSection />
-      <FundadoresSection />
 
       {/* ===== PROVA SOCIAL ===== */}
       <TestimonialsCarousel
@@ -74,6 +72,9 @@ const Medicos = () => {
         eyebrow="Quem já cresceu"
         heading={<span>Médicos que saíram do convênio e nunca mais voltaram.</span>}
       />
+
+      <ComparisonSection />
+      <FundadoresSection />
 
       {/* ===== CTA FINAL ===== */}
       <ComplianceSection niche="medicos" />
