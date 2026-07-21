@@ -9,6 +9,7 @@ import Footer from "@/components/Footer";
 const BlogContentSection = lazy(() => import("@/components/BlogContentSection"));
 const TestimonialsCarousel = lazy(() => import("@/components/TestimonialsCarousel"));
 const ComparisonSection = lazy(() => import("@/components/ComparisonSection"));
+const FAQSection = lazy(() => import("@/components/FAQSection"));
 const FundadoresSection = lazy(() => import("@/components/FundadoresSection"));
 const CTASection = lazy(() => import("@/components/CTASection"));
 
