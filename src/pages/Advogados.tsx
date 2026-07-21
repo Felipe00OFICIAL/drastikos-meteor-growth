@@ -13,6 +13,7 @@ import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
 import BlogContentSection from "@/components/BlogContentSection";
+import FAQSection from "@/components/FAQSection";
 
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
 import imgReuniao from "@/assets/advogados/estatua-justica.png";
@@ -106,6 +107,7 @@ const Advogados = () => {
       />
 
       <ComparisonSection />
+      <FAQSection />
       <FundadoresSection />
 
 

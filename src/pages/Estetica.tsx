@@ -1,6 +1,7 @@
 import CTASection from "@/components/CTASection";
 import { lazy, Suspense } from "react";
 import ComparisonSection from "@/components/ComparisonSection";
+import FAQSection from "@/components/FAQSection";
 import FundadoresSection from "@/components/FundadoresSection";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
@@ -74,6 +75,7 @@ const Estetica = () => {
       />
 
       <ComparisonSection />
+      <FAQSection />
       <FundadoresSection />
 
       {/* ===== CTA FINAL ===== */}
