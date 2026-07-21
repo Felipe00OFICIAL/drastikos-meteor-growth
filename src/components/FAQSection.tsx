@@ -51,8 +51,8 @@ const baseFaqs: FAQItem[] = [
   },
   // index 8 → código de ética / normas do conselho (varia por nicho)
   {
-    q: "O trabalho da Drastikos respeita o Código de Ética e as normas da OAB?",
-    a: "Sim, rigorosamente. Todas as nossas estratégias de marketing e posicionamento são desenvolvidas em conformidade com o Provimento nº 205/2021 e as diretrizes éticas da OAB, garantindo um crescimento seguro e sem riscos ao seu registro profissional.",
+    q: "O trabalho da Drastikos respeita o Código de Ética e as normas da OAB e do CFM?",
+    a: "Sim, rigorosamente. Entendemos a responsabilidade que envolve o marketing para advogados e médicos. Por isso, todas as nossas estratégias de posicionamento, anúncios e conteúdo são construídas em estrita conformidade com o Provimento nº 205/2021 da OAB e a Resolução CFM nº 2.336/2023 (nova resolução de publicidade médica).\n\nGarantimos um crescimento expressivo e elegante, protegendo sempre a sua reputação e o seu registro profissional.",
   },
 ];
 
