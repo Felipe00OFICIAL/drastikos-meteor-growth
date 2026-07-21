@@ -34,6 +34,7 @@ const Index = () => {
             <BlogContentSection />
             <TestimonialsCarousel />
             <ComparisonSection />
+            <FAQSection />
             <FundadoresSection />
             <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
           </Suspense>
