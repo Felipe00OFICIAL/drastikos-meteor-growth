@@ -132,7 +132,7 @@ const NicheHero = ({
               {stats.map((stat) => {
                 const Icon = stat.icon;
                 return (
-                  <div key={stat.label} className="flex items-center justify-center lg:justify-start gap-1 sm:gap-2">
+                  <div key={stat.label} className="flex items-center justify-center gap-1 sm:gap-2">
                     <Icon className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-accent shrink-0" strokeWidth={2.5} />
                     <div className="text-center lg:text-left leading-none">
                       <div className="text-[8px] sm:text-sm md:text-base font-bold text-black whitespace-nowrap">
