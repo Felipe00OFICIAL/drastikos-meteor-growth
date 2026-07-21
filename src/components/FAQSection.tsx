@@ -3,7 +3,18 @@ import { ChevronDown } from "lucide-react";
 
 const GOLD = "#C89B3C";
 
-const faqs = [
+export type FAQNiche =
+  | "default"
+  | "advogados"
+  | "medicos"
+  | "dentistas"
+  | "nutricionistas"
+  | "estetica"
+  | "arquitetos";
+
+type FAQItem = { q: string; a: string };
+
+const baseFaqs: FAQItem[] = [
   {
     q: "Vocês têm contrato e emitem Nota Fiscal?",
     a: "Sim, com certeza. Prezamos pela transparência e segurança jurídica de ambas as partes. Trabalhamos com contrato formal de prestação de serviços e a Nota Fiscal é emitida após a quitação total do investimento do projeto.",
@@ -14,7 +25,7 @@ const faqs = [
   },
   {
     q: "Vocês garantem resultados?",
-    a: "Seria irresponsável prometer resultados garantidos, pois o sucesso depende de variáveis de mercado e do próprio modelo do escritório. O que garantimos é a aplicação de metodologias e processos validados, utilizados por grandes corporações do setor. Nosso compromisso é entregar a máxima qualidade técnica e estratégica para impulsionar os seus números.",
+    a: "Seria irresponsável prometer resultados garantidos, pois o sucesso depende de variáveis de mercado e do próprio modelo do negócio. O que garantimos é a aplicação de metodologias e processos validados, utilizados por grandes corporações do setor. Nosso compromisso é entregar a máxima qualidade técnica e estratégica para impulsionar os seus números.",
   },
   {
     q: "Vocês realizam serviços avulsos ou demandas pontuais?",
@@ -22,8 +33,9 @@ const faqs = [
   },
   {
     q: "Posso cancelar a contratação do serviço?",
-    a: "Sim. Entendemos que imprevistos acontecem. Todas as regras, prazos e condições para rescisão ou cancelamento estão descritos de forma clara e objetiva em nosso contrato.",
+    a: "Sim. Entendemos que imprevistos acontecem. Todas as regras, prazos e condições para rescisão ou cancelamento estão descritas de forma clara e objetiva em nosso contrato.",
   },
+  // index 5 → CNPJ + registro profissional (varia por nicho)
   {
     q: "Preciso ter faturamento mínimo ou CNPJ para contratar a Drastikos?",
     a: "Não exigimos faturamento mínimo. Recomendamos apenas que você tenha um CNPJ ativo para otimizar o projeto.\n\nEstá prestes a se formar? Podemos estruturar todo o seu projeto antecipadamente e disponibilizar os acessos, documentos e códigos para que você ative tudo assim que estiver com a OAB em mãos.",
@@ -32,18 +44,104 @@ const faqs = [
     q: "Em quanto tempo começo a ver os primeiros resultados?",
     a: "Isso depende da estratégia adotada. No entanto, em ações de tráfego e captação, os primeiros leads qualificados costumam surgir entre 15 e 30 dias após o início das campanhas. Conforme acumulam-se dados e aplicamos otimizações, o volume e a qualidade tendem a crescer.",
   },
+  // index 7 → áreas de atuação (varia por nicho)
   {
     q: "A Drastikos atende qualquer área do Direito?",
     a: "Sim. Temos expertise para atuar com diversas especialidades jurídicas, como: Direito Previdenciário, Criminal, de Família, Tributário, Trabalhista, Cível, Empresarial, Saúde Suplementar, ESG, entre outras.",
   },
+  // index 8 → código de ética / normas do conselho (varia por nicho)
   {
     q: "O trabalho da Drastikos respeita o Código de Ética e as normas da OAB?",
     a: "Sim, rigorosamente. Todas as nossas estratégias de marketing e posicionamento são desenvolvidas em conformidade com o Provimento nº 205/2021 e as diretrizes éticas da OAB, garantindo um crescimento seguro e sem riscos ao seu registro profissional.",
   },
 ];
 
-const FAQSection = () => {
+const overrides: Record<Exclude<FAQNiche, "default" | "advogados">, Partial<Record<number, FAQItem>>> = {
+  medicos: {
+    5: {
+      q: "Preciso ter faturamento mínimo ou CNPJ para contratar a Drastikos?",
+      a: "Não exigimos faturamento mínimo. Recomendamos apenas que você tenha um CNPJ ativo para otimizar o projeto.\n\nEstá prestes a se formar? Podemos estruturar todo o seu projeto antecipadamente e disponibilizar os acessos, documentos e códigos para que você ative tudo assim que estiver com o CRM em mãos.",
+    },
+    7: {
+      q: "A Drastikos atende qualquer especialidade médica?",
+      a: "Sim. Temos expertise para atuar com diversas especialidades médicas, como: Cardiologia, Dermatologia, Endocrinologia, Ginecologia e Obstetrícia, Ortopedia, Pediatria, Psiquiatria, Oftalmologia, Urologia, Nutrologia, Cirurgia Plástica, entre outras.",
+    },
+    8: {
+      q: "O trabalho da Drastikos respeita o Código de Ética Médica e as normas do CFM?",
+      a: "Sim, rigorosamente. Todas as nossas estratégias de marketing e posicionamento são desenvolvidas em conformidade com a Resolução CFM nº 2.336/2023 (publicidade médica), o Código de Ética Médica (Resolução CFM nº 2.217/2018) e o Manual de Publicidade Médica, garantindo um crescimento seguro e sem riscos ao seu CRM.",
+    },
+  },
+  dentistas: {
+    5: {
+      q: "Preciso ter faturamento mínimo ou CNPJ para contratar a Drastikos?",
+      a: "Não exigimos faturamento mínimo. Recomendamos apenas que você tenha um CNPJ ativo para otimizar o projeto.\n\nEstá prestes a se formar? Podemos estruturar todo o seu projeto antecipadamente e disponibilizar os acessos, documentos e códigos para que você ative tudo assim que estiver com o CRO em mãos.",
+    },
+    7: {
+      q: "A Drastikos atende qualquer especialidade da Odontologia?",
+      a: "Sim. Temos expertise para atuar com diversas especialidades odontológicas, como: Implantodontia, Ortodontia, Odontopediatria, Endodontia, Periodontia, Prótese Dentária, Harmonização Orofacial, Odontologia Estética e Reabilitação Oral, entre outras.",
+    },
+    8: {
+      q: "O trabalho da Drastikos respeita o Código de Ética Odontológica e as normas do CFO?",
+      a: "Sim, rigorosamente. Todas as nossas estratégias de marketing e posicionamento seguem a Resolução CFO nº 196/2019 (publicidade e propaganda) e o Código de Ética Odontológica (Resolução CFO nº 118/2012), garantindo um crescimento seguro e sem riscos ao seu registro no CRO.",
+    },
+  },
+  nutricionistas: {
+    5: {
+      q: "Preciso ter faturamento mínimo ou CNPJ para contratar a Drastikos?",
+      a: "Não exigimos faturamento mínimo. Recomendamos apenas que você tenha um CNPJ ativo para otimizar o projeto.\n\nEstá prestes a se formar? Podemos estruturar todo o seu projeto antecipadamente e disponibilizar os acessos, documentos e códigos para que você ative tudo assim que estiver com o CRN em mãos.",
+    },
+    7: {
+      q: "A Drastikos atende qualquer área da Nutrição?",
+      a: "Sim. Temos expertise para atuar com diversas áreas da nutrição, como: Nutrição Clínica, Esportiva, Estética, Materno-Infantil, Comportamental, Funcional, Oncológica, Vegetariana/Vegana e Nutrição para Emagrecimento, entre outras.",
+    },
+    8: {
+      q: "O trabalho da Drastikos respeita o Código de Ética e as normas do CFN?",
+      a: "Sim, rigorosamente. Todas as nossas estratégias de marketing e posicionamento seguem a Resolução CFN nº 599/2018 (Código de Ética e de Conduta do Nutricionista) e a Resolução CFN nº 646/2020 (publicidade e divulgação profissional), garantindo um crescimento seguro e sem riscos ao seu registro no CRN.",
+    },
+  },
+  estetica: {
+    5: {
+      q: "Preciso ter faturamento mínimo ou CNPJ para contratar a Drastikos?",
+      a: "Não exigimos faturamento mínimo. Recomendamos apenas que você tenha um CNPJ ativo para otimizar o projeto.\n\nEstá prestes a se formar ou abrir sua clínica? Podemos estruturar todo o seu projeto antecipadamente e disponibilizar os acessos, documentos e códigos para que você ative tudo assim que estiver com o seu registro profissional em mãos.",
+    },
+    7: {
+      q: "A Drastikos atende qualquer área da Estética?",
+      a: "Sim. Temos expertise para atuar com diversas frentes da estética, como: Harmonização Facial, Bioestimuladores, Toxina Botulínica, Preenchimentos, Estética Corporal, Tratamentos a Laser, Skincare Avançado, Pós-operatório e Estética Íntima, entre outras — respeitando a habilitação de cada profissional (biomédico esteta, farmacêutico esteta, enfermeiro, dentista esteta, médico esteta ou esteticista).",
+    },
+    8: {
+      q: "O trabalho da Drastikos respeita as normas do conselho de classe e da ANVISA?",
+      a: "Sim, rigorosamente. Adaptamos a estratégia ao conselho que rege cada profissional — CFBM (Resolução CFBM nº 200/2018, para biomédicos esteta), CFF (para farmacêuticos), COFEN (para enfermeiros), CFO (para dentistas esteta) ou CFM (para médicos esteta) — além das normas da ANVISA para procedimentos e produtos, garantindo um crescimento seguro e sem riscos ao seu registro profissional.",
+    },
+  },
+  arquitetos: {
+    5: {
+      q: "Preciso ter faturamento mínimo ou CNPJ para contratar a Drastikos?",
+      a: "Não exigimos faturamento mínimo. Recomendamos apenas que você tenha um CNPJ ativo para otimizar o projeto.\n\nEstá prestes a se formar? Podemos estruturar todo o seu projeto antecipadamente e disponibilizar os acessos, documentos e códigos para que você ative tudo assim que estiver com o registro no CAU em mãos.",
+    },
+    7: {
+      q: "A Drastikos atende qualquer área da Arquitetura?",
+      a: "Sim. Temos expertise para atuar com diversas áreas, como: Arquitetura Residencial de Alto Padrão, Comercial, Corporativa, Design de Interiores, Retrofit, Arquitetura Hospitalar, Urbanismo, Paisagismo e Projetos Sustentáveis, entre outras.",
+    },
+    8: {
+      q: "O trabalho da Drastikos respeita o Código de Ética e as normas do CAU?",
+      a: "Sim, rigorosamente. Todas as nossas estratégias de marketing e posicionamento seguem a Resolução CAU/BR nº 52/2013 (publicidade e concorrência) e o Código de Ética e Disciplina do CAU/BR, garantindo um crescimento seguro e sem riscos ao seu registro no CAU.",
+    },
+  },
+};
+
+function buildFaqs(niche: FAQNiche): FAQItem[] {
+  if (niche === "default" || niche === "advogados") return baseFaqs;
+  const map = overrides[niche];
+  return baseFaqs.map((item, idx) => map[idx] ?? item);
+}
+
+interface Props {
+  niche?: FAQNiche;
+}
+
+const FAQSection = ({ niche = "default" }: Props) => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const faqs = buildFaqs(niche);
 
   return (
     <section className="bg-background py-16 sm:py-24 px-4 sm:px-6">

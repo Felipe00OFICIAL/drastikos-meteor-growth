@@ -75,7 +75,7 @@ const Estetica = () => {
       />
 
       <ComparisonSection />
-      <FAQSection />
+      <FAQSection niche="estetica" />
       <FundadoresSection />
 
       {/* ===== CTA FINAL ===== */}

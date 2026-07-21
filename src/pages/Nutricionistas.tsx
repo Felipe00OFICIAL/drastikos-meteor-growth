@@ -75,7 +75,7 @@ const Nutricionistas = () => {
       />
 
       <ComparisonSection />
-      <FAQSection />
+      <FAQSection niche="nutricionistas" />
       <FundadoresSection />
 
       {/* ===== CTA FINAL ===== */}
