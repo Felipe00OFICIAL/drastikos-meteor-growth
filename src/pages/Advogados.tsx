@@ -13,6 +13,7 @@ import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
 import BlogContentSection from "@/components/BlogContentSection";
+import BlogAdvogadosSection from "@/components/BlogAdvogadosSection";
 import FAQSection from "@/components/FAQSection";
 
 import imgEscritorio from "@/assets/advogados/hero-predios.png";
@@ -110,6 +111,8 @@ const Advogados = () => {
       <FAQSection niche="advogados" />
       <FundadoresSection />
 
+
+      <BlogAdvogadosSection />
 
       {/* ===== COMPLIANCE ===== */}
       <ComplianceSection niche="advogados" />
