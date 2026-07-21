@@ -65,8 +65,6 @@ const Arquitetos = () => {
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
-      <ComparisonSection />
-      <FundadoresSection />
 
       {/* ===== PROVA SOCIAL ===== */}
       <TestimonialsCarousel
@@ -74,6 +72,9 @@ const Arquitetos = () => {
         eyebrow="Quem já cresceu"
         heading={<span>Escritórios que pararam de competir por preço — e passaram a ditar valor.</span>}
       />
+
+      <ComparisonSection />
+      <FundadoresSection />
 
       {/* ===== CTA FINAL ===== */}
       <ComplianceSection niche="arquitetos" />

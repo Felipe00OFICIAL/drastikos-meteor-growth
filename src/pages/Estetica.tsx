@@ -65,8 +65,6 @@ const Estetica = () => {
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
-      <ComparisonSection />
-      <FundadoresSection />
 
       {/* ===== PROVA SOCIAL ===== */}
       <TestimonialsCarousel
@@ -74,6 +72,9 @@ const Estetica = () => {
         eyebrow="Quem já cresceu"
         heading={<span>Clínicas que pararam de competir por preço — e passaram a ditar valor.</span>}
       />
+
+      <ComparisonSection />
+      <FundadoresSection />
 
       {/* ===== CTA FINAL ===== */}
       <ComplianceSection niche="estetica" />

@@ -96,8 +96,6 @@ const Advogados = () => {
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
-      <ComparisonSection />
-      <FundadoresSection />
 
       {/* ===== PROVA SOCIAL ===== */}
       <TestimonialsCarousel
@@ -106,6 +104,9 @@ const Advogados = () => {
         heading={<span>Advogados que saíram da espera para a estratégia.</span>}
         showCta={false}
       />
+
+      <ComparisonSection />
+      <FundadoresSection />
 
 
       {/* ===== COMPLIANCE ===== */}

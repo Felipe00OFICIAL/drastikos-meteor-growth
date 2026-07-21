@@ -64,8 +64,6 @@ const Dentistas = () => {
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
-      <ComparisonSection />
-      <FundadoresSection />
 
       {/* ===== PROVA SOCIAL ===== */}
       <TestimonialsCarousel
@@ -73,6 +71,9 @@ const Dentistas = () => {
         eyebrow="Quem já cresceu"
         heading={<span>Dentistas que pararam de depender de convênio.</span>}
       />
+
+      <ComparisonSection />
+      <FundadoresSection />
 
       {/* ===== CTA FINAL ===== */}
       <ComplianceSection niche="dentistas" />
