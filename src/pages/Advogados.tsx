@@ -107,6 +107,7 @@ const Advogados = () => {
       />
 
       <ComparisonSection />
+      <FAQSection />
       <FundadoresSection />
 
 
