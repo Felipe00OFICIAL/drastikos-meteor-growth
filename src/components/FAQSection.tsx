@@ -52,17 +52,17 @@ const FAQSection = () => {
           </h2>
         </div>
 
-        <Accordion type="single" collapsible className="w-full space-y-3">
+        <Accordion type="single" collapsible className="w-full space-y-4">
           {faqs.map((item, i) => (
             <AccordionItem
               key={i}
               value={`faq-${i}`}
-              className="border border-white/10 rounded-xl bg-white/[0.03] px-4 sm:px-6 backdrop-blur-sm"
+              className="rounded-2xl border border-white/[0.12] bg-white/[0.06] backdrop-blur-xl shadow-[0_8px_32px_-12px_rgba(0,0,0,0.5)] px-5 sm:px-7 overflow-hidden transition-all duration-300 hover:bg-white/[0.09] hover:border-white/[0.18] hover:shadow-[0_12px_40px_-12px_rgba(0,0,0,0.6)]"
             >
-              <AccordionTrigger className="text-left text-white hover:no-underline hover:text-accent py-4 sm:py-5 text-[13px] sm:text-base md:text-lg font-semibold [&[data-state=open]]:text-accent">
-                <span className="whitespace-normal pr-3">{item.q}</span>
+              <AccordionTrigger className="text-left text-white hover:no-underline hover:text-accent py-5 sm:py-6 text-[12px] sm:text-base md:text-lg font-semibold [&[data-state=open]]:text-accent [&>svg]:text-accent [&>svg]:w-5 [&>svg]:h-5">
+                <span className="whitespace-normal pr-4 leading-snug">{item.q}</span>
               </AccordionTrigger>
-              <AccordionContent className="text-white/75 text-sm sm:text-base leading-relaxed whitespace-pre-line pb-5">
+              <AccordionContent className="text-white/85 text-sm sm:text-base leading-relaxed whitespace-pre-line pb-6">
                 {item.a}
               </AccordionContent>
             </AccordionItem>
