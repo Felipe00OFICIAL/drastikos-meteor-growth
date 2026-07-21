@@ -23,6 +23,26 @@ const ROUTE_META: Record<
     description:
       "Capte clientes qualificados para o seu escritório com tráfego pago, Google Meu Negócio e estratégias 100% dentro do Provimento 205/21 da OAB.",
   },
+  "/advogados/blog": {
+    title: "Blog para Advogados | Drastikos",
+    description:
+      "Conteúdo estratégico para advogados: captação de clientes, posicionamento digital e tecnologia jurídica, sempre em conformidade com a OAB.",
+  },
+  "/advogados/blog/como-conseguir-primeiros-clientes-advocacia": {
+    title: "Como Conseguir os Primeiros Clientes na Advocacia | Drastikos",
+    description:
+      "Descubra estratégias éticas e eficazes para captar seus primeiros clientes na advocacia, com dicas de marketing jurídico e posicionamento digital.",
+  },
+  "/advogados/blog/como-atrair-clientes-alto-ticket-advocacia": {
+    title: "Como Atrair Clientes de Alto Ticket na Advocacia | Drastikos",
+    description:
+      "Aprenda a se posicionar como especialista e atrair clientes particulares de alto padrão dispostos a pagar honorários compatíveis com sua expertise.",
+  },
+  "/advogados/blog/software-juridico-automacao-prazos-intimacoes": {
+    title: "Software Jurídico com Automação de Prazos | Drastikos",
+    description:
+      "Entenda como a automação de prazos e intimações protege seu escritório de erros processuais e libera tempo para o crescimento do seu negócio.",
+  },
   "/medicos": {
     title: "Marketing Digital para Médicos | Drastikos",
     description:
