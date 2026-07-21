@@ -56,7 +56,17 @@ const baseFaqs: FAQItem[] = [
   },
 ];
 
-const overrides: Record<Exclude<FAQNiche, "default" | "advogados">, Partial<Record<number, FAQItem>>> = {
+const overrides: Record<Exclude<FAQNiche, "default">, Partial<Record<number, FAQItem>>> = {
+  advogados: {
+    7: {
+      q: "A Drastikos atende qualquer área do Direito?",
+      a: "Sim. Temos expertise para atuar com diversas especialidades jurídicas, como: Direito Previdenciário, Criminal, de Família, Tributário, Trabalhista, Cível, Empresarial, Saúde Suplementar, ESG, entre outras.",
+    },
+    8: {
+      q: "O trabalho da Drastikos respeita o Código de Ética e as normas da OAB?",
+      a: "Sim, rigorosamente. Todas as nossas estratégias de marketing e posicionamento são desenvolvidas em conformidade com o Provimento nº 205/2021 e as diretrizes éticas da OAB, garantindo um crescimento seguro e sem riscos ao seu registro profissional.",
+    },
+  },
   medicos: {
     5: {
       q: "Preciso ter faturamento mínimo ou CNPJ para contratar a Drastikos?",
