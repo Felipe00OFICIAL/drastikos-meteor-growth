@@ -88,7 +88,7 @@ const HeroSection = () => {
                     className="flex items-center justify-center gap-1 sm:gap-2"
                   >
                     <Icon
-                      className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-gold-stripe shrink-0"
+                      className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-accent shrink-0"
                       strokeWidth={2.5}
                     />
                     <div className="text-center leading-none">
