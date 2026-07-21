@@ -75,7 +75,7 @@ const Arquitetos = () => {
       />
 
       <ComparisonSection />
-      <FAQSection />
+      <FAQSection niche="arquitetos" />
       <FundadoresSection />
 
       {/* ===== CTA FINAL ===== */}

@@ -107,7 +107,7 @@ const Advogados = () => {
       />
 
       <ComparisonSection />
-      <FAQSection />
+      <FAQSection niche="advogados" />
       <FundadoresSection />
 
 

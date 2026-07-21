@@ -75,7 +75,7 @@ const Medicos = () => {
       />
 
       <ComparisonSection />
-      <FAQSection />
+      <FAQSection niche="medicos" />
       <FundadoresSection />
 
       {/* ===== CTA FINAL ===== */}
