@@ -1,5 +1,3 @@
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-
 const faqs = [
   {
     q: "Vocês têm contrato e emitem Nota Fiscal?",
@@ -52,22 +50,21 @@ const FAQSection = () => {
           </h2>
         </div>
 
-        <Accordion type="single" collapsible className="w-full space-y-4">
+        <div className="w-full space-y-4">
           {faqs.map((item, i) => (
-            <AccordionItem
+            <div
               key={i}
-              value={`faq-${i}`}
-              className="rounded-2xl border border-white/[0.12] bg-white/[0.06] backdrop-blur-xl shadow-[0_8px_32px_-12px_rgba(0,0,0,0.5)] px-5 sm:px-7 overflow-hidden transition-all duration-300 hover:bg-white/[0.09] hover:border-white/[0.18] hover:shadow-[0_12px_40px_-12px_rgba(0,0,0,0.6)]"
+              className="rounded-2xl border border-white/[0.12] bg-white/[0.06] backdrop-blur-xl shadow-[0_8px_32px_-12px_rgba(0,0,0,0.5)] px-5 sm:px-7 py-5 sm:py-6"
             >
-              <AccordionTrigger className="text-left text-white hover:no-underline hover:text-accent py-5 sm:py-6 text-[12px] sm:text-base md:text-lg font-semibold [&[data-state=open]]:text-accent [&>svg]:text-accent [&>svg]:w-5 [&>svg]:h-5">
-                <span className="whitespace-normal pr-4 leading-snug">{item.q}</span>
-              </AccordionTrigger>
-              <AccordionContent className="text-white/85 text-sm sm:text-base leading-relaxed whitespace-pre-line pb-6">
+              <h3 className="text-white text-[13px] sm:text-base md:text-lg font-semibold leading-snug mb-3">
+                {item.q}
+              </h3>
+              <p className="text-black bg-white/90 rounded-xl px-4 py-3 text-sm sm:text-base leading-relaxed whitespace-pre-line">
                 {item.a}
-              </AccordionContent>
-            </AccordionItem>
+              </p>
+            </div>
           ))}
-        </Accordion>
+        </div>
       </div>
     </section>
   );
