@@ -9,6 +9,7 @@ import Footer from "@/components/Footer";
 const BlogContentSection = lazy(() => import("@/components/BlogContentSection"));
 const TestimonialsCarousel = lazy(() => import("@/components/TestimonialsCarousel"));
 const ComparisonSection = lazy(() => import("@/components/ComparisonSection"));
+const FundadoresSection = lazy(() => import("@/components/FundadoresSection"));
 const CTASection = lazy(() => import("@/components/CTASection"));
 
 const SectionFallback = () => <div className="min-h-[200px]" aria-hidden="true" />;
@@ -32,6 +33,7 @@ const Index = () => {
             <BlogContentSection />
             <TestimonialsCarousel />
             <ComparisonSection />
+            <FundadoresSection />
             <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
           </Suspense>
         </main>

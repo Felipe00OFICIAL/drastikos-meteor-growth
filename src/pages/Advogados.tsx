@@ -1,6 +1,7 @@
 import CTASection from "@/components/CTASection";
 import { lazy, Suspense } from "react";
 import ComparisonSection from "@/components/ComparisonSection";
+import FundadoresSection from "@/components/FundadoresSection";
 import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -96,6 +97,7 @@ const Advogados = () => {
       <WaveDivider flip color="hsl(var(--muted))" />
 
       <ComparisonSection />
+      <FundadoresSection />
 
       {/* ===== PROVA SOCIAL ===== */}
       <TestimonialsCarousel

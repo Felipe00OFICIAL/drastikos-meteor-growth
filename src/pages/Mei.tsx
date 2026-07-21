@@ -1,5 +1,6 @@
 import CTASection from "@/components/CTASection";
 import ComparisonSection from "@/components/ComparisonSection";
+import FundadoresSection from "@/components/FundadoresSection";
 import { useEffect, useRef, lazy, Suspense } from "react";
 import { ArrowRight, Check, MessageCircle, ChevronDown, Sparkles, X, Instagram, MapPin, Bot, TrendingUp, Wallet, Target } from "lucide-react";
 import SEO from "@/components/SEO";
@@ -397,6 +398,7 @@ const Mei = () => {
       </section>
 
       <ComparisonSection />
+      <FundadoresSection />
 
       {/* OFERTA */}
       <section id="precos" className="py-10 sm:py-32 scroll-mt-28" style={{ background: "#fff" }}>
