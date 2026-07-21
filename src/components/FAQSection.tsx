@@ -140,7 +140,7 @@ const overrides: Record<Exclude<FAQNiche, "default">, Partial<Record<number, FAQ
 };
 
 function buildFaqs(niche: FAQNiche): FAQItem[] {
-  if (niche === "default" || niche === "advogados") return baseFaqs;
+  if (niche === "default") return baseFaqs;
   const map = overrides[niche];
   return baseFaqs.map((item, idx) => map[idx] ?? item);
 }
