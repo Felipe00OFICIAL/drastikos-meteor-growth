@@ -1,5 +1,6 @@
 import CTASection from "@/components/CTASection";
 import ComparisonSection from "@/components/ComparisonSection";
+import FAQSection from "@/components/FAQSection";
 import FundadoresSection from "@/components/FundadoresSection";
 import { useEffect, useRef, lazy, Suspense } from "react";
 import { ArrowRight, Check, MessageCircle, ChevronDown, Sparkles, X, Instagram, MapPin, Bot, TrendingUp, Wallet, Target } from "lucide-react";
@@ -398,6 +399,7 @@ const Mei = () => {
       </section>
 
       <ComparisonSection />
+      <FAQSection />
       <FundadoresSection />
 
       {/* OFERTA */}
