@@ -46,8 +46,8 @@ const baseFaqs: FAQItem[] = [
   },
   // index 7 → áreas de atuação (varia por nicho)
   {
-    q: "A Drastikos atende qualquer área do Direito?",
-    a: "Sim. Temos expertise para atuar com diversas especialidades jurídicas, como: Direito Previdenciário, Criminal, de Família, Tributário, Trabalhista, Cível, Empresarial, Saúde Suplementar, ESG, entre outras.",
+    q: "A Drastikos atende qualquer área do Direito e da Medicina?",
+    a: "Sim. Possuímos expertise para atuar com as mais diversas especialidades jurídicas e médicas.\n\nPara garantir a máxima precisão, contamos com equipes segmentadas e profissionais parceiros atuantes em cada setor. Eles nos trazem os bastidores, as dores reais dos pacientes/clientes e as novidades de cada mercado. Assim, desenvolvemos projetos de altíssima qualidade, perfeitamente alinhados à realidade do seu segmento e respeitando rigorosamente as normas dos órgãos reguladores.",
   },
   // index 8 → código de ética / normas do conselho (varia por nicho)
   {
