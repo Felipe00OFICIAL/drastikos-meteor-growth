@@ -78,6 +78,26 @@ const ROUTE_META: Record<
     description:
       "Posicionamento, tráfego e autoridade para nutricionistas — agenda lotada de pacientes que valorizam acompanhamento, 100% dentro da Resolução 599 do CFN.",
   },
+  "/nutricionistas/blog": {
+    title: "Blog para Nutricionistas | Drastikos",
+    description:
+      "Conteúdo estratégico para nutricionistas: captação de pacientes, programas high ticket e tecnologia clínica, em conformidade com o CFN.",
+  },
+  "/nutricionistas/blog/como-conseguir-primeiros-pacientes-instagram-nutricao": {
+    title: "Como Conseguir os Primeiros Pacientes no Instagram | Drastikos",
+    description:
+      "Estratégias práticas para nutricionistas iniciantes converterem seguidores em pacientes de forma ética e consistente.",
+  },
+  "/nutricionistas/blog/programa-acompanhamento-high-ticket-nutricao": {
+    title: "Como Criar um Programa de Acompanhamento High Ticket | Drastikos",
+    description:
+      "Aprenda a estruturar programas de acompanhamento nutricional de alto valor, com previsibilidade de faturamento e melhor adesão do paciente.",
+  },
+  "/nutricionistas/blog/melhor-software-nutricao-dietbox-webdiet": {
+    title: "Melhor Software de Nutrição: Dietbox vs WebDiet | Drastikos",
+    description:
+      "Compare as principais plataformas de gestão para consultórios de nutrição e escolha a que melhor se adapta ao seu estilo de trabalho.",
+  },
   "/estetica": {
     title: "Marketing para Clínicas de Estética Premium | Drastikos",
     description:
