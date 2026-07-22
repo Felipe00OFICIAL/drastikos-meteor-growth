@@ -1,9 +1,9 @@
 import { Briefcase, ClipboardList, Cpu, Wallet, Users } from "lucide-react";
-import felipeAsset from "@/assets/fundadores/felipe.png.asset.json";
-import catherineAsset from "@/assets/fundadores/catherine.png.asset.json";
-import raphaelAsset from "@/assets/fundadores/raphael.png.asset.json";
-import fabricioAsset from "@/assets/fundadores/fabricio.png.asset.json";
-import deboraAsset from "@/assets/fundadores/debora.png.asset.json";
+import felipeAsset from "@/assets/fundadores/felipe.webp.asset.json";
+import catherineAsset from "@/assets/fundadores/catherine.webp.asset.json";
+import raphaelAsset from "@/assets/fundadores/raphael.webp.asset.json";
+import fabricioAsset from "@/assets/fundadores/fabricio.webp.asset.json";
+import deboraAsset from "@/assets/fundadores/debora.webp.asset.json";
 
 const founders = [
   {
