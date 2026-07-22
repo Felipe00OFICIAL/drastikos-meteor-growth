@@ -63,8 +63,6 @@ const Estetica = () => {
 
       <BlogContentSection />
 
-      <BlogEsteticaSection />
-
       <ResultadosSection niche="estetica" />
 
       <WaveDivider flip color="hsl(var(--muted))" />
@@ -80,6 +78,8 @@ const Estetica = () => {
       <ComparisonSection />
       <FAQSection niche="estetica" />
       <FundadoresSection />
+
+      <BlogEsteticaSection />
 
       {/* ===== CTA FINAL ===== */}
       <ComplianceSection niche="estetica" />
