@@ -5,6 +5,10 @@ import raphaelAsset from "@/assets/fundadores/raphael.webp.asset.json";
 import fabricioAsset from "@/assets/fundadores/fabricio.webp.asset.json";
 import deboraAsset from "@/assets/fundadores/debora.webp.asset.json";
 
+const assetOrigin = "https://drastikos-meteor-growth.lovable.app";
+const toAbsoluteUrl = (url: string) =>
+  url.startsWith("/__l5e/assets-v1/") ? `${assetOrigin}${url}` : url;
+
 const founders = [
   {
     photo: felipeAsset.url,
