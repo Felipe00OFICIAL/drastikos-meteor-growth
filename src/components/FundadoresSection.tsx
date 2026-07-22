@@ -103,6 +103,9 @@ const FundadoresSection = () => {
                     src={f.photo}
                     alt={f.area}
                     loading="lazy"
+                    decoding="async"
+                    width={112}
+                    height={112}
                     className="h-full w-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
                   />
                 </div>
