@@ -79,6 +79,8 @@ const Estetica = () => {
       <FAQSection niche="estetica" />
       <FundadoresSection />
 
+      <BlogEsteticaSection />
+
       {/* ===== CTA FINAL ===== */}
       <ComplianceSection niche="estetica" />
 
