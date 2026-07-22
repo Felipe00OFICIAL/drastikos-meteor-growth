@@ -104,7 +104,7 @@ const FundadoresSection = () => {
                   style={{ border: "1px solid rgba(198,168,106,0.35)" }}
                 >
                   <img
-                    src={f.photo}
+                    src={toAbsoluteUrl(f.photo)}
                     alt={f.area}
                     loading="lazy"
                     decoding="async"
