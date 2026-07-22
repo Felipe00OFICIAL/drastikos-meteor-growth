@@ -17,6 +17,8 @@ const About = lazy(() => import("./pages/About"));
 
 const NotFound = lazy(() => import("./pages/NotFound"));
 const Medicos = lazy(() => import("./pages/Medicos"));
+const MedicosBlog = lazy(() => import("./pages/MedicosBlog"));
+const MedicosBlogPost = lazy(() => import("./pages/MedicosBlogPost"));
 const Advogados = lazy(() => import("./pages/Advogados"));
 const AdvogadosBlog = lazy(() => import("./pages/AdvogadosBlog"));
 const AdvogadosBlogPost = lazy(() => import("./pages/AdvogadosBlogPost"));
@@ -50,6 +52,8 @@ const App = () =>
             <Route path="/medico" element={<Medicos />} />
             <Route path="/medico/:anchor" element={<Medicos />} />
             <Route path="/medicos" element={<Medicos />} />
+            <Route path="/medicos/blog" element={<MedicosBlog />} />
+            <Route path="/medicos/blog/:slug" element={<MedicosBlogPost />} />
             <Route path="/medicos/:anchor" element={<Medicos />} />
             <Route path="/advogados" element={<Advogados />} />
             <Route path="/advogados/blog" element={<AdvogadosBlog />} />

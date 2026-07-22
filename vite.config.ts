@@ -48,6 +48,26 @@ const ROUTE_META: Record<
     description:
       "Atraia pacientes particulares e construa autoridade médica com estratégias 100% dentro do CODAME/CFM.",
   },
+  "/medicos/blog": {
+    title: "Blog para Médicos | Drastikos",
+    description:
+      "Conteúdo estratégico para médicos: captação de pacientes particulares, autoridade nas redes sociais e tecnologia clínica, em conformidade com o CFM e o CODAME.",
+  },
+  "/medicos/blog/como-atrair-pacientes-particulares-consultorio": {
+    title: "Como Atrair Pacientes Particulares para o Consultório | Drastikos",
+    description:
+      "Estratégias éticas e eficazes para médicos atraírem pacientes particulares, reduzindo a dependência de convênios.",
+  },
+  "/medicos/blog/como-ser-autoridade-instagram-tiktok-medico": {
+    title: "Como Ser Autoridade Médica no Instagram e TikTok | Drastikos",
+    description:
+      "Aprenda a construir presença digital de autoridade nas redes sociais, respeitando as normas do CFM e CODAME.",
+  },
+  "/medicos/blog/software-gestao-clinica-prontuario-eletronico": {
+    title: "Software de Gestão de Clínica com Prontuário Eletrônico | Drastikos",
+    description:
+      "Conheça os principais critérios e plataformas para escolher o melhor prontuário eletrônico para o seu consultório.",
+  },
   "/dentistas": {
     title: "Marketing Digital para Dentistas | Drastikos",
     description:

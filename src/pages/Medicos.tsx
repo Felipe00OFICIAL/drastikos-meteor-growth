@@ -15,6 +15,7 @@ import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
 import BlogContentSection from "@/components/BlogContentSection";
+import BlogMedicosSection from "@/components/BlogMedicosSection";
 import imgConsultorio from "@/assets/medicos/consultorio.webp";
 import imgBurnout from "@/assets/medicos/burnout-medico.jpg";
 
@@ -79,6 +80,8 @@ const Medicos = () => {
       <FundadoresSection />
 
       {/* ===== CTA FINAL ===== */}
+      <BlogMedicosSection />
+
       <ComplianceSection niche="medicos" />
 
       <CTASection />
