@@ -23,6 +23,8 @@ const AdvogadosBlogPost = lazy(() => import("./pages/AdvogadosBlogPost"));
 const Dentistas = lazy(() => import("./pages/Dentistas"));
 const Nutricionistas = lazy(() => import("./pages/Nutricionistas"));
 const Estetica = lazy(() => import("./pages/Estetica"));
+const EsteticaBlog = lazy(() => import("./pages/EsteticaBlog"));
+const EsteticaBlogPost = lazy(() => import("./pages/EsteticaBlogPost"));
 
 const Mei = lazy(() => import("./pages/Mei"));
 const Privacidade = lazy(() => import("./pages/Privacidade"));
@@ -58,6 +60,8 @@ const App = () =>
             <Route path="/nutricionistas" element={<Nutricionistas />} />
             <Route path="/nutricionistas/:anchor" element={<Nutricionistas />} />
             <Route path="/estetica" element={<Estetica />} />
+            <Route path="/estetica/blog" element={<EsteticaBlog />} />
+            <Route path="/estetica/blog/:slug" element={<EsteticaBlogPost />} />
             <Route path="/estetica/:anchor" element={<Estetica />} />
             <Route path="/mei" element={<Mei />} />
             <Route path="/mei/:anchor" element={<Mei />} />
