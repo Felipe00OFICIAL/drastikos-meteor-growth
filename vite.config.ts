@@ -63,6 +63,26 @@ const ROUTE_META: Record<
     description:
       "Posicionamento, tráfego e autoridade para clínicas de estética, harmonização facial e protocolos high ticket — sua agenda lotada de pacientes premium.",
   },
+  "/estetica/blog": {
+    title: "Blog para Clínicas de Estética | Drastikos",
+    description:
+      "Conteúdo estratégico para clínicas de estética: captação local, protocolos high ticket e automação de WhatsApp para agendas lotadas.",
+  },
+  "/estetica/blog/como-atrair-clientes-clinica-estetica-bairro-novo": {
+    title: "Como Atrair Clientes para Clínica de Estética em Bairro Novo | Drastikos",
+    description:
+      "Estratégias de SEO local, parcerias e tráfego pago para lotar a agenda da sua clínica de estética recém-inaugurada.",
+  },
+  "/estetica/blog/protocolos-emagrecimento-alto-valor-high-ticket": {
+    title: "Como Vender Protocolos de Emagrecimento High Ticket | Drastikos",
+    description:
+      "Aprenda a estruturar e vender protocolos de emagrecimento de alto valor, com previsibilidade de faturamento e clientes fiéis.",
+  },
+  "/estetica/blog/automacao-vendas-whatsapp-clinica-estetica": {
+    title: "Automação de Vendas no WhatsApp para Clínicas de Estética | Drastikos",
+    description:
+      "Descubra como automatizar o atendimento e as vendas no WhatsApp da sua clínica, aumentando conversão e agilidade no agendamento.",
+  },
   "/arquitetos": {
     title: "Marketing para Arquitetos e Escritórios Premium | Drastikos",
     description:
