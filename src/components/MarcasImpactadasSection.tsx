@@ -62,6 +62,7 @@ const cases: Case[] = [
     desde: "Cliente desde 2026",
     url: "https://www.advocaciaingridrodrigues.com.br/",
     accent: "#1F2A22",
+    logoClass: "max-h-28 sm:max-h-40",
   },
   {
     n: "04",
