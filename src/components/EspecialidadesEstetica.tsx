@@ -12,7 +12,7 @@ const intro: EspecialidadesIntro = {
   paragraphs: [],
 };
 
-const especialidades: Especialidade[] = [
+export const especialidades: Especialidade[] = [
   {
     id: "harmonizacao",
     menu: "Harmonização Facial",
