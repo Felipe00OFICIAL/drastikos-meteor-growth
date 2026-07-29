@@ -177,7 +177,7 @@ const MarcasImpactadasSection = () => {
 
                   <div className="mt-2 pt-2 border-t border-[#EAEAEA]">
                     <ul className="space-y-1">
-                      {c.conquistas.slice(0, 2).map((q) => (
+                      {c.conquistas.map((q) => (
                         <li key={q.label} className="flex items-baseline justify-between gap-2">
                           <span className="text-[8px] sm:text-[9px] text-[#6B6B6B] leading-tight line-clamp-1">
                             {q.label}
