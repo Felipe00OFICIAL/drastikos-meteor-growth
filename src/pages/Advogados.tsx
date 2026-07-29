@@ -8,6 +8,7 @@ import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
 import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
 import NicheHero from "@/components/NicheHero";
+import MarcasImpactadasSection from "@/components/MarcasImpactadasSection";
 
 import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
@@ -88,6 +89,8 @@ const Advogados = () => {
         ctaMessage="Olá! Sou advogado(a) e quero atrair mais clientes com a Drastikos."
       />
 
+
+      <MarcasImpactadasSection />
 
       <EspecialidadesAdvocacia />
 
