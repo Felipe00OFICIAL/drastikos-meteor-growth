@@ -15,33 +15,40 @@ const founders = [
     role: "Diretor Business Development",
     area: "Comercial",
     Icon: Briefcase,
+    photoZoom: "scale-[1.32] -translate-y-1",
+    photoPosition: "center 22%",
   },
   {
     photo: catherineAsset.url,
     role: "Diretora de Gestão e Processos",
     area: "Administrativo",
     Icon: ClipboardList,
-    photoClass: "scale-[0.82]",
+    photoZoom: "scale-[1.45] translate-y-1",
+    photoPosition: "center 18%",
   },
   {
     photo: raphaelAsset.url,
     role: "Diretor T.I",
     area: "Tecnologia da Informação",
     Icon: Cpu,
-    photoClass: "scale-[0.82]",
+    photoZoom: "scale-[1.42] -translate-y-0.5",
+    photoPosition: "center 20%",
   },
   {
     photo: fabricioAsset.url,
     role: "Diretor Financeiro",
     area: "Contas a Pagar e Receber",
     Icon: Wallet,
-    photoClass: "scale-[0.82]",
+    photoZoom: "scale-[1.45] translate-y-1",
+    photoPosition: "center 16%",
   },
   {
     photo: deboraAsset.url,
     role: "Diretora RH",
     area: "Recursos Humanos",
     Icon: Users,
+    photoZoom: "scale-[1.35] -translate-y-1",
+    photoPosition: "center 20%",
   },
 ];
 
@@ -121,10 +128,11 @@ const FundadoresSection = () => {
                     alt={f.area}
                     loading="lazy"
                     decoding="async"
-                    className={`h-full w-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500
-                    ${f.photoClass || ""}`}
+                    className={`h-full w-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500
+                    ${f.photoZoom || ""}`}
                     style={{
                       clipPath: "ellipse(72% 100% at 50% 0%)",
+                      objectPosition: f.photoPosition || "center 20%",
                     }}
                   />
                   <div
