@@ -121,7 +121,8 @@ const FundadoresSection = () => {
                     alt={f.area}
                     loading="lazy"
                     decoding="async"
-                    className="h-full w-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500"
+                    className={`h-full w-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500
+                    ${f.photoClass || ""}`}
                     style={{
                       clipPath: "ellipse(72% 100% at 50% 0%)",
                     }}
