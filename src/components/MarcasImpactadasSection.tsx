@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Building2, Globe, Star, TrendingUp, Users } from "lucide-react";
 import bsof from "@/assets/cases/BSOF.png.asset.json";
 import durso from "@/assets/cases/Durso_Borges_trasnparente.png.asset.json";
 import ingrid from "@/assets/cases/Ingrd.png.asset.json";
@@ -209,6 +209,54 @@ const MarcasImpactadasSection = () => {
                 </div>
               </article>
             ))}
+            </div>
+          </div>
+
+          {/* Faixa de resultados */}
+          <div className="mt-6 sm:mt-8 rounded-2xl bg-white border border-[#EAEAEA] shadow-[0_10px_30px_-24px_rgba(0,0,0,0.35)] overflow-hidden">
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 divide-x divide-y lg:divide-y-0 divide-[#EEEEEE]">
+              <div className="col-span-2 sm:col-span-3 lg:col-span-1 flex items-center gap-3 px-4 py-4">
+                <span className="relative shrink-0 inline-flex items-center justify-center w-11 h-11">
+                  <span
+                    className="absolute inset-0 bg-[#111111]"
+                    style={{
+                      clipPath:
+                        "polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%)",
+                    }}
+                    aria-hidden
+                  />
+                  <Star className="relative w-5 h-5" style={{ color: GOLD }} strokeWidth={1.6} />
+                </span>
+                <p className="text-[10px] sm:text-[11px] leading-snug text-[#4A4A4A]">
+                  Experiência que gera confiança.
+                  <br />
+                  Resultados que fazem a diferença.
+                </p>
+              </div>
+
+              {[
+                { Icon: TrendingUp, value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
+                { Icon: Building2, value: "16", label: "Escritórios Atendidos" },
+                { Icon: Users, value: "360", label: "Advogados Atuantes" },
+                { Icon: Globe, value: "1", label: "Escritório Internacional" },
+              ].map(({ Icon, value, label }) => (
+                <div key={label} className="flex items-center gap-3 px-4 py-4">
+                  <span
+                    className="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full border"
+                    style={{ borderColor: "rgba(200,155,60,0.45)" }}
+                  >
+                    <Icon className="w-4 h-4" style={{ color: GOLD }} strokeWidth={1.6} />
+                  </span>
+                  <div className="min-w-0">
+                    <div className="text-sm sm:text-base font-bold text-[#111111] leading-none">
+                      {value}
+                    </div>
+                    <div className="mt-1 text-[9px] sm:text-[10px] text-[#6B6B6B] leading-snug">
+                      {label}
+                    </div>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
 
