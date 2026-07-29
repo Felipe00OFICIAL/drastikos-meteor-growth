@@ -93,7 +93,7 @@ const Advogados = () => {
 
       <MarcasImpactadasSection />
 
-      <EspecialidadesAdvocacia />
+      
 
       <BlogContentSection />
 
