@@ -191,7 +191,9 @@ const MarcasImpactadasSection = () => {
                 </div>
               </article>
             ))}
+            </div>
           </div>
+
         </div>
       </div>
     </section>
