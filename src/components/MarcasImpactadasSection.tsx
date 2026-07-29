@@ -81,41 +81,41 @@ const cases: Case[] = [
 const MarcasImpactadasSection = () => {
   return (
     <section aria-labelledby="marcas-impactadas" className="w-full bg-white text-[#111111]">
-      <div className="w-full px-4 sm:px-6 lg:px-12 py-16 sm:py-20 lg:py-24">
+      <div className="w-full px-3 sm:px-4 lg:px-6 py-8 sm:py-10 lg:py-12">
         <div className="max-w-[1280px] mx-auto">
-          <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+          <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-8">
             <span
-              className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.28em]"
+              className="inline-block text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.22em]"
               style={{ color: GOLD }}
             >
               Cases reais
             </span>
             <h2
               id="marcas-impactadas"
-              className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-[#111111]"
+              className="mt-2 text-xl sm:text-2xl lg:text-3xl font-bold leading-tight text-[#111111]"
             >
               Marcas Impactadas com a Drastikos
             </h2>
-            <div className="w-24 h-px mx-auto mt-6" style={{ backgroundColor: GOLD }} />
+            <div className="w-16 h-px mx-auto mt-3" style={{ backgroundColor: GOLD }} />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {cases.map((c) => (
               <article
                 key={c.n}
-                className="relative flex flex-col overflow-hidden rounded-2xl bg-white border border-[#EAEAEA] transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_24px_60px_-30px_rgba(0,0,0,0.35)] hover:border-[#C89B3C]/50"
+                className="relative flex flex-col overflow-hidden rounded-xl bg-white border border-[#EAEAEA] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_32px_-20px_rgba(0,0,0,0.28)] hover:border-[#C89B3C]/40"
               >
                 <span
-                  className="absolute left-0 top-0 h-full w-1"
+                  className="absolute left-0 top-0 h-full w-0.5"
                   style={{ backgroundColor: c.accent }}
                   aria-hidden
                 />
 
-                <div className="flex items-center justify-between px-6 sm:px-8 pt-6">
-                  <span className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.22em]" style={{ color: GOLD }}>
+                <div className="flex items-center justify-between px-3 pt-3">
+                  <span className="text-[8px] font-semibold uppercase tracking-[0.16em]" style={{ color: GOLD }}>
                     Case {c.n}
                   </span>
-                  <span className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.22em] text-[#6B6B6B]">
+                  <span className="text-[8px] font-semibold uppercase tracking-[0.16em] text-[#6B6B6B]">
                     {c.segmento}
                   </span>
                 </div>
@@ -125,36 +125,37 @@ const MarcasImpactadasSection = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`Visitar site de ${c.nome}`}
-                  className="group relative mx-6 sm:mx-8 mt-6 flex items-center justify-center rounded-xl border border-[#F0F0F0] bg-[#FCFBF9] h-36 sm:h-44 overflow-hidden"
+                  className="group relative mx-3 mt-2 flex items-center justify-center rounded-lg border border-[#F0F0F0] bg-[#FCFBF9] h-20 sm:h-24 overflow-hidden"
                 >
                   <img
                     src={c.logo}
                     alt={`Logo ${c.nome}`}
                     loading="lazy"
-                    className="max-h-24 sm:max-h-28 w-auto max-w-[75%] object-contain transition-transform duration-500 group-hover:scale-105"
+                    className="max-h-10 sm:max-h-12 w-auto max-w-[70%] object-contain transition-transform duration-300 group-hover:scale-105"
                   />
-                  <span className="absolute top-3 right-3 inline-flex items-center justify-center w-7 h-7 rounded-full bg-white border border-[#EAEAEA] opacity-0 translate-y-1 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
-                    <ArrowUpRight className="w-3.5 h-3.5" style={{ color: GOLD }} />
+                  <span className="absolute top-1.5 right-1.5 inline-flex items-center justify-center w-5 h-5 rounded-full bg-white border border-[#EAEAEA] opacity-0 translate-y-0.5 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0">
+                    <ArrowUpRight className="w-2.5 h-2.5" style={{ color: GOLD }} />
                   </span>
                 </a>
 
-                <div className="px-6 sm:px-8 pt-6 pb-8 flex flex-col flex-1">
-                  <h3 className="text-xl sm:text-2xl font-bold text-[#111111]">{c.nome}</h3>
+                <div className="px-3 pt-3 pb-3 flex flex-col flex-1">
+                  <h3 className="text-xs sm:text-sm font-bold text-[#111111] leading-tight line-clamp-2 min-h-[2.2em]">
+                    {c.nome}
+                  </h3>
 
-                  <p className="mt-3 text-xs sm:text-sm text-[#6B6B6B] leading-relaxed">
+                  <p className="mt-1.5 text-[9px] sm:text-[10px] text-[#6B6B6B] leading-snug line-clamp-1">
                     {c.escopo.join("  •  ")}
                   </p>
 
-                  <div className="mt-6 pt-6 border-t border-[#EAEAEA]">
-                    <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#6B6B6B]">
-                      Conquistas
-                    </span>
-                    <ul className="mt-4 space-y-3">
-                      {c.conquistas.map((q) => (
-                        <li key={q.label} className="flex items-baseline justify-between gap-4">
-                          <span className="text-xs sm:text-sm text-[#6B6B6B]">{q.label}</span>
+                  <div className="mt-2 pt-2 border-t border-[#EAEAEA]">
+                    <ul className="space-y-1">
+                      {c.conquistas.slice(0, 2).map((q) => (
+                        <li key={q.label} className="flex items-baseline justify-between gap-2">
+                          <span className="text-[8px] sm:text-[9px] text-[#6B6B6B] leading-tight line-clamp-1">
+                            {q.label}
+                          </span>
                           <span
-                            className="text-lg sm:text-2xl font-bold leading-none whitespace-nowrap"
+                            className="text-xs sm:text-sm font-bold leading-none whitespace-nowrap"
                             style={{ color: GOLD }}
                           >
                             {q.value}
@@ -162,18 +163,18 @@ const MarcasImpactadasSection = () => {
                         </li>
                       ))}
                     </ul>
-                    <p className="mt-4 text-[11px] sm:text-xs text-[#9A9A9A]">{c.desde}</p>
+                    <p className="mt-1.5 text-[8px] text-[#9A9A9A]">{c.desde}</p>
                   </div>
 
                   <a
                     href={c.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-8 inline-flex items-center gap-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] transition-transform duration-300 hover:translate-x-1"
+                    className="mt-auto pt-2 inline-flex items-center gap-1 text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.12em] transition-transform duration-200 hover:translate-x-0.5"
                     style={{ color: GOLD }}
                   >
-                    Conhecer o projeto
-                    <ArrowUpRight className="w-4 h-4" />
+                    Conhecer
+                    <ArrowUpRight className="w-3 h-3" />
                   </a>
                 </div>
               </article>
