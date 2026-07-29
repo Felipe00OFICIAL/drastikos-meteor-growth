@@ -2,6 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import bsof from "@/assets/cases/BSOF.png.asset.json";
 import durso from "@/assets/cases/Durso_Borges_trasnparente.png.asset.json";
 import ingrid from "@/assets/cases/Ingrd.png.asset.json";
+import queirozLima from "@/assets/cases/Queiroz_Lima.png.asset.json";
 import tozzini from "@/assets/cases/TozziniFilho_Transparente.png.asset.json";
 
 const GOLD = "#C89B3C";
