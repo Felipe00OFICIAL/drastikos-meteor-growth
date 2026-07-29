@@ -21,18 +21,21 @@ const founders = [
     role: "Diretora de Gestão e Processos",
     area: "Administrativo",
     Icon: ClipboardList,
+    photoClass: "scale-[0.82]",
   },
   {
     photo: raphaelAsset.url,
     role: "Diretor T.I",
     area: "Tecnologia da Informação",
     Icon: Cpu,
+    photoClass: "scale-[0.82]",
   },
   {
     photo: fabricioAsset.url,
     role: "Diretor Financeiro",
     area: "Contas a Pagar e Receber",
     Icon: Wallet,
+    photoClass: "scale-[0.82]",
   },
   {
     photo: deboraAsset.url,
