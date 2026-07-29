@@ -1,4 +1,4 @@
-import { ArrowUpRight, Building2, Globe, Star, TrendingUp, Users } from "lucide-react";
+import { ArrowUpRight, Building2, Globe, TrendingUp, Users } from "lucide-react";
 import bsof from "@/assets/cases/BSOF.png.asset.json";
 import durso from "@/assets/cases/Durso_Borges_trasnparente.png.asset.json";
 import ingrid from "@/assets/cases/Ingrd.png.asset.json";
