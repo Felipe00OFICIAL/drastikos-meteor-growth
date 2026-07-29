@@ -157,29 +157,26 @@ const SegmentosAtuamosDark = () => {
   const Icon = item.icon;
 
   return (
-    <section className="bg-black text-white py-16 sm:py-24 overflow-hidden">
-      <div className="container mx-auto px-4 sm:px-6">
-        {/* Header */}
-        <div className="text-center max-w-3xl mx-auto">
-          <span
-            className="block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.3em]"
-            style={{ color: GOLD }}
-          >
-            Áreas de atuação
-          </span>
-          <h2 className="mt-4 text-3xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] text-white">
-            Segmentos que
-            <br />
-            já atuamos:
-          </h2>
-          <p className="mt-4 text-sm sm:text-base text-white/60 leading-relaxed">
-            Atuação estratégica e especializada para proteger seus direitos e
-            impulsionar resultados.
-          </p>
-        </div>
+    <section className="relative bg-[hsl(0_0%_97%)] lg:bg-black text-black py-16 sm:py-24 overflow-hidden">
+      {/* Left light half with diagonal wedge (desktop) */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-y-0 left-0 hidden lg:block w-[54%] bg-[hsl(0_0%_97%)]"
+        style={{ clipPath: "polygon(0 0, 100% 0, calc(100% - 90px) 100%, 0 100%)" }}
+      />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-y-0 left-0 hidden lg:block w-[54%] opacity-60"
+        style={{
+          clipPath: "polygon(0 0, 100% 0, calc(100% - 90px) 100%, 0 100%)",
+          backgroundImage:
+            "radial-gradient(hsl(0 0% 0% / 0.08) 1px, transparent 1px)",
+          backgroundSize: "18px 18px",
+        }}
+      />
 
-        {/* Split */}
-        <div className="mt-12 sm:mt-16 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+      <div className="relative container mx-auto px-4 sm:px-6">
+        <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
           {/* Image (first on mobile) */}
           <div className="order-1 lg:order-2 relative">
             <div
@@ -204,8 +201,24 @@ const SegmentosAtuamosDark = () => {
           </div>
 
           {/* Text */}
-          <div className="order-2 lg:order-1">
-            <div className="flex items-center gap-4">
+          <div className="order-2 lg:order-1 lg:pr-10">
+            <span
+              className="block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.3em]"
+              style={{ color: GOLD }}
+            >
+              Áreas de atuação
+            </span>
+            <h2 className="mt-4 text-3xl sm:text-5xl font-bold leading-[1.1] text-black">
+              Segmentos que
+              <br />
+              já atuamos:
+            </h2>
+            <p className="mt-4 text-sm sm:text-base text-black/60 leading-relaxed max-w-lg">
+              Atuação estratégica e especializada para proteger seus direitos e
+              impulsionar resultados.
+            </p>
+
+            <div className="mt-10 flex items-center gap-4">
               <Hexagon Icon={Icon} size="lg" />
               <span
                 className="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em]"
@@ -215,13 +228,13 @@ const SegmentosAtuamosDark = () => {
               </span>
             </div>
 
-            <h3 className="mt-6 text-2xl sm:text-3xl lg:text-4xl font-bold leading-snug text-white">
+            <h3 className="mt-6 text-2xl sm:text-3xl font-bold leading-snug text-black">
               {item.headline}
             </h3>
 
             <div className="mt-6 w-16 h-px" style={{ background: GOLD }} />
 
-            <p className="mt-6 text-sm sm:text-base text-white/65 leading-relaxed max-w-lg">
+            <p className="mt-6 text-sm sm:text-base text-black/65 leading-relaxed max-w-lg">
               {item.subtitle}
             </p>
 
@@ -237,48 +250,48 @@ const SegmentosAtuamosDark = () => {
                 className="transition-transform duration-300 group-hover:translate-x-1"
               />
             </button>
-          </div>
-        </div>
 
-        {/* Nav */}
-        <div className="mt-12 sm:mt-16 relative">
-          <div
-            className="hidden md:block absolute left-0 right-0 top-6 h-px"
-            style={{ background: "rgba(201,164,92,0.25)" }}
-            aria-hidden
-          />
-          <div className="relative flex md:grid md:grid-cols-7 gap-6 md:gap-2 overflow-x-auto md:overflow-visible pb-2 no-scrollbar">
-            {segmentos.map((s, i) => {
-              const SIcon = s.icon;
-              const isActive = i === active;
-              return (
-                <button
-                  key={s.id}
-                  type="button"
-                  onClick={() => setActive(i)}
-                  className="shrink-0 md:shrink flex flex-col items-center gap-2 min-w-[86px] focus:outline-none"
-                  aria-label={s.label}
-                >
-                  <span className="bg-black px-1">
-                    <Hexagon Icon={SIcon} active={isActive} />
-                  </span>
-                  <span
-                    className="w-1.5 h-1.5 rounded-full transition-colors"
-                    style={{
-                      background: isActive ? GOLD : "rgba(255,255,255,0.25)",
-                    }}
-                  />
-                  <span
-                    className={
-                      "text-[10px] sm:text-xs text-center leading-tight transition-colors " +
-                      (isActive ? "font-semibold text-white" : "text-white/50")
-                    }
-                  >
-                    {s.menu}
-                  </span>
-                </button>
-              );
-            })}
+            {/* Nav */}
+            <div className="mt-12 relative">
+              <div
+                className="hidden md:block absolute left-0 right-0 top-6 h-px"
+                style={{ background: "rgba(201,164,92,0.35)" }}
+                aria-hidden
+              />
+              <div className="relative flex md:grid md:grid-cols-7 gap-6 md:gap-1 overflow-x-auto md:overflow-visible pb-2 no-scrollbar">
+                {segmentos.map((s, i) => {
+                  const SIcon = s.icon;
+                  const isActive = i === active;
+                  return (
+                    <button
+                      key={s.id}
+                      type="button"
+                      onClick={() => setActive(i)}
+                      className="shrink-0 md:shrink flex flex-col items-center gap-2 min-w-[76px] md:min-w-0 focus:outline-none"
+                      aria-label={s.label}
+                    >
+                      <span className="bg-[hsl(0_0%_97%)] px-1">
+                        <Hexagon Icon={SIcon} active={isActive} />
+                      </span>
+                      <span
+                        className="w-1.5 h-1.5 rounded-full transition-colors"
+                        style={{
+                          background: isActive ? GOLD : "rgba(0,0,0,0.2)",
+                        }}
+                      />
+                      <span
+                        className={
+                          "text-[10px] text-center leading-tight transition-colors " +
+                          (isActive ? "font-semibold text-black" : "text-black/50")
+                        }
+                      >
+                        {s.menu}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
           </div>
         </div>
       </div>
