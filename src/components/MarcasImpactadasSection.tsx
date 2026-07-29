@@ -17,6 +17,7 @@ type Case = {
   desde: string;
   url: string;
   accent: string;
+  logoClass?: string;
 };
 
 const cases: Case[] = [
