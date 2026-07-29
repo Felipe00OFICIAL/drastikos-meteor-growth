@@ -136,14 +136,15 @@ const MarcasImpactadasSection = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`Visitar site de ${c.nome}`}
-                  className="group relative mx-3 mt-2 flex items-center justify-center rounded-lg border border-[#F0F0F0] bg-[#FCFBF9] h-20 sm:h-24 overflow-hidden"
+                  className="group relative mx-3 mt-2 flex items-center justify-center rounded-lg border border-[#F0F0F0] bg-[#FCFBF9] h-28 sm:h-32 overflow-hidden"
                 >
                   <img
                     src={c.logo}
                     alt={`Logo ${c.nome}`}
                     loading="lazy"
-                    className="max-h-10 sm:max-h-12 w-auto max-w-[70%] object-contain transition-transform duration-300 group-hover:scale-105"
+                    className="max-h-24 sm:max-h-28 w-auto max-w-[92%] object-contain transition-transform duration-300 group-hover:scale-105"
                   />
+
                   <span className="absolute top-1.5 right-1.5 inline-flex items-center justify-center w-5 h-5 rounded-full bg-white border border-[#EAEAEA] opacity-0 translate-y-0.5 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0">
                     <ArrowUpRight className="w-2.5 h-2.5" style={{ color: GOLD }} />
                   </span>
