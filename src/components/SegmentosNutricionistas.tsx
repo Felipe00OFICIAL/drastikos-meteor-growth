@@ -2,13 +2,13 @@ import { Dumbbell, HeartPulse, Sparkles, Baby, Brain, Hospital, Users } from "lu
 import SegmentosAtuamos, { type SegmentoItem } from "@/components/SegmentosAtuamos";
 import { especialidades } from "@/components/EspecialidadesNutricao";
 
-import imgEsportiva from "@/assets/segmentos/nutricionistas/esportiva.jpg";
-import imgClinica from "@/assets/segmentos/nutricionistas/clinica.jpg";
-import imgEstetica from "@/assets/segmentos/nutricionistas/estetica.jpg";
-import imgMaterno from "@/assets/segmentos/nutricionistas/materno-infantil.jpg";
-import imgComportamental from "@/assets/segmentos/nutricionistas/comportamental.jpg";
-import imgHospitalar from "@/assets/segmentos/nutricionistas/hospitalar.jpg";
-import imgGeriatrica from "@/assets/segmentos/nutricionistas/geriatrica.jpg";
+import imgEsportiva from "@/assets/segmentos/nutricionistas/esportiva-real.jpg";
+import imgClinica from "@/assets/segmentos/nutricionistas/clinica-real.jpg";
+import imgEstetica from "@/assets/segmentos/nutricionistas/estetica-real.jpg";
+import imgMaterno from "@/assets/segmentos/nutricionistas/materno-infantil-real.jpg";
+import imgComportamental from "@/assets/segmentos/nutricionistas/comportamental-real.jpg";
+import imgHospitalar from "@/assets/segmentos/nutricionistas/hospitalar-real.jpg";
+import imgGeriatrica from "@/assets/segmentos/nutricionistas/geriatrica-real.jpg";
 
 const META: Record<string, { icon: SegmentoItem["icon"]; image: string }> = {
   esportiva: { icon: Dumbbell, image: imgEsportiva },

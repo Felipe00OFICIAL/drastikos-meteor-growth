@@ -2,13 +2,13 @@ import { Smile, Anchor, Syringe, Activity, Sparkles, Baby, Layers } from "lucide
 import SegmentosAtuamos, { type SegmentoItem } from "@/components/SegmentosAtuamos";
 import { especialidades } from "@/components/EspecialidadesOdontologia";
 
-import imgOrtodontia from "@/assets/segmentos/dentistas/ortodontia.jpg";
-import imgImplantodontia from "@/assets/segmentos/dentistas/implantodontia.jpg";
-import imgEndodontia from "@/assets/segmentos/dentistas/endodontia.jpg";
-import imgPeriodontia from "@/assets/segmentos/dentistas/periodontia.jpg";
-import imgEstetica from "@/assets/segmentos/dentistas/estetica.jpg";
-import imgOdontopediatria from "@/assets/segmentos/dentistas/odontopediatria.jpg";
-import imgProtese from "@/assets/segmentos/dentistas/protese.jpg";
+import imgOrtodontia from "@/assets/segmentos/dentistas/ortodontia-real.jpg";
+import imgImplantodontia from "@/assets/segmentos/dentistas/implantodontia-real.jpg";
+import imgEndodontia from "@/assets/segmentos/dentistas/endodontia-real.jpg";
+import imgPeriodontia from "@/assets/segmentos/dentistas/periodontia-real.jpg";
+import imgEstetica from "@/assets/segmentos/dentistas/estetica-real.jpg";
+import imgOdontopediatria from "@/assets/segmentos/dentistas/odontopediatria-real.jpg";
+import imgProtese from "@/assets/segmentos/dentistas/protese-real.jpg";
 
 const META: Record<string, { icon: SegmentoItem["icon"]; image: string }> = {
   ortodontia: { icon: Smile, image: imgOrtodontia },

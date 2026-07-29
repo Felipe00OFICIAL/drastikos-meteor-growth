@@ -2,13 +2,13 @@ import { Sparkles, Droplet, Activity, Waves, Zap, Scissors, HeartHandshake } fro
 import SegmentosAtuamos, { type SegmentoItem } from "@/components/SegmentosAtuamos";
 import { especialidades } from "@/components/EspecialidadesEstetica";
 
-import imgHarmonizacao from "@/assets/segmentos/estetica/harmonizacao.jpg";
-import imgFacial from "@/assets/segmentos/estetica/facial.jpg";
-import imgCorporal from "@/assets/segmentos/estetica/corporal.jpg";
-import imgDrenagem from "@/assets/segmentos/estetica/drenagem.jpg";
-import imgDepilacao from "@/assets/segmentos/estetica/depilacao.jpg";
-import imgTricologia from "@/assets/segmentos/estetica/tricologia.jpg";
-import imgIntima from "@/assets/segmentos/estetica/intima.jpg";
+import imgHarmonizacao from "@/assets/segmentos/estetica/harmonizacao-real.jpg";
+import imgFacial from "@/assets/segmentos/estetica/facial-real.jpg";
+import imgCorporal from "@/assets/segmentos/estetica/corporal-real.jpg";
+import imgDrenagem from "@/assets/segmentos/estetica/drenagem-real.jpg";
+import imgDepilacao from "@/assets/segmentos/estetica/depilacao-real.jpg";
+import imgTricologia from "@/assets/segmentos/estetica/tricologia-real.jpg";
+import imgIntima from "@/assets/segmentos/estetica/intima-real.jpg";
 
 const META: Record<string, { icon: SegmentoItem["icon"]; image: string }> = {
   harmonizacao: { icon: Sparkles, image: imgHarmonizacao },
