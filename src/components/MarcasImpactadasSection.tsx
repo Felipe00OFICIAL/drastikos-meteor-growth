@@ -96,12 +96,84 @@ const cases: Case[] = [
   },
 ];
 
-const MarcasImpactadasSection = () => {
+/** Cases ainda sem material liberado: sem foto/logo e métricas em "Carregando...". */
+const placeholderCases = (segmento: string, escopo: string[]): Case[] =>
+  ["01", "02", "03", "04"].map((n) => ({
+    n,
+    segmento,
+    logo: "",
+    nome: "Carregando...",
+    escopo,
+    conquistas: [
+      { label: "Valores Gerenciados em Campanhas", value: "Carregando..." },
+      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Contatos Qualificados", value: "Carregando..." },
+    ],
+    desde: "Carregando...",
+    url: "",
+    accent: "#C89B3C",
+  }));
+
+type NicheKey = "advogados" | "medicos" | "dentistas" | "nutricionistas" | "estetica";
+
+const NICHE_CASES: Record<NicheKey, Case[]> = {
+  advogados: cases,
+  medicos: placeholderCases("Medicina", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+  dentistas: placeholderCases("Odontologia", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+  nutricionistas: placeholderCases("Nutrição", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+  estetica: placeholderCases("Estética", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+};
+
+/** Dados vindos da seção "Resultados Construídos" de cada nicho. */
+const NICHE_STATS: Record<NicheKey, { value: string; label: string }[]> = {
+  advogados: [
+    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
+    { value: "16", label: "Escritórios Atendidos" },
+    { value: "360", label: "Advogados Atuantes" },
+    { value: "1", label: "Escritório Internacional" },
+  ],
+  medicos: [
+    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
+    { value: "22", label: "Consultórios Atendidos" },
+    { value: "127", label: "Doutores Atuantes" },
+    { value: "3", label: "Clínica Médica" },
+  ],
+  dentistas: [
+    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
+    { value: "31", label: "Consultórios Atendidos" },
+    { value: "308", label: "Doutores Atuantes" },
+    { value: "10", label: "Clínica Médica" },
+  ],
+  nutricionistas: [
+    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
+    { value: "12", label: "Consultórios Atendidos" },
+    { value: "29", label: "Doutores Atuantes" },
+    { value: "1", label: "Clínica Médica" },
+  ],
+  estetica: [
+    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
+    { value: "22", label: "Consultórios Atendidos" },
+    { value: "64", label: "Doutores Atuantes" },
+    { value: "3", label: "Clínica Médica" },
+  ],
+};
+
+const STAT_ICONS = [TrendingUp, Building2, Users, Globe];
+
+interface Props {
+  niche?: NicheKey;
+}
+
+const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
+  const list = NICHE_CASES[niche] ?? NICHE_CASES.advogados;
+  const stats = NICHE_STATS[niche] ?? NICHE_STATS.advogados;
+
   return (
     <section aria-labelledby="marcas-impactadas" className="w-full bg-white text-[#111111]">
       <div className="w-full px-3 sm:px-4 lg:px-6 py-8 sm:py-10 lg:py-12">
         <div className="max-w-[1280px] mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-8">
+
             <span
               className="inline-block text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.22em]"
               style={{ color: GOLD }}
@@ -128,7 +200,7 @@ const MarcasImpactadasSection = () => {
               className="flex w-max animate-marquee group-hover:[animation-play-state:paused]"
               style={{ animationDuration: "45s" }}
             >
-            {[...cases, ...cases].map((c, i) => (
+            {[...list, ...list].map((c, i) => (
               <article
                 key={`${c.n}-${i}`}
                 className="relative mx-1.5 sm:mx-2 w-[46vw] sm:w-[260px] shrink-0 flex flex-col overflow-hidden rounded-xl bg-white border border-[#EAEAEA] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_32px_-20px_rgba(0,0,0,0.28)] hover:border-[#C89B3C]/40"
@@ -149,24 +221,36 @@ const MarcasImpactadasSection = () => {
                   </span>
                 </div>
 
-                <a
-                  href={c.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`Visitar site de ${c.nome}`}
-                  className="group relative mx-3 mt-2 flex items-center justify-center rounded-lg border border-[#F0F0F0] bg-[#FCFBF9] h-28 sm:h-32 overflow-hidden"
-                >
-                  <img
-                    src={c.logo}
-                    alt={`Logo ${c.nome}`}
-                    loading="lazy"
-                    className={`w-auto max-w-[92%] object-contain transition-transform duration-300 group-hover:scale-105 ${c.logoClass || "max-h-24 sm:max-h-28"}`}
-                  />
+                {c.logo ? (
+                  <a
+                    href={c.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Visitar site de ${c.nome}`}
+                    className="group relative mx-3 mt-2 flex items-center justify-center rounded-lg border border-[#F0F0F0] bg-[#FCFBF9] h-28 sm:h-32 overflow-hidden"
+                  >
+                    <img
+                      src={c.logo}
+                      alt={`Logo ${c.nome}`}
+                      loading="lazy"
+                      className={`w-auto max-w-[92%] object-contain transition-transform duration-300 group-hover:scale-105 ${c.logoClass || "max-h-24 sm:max-h-28"}`}
+                    />
 
-                  <span className="absolute top-1.5 right-1.5 inline-flex items-center justify-center w-5 h-5 rounded-full bg-white border border-[#EAEAEA] opacity-0 translate-y-0.5 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0">
-                    <ArrowUpRight className="w-2.5 h-2.5" style={{ color: GOLD }} />
-                  </span>
-                </a>
+                    <span className="absolute top-1.5 right-1.5 inline-flex items-center justify-center w-5 h-5 rounded-full bg-white border border-[#EAEAEA] opacity-0 translate-y-0.5 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0">
+                      <ArrowUpRight className="w-2.5 h-2.5" style={{ color: GOLD }} />
+                    </span>
+                  </a>
+                ) : (
+                  <div
+                    className="mx-3 mt-2 flex items-center justify-center rounded-lg border border-dashed border-[#EAEAEA] bg-[#FCFBF9] h-28 sm:h-32"
+                    aria-hidden
+                  >
+                    <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.16em] text-[#B0B0B0]">
+                      Carregando...
+                    </span>
+                  </div>
+                )}
+
 
                 <div className="px-3 pt-3 pb-3 flex flex-col flex-1">
                   <h3 className="text-xs sm:text-sm font-bold text-[#111111] leading-tight line-clamp-2 min-h-[2.2em]">
@@ -196,16 +280,19 @@ const MarcasImpactadasSection = () => {
                     <p className="mt-1.5 text-[8px] text-[#9A9A9A]">{c.desde}</p>
                   </div>
 
-                  <a
-                    href={c.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-auto pt-2 inline-flex items-center gap-1 text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.12em] transition-transform duration-200 hover:translate-x-0.5"
-                    style={{ color: GOLD }}
-                  >
-                    Conhecer
-                    <ArrowUpRight className="w-3 h-3" />
-                  </a>
+                  {c.url && (
+                    <a
+                      href={c.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-auto pt-2 inline-flex items-center gap-1 text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.12em] transition-transform duration-200 hover:translate-x-0.5"
+                      style={{ color: GOLD }}
+                    >
+                      Conhecer
+                      <ArrowUpRight className="w-3 h-3" />
+                    </a>
+                  )}
+
                 </div>
               </article>
             ))}
@@ -215,12 +302,10 @@ const MarcasImpactadasSection = () => {
           {/* Faixa de resultados */}
           <div className="mt-6 sm:mt-8 rounded-2xl bg-white border border-[#EAEAEA] shadow-[0_10px_30px_-24px_rgba(0,0,0,0.35)] overflow-hidden">
             <div className="grid grid-cols-2 lg:grid-cols-4 divide-x divide-y lg:divide-y-0 divide-[#EEEEEE]">
-              {[
-                { Icon: TrendingUp, value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
-                { Icon: Building2, value: "16", label: "Escritórios Atendidos" },
-                { Icon: Users, value: "360", label: "Advogados Atuantes" },
-                { Icon: Globe, value: "1", label: "Escritório Internacional" },
-              ].map(({ Icon, value, label }) => (
+              {stats.map(({ value, label }, i) => {
+                const Icon = STAT_ICONS[i % STAT_ICONS.length];
+                return (
+
                 <div key={label} className="flex flex-col items-center justify-center text-center gap-2 px-4 py-5">
                   <span
                     className="inline-flex items-center justify-center w-10 h-10 rounded-full border"
@@ -237,7 +322,9 @@ const MarcasImpactadasSection = () => {
                     </div>
                   </div>
                 </div>
-              ))}
+                );
+              })}
+
             </div>
           </div>
 

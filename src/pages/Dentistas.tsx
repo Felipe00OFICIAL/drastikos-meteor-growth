@@ -7,10 +7,10 @@ import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
-import EspecialidadesOdontologia from "@/components/EspecialidadesOdontologia";
+import SegmentosDentistas from "@/components/SegmentosDentistas";
+import MarcasImpactadasSection from "@/components/MarcasImpactadasSection";
 import NicheHero from "@/components/NicheHero";
 
-import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
 import BlogContentSection from "@/components/BlogContentSection";
@@ -57,11 +57,10 @@ const Dentistas = () => {
       />
 
 
-      <EspecialidadesOdontologia />
+      <MarcasImpactadasSection niche="dentistas" />
 
       <BlogContentSection />
 
-      <ResultadosSection niche="dentistas" />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
@@ -72,6 +71,8 @@ const Dentistas = () => {
         eyebrow="Quem já cresceu"
         heading={<span>Dentistas que pararam de depender de convênio.</span>}
       />
+
+      <SegmentosDentistas />
 
       <ComparisonSection />
       <FAQSection niche="dentistas" />

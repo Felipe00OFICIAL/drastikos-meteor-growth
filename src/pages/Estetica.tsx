@@ -7,10 +7,10 @@ import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
-import EspecialidadesEstetica from "@/components/EspecialidadesEstetica";
+import SegmentosEstetica from "@/components/SegmentosEstetica";
+import MarcasImpactadasSection from "@/components/MarcasImpactadasSection";
 import NicheHero from "@/components/NicheHero";
 
-import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
 import BlogContentSection from "@/components/BlogContentSection";
@@ -59,11 +59,10 @@ const Estetica = () => {
       />
 
 
-      <EspecialidadesEstetica />
+      <MarcasImpactadasSection niche="estetica" />
 
       <BlogContentSection />
 
-      <ResultadosSection niche="estetica" />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
@@ -74,6 +73,8 @@ const Estetica = () => {
         eyebrow="Quem já cresceu"
         heading={<span>Clínicas que pararam de competir por preço — e passaram a ditar valor.</span>}
       />
+
+      <SegmentosEstetica />
 
       <ComparisonSection />
       <FAQSection niche="estetica" />
