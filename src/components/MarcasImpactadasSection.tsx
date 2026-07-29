@@ -77,6 +77,21 @@ const cases: Case[] = [
     url: "https://www.tozzinifilho.com.br/",
     accent: "#F26522",
   },
+  {
+    n: "05",
+    segmento: "Advocacia",
+    logo: queirozLima.url,
+    nome: "Advocacia Queiroz Lima",
+    escopo: ["Estratégia de Marketing", "Site", "Tráfego Pago", "Automação"],
+    conquistas: [
+      { label: "Projeto em Andamento", value: "Carregando..." },
+      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Contatos Qualificados", value: "Carregando..." },
+    ],
+    desde: "Cliente desde 2026",
+    url: "https://www.queirozlimaadv.com.br/",
+    accent: "#3D2B1F",
+  },
 ];
 
 const MarcasImpactadasSection = () => {
