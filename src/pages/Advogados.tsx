@@ -8,6 +8,7 @@ import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
 import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
 import NicheHero from "@/components/NicheHero";
+import MarcasImpactadasSection from "@/components/MarcasImpactadasSection";
 
 import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
