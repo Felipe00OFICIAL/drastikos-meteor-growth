@@ -2,13 +2,13 @@ import { Heart, Baby, Brain, Bone, Stethoscope, Activity, Scissors } from "lucid
 import SegmentosAtuamos, { type SegmentoItem } from "@/components/SegmentosAtuamos";
 import { especialidades } from "@/components/EspecialidadesMedicina";
 
-import imgCardiologia from "@/assets/segmentos/medicos/cardiologia.jpg";
-import imgPediatria from "@/assets/segmentos/medicos/pediatria.jpg";
-import imgPsiquiatria from "@/assets/segmentos/medicos/psiquiatria.jpg";
-import imgOrtopedia from "@/assets/segmentos/medicos/ortopedia.jpg";
-import imgGineco from "@/assets/segmentos/medicos/gineco.jpg";
-import imgClinica from "@/assets/segmentos/medicos/clinica.jpg";
-import imgCirurgia from "@/assets/segmentos/medicos/cirurgia.jpg";
+import imgCardiologia from "@/assets/segmentos/medicos/cardiologia-real.jpg";
+import imgPediatria from "@/assets/segmentos/medicos/pediatria-real.jpg";
+import imgPsiquiatria from "@/assets/segmentos/medicos/psiquiatria-real.jpg";
+import imgOrtopedia from "@/assets/segmentos/medicos/ortopedia-real.jpg";
+import imgGineco from "@/assets/segmentos/medicos/gineco-real.jpg";
+import imgClinica from "@/assets/segmentos/medicos/clinica-real.jpg";
+import imgCirurgia from "@/assets/segmentos/medicos/cirurgia-real.jpg";
 
 const META: Record<string, { icon: SegmentoItem["icon"]; image: string }> = {
   cardiologia: { icon: Heart, image: imgCardiologia },
