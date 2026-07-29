@@ -109,6 +109,10 @@ const Advogados = () => {
         showCta={false}
       />
 
+      <SegmentosAtuamosDark />
+
+
+
       <ComparisonSection />
       <FAQSection niche="advogados" />
 
