@@ -99,12 +99,23 @@ const MarcasImpactadasSection = () => {
             <div className="w-16 h-px mx-auto mt-3" style={{ backgroundColor: GOLD }} />
           </div>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
-            {cases.map((c) => (
+          <div
+            className="relative group overflow-hidden"
+            style={{
+              maskImage: "linear-gradient(to right, transparent, black 6%, black 94%, transparent)",
+              WebkitMaskImage: "linear-gradient(to right, transparent, black 6%, black 94%, transparent)",
+            }}
+          >
+            <div
+              className="flex w-max animate-marquee group-hover:[animation-play-state:paused]"
+              style={{ animationDuration: "45s" }}
+            >
+            {[...cases, ...cases].map((c, i) => (
               <article
-                key={c.n}
-                className="relative flex flex-col overflow-hidden rounded-xl bg-white border border-[#EAEAEA] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_32px_-20px_rgba(0,0,0,0.28)] hover:border-[#C89B3C]/40"
+                key={`${c.n}-${i}`}
+                className="relative mx-1.5 sm:mx-2 w-[46vw] sm:w-[260px] shrink-0 flex flex-col overflow-hidden rounded-xl bg-white border border-[#EAEAEA] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_32px_-20px_rgba(0,0,0,0.28)] hover:border-[#C89B3C]/40"
               >
+
                 <span
                   className="absolute left-0 top-0 h-full w-0.5"
                   style={{ backgroundColor: c.accent }}
