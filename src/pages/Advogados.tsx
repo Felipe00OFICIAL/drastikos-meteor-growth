@@ -6,7 +6,7 @@ import SEO from "@/components/SEO";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
-import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
+import SegmentosAtuamosDark from "@/components/SegmentosAtuamosDark";
 import NicheHero from "@/components/NicheHero";
 import MarcasImpactadasSection from "@/components/MarcasImpactadasSection";
 
