@@ -8,10 +8,10 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
 import WhatsAppButton from "@/components/WhatsAppButton";
-import EspecialidadesMedicina from "@/components/EspecialidadesMedicina";
+import SegmentosMedicos from "@/components/SegmentosMedicos";
+import MarcasImpactadasSection from "@/components/MarcasImpactadasSection";
 import NicheHero from "@/components/NicheHero";
 
-import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
 import BlogContentSection from "@/components/BlogContentSection";
@@ -59,11 +59,10 @@ const Medicos = () => {
       />
 
 
-      <EspecialidadesMedicina />
+      <MarcasImpactadasSection niche="medicos" />
 
       <BlogContentSection />
 
-      <ResultadosSection niche="medicos" />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
@@ -74,6 +73,8 @@ const Medicos = () => {
         eyebrow="Quem já cresceu"
         heading={<span>Médicos que saíram do convênio e nunca mais voltaram.</span>}
       />
+
+      <SegmentosMedicos />
 
       <ComparisonSection />
       <FAQSection niche="medicos" />
