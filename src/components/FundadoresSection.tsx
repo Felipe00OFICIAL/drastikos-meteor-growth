@@ -23,7 +23,7 @@ const founders = [
     role: "Diretora de Gestão e Processos",
     area: "Administrativo",
     Icon: ClipboardList,
-    photoZoom: "scale-[1.45] translate-y-1",
+    photoZoom: "scale-[1.22] translate-y-1",
     photoPosition: "center 18%",
   },
   {
@@ -31,7 +31,7 @@ const founders = [
     role: "Diretor T.I",
     area: "Tecnologia da Informação",
     Icon: Cpu,
-    photoZoom: "scale-[1.42] -translate-y-0.5",
+    photoZoom: "scale-[1.20] -translate-y-0.5",
     photoPosition: "center 20%",
   },
   {
@@ -39,7 +39,7 @@ const founders = [
     role: "Diretor Financeiro",
     area: "Contas a Pagar e Receber",
     Icon: Wallet,
-    photoZoom: "scale-[1.45] translate-y-1",
+    photoZoom: "scale-[1.22] translate-y-1",
     photoPosition: "center 16%",
   },
   {
