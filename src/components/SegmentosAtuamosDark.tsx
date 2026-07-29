@@ -181,7 +181,7 @@ const SegmentosAtuamosDark = () => {
           {/* Image (first on mobile) */}
           <div className="order-1 lg:order-2 relative">
             <div
-              className="absolute -inset-3 hidden sm:block pointer-events-none rounded-sm"
+              className="absolute -inset-3 hidden sm:block pointer-events-none rounded-none"
               style={{
                 border: `1px solid rgba(201,164,92,0.35)`,
               }}
@@ -191,7 +191,7 @@ const SegmentosAtuamosDark = () => {
               key={item.id}
               src={item.image}
               alt={item.alt}
-              className="w-full h-[240px] sm:h-[340px] lg:h-[400px] object-cover rounded-sm"
+              className="w-full h-[240px] sm:h-[340px] lg:h-[400px] object-cover rounded-none"
             />
           </div>
 
