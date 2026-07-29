@@ -2,6 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import bsof from "@/assets/cases/BSOF.png.asset.json";
 import durso from "@/assets/cases/Durso_Borges_trasnparente.png.asset.json";
 import ingrid from "@/assets/cases/Ingrd.png.asset.json";
+import queirozLima from "@/assets/cases/Queiroz_Lima.png.asset.json";
 import tozzini from "@/assets/cases/TozziniFilho_Transparente.png.asset.json";
 
 const GOLD = "#C89B3C";
@@ -75,6 +76,21 @@ const cases: Case[] = [
     desde: "Cliente desde 2020",
     url: "https://www.tozzinifilho.com.br/",
     accent: "#F26522",
+  },
+  {
+    n: "05",
+    segmento: "Advocacia",
+    logo: queirozLima.url,
+    nome: "Advocacia Queiroz Lima",
+    escopo: ["Estratégia de Marketing", "Site", "Tráfego Pago", "Automação"],
+    conquistas: [
+      { label: "Projeto em Andamento", value: "Carregando..." },
+      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Contatos Qualificados", value: "Carregando..." },
+    ],
+    desde: "Cliente desde 2026",
+    url: "https://www.queirozlimaadv.com.br/",
+    accent: "#3D2B1F",
   },
 ];
 
@@ -161,7 +177,7 @@ const MarcasImpactadasSection = () => {
 
                   <div className="mt-2 pt-2 border-t border-[#EAEAEA]">
                     <ul className="space-y-1">
-                      {c.conquistas.slice(0, 2).map((q) => (
+                      {c.conquistas.map((q) => (
                         <li key={q.label} className="flex items-baseline justify-between gap-2">
                           <span className="text-[8px] sm:text-[9px] text-[#6B6B6B] leading-tight line-clamp-1">
                             {q.label}
