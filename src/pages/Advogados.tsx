@@ -104,8 +104,7 @@ const Advogados = () => {
       {/* ===== PROVA SOCIAL ===== */}
       <TestimonialsCarousel
         testimonials={depoimentos}
-        eyebrow="Quem já escalonou"
-        heading={<span>Advogados que saíram da espera para a estratégia.</span>}
+        heading={<span>Depoimento dos nossos clientes</span>}
         showCta={false}
       />
 
