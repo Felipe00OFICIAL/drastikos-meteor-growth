@@ -157,23 +157,24 @@ const SegmentosAtuamosDark = () => {
   const Icon = item.icon;
 
   return (
-    <section className="relative bg-[hsl(0_0%_97%)] lg:bg-black text-black py-16 sm:py-24 overflow-hidden">
-      {/* Left light half with diagonal wedge (desktop) */}
+    <section className="relative bg-black text-white py-16 sm:py-24 overflow-hidden">
+      {/* Right light half with diagonal wedge (desktop) */}
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-y-0 left-0 hidden lg:block w-[54%] bg-[hsl(0_0%_97%)]"
-        style={{ clipPath: "polygon(0 0, 100% 0, calc(100% - 90px) 100%, 0 100%)" }}
+        className="pointer-events-none absolute inset-y-0 right-0 hidden lg:block w-[54%] bg-[hsl(0_0%_97%)]"
+        style={{ clipPath: "polygon(90px 0, 100% 0, 100% 100%, 0 100%)" }}
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-y-0 left-0 hidden lg:block w-[54%] opacity-60"
+        className="pointer-events-none absolute inset-y-0 right-0 hidden lg:block w-[54%] opacity-60"
         style={{
-          clipPath: "polygon(0 0, 100% 0, calc(100% - 90px) 100%, 0 100%)",
+          clipPath: "polygon(90px 0, 100% 0, 100% 100%, 0 100%)",
           backgroundImage:
             "radial-gradient(hsl(0 0% 0% / 0.08) 1px, transparent 1px)",
           backgroundSize: "18px 18px",
         }}
       />
+
 
       <div className="relative container mx-auto px-4 sm:px-6">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
