@@ -322,7 +322,9 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                     </div>
                   </div>
                 </div>
-              ))}
+                );
+              })}
+
             </div>
           </div>
 
