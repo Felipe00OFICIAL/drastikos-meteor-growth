@@ -96,12 +96,84 @@ const cases: Case[] = [
   },
 ];
 
-const MarcasImpactadasSection = () => {
+/** Cases ainda sem material liberado: sem foto/logo e métricas em "Carregando...". */
+const placeholderCases = (segmento: string, escopo: string[]): Case[] =>
+  ["01", "02", "03", "04"].map((n) => ({
+    n,
+    segmento,
+    logo: "",
+    nome: "Carregando...",
+    escopo,
+    conquistas: [
+      { label: "Valores Gerenciados em Campanhas", value: "Carregando..." },
+      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Contatos Qualificados", value: "Carregando..." },
+    ],
+    desde: "Carregando...",
+    url: "",
+    accent: "#C89B3C",
+  }));
+
+type NicheKey = "advogados" | "medicos" | "dentistas" | "nutricionistas" | "estetica";
+
+const NICHE_CASES: Record<NicheKey, Case[]> = {
+  advogados: cases,
+  medicos: placeholderCases("Medicina", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+  dentistas: placeholderCases("Odontologia", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+  nutricionistas: placeholderCases("Nutrição", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+  estetica: placeholderCases("Estética", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+};
+
+/** Dados vindos da seção "Resultados Construídos" de cada nicho. */
+const NICHE_STATS: Record<NicheKey, { value: string; label: string }[]> = {
+  advogados: [
+    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
+    { value: "16", label: "Escritórios Atendidos" },
+    { value: "360", label: "Advogados Atuantes" },
+    { value: "1", label: "Escritório Internacional" },
+  ],
+  medicos: [
+    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
+    { value: "22", label: "Consultórios Atendidos" },
+    { value: "127", label: "Doutores Atuantes" },
+    { value: "3", label: "Clínica Médica" },
+  ],
+  dentistas: [
+    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
+    { value: "31", label: "Consultórios Atendidos" },
+    { value: "308", label: "Doutores Atuantes" },
+    { value: "10", label: "Clínica Médica" },
+  ],
+  nutricionistas: [
+    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
+    { value: "12", label: "Consultórios Atendidos" },
+    { value: "29", label: "Doutores Atuantes" },
+    { value: "1", label: "Clínica Médica" },
+  ],
+  estetica: [
+    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
+    { value: "22", label: "Consultórios Atendidos" },
+    { value: "64", label: "Doutores Atuantes" },
+    { value: "3", label: "Clínica Médica" },
+  ],
+};
+
+const STAT_ICONS = [TrendingUp, Building2, Users, Globe];
+
+interface Props {
+  niche?: NicheKey;
+}
+
+const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
+  const list = NICHE_CASES[niche] ?? NICHE_CASES.advogados;
+  const stats = NICHE_STATS[niche] ?? NICHE_STATS.advogados;
+
   return (
     <section aria-labelledby="marcas-impactadas" className="w-full bg-white text-[#111111]">
       <div className="w-full px-3 sm:px-4 lg:px-6 py-8 sm:py-10 lg:py-12">
         <div className="max-w-[1280px] mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-8">
+
             <span
               className="inline-block text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.22em]"
               style={{ color: GOLD }}
