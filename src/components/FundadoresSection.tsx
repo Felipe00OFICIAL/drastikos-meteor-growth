@@ -15,40 +15,30 @@ const founders = [
     role: "Diretor Business Development",
     area: "Comercial",
     Icon: Briefcase,
-    photoZoom: "scale-[1.32] -translate-y-1",
-    photoPosition: "center 22%",
   },
   {
     photo: catherineAsset.url,
     role: "Diretora de Gestão e Processos",
     area: "Administrativo",
     Icon: ClipboardList,
-    photoZoom: "scale-[1.22] translate-y-1",
-    photoPosition: "center 18%",
   },
   {
     photo: raphaelAsset.url,
     role: "Diretor T.I",
     area: "Tecnologia da Informação",
     Icon: Cpu,
-    photoZoom: "scale-[1.20] -translate-y-0.5",
-    photoPosition: "center 20%",
   },
   {
     photo: fabricioAsset.url,
     role: "Diretor Financeiro",
     area: "Contas a Pagar e Receber",
     Icon: Wallet,
-    photoZoom: "scale-[1.22] translate-y-1",
-    photoPosition: "center 16%",
   },
   {
     photo: deboraAsset.url,
     role: "Diretora RH",
     area: "Recursos Humanos",
     Icon: Users,
-    photoZoom: "scale-[1.35] -translate-y-1",
-    photoPosition: "center 20%",
   },
 ];
 
@@ -80,101 +70,71 @@ const FundadoresSection = () => {
           <div className="mt-6 mx-auto h-px w-16 bg-gradient-to-r from-transparent via-[#C6A86A] to-transparent" />
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
-          {founders.map((f, i) => {
-            const [firstWord, ...restWords] = f.role.split(" ");
-            return (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {founders.map((f, i) => (
+            <div
+              key={i}
+              className="group relative rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-1"
+              style={{
+                background: "rgba(255,255,255,0.04)",
+                border: "1px solid rgba(255,255,255,0.08)",
+                backdropFilter: "blur(10px)",
+                WebkitBackdropFilter: "blur(10px)",
+                boxShadow:
+                  "0 4px 20px -8px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.04)",
+              }}
+            >
               <div
-                key={i}
-                className="group relative overflow-hidden flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-1"
+                aria-hidden
+                className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"
                 style={{
-                  background:
-                    "linear-gradient(180deg, #0d0d0d 0%, #141414 60%, #1a1512 100%)",
-                  clipPath:
-                    "polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%)",
-                  boxShadow: "0 18px 40px -18px rgba(0,0,0,0.7)",
+                  border: "1px solid rgba(198,168,106,0.5)",
+                  boxShadow: "0 10px 40px -12px rgba(198,168,106,0.25)",
                 }}
-              >
-                {/* outer gold hairline following the chamfer */}
-                <div
-                  aria-hidden
-                  className="pointer-events-none absolute inset-0"
-                  style={{
-                    background: "rgba(198,168,106,0.75)",
-                    clipPath:
-                      "polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%)",
-                    WebkitMask:
-                      "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)",
-                    WebkitMaskComposite: "xor",
-                    maskComposite: "exclude",
-                    padding: "1px",
-                  }}
-                />
-                {/* inner gold frame */}
-                <div
-                  aria-hidden
-                  className="pointer-events-none absolute inset-[7px] opacity-70"
-                  style={{
-                    border: "1px solid rgba(198,168,106,0.45)",
-                    clipPath:
-                      "polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%)",
-                  }}
-                />
+              />
 
-                {/* photo arch */}
-                <div className="relative w-full h-32 overflow-hidden">
+              <div className="relative mb-5">
+                <div
+                  className="absolute inset-0 rounded-full blur-xl opacity-40"
+                  style={{ background: "rgba(198,168,106,0.25)" }}
+                  aria-hidden
+                />
+                <div
+                  className="relative h-28 w-28 rounded-full overflow-hidden"
+                  style={{ border: "1px solid rgba(198,168,106,0.35)" }}
+                >
                   <img
                     src={toAbsoluteUrl(f.photo)}
                     alt={f.area}
                     loading="lazy"
                     decoding="async"
-                    className={`h-full w-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500
-                    ${f.photoZoom || ""}`}
-                    style={{
-                      clipPath: "ellipse(72% 100% at 50% 0%)",
-                      objectPosition: f.photoPosition || "center 20%",
-                    }}
+                    width={112}
+                    height={112}
+                    className="h-full w-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
                   />
-                  <div
-                    aria-hidden
-                    className="absolute inset-0"
-                    style={{
-                      background:
-                        "linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(13,13,13,0.85) 78%, #0d0d0d 100%)",
-                    }}
-                  />
-                </div>
-
-                {/* gold medallion */}
-                <div className="relative -mt-8 mb-4">
-                  <div
-                    className="h-16 w-16 rounded-full flex items-center justify-center"
-                    style={{
-                      background:
-                        "linear-gradient(180deg, #12100d 0%, #0d0d0d 100%)",
-                      border: "2px solid #C6A86A",
-                      boxShadow: "0 0 0 4px rgba(13,13,13,1)",
-                    }}
-                  >
-                    <f.Icon className="h-7 w-7 text-[#C6A86A]" strokeWidth={1.6} />
-                  </div>
-                </div>
-
-                <div className="relative px-5 pb-7">
-                  <h3 className="text-[1.05rem] sm:text-[1.15rem] font-bold leading-snug text-white">
-                    <span className="text-[#C6A86A]">{firstWord}</span>{" "}
-                    {restWords.join(" ")}
-                  </h3>
-                  <div className="mt-4 mx-auto h-px w-10 bg-[#C6A86A]/70" />
-                  <p className="mt-4 text-xs sm:text-sm text-white/60 leading-relaxed">
-                    {f.area}
-                  </p>
                 </div>
               </div>
-            );
-          })}
-        </div>
 
+              <div
+                className="mb-4 inline-flex h-9 w-9 items-center justify-center rounded-full"
+                style={{
+                  background: "rgba(198,168,106,0.1)",
+                  border: "1px solid rgba(198,168,106,0.25)",
+                }}
+              >
+                <f.Icon className="h-4 w-4 text-[#C6A86A]" strokeWidth={1.75} />
+              </div>
+
+              <h3 className="text-[1.05rem] sm:text-[1.15rem] font-semibold text-foreground leading-snug">
+                {f.role}
+              </h3>
+              <div className="mt-2 h-px w-8 bg-[#C6A86A]/40" />
+              <p className="mt-3 text-xs sm:text-sm text-muted-foreground leading-relaxed">
+                {f.area}
+              </p>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );
