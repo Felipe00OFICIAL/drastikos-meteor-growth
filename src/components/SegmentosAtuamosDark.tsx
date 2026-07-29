@@ -184,8 +184,6 @@ const SegmentosAtuamosDark = () => {
               className="absolute -inset-3 hidden sm:block pointer-events-none"
               style={{
                 border: `1px solid rgba(201,164,92,0.35)`,
-                clipPath:
-                  "polygon(8% 0, 100% 0, 100% 88%, 92% 100%, 0 100%, 0 12%)",
               }}
               aria-hidden
             />
@@ -194,10 +192,6 @@ const SegmentosAtuamosDark = () => {
               src={item.image}
               alt={item.alt}
               className="w-full h-[240px] sm:h-[340px] lg:h-[400px] object-cover"
-              style={{
-                clipPath:
-                  "polygon(8% 0, 100% 0, 100% 88%, 92% 100%, 0 100%, 0 12%)",
-              }}
             />
           </div>
 
