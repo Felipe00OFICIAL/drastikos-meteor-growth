@@ -17,6 +17,7 @@ type Case = {
   desde: string;
   url: string;
   accent: string;
+  logoClass?: string;
 };
 
 const cases: Case[] = [
@@ -61,6 +62,7 @@ const cases: Case[] = [
     desde: "Cliente desde 2026",
     url: "https://www.advocaciaingridrodrigues.com.br/",
     accent: "#1F2A22",
+    logoClass: "max-h-28 sm:max-h-40",
   },
   {
     n: "04",
@@ -158,7 +160,7 @@ const MarcasImpactadasSection = () => {
                     src={c.logo}
                     alt={`Logo ${c.nome}`}
                     loading="lazy"
-                    className="max-h-24 sm:max-h-28 w-auto max-w-[92%] object-contain transition-transform duration-300 group-hover:scale-105"
+                    className={`w-auto max-w-[92%] object-contain transition-transform duration-300 group-hover:scale-105 ${c.logoClass || "max-h-24 sm:max-h-28"}`}
                   />
 
                   <span className="absolute top-1.5 right-1.5 inline-flex items-center justify-center w-5 h-5 rounded-full bg-white border border-[#EAEAEA] opacity-0 translate-y-0.5 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0">
