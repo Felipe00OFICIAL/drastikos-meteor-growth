@@ -157,23 +157,24 @@ const SegmentosAtuamosDark = () => {
   const Icon = item.icon;
 
   return (
-    <section className="relative bg-[hsl(0_0%_97%)] lg:bg-black text-black py-16 sm:py-24 overflow-hidden">
-      {/* Left light half with diagonal wedge (desktop) */}
+    <section className="relative bg-black text-white py-16 sm:py-24 overflow-hidden">
+      {/* Right light half with diagonal wedge (desktop) */}
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-y-0 left-0 hidden lg:block w-[54%] bg-[hsl(0_0%_97%)]"
-        style={{ clipPath: "polygon(0 0, 100% 0, calc(100% - 90px) 100%, 0 100%)" }}
+        className="pointer-events-none absolute inset-y-0 right-0 hidden lg:block w-[54%] bg-[hsl(0_0%_97%)]"
+        style={{ clipPath: "polygon(90px 0, 100% 0, 100% 100%, 0 100%)" }}
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-y-0 left-0 hidden lg:block w-[54%] opacity-60"
+        className="pointer-events-none absolute inset-y-0 right-0 hidden lg:block w-[54%] opacity-60"
         style={{
-          clipPath: "polygon(0 0, 100% 0, calc(100% - 90px) 100%, 0 100%)",
+          clipPath: "polygon(90px 0, 100% 0, 100% 100%, 0 100%)",
           backgroundImage:
             "radial-gradient(hsl(0 0% 0% / 0.08) 1px, transparent 1px)",
           backgroundSize: "18px 18px",
         }}
       />
+
 
       <div className="relative container mx-auto px-4 sm:px-6">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
@@ -208,12 +209,12 @@ const SegmentosAtuamosDark = () => {
             >
               Áreas de atuação
             </span>
-            <h2 className="mt-4 text-3xl sm:text-5xl font-bold leading-[1.1] text-black">
+            <h2 className="mt-4 text-3xl sm:text-5xl font-bold leading-[1.1] text-white">
               Segmentos que
               <br />
               já atuamos:
             </h2>
-            <p className="mt-4 text-sm sm:text-base text-black/60 leading-relaxed max-w-lg">
+            <p className="mt-4 text-sm sm:text-base text-white/60 leading-relaxed max-w-lg">
               Atuação estratégica e especializada para proteger seus direitos e
               impulsionar resultados.
             </p>
@@ -228,13 +229,13 @@ const SegmentosAtuamosDark = () => {
               </span>
             </div>
 
-            <h3 className="mt-6 text-2xl sm:text-3xl font-bold leading-snug text-black">
+            <h3 className="mt-6 text-2xl sm:text-3xl font-bold leading-snug text-white">
               {item.headline}
             </h3>
 
             <div className="mt-6 w-16 h-px" style={{ background: GOLD }} />
 
-            <p className="mt-6 text-sm sm:text-base text-black/65 leading-relaxed max-w-lg">
+            <p className="mt-6 text-sm sm:text-base text-white/65 leading-relaxed max-w-lg">
               {item.subtitle}
             </p>
 
@@ -270,19 +271,19 @@ const SegmentosAtuamosDark = () => {
                       className="shrink-0 md:shrink flex flex-col items-center gap-2 min-w-[76px] md:min-w-0 focus:outline-none"
                       aria-label={s.label}
                     >
-                      <span className="bg-[hsl(0_0%_97%)] px-1">
+                      <span className="bg-black px-1">
                         <Hexagon Icon={SIcon} active={isActive} />
                       </span>
                       <span
                         className="w-1.5 h-1.5 rounded-full transition-colors"
                         style={{
-                          background: isActive ? GOLD : "rgba(0,0,0,0.2)",
+                          background: isActive ? GOLD : "rgba(255,255,255,0.25)",
                         }}
                       />
                       <span
                         className={
                           "text-[10px] text-center leading-tight transition-colors " +
-                          (isActive ? "font-semibold text-black" : "text-black/50")
+                          (isActive ? "font-semibold text-white" : "text-white/50")
                         }
                       >
                         {s.menu}
