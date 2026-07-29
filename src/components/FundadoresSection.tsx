@@ -21,18 +21,21 @@ const founders = [
     role: "Diretora de Gestão e Processos",
     area: "Administrativo",
     Icon: ClipboardList,
+    photoClass: "scale-[0.82]",
   },
   {
     photo: raphaelAsset.url,
     role: "Diretor T.I",
     area: "Tecnologia da Informação",
     Icon: Cpu,
+    photoClass: "scale-[0.82]",
   },
   {
     photo: fabricioAsset.url,
     role: "Diretor Financeiro",
     area: "Contas a Pagar e Receber",
     Icon: Wallet,
+    photoClass: "scale-[0.82]",
   },
   {
     photo: deboraAsset.url,
@@ -118,7 +121,8 @@ const FundadoresSection = () => {
                     alt={f.area}
                     loading="lazy"
                     decoding="async"
-                    className="h-full w-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500"
+                    className={`h-full w-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500
+                    ${f.photoClass || ""}`}
                     style={{
                       clipPath: "ellipse(72% 100% at 50% 0%)",
                     }}
