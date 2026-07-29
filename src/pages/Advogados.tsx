@@ -10,7 +10,6 @@ import EspecialidadesAdvocacia from "@/components/EspecialidadesAdvocacia";
 import NicheHero from "@/components/NicheHero";
 import MarcasImpactadasSection from "@/components/MarcasImpactadasSection";
 
-import ResultadosSection from "@/components/ResultadosSection";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
 import BlogContentSection from "@/components/BlogContentSection";
@@ -96,8 +95,6 @@ const Advogados = () => {
 
       <BlogContentSection />
 
-
-      <ResultadosSection niche="advogados" />
 
       <WaveDivider flip color="hsl(var(--muted))" />
 
