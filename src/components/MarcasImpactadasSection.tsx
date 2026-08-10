@@ -1,5 +1,6 @@
 import { ArrowUpRight, Building2, Globe, TrendingUp, Users } from "lucide-react";
 import bsof from "@/assets/cases/BSOF.png.asset.json";
+import calheiros from "@/assets/cases/Calheiros.png.asset.json";
 import durso from "@/assets/cases/Durso_Borges_trasnparente.png.asset.json";
 import ingrid from "@/assets/cases/Ingrd.png.asset.json";
 import queirozLima from "@/assets/cases/Queiroz_Lima.png.asset.json";
@@ -93,6 +94,21 @@ const cases: Case[] = [
     desde: "Cliente desde 2026",
     url: "https://www.queirozlimaadv.com.br/",
     accent: "#3D2B1F",
+  },
+  {
+    n: "06",
+    segmento: "Advocacia",
+    logo: calheiros.url,
+    nome: "Advocacia Calheiros",
+    escopo: ["Site", "Tráfego Pago", "Branding", "Automação"],
+    conquistas: [
+      { label: "Projeto em Andamento", value: "Carregando..." },
+      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Contatos Qualificados", value: "Carregando..." },
+    ],
+    desde: "Cliente Novo 2026",
+    url: "",
+    accent: "#C89B3C",
   },
 ];
 
