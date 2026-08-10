@@ -95,6 +95,21 @@ const cases: Case[] = [
     url: "https://www.queirozlimaadv.com.br/",
     accent: "#3D2B1F",
   },
+  {
+    n: "06",
+    segmento: "Advocacia",
+    logo: calheiros.url,
+    nome: "Advocacia Calheiros",
+    escopo: ["Site", "Tráfego Pago", "Branding", "Automação"],
+    conquistas: [
+      { label: "Projeto em Andamento", value: "Carregando..." },
+      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Contatos Qualificados", value: "Carregando..." },
+    ],
+    desde: "Cliente Novo 2026",
+    url: "",
+    accent: "#C89B3C",
+  },
 ];
 
 /** Cases ainda sem material liberado: sem foto/logo e métricas em "Carregando...". */
