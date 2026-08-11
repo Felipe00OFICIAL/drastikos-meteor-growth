@@ -77,8 +77,8 @@ const Nutricionistas = () => {
       <SegmentosNutricionistas />
 
       <ComparisonSection />
-      <FAQSection niche="nutricionistas" />
       <FundadoresSection />
+      <FAQSection niche="nutricionistas" />
 
       <BlogNutricionistasSection />
 
