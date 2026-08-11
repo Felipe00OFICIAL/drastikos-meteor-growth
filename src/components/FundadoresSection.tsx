@@ -3,6 +3,7 @@ import felipeAsset from "@/assets/fundadores/felipe.webp.asset.json";
 import catherineAsset from "@/assets/fundadores/catherine.webp.asset.json";
 import raphaelAsset from "@/assets/fundadores/raphael.webp.asset.json";
 import fabricioAsset from "@/assets/fundadores/fabricio.webp.asset.json";
+import fundadoresBg from "@/assets/fundadores/fundadores-bg.png.asset.json";
 
 const assetOrigin = "https://drastikos-meteor-growth.lovable.app";
 const toAbsoluteUrl = (url: string) =>
