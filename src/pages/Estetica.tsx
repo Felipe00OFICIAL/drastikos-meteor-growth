@@ -77,8 +77,8 @@ const Estetica = () => {
       <SegmentosEstetica />
 
       <ComparisonSection />
-      <FAQSection niche="estetica" />
       <FundadoresSection />
+      <FAQSection niche="estetica" />
 
       <BlogEsteticaSection />
 

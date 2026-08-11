@@ -75,8 +75,8 @@ const Dentistas = () => {
       <SegmentosDentistas />
 
       <ComparisonSection />
-      <FAQSection niche="dentistas" />
       <FundadoresSection />
+      <FAQSection niche="dentistas" />
 
       {/* ===== CTA FINAL ===== */}
       <ComplianceSection niche="dentistas" />
