@@ -1,9 +1,8 @@
-import { Briefcase, ClipboardList, Cpu, Wallet, Users } from "lucide-react";
+import { Briefcase, ClipboardList, Cpu, Wallet } from "lucide-react";
 import felipeAsset from "@/assets/fundadores/felipe.webp.asset.json";
 import catherineAsset from "@/assets/fundadores/catherine.webp.asset.json";
 import raphaelAsset from "@/assets/fundadores/raphael.webp.asset.json";
 import fabricioAsset from "@/assets/fundadores/fabricio.webp.asset.json";
-import deboraAsset from "@/assets/fundadores/debora.webp.asset.json";
 
 const assetOrigin = "https://drastikos-meteor-growth.lovable.app";
 const toAbsoluteUrl = (url: string) =>
@@ -33,12 +32,6 @@ const founders = [
     role: "Diretor Financeiro",
     area: "Contas a Pagar e Receber",
     Icon: Wallet,
-  },
-  {
-    photo: deboraAsset.url,
-    role: "Diretora RH",
-    area: "Recursos Humanos",
-    Icon: Users,
   },
 ];
 
