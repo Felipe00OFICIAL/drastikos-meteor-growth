@@ -38,15 +38,21 @@ const founders = [
 
 const FundadoresSection = () => {
   return (
-    <section className="relative py-20 sm:py-28 bg-background overflow-hidden">
-      {/* subtle gold glow */}
+    <section className="relative py-20 sm:py-28 overflow-hidden">
+      {/* geometric premium background */}
+      <img
+        src={toAbsoluteUrl(fundadoresBg.url)}
+        alt=""
+        aria-hidden
+        loading="lazy"
+        decoding="async"
+        width={1920}
+        height={1080}
+        className="absolute inset-0 h-full w-full object-cover object-center pointer-events-none"
+      />
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-40"
-        style={{
-          background:
-            "radial-gradient(600px circle at 50% 0%, rgba(198,168,106,0.08), transparent 60%)",
-        }}
+        className="absolute inset-0 bg-black/20 pointer-events-none"
       />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6">
