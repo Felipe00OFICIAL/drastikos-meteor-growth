@@ -107,7 +107,7 @@ const cases: Case[] = [
       { label: "Contatos Qualificados", value: "Carregando..." },
     ],
     desde: "Cliente Novo 2026",
-    url: "",
+    url: "https://www.calheirosadvocacia.com.br",
     accent: "#C89B3C",
   },
 ];
