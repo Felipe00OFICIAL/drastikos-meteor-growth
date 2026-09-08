@@ -5,6 +5,11 @@ import durso from "@/assets/cases/Durso_Borges_trasnparente.png.asset.json";
 import ingrid from "@/assets/cases/Ingrd.png.asset.json";
 import queirozLima from "@/assets/cases/Queiroz_Lima.png.asset.json";
 import tozzini from "@/assets/cases/TozziniFilho_Transparente.png.asset.json";
+import beatrizCosta from "@/assets/cases/Beatriz_Costa_Cardiologia.png.asset.json";
+import dianaReis from "@/assets/cases/Diana_Reis_Ginecologia.png.asset.json";
+import ingridDerma from "@/assets/cases/Ingrid_Dermatologia.png.asset.json";
+import linSato from "@/assets/cases/LIN_SATO.png.asset.json";
+import raphaelLins from "@/assets/cases/Raphael_Links_Otorrino.png.asset.json";
 
 const GOLD = "#C89B3C";
 
@@ -133,11 +138,84 @@ const placeholderCases = (segmento: string, escopo: string[]): Case[] =>
     accent: "#C89B3C",
   }));
 
+const medicosCases: Case[] = [
+  {
+    n: "01",
+    segmento: "Cardiologia",
+    logo: beatrizCosta.url,
+    nome: "Beatriz Costa Cardiologia",
+    escopo: ["Site", "Tráfego Pago"],
+    conquistas: [
+      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Contatos Qualificados", value: "+9%" },
+    ],
+    desde: "Cliente desde 2026",
+    url: "",
+    accent: "#8C1C2B",
+  },
+  {
+    n: "02",
+    segmento: "Ginecologia",
+    logo: dianaReis.url,
+    nome: "Diana Reis Ginecologia",
+    escopo: ["Tráfego Pago", "Automação"],
+    conquistas: [
+      { label: "Crescimento Orgânico", value: "+55%" },
+      { label: "Contatos Qualificados", value: "+17%" },
+    ],
+    desde: "Cliente desde 2022",
+    url: "",
+    accent: "#1F4034",
+  },
+  {
+    n: "03",
+    segmento: "Dermatologia",
+    logo: ingridDerma.url,
+    nome: "Ingrid Dermatologia",
+    escopo: ["Site", "Tráfego Pago", "Automação"],
+    conquistas: [
+      { label: "Crescimento Orgânico", value: "+23%" },
+      { label: "Contatos Qualificados", value: "+46%" },
+    ],
+    desde: "Cliente desde 2022",
+    url: "",
+    accent: "#C0687C",
+  },
+  {
+    n: "04",
+    segmento: "Ortopedia",
+    logo: linSato.url,
+    nome: "Lin Sato",
+    escopo: ["Site", "Tráfego Pago", "Edição de Vídeos"],
+    conquistas: [
+      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Contatos Qualificados", value: "+3%" },
+    ],
+    desde: "Cliente desde 2026",
+    url: "",
+    accent: "#1B2A4A",
+  },
+  {
+    n: "05",
+    segmento: "Otorrinolaringologia",
+    logo: raphaelLins.url,
+    nome: "Dr. Raphael Lins Otorrino",
+    escopo: ["Site", "Tráfego Pago", "Social Media"],
+    conquistas: [
+      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Contatos Qualificados", value: "Carregando..." },
+    ],
+    desde: "Cliente desde 2025",
+    url: "",
+    accent: "#2C4A63",
+  },
+];
+
 type NicheKey = "advogados" | "medicos" | "dentistas" | "nutricionistas" | "estetica";
 
 const NICHE_CASES: Record<NicheKey, Case[]> = {
   advogados: cases,
-  medicos: placeholderCases("Medicina", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+  medicos: medicosCases,
   dentistas: placeholderCases("Odontologia", ["Estratégia Digital", "Site", "Tráfego Pago"]),
   nutricionistas: placeholderCases("Nutrição", ["Estratégia Digital", "Site", "Tráfego Pago"]),
   estetica: placeholderCases("Estética", ["Estratégia Digital", "Site", "Tráfego Pago"]),
@@ -241,24 +319,36 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                 </div>
 
                 {c.logo ? (
-                    <a
-                      href={c.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`Visitar site de ${c.nome}`}
-                      className={`group relative mx-3 mt-2 flex items-center justify-center rounded-lg border border-[#F0F0F0] bg-[#FCFBF9] h-28 sm:h-32 overflow-hidden ${c.containerClass || ""}`}
-                    >
-                    <img
-                      src={c.logo}
-                      alt={`Logo ${c.nome}`}
-                      loading="lazy"
-                      className={`w-auto max-w-[92%] object-contain transition-transform duration-300 group-hover:scale-105 ${c.logoClass || "max-h-24 sm:max-h-28"}`}
-                    />
+                  (() => {
+                    const Wrapper: any = c.url ? "a" : "div";
+                    const linkProps = c.url
+                      ? {
+                          href: c.url,
+                          target: "_blank",
+                          rel: "noopener noreferrer",
+                          "aria-label": `Visitar site de ${c.nome}`,
+                        }
+                      : {};
+                    return (
+                      <Wrapper
+                        {...linkProps}
+                        className={`group relative mx-3 mt-2 flex items-center justify-center rounded-lg border border-[#F0F0F0] bg-[#FCFBF9] h-28 sm:h-32 overflow-hidden ${c.containerClass || ""}`}
+                      >
+                        <img
+                          src={c.logo}
+                          alt={`Logo ${c.nome}`}
+                          loading="lazy"
+                          className={`w-auto max-w-[92%] object-contain transition-transform duration-300 group-hover:scale-105 ${c.logoClass || "max-h-24 sm:max-h-28"}`}
+                        />
 
-                    <span className="absolute top-1.5 right-1.5 inline-flex items-center justify-center w-5 h-5 rounded-full bg-white border border-[#EAEAEA] opacity-0 translate-y-0.5 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0">
-                      <ArrowUpRight className="w-2.5 h-2.5" style={{ color: GOLD }} />
-                    </span>
-                  </a>
+                        {c.url && (
+                          <span className="absolute top-1.5 right-1.5 inline-flex items-center justify-center w-5 h-5 rounded-full bg-white border border-[#EAEAEA] opacity-0 translate-y-0.5 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0">
+                            <ArrowUpRight className="w-2.5 h-2.5" style={{ color: GOLD }} />
+                          </span>
+                        )}
+                      </Wrapper>
+                    );
+                  })()
                 ) : (
                   <div
                     className="mx-3 mt-2 flex items-center justify-center rounded-lg border border-dashed border-[#EAEAEA] bg-[#FCFBF9] h-28 sm:h-32"
