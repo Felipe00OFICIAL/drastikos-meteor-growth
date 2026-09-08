@@ -19,6 +19,7 @@ type Case = {
   url: string;
   accent: string;
   logoClass?: string;
+  containerClass?: string;
 };
 
 const cases: Case[] = [
@@ -109,6 +110,8 @@ const cases: Case[] = [
     desde: "Cliente Novo 2026",
     url: "https://www.calheirosadvocacia.com.br",
     accent: "#C89B3C",
+    logoClass: "max-h-72 sm:max-h-84",
+    containerClass: "h-84 sm:h-96",
   },
 ];
 
@@ -238,13 +241,13 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                 </div>
 
                 {c.logo ? (
-                  <a
-                    href={c.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`Visitar site de ${c.nome}`}
-                    className="group relative mx-3 mt-2 flex items-center justify-center rounded-lg border border-[#F0F0F0] bg-[#FCFBF9] h-28 sm:h-32 overflow-hidden"
-                  >
+                    <a
+                      href={c.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Visitar site de ${c.nome}`}
+                      className={`group relative mx-3 mt-2 flex items-center justify-center rounded-lg border border-[#F0F0F0] bg-[#FCFBF9] h-28 sm:h-32 overflow-hidden ${c.containerClass || ""}`}
+                    >
                     <img
                       src={c.logo}
                       alt={`Logo ${c.nome}`}
