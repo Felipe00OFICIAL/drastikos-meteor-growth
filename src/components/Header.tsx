@@ -22,6 +22,13 @@ const Header = () => {
     }
   };
 
+  const handleInicioClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (!isHome) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
+
   const handleWhatsAppClick = () => {
     openWhatsApp("Olá! Gostaria de saber mais sobre os serviços da Drastikos.", "header_cta");
   };
@@ -54,7 +61,12 @@ const Header = () => {
 
         <nav className="hidden lg:flex items-center gap-8">
           {navLinks.map((link) => (
-            <Link key={link.to} to={link.to} className="text-foreground/70 hover:text-[#E8A23C] text-sm font-medium">
+            <Link
+              key={link.to}
+              to={link.to}
+              className="text-foreground/70 hover:text-[#E8A23C] text-sm font-medium"
+              onClick={link.label === "Início" ? handleInicioClick : undefined}
+            >
               {link.label}
             </Link>
           ))}
@@ -93,7 +105,20 @@ const Header = () => {
               <div className="flex flex-col h-full py-8">
                 <nav className="flex flex-col gap-2 mt-8">
                   {navLinks.map((link) => (
-                    <Link key={link.to} to={link.to} className="text-foreground/80 hover:text-[#E8A23C] text-xl font-medium py-4 px-4 rounded-lg" onClick={closeMenu}>
+                    <Link
+                      key={link.to}
+                      to={link.to}
+                      className="text-foreground/80 hover:text-[#E8A23C] text-xl font-medium py-4 px-4 rounded-lg"
+                      onClick={(e) => {
+                        if (link.label === "Início" && !isHome) {
+                          e.preventDefault();
+                        }
+                        closeMenu();
+                        if (link.label === "Início" && !isHome) {
+                          window.scrollTo({ top: 0, behavior: "smooth" });
+                        }
+                      }}
+                    >
                       {link.label}
                     </Link>
                   ))}
