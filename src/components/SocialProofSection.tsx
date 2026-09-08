@@ -26,7 +26,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
   const stats = [
     { value: 10, label: "Estados Atendidos", prefix: "+", suffix: "" },
     { value: 1500, label: "Projetos Entregues", prefix: "+", suffix: "" },
-    { value: 600, label: "CLIENTES\u00a0 SATISFEITOS", prefix: "+", suffix: "" },
+    { value: 600, label: "CLIENTES\u00a0 SATISFEITOS", prefix: "+ ", suffix: "" },
   ];
 
   const sectorCards: FanCard[] = [
