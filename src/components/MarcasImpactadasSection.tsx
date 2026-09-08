@@ -142,7 +142,7 @@ type NicheKey = "advogados" | "medicos" | "dentistas" | "nutricionistas" | "este
 
 const NICHE_CASES: Record<NicheKey, Case[]> = {
   advogados: cases,
-  medicos: placeholderCases("Medicina", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+  medicos: medicosCases,
   dentistas: placeholderCases("Odontologia", ["Estratégia Digital", "Site", "Tráfego Pago"]),
   nutricionistas: placeholderCases("Nutrição", ["Estratégia Digital", "Site", "Tráfego Pago"]),
   estetica: placeholderCases("Estética", ["Estratégia Digital", "Site", "Tráfego Pago"]),
