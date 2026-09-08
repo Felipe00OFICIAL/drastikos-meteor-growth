@@ -28,7 +28,9 @@ export const Hexagon = ({
 }) => (
   <span
     className={
-      (size === "lg" ? "w-14 h-14 sm:w-16 sm:h-16 " : "w-11 h-11 sm:w-12 sm:h-12 ") +
+      (size === "lg"
+        ? "w-11 h-11 sm:w-14 sm:h-14 lg:w-16 lg:h-16 "
+        : "w-9 h-9 sm:w-11 sm:h-11 lg:w-12 lg:h-12 ") +
       "inline-flex items-center justify-center transition-colors duration-300"
     }
     style={{
@@ -38,7 +40,11 @@ export const Hexagon = ({
     }}
   >
     <Icon
-      className={size === "lg" ? "w-6 h-6 sm:w-7 sm:h-7" : "w-5 h-5"}
+      className={
+        size === "lg"
+          ? "w-5 h-5 sm:w-6 sm:h-6 lg:w-7 lg:h-7"
+          : "w-4 h-4 sm:w-5 sm:h-5"
+      }
       strokeWidth={1.4}
       style={{ color: active ? "#000000" : GOLD }}
     />
