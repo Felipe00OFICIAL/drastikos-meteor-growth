@@ -61,7 +61,12 @@ const Header = () => {
 
         <nav className="hidden lg:flex items-center gap-8">
           {navLinks.map((link) => (
-            <Link key={link.to} to={link.to} className="text-foreground/70 hover:text-[#E8A23C] text-sm font-medium">
+            <Link
+              key={link.to}
+              to={link.to}
+              className="text-foreground/70 hover:text-[#E8A23C] text-sm font-medium"
+              onClick={link.label === "Início" ? handleInicioClick : undefined}
+            >
               {link.label}
             </Link>
           ))}
