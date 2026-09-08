@@ -5,6 +5,11 @@ import durso from "@/assets/cases/Durso_Borges_trasnparente.png.asset.json";
 import ingrid from "@/assets/cases/Ingrd.png.asset.json";
 import queirozLima from "@/assets/cases/Queiroz_Lima.png.asset.json";
 import tozzini from "@/assets/cases/TozziniFilho_Transparente.png.asset.json";
+import beatrizCosta from "@/assets/cases/Beatriz_Costa_Cardiologia.png.asset.json";
+import dianaReis from "@/assets/cases/Diana_Reis_Ginecologia.png.asset.json";
+import ingridDerma from "@/assets/cases/Ingrid_Dermatologia.png.asset.json";
+import linSato from "@/assets/cases/LIN_SATO.png.asset.json";
+import raphaelLins from "@/assets/cases/Raphael_Links_Otorrino.png.asset.json";
 
 const GOLD = "#C89B3C";
 
