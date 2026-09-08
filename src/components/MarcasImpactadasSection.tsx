@@ -138,6 +138,79 @@ const placeholderCases = (segmento: string, escopo: string[]): Case[] =>
     accent: "#C89B3C",
   }));
 
+const medicosCases: Case[] = [
+  {
+    n: "01",
+    segmento: "Cardiologia",
+    logo: beatrizCosta.url,
+    nome: "Beatriz Costa Cardiologia",
+    escopo: ["Site", "Tráfego Pago"],
+    conquistas: [
+      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Contatos Qualificados", value: "+9%" },
+    ],
+    desde: "Cliente desde 2026",
+    url: "",
+    accent: "#8C1C2B",
+  },
+  {
+    n: "02",
+    segmento: "Ginecologia",
+    logo: dianaReis.url,
+    nome: "Diana Reis Ginecologia",
+    escopo: ["Tráfego Pago", "Automação"],
+    conquistas: [
+      { label: "Crescimento Orgânico", value: "+55%" },
+      { label: "Contatos Qualificados", value: "+17%" },
+    ],
+    desde: "Cliente desde 2022",
+    url: "",
+    accent: "#1F4034",
+  },
+  {
+    n: "03",
+    segmento: "Dermatologia",
+    logo: ingridDerma.url,
+    nome: "Ingrid Dermatologia",
+    escopo: ["Site", "Tráfego Pago", "Automação"],
+    conquistas: [
+      { label: "Crescimento Orgânico", value: "+23%" },
+      { label: "Contatos Qualificados", value: "+46%" },
+    ],
+    desde: "Cliente desde 2022",
+    url: "",
+    accent: "#C0687C",
+  },
+  {
+    n: "04",
+    segmento: "Ortopedia",
+    logo: linSato.url,
+    nome: "Lin Sato",
+    escopo: ["Site", "Tráfego Pago", "Edição de Vídeos"],
+    conquistas: [
+      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Contatos Qualificados", value: "+3%" },
+    ],
+    desde: "Cliente desde 2026",
+    url: "",
+    accent: "#1B2A4A",
+  },
+  {
+    n: "05",
+    segmento: "Otorrinolaringologia",
+    logo: raphaelLins.url,
+    nome: "Dr. Raphael Lins Otorrino",
+    escopo: ["Site", "Tráfego Pago", "Social Media"],
+    conquistas: [
+      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Contatos Qualificados", value: "Carregando..." },
+    ],
+    desde: "Cliente desde 2025",
+    url: "",
+    accent: "#2C4A63",
+  },
+];
+
 type NicheKey = "advogados" | "medicos" | "dentistas" | "nutricionistas" | "estetica";
 
 const NICHE_CASES: Record<NicheKey, Case[]> = {
