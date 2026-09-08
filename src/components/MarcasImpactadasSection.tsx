@@ -150,7 +150,7 @@ const medicosCases: Case[] = [
       { label: "Contatos Qualificados", value: "+9%" },
     ],
     desde: "Cliente desde 2026",
-    url: "https://cardiologiabc.com.br",
+    url: "https://www.cardiologiabc.com.br",
     accent: "#8C1C2B",
   },
   {
@@ -164,7 +164,7 @@ const medicosCases: Case[] = [
       { label: "Contatos Qualificados", value: "+17%" },
     ],
     desde: "Cliente desde 2022",
-    url: "https://consultoriodianareis.com.br",
+    url: "https://www.consultoriodianareis.com.br",
     accent: "#1F4034",
   },
   {
@@ -178,7 +178,7 @@ const medicosCases: Case[] = [
       { label: "Contatos Qualificados", value: "+46%" },
     ],
     desde: "Cliente desde 2022",
-    url: "https://dermatoingrid.com.br",
+    url: "https://www.dermatoingrid.com.br",
     accent: "#C0687C",
   },
   {
@@ -192,7 +192,7 @@ const medicosCases: Case[] = [
       { label: "Contatos Qualificados", value: "+3%" },
     ],
     desde: "Cliente desde 2026",
-    url: "https://linsato.com.br",
+    url: "https://www.linsato.com.br",
     accent: "#1B2A4A",
   },
   {
@@ -206,7 +206,7 @@ const medicosCases: Case[] = [
       { label: "Contatos Qualificados", value: "Carregando..." },
     ],
     desde: "Cliente desde 2025",
-    url: "https://otorrinolins.com.br",
+    url: "https://www.otorrinolins.com.br",
     accent: "#2C4A63",
   },
 ];
