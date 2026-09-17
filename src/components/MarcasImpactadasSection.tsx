@@ -115,8 +115,6 @@ const cases: Case[] = [
     desde: "Cliente Novo 2026",
     url: "https://www.calheirosadvocacia.com.br",
     accent: "#C89B3C",
-    logoClass: "max-h-72 sm:max-h-84",
-    containerClass: "h-84 sm:h-96",
   },
 ];
 
