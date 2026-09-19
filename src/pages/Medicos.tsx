@@ -10,6 +10,7 @@ import OptimizedImage from "@/components/OptimizedImage";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import SegmentosMedicos from "@/components/SegmentosMedicos";
 import MarcasImpactadasSection from "@/components/MarcasImpactadasSection";
+import JourneyTimeline from "@/components/JourneyTimeline";
 import NicheHero from "@/components/NicheHero";
 
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
@@ -60,6 +61,8 @@ const Medicos = () => {
 
 
       <MarcasImpactadasSection niche="medicos" />
+
+      <JourneyTimeline />
 
       <BlogContentSection />
 
