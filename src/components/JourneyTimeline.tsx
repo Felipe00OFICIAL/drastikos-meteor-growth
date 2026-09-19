@@ -62,8 +62,8 @@ const JourneyStep = ({ step, index }: { step: Step; index: number }) => {
         className={cn(
           "pointer-events-none absolute left-12 top-1/2 -translate-y-1/2 text-6xl font-black text-accent opacity-10 md:text-9xl",
           isRight
-            ? "md:left-[calc(50%-5rem)] md:-translate-x-full"
-            : "md:left-[calc(50%+5rem)] md:translate-x-0"
+            ? "md:left-auto md:right-[calc(50%+5rem)]"
+            : "md:left-[calc(50%+5rem)]"
         )}
       >
         {step.number}
