@@ -51,7 +51,7 @@ const JourneyStep = ({ step, index }: { step: Step; index: number }) => {
         aria-hidden="true"
         className="absolute left-6 z-10 h-4 w-4 -translate-x-1/2 rounded-full border-4 border-background bg-muted md:left-1/2"
         initial={{ backgroundColor: "hsl(var(--muted))", scale: 0.8 }}
-        whileInView={{ backgroundColor: "hsl(var(--primary))", scale: 1 }}
+        whileInView={{ backgroundColor: "hsl(var(--accent))", scale: 1 }}
         viewport={{ once: true, amount: 0.4 }}
         transition={{ duration: 0.35, ease: "easeOut" }}
       />
@@ -60,7 +60,7 @@ const JourneyStep = ({ step, index }: { step: Step; index: number }) => {
         aria-hidden="true"
         style={{ y: numberY }}
         className={cn(
-          "pointer-events-none absolute left-12 top-1/2 -translate-y-1/2 text-6xl font-black text-primary opacity-10 md:text-9xl",
+          "pointer-events-none absolute left-12 top-1/2 -translate-y-1/2 text-6xl font-black text-accent opacity-10 md:text-9xl",
           isRight
             ? "md:left-[calc(50%-5rem)] md:-translate-x-full"
             : "md:left-[calc(50%+5rem)] md:translate-x-0"
@@ -79,7 +79,7 @@ const JourneyStep = ({ step, index }: { step: Step; index: number }) => {
         viewport={{ once: true, amount: 0.4 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
       >
-        <p className="mb-3 text-xs font-bold uppercase text-primary md:text-sm">
+        <p className="mb-3 text-xs font-bold uppercase text-accent md:text-sm">
           Etapa {step.number}
         </p>
         <h3 className="text-3xl font-bold text-foreground md:text-4xl">
@@ -111,7 +111,7 @@ const JourneyTimeline = () => {
           viewport={{ once: true, amount: 0.5 }}
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
-          Por que <span className="text-primary">GARANTIMOS</span> Resultados?
+          Por que <span className="text-gold-stripe">GARANTIMOS</span> Resultados?
         </motion.h2>
 
         <div ref={timelineRef} className="relative mt-10 md:mt-16">
@@ -122,7 +122,7 @@ const JourneyTimeline = () => {
           <motion.div
             aria-hidden="true"
             style={{ scaleY, transformOrigin: "top" }}
-            className="absolute bottom-0 left-6 top-0 w-0.5 -translate-x-1/2 bg-primary md:left-1/2"
+            className="absolute bottom-0 left-6 top-0 w-0.5 -translate-x-1/2 bg-accent md:left-1/2"
           />
 
           {steps.map((step, index) => (
@@ -143,7 +143,7 @@ const JourneyTimeline = () => {
           <Button
             type="button"
             size="lg"
-            className="mt-7 transition-transform duration-300 hover:-translate-y-0.5"
+            className="mt-7 bg-accent text-accent-foreground transition-transform duration-300 hover:-translate-y-0.5 hover:bg-accent/90"
             onClick={() =>
               openWhatsApp(
                 "Olá! Quero agendar uma conversa com a Drastikos.",
