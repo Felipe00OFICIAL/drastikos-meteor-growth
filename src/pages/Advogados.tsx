@@ -9,6 +9,7 @@ import OptimizedImage from "@/components/OptimizedImage";
 import SegmentosAtuamosDark from "@/components/SegmentosAtuamosDark";
 import NicheHero from "@/components/NicheHero";
 import MarcasImpactadasSection from "@/components/MarcasImpactadasSection";
+import JourneyTimeline from "@/components/JourneyTimeline";
 
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import ComplianceSection from "@/components/ComplianceSection";
@@ -92,6 +93,8 @@ const Advogados = () => {
 
 
       <MarcasImpactadasSection />
+
+      <JourneyTimeline />
 
       
 

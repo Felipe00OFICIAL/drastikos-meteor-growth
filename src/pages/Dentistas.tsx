@@ -9,6 +9,7 @@ import Footer from "@/components/Footer";
 import OptimizedImage from "@/components/OptimizedImage";
 import SegmentosDentistas from "@/components/SegmentosDentistas";
 import MarcasImpactadasSection from "@/components/MarcasImpactadasSection";
+import JourneyTimeline from "@/components/JourneyTimeline";
 import NicheHero from "@/components/NicheHero";
 
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
@@ -58,6 +59,8 @@ const Dentistas = () => {
 
 
       <MarcasImpactadasSection niche="dentistas" />
+
+      <JourneyTimeline />
 
       <BlogContentSection />
 
