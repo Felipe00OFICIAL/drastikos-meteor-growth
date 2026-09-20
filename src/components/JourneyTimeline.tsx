@@ -99,7 +99,7 @@ const JourneyStep = ({ step, index }: { step: Step; index: number }) => {
   return (
     <div
       ref={stepRef}
-      className="relative grid min-h-[22rem] grid-cols-[3rem_minmax(0,1fr)] items-center py-20 md:min-h-[32rem] md:grid-cols-2 md:py-28"
+      className="relative grid min-h-[12rem] grid-cols-[3rem_minmax(0,1fr)] items-center py-12 md:min-h-[16rem] md:grid-cols-2 md:py-16"
     >
       <motion.div
         aria-hidden="true"
@@ -114,7 +114,7 @@ const JourneyStep = ({ step, index }: { step: Step; index: number }) => {
         aria-hidden="true"
         style={{ y: numberY }}
         className={cn(
-          "pointer-events-none absolute left-12 top-1/2 -translate-y-1/2 text-6xl font-black text-accent opacity-10 md:text-9xl",
+          "pointer-events-none absolute left-12 top-1/2 -translate-y-1/2 text-5xl font-black text-accent opacity-10 md:text-7xl",
           isRight
             ? "md:left-auto md:right-[calc(50%+5rem)]"
             : "md:left-[calc(50%+5rem)]"
@@ -125,7 +125,7 @@ const JourneyStep = ({ step, index }: { step: Step; index: number }) => {
 
       <motion.div
         className={cn(
-          "relative z-[1] col-start-2 max-w-prose pl-5 pr-2 text-left md:px-16",
+          "relative z-[1] col-start-2 max-w-md pl-5 pr-2 text-left md:px-16",
           isRight ? "md:col-start-2" : "md:col-start-1 md:row-start-1 md:justify-self-end md:text-right"
         )}
         initial={{ opacity: 0, y: 40 }}
@@ -136,10 +136,10 @@ const JourneyStep = ({ step, index }: { step: Step; index: number }) => {
         <p className="mb-3 text-xs font-bold uppercase text-accent md:text-sm">
           Etapa {step.number}
         </p>
-        <h3 className="text-3xl font-bold text-foreground md:text-4xl">
+        <h3 className="mb-3 text-xl font-bold text-foreground md:text-2xl">
           {step.title}
         </h3>
-        <p className="mt-5 text-base leading-relaxed text-muted-foreground md:text-lg">
+        <p className="text-sm leading-relaxed text-muted-foreground md:text-base">
           {step.description}
         </p>
       </motion.div>
