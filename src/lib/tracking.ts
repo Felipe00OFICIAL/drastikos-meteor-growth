@@ -82,5 +82,10 @@ export const openWhatsApp = async (message: string, label?: string) => {
     await trackAdvogadosConversion();
   }
 
-  window.open(url, '_blank');
+  // whatsapp:// precisa de navegação direta; wa.me pode abrir em nova aba
+  if (url.startsWith("whatsapp://")) {
+    window.location.href = url;
+  } else {
+    window.open(url, '_blank');
+  }
 };
