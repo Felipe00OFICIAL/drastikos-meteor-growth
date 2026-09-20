@@ -60,10 +60,10 @@ const FundadoresSection = () => {
           <p className="text-[11px] sm:text-xs uppercase tracking-[0.3em] text-[#C6A86A] mb-4">
             Liderança
           </p>
-          <h2 className="text-4xl sm:text-5xl font-semibold text-foreground tracking-tight">
+          <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight" style={{ color: "#FFFFFF" }}>
             Fundadores
           </h2>
-          <p className="mt-4 text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto">
+          <p className="mt-4 text-sm sm:text-base max-w-2xl mx-auto" style={{ color: "#FFFFFF" }}>
             O time que construiu a Drastikos — direção estratégica em cada área
             que sustenta a agência.
           </p>
@@ -125,11 +125,17 @@ const FundadoresSection = () => {
                 <f.Icon className="h-4 w-4 text-[#C6A86A]" strokeWidth={1.75} />
               </div>
 
-              <h3 className="text-[1.05rem] sm:text-[1.15rem] font-semibold text-foreground leading-snug">
+              <h3
+                className="text-[1.05rem] sm:text-[1.15rem] font-semibold leading-snug"
+                style={{ color: "#FFFFFF" }}
+              >
                 {f.role}
               </h3>
               <div className="mt-2 h-px w-8 bg-[#C6A86A]/40" />
-              <p className="mt-3 text-xs sm:text-sm text-muted-foreground leading-relaxed">
+              <p
+                className="mt-3 text-xs sm:text-sm leading-relaxed"
+                style={{ color: "#FFFFFF" }}
+              >
                 {f.area}
               </p>
             </div>
