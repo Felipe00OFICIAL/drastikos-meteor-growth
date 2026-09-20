@@ -17,8 +17,9 @@ import ComplianceSection from "@/components/ComplianceSection";
 import BlogContentSection from "@/components/BlogContentSection";
 import BlogNutricionistasSection from "@/components/BlogNutricionistasSection";
 
-const WHATSAPP_BASE = "https://wa.me/5511965439284";
-const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
+import { getWhatsAppUrl } from "@/lib/tracking";
+
+const waLink = (msg: string) => getWhatsAppUrl(msg);
 
 const HERO_IMG = "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1600&q=85";
 const AUTHORITY_IMG = "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1600&q=80";

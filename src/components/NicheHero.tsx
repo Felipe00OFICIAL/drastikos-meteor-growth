@@ -1,8 +1,9 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { ArrowRight, Star, Handshake, Trophy } from "lucide-react";
 import { Button } from "@/components/ui/button";
-const WHATSAPP_BASE = "https://wa.me/5511965439284";
-const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
+import { getWhatsAppUrl } from "@/lib/tracking";
+
+const waLink = (msg: string) => getWhatsAppUrl(msg);
 
 const heroVideoWebmSrc = "/videos/hero.webm?v=20260707";
 const heroVideoMp4Src = "/videos/hero.mp4?v=20260707";

@@ -18,8 +18,9 @@ import BlogContentSection from "@/components/BlogContentSection";
 import imgClinica from "@/assets/dentistas/clinica.webp";
 import imgAutoridade from "@/assets/dentistas/sorriso-escala.png";
 
-const WHATSAPP_BASE = "https://wa.me/5511965439284";
-const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
+import { getWhatsAppUrl } from "@/lib/tracking";
+
+const waLink = (msg: string) => getWhatsAppUrl(msg);
 
 const depoimentos = [
   { quote: "Em 60 dias com a Drastikos, fechei 3 protocolos de implante — algo que antes levava 6 meses. O Google Ads trouxe pacientes que já chegaram sabendo o que queriam.", name: "Dra. Marina F.", area: "Implantodontia · São Paulo", initial: "M" },
