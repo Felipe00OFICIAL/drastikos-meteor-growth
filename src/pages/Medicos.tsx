@@ -20,8 +20,9 @@ import BlogMedicosSection from "@/components/BlogMedicosSection";
 import imgConsultorio from "@/assets/medicos/consultorio.webp";
 import imgBurnout from "@/assets/medicos/burnout-medico.jpg";
 
-const WHATSAPP_BASE = "https://wa.me/5511965439284";
-const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
+import { getWhatsAppUrl } from "@/lib/tracking";
+
+const waLink = (msg: string) => getWhatsAppUrl(msg);
 
 const depoimentos = [
   { quote: "Em 45 dias, meu Google Meu Negócio passou a gerar 4 a 5 consultas novas por semana de pacientes que nunca me conheciam.", name: "Dr. Felipe A.", area: "Endocrinologia · SP", initial: "F" },

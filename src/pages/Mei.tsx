@@ -9,8 +9,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
-const WHATSAPP_BASE = "https://wa.me/5511965439284";
-const waLink = (msg: string) => `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
+import { getWhatsAppUrl } from "@/lib/tracking";
+
+const waLink = (msg: string) => getWhatsAppUrl(msg);
 
 const C = {
   cream: "#f8f5ef",

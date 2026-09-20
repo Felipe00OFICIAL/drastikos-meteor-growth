@@ -55,12 +55,24 @@ const trackAdvogadosConversion = (): Promise<void> => {
   });
 };
 
+const WHATSAPP_PHONE = "5511965439284";
+
+const isMobileDevice = () =>
+  typeof navigator !== "undefined" &&
+  /android|iphone|ipad|ipod/i.test(navigator.userAgent);
+
+// No celular, abre direto no aplicativo (whatsapp://). No computador, wa.me
+// abre o app desktop se instalado e cai no WhatsApp Web como alternativa.
+export const getWhatsAppUrl = (message: string) => {
+  const encoded = encodeURIComponent(message);
+  return isMobileDevice()
+    ? `whatsapp://send?phone=${WHATSAPP_PHONE}&text=${encoded}`
+    : `https://wa.me/${WHATSAPP_PHONE}?text=${encoded}`;
+};
+
 export const openWhatsApp = async (message: string, label?: string) => {
   trackWhatsAppClick(label);
-  const phoneNumber = "5511965439284";
-  const encoded = encodeURIComponent(message);
-  // wa.me abre o app no celular e o WhatsApp Web/Desktop no computador automaticamente
-  const url = `https://wa.me/${phoneNumber}?text=${encoded}`;
+  const url = getWhatsAppUrl(message);
 
   const isAdvogados =
     typeof window !== 'undefined' &&
@@ -70,5 +82,10 @@ export const openWhatsApp = async (message: string, label?: string) => {
     await trackAdvogadosConversion();
   }
 
-  window.open(url, '_blank');
+  // whatsapp:// precisa de navegação direta; wa.me pode abrir em nova aba
+  if (url.startsWith("whatsapp://")) {
+    window.location.href = url;
+  } else {
+    window.open(url, '_blank');
+  }
 };
