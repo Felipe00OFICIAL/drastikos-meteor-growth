@@ -62,7 +62,7 @@ const Estetica = () => {
 
       <MarcasImpactadasSection niche="estetica" />
 
-      <JourneyTimeline />
+      <JourneyTimeline variant="healthcare" />
 
       <BlogContentSection />
 
