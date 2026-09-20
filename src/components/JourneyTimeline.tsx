@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { openWhatsApp } from "@/lib/tracking";
 import { cn } from "@/lib/utils";
 
-const steps = [
+const anchorSteps = [
   {
     number: "01",
     title: "Diagnóstico",
@@ -31,7 +31,38 @@ const steps = [
   },
 ];
 
-type Step = (typeof steps)[number];
+const institutionalSteps = [
+  {
+    number: "01",
+    title: "Diagnóstico",
+    description:
+      "Nós, Dr. e Dra., identificamos as dificuldades e os potenciais do seu negócio e desenhamos uma estratégia que caiba e faça sentido para a sua estrutura, sua rotina e sua operação.",
+  },
+  {
+    number: "02",
+    title: "Proposta",
+    description:
+      "Após uma conversa profunda sobre sua rotina, suas expectativas e sua operação, apresentamos nossa proposta — que pode ser um sim ou um não. Nem todo negócio está pronto para contratar ou se adaptar a novos processos. Transparência é essencial para que ambos os lados cresçam juntos.",
+  },
+  {
+    number: "03",
+    title: "Alinhamento",
+    description:
+      "É neste momento que sua rotina e suas perspectivas começam a mudar. Com estratégias desenhadas exclusivamente para o seu negócio, o seu momento e a sua demanda atual, criamos um ecossistema cujo foco é alavancar seus resultados. É criar oportunidades e fazer valer o seu investimento.",
+  },
+  {
+    number: "04",
+    title: "Entrega e Acompanhamento",
+    description:
+      "Colocamos tudo em prática e refinamos cada etapa até atingirmos os resultados esperados. A partir daí, comparamos dados e projetamos novos desafios — para incentivar a evolução do seu negócio e expandir o que já foi conquistado.",
+  },
+];
+
+type Step = (typeof anchorSteps)[number];
+
+interface JourneyTimelineProps {
+  variant?: "anchor" | "institutional";
+}
 
 const JourneyStep = ({ step, index }: { step: Step; index: number }) => {
   const stepRef = useRef<HTMLDivElement>(null);
@@ -93,7 +124,8 @@ const JourneyStep = ({ step, index }: { step: Step; index: number }) => {
   );
 };
 
-const JourneyTimeline = () => {
+const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
+  const steps = variant === "institutional" ? institutionalSteps : anchorSteps;
   const timelineRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: timelineRef,
@@ -113,6 +145,18 @@ const JourneyTimeline = () => {
         >
           Por que <span className="text-gold-stripe">GARANTIMOS</span> Resultados?
         </motion.h2>
+
+        {variant === "institutional" && (
+          <motion.p
+            className="mt-4 text-center text-base uppercase tracking-[0.2em] text-muted-foreground md:text-lg"
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.6, ease: "easeOut", delay: 0.15 }}
+          >
+            Jornada em 4 Etapas
+          </motion.p>
+        )}
 
         <div ref={timelineRef} className="relative mt-10 md:mt-16">
           <div
