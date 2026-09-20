@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 
 // Below-the-fold sections are lazy-loaded to shrink the initial bundle.
 const BlogContentSection = lazy(() => import("@/components/BlogContentSection"));
+const JourneyTimeline = lazy(() => import("@/components/JourneyTimeline"));
 const TestimonialsCarousel = lazy(() => import("@/components/TestimonialsCarousel"));
 const ComparisonSection = lazy(() => import("@/components/ComparisonSection"));
 const FAQSection = lazy(() => import("@/components/FAQSection"));
@@ -31,6 +32,7 @@ const Index = () => {
             <SocialProofSection className="mx-3 sm:mx-[54px]" />
           </div>
           <Suspense fallback={<SectionFallback />}>
+            <JourneyTimeline variant="institutional" />
             <TestimonialsCarousel />
             <BlogContentSection />
             <ComparisonSection />
