@@ -16,7 +16,7 @@ const Header = () => {
   const isHome = location.pathname === "/";
 
   const handleLogoClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    if (!isHome) {
+    if (isHome) {
       e.preventDefault();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
