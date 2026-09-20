@@ -32,6 +32,7 @@ const Index = () => {
             <SocialProofSection className="mx-3 sm:mx-[54px]" />
           </div>
           <Suspense fallback={<SectionFallback />}>
+            <JourneyTimeline variant="institutional" />
             <TestimonialsCarousel />
             <BlogContentSection />
             <ComparisonSection />
