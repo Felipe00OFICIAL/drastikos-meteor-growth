@@ -62,7 +62,7 @@ const Medicos = () => {
 
       <MarcasImpactadasSection niche="medicos" />
 
-      <JourneyTimeline />
+      <JourneyTimeline variant="healthcare" />
 
       <BlogContentSection />
 

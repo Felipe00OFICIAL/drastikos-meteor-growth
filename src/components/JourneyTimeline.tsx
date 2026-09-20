@@ -58,10 +58,33 @@ const institutionalSteps = [
   },
 ];
 
+const healthcareSteps = [
+  {
+    number: "01",
+    title: "Diagnóstico",
+    description: "Nós, Dr. e Dra., identificamos as dificuldades e os potenciais do seu consultório e desenhamos uma estratégia que caiba e faça sentido para a sua estrutura, sua rotina clínica e sua operação.",
+  },
+  {
+    number: "02",
+    title: "Proposta",
+    description: "Após uma conversa profunda sobre sua rotina, suas expectativas e a operação do seu consultório, apresentamos nossa proposta — que pode ser um sim ou um não. Nem todo profissional está pronto para contratar ou se adaptar a novos processos. Transparência é essencial para que ambos os lados cresçam juntos.",
+  },
+  {
+    number: "03",
+    title: "Alinhamento",
+    description: "É neste momento que sua rotina e suas perspectivas começam a mudar. Com estratégias desenhadas exclusivamente para o seu consultório, o seu momento e a sua demanda atual, criamos um ecossistema cujo foco é alavancar seus resultados. É criar oportunidades e fazer valer o seu investimento.",
+  },
+  {
+    number: "04",
+    title: "Entrega e Acompanhamento",
+    description: "Colocamos tudo em prática e refinamos cada etapa até atingirmos os resultados esperados. A partir daí, comparamos dados e projetamos novos desafios — para incentivar a evolução do seu consultório e expandir o que já foi conquistado.",
+  },
+];
+
 type Step = (typeof anchorSteps)[number];
 
 interface JourneyTimelineProps {
-  variant?: "anchor" | "institutional";
+  variant?: "anchor" | "institutional" | "healthcare";
 }
 
 const JourneyStep = ({ step, index }: { step: Step; index: number }) => {
@@ -125,7 +148,7 @@ const JourneyStep = ({ step, index }: { step: Step; index: number }) => {
 };
 
 const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
-  const steps = variant === "institutional" ? institutionalSteps : anchorSteps;
+  const steps = variant === "healthcare" ? healthcareSteps : variant === "institutional" ? institutionalSteps : anchorSteps;
   const timelineRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: timelineRef,
@@ -146,7 +169,7 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
           Por que <span className="text-gold-stripe">GARANTIMOS</span> Resultados?
         </motion.h2>
 
-        {variant === "institutional" && (
+        {variant !== "anchor" && (
           <motion.p
             className="mt-4 text-center text-base uppercase tracking-[0.2em] text-muted-foreground md:text-lg"
             initial={{ opacity: 0, y: 16 }}
@@ -182,7 +205,7 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
           <h3 className="text-3xl font-bold text-foreground md:text-4xl">
-            Pronto para começar?
+            {variant === "healthcare" ? "Vamos entender se faz sentido para o seu consultório?" : "Pronto para começar?"}
           </h3>
           <Button
             type="button"
