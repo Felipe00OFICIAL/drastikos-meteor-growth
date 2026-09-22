@@ -10,6 +10,12 @@ import dianaReis from "@/assets/cases/Diana_Reis_Ginecologia.png.asset.json";
 import ingridDerma from "@/assets/cases/Ingrid_Dermatologia.png.asset.json";
 import linSato from "@/assets/cases/LIN_SATO.png.asset.json";
 import raphaelLins from "@/assets/cases/Raphael_Links_Otorrino.png.asset.json";
+import anaCoelho from "@/assets/cases/Ana_Coelho.png.asset.json";
+import astheticVilla from "@/assets/cases/Asthetic_Villa.png.asset.json";
+import auraPura from "@/assets/cases/Aura_Pura.png.asset.json";
+import fernandaMathias from "@/assets/cases/Fernanda_Mathias.jpeg.asset.json";
+import luzDaBeleza from "@/assets/cases/Luz_da_Beleza.png.asset.json";
+import yasminMiranda from "@/assets/cases/Yasmin_Miranda.png.asset.json";
 
 const GOLD = "#C89B3C";
 
@@ -209,6 +215,30 @@ const medicosCases: Case[] = [
   },
 ];
 
+const esteticaCases: Case[] = [
+  { n: "01", nome: "Ana Coelho", logo: anaCoelho.url },
+  { n: "02", nome: "Asthetic Villa", logo: astheticVilla.url },
+  { n: "03", nome: "Aura Pura", logo: auraPura.url },
+  { n: "04", nome: "Fernanda Mathias", logo: fernandaMathias.url },
+  { n: "05", nome: "Luz da Beleza", logo: luzDaBeleza.url },
+  { n: "06", nome: "Yasmin Miranda", logo: yasminMiranda.url },
+].map(({ n, nome, logo }) => ({
+  n,
+  segmento: "Estética",
+  logo,
+  nome,
+  escopo: ["Estratégia Digital", "Site", "Tráfego Pago"],
+  conquistas: [
+    { label: "Valores Gerenciados em Campanhas", value: "Processando..." },
+    { label: "Crescimento Orgânico", value: "Processando..." },
+    { label: "Contatos Qualificados", value: "Processando..." },
+  ],
+  desde: "Processando...",
+  url: "",
+  accent: "#C89B3C",
+  logoClass: "max-h-20 sm:max-h-24",
+}));
+
 type NicheKey = "advogados" | "medicos" | "dentistas" | "nutricionistas" | "estetica";
 
 const NICHE_CASES: Record<NicheKey, Case[]> = {
@@ -216,7 +246,7 @@ const NICHE_CASES: Record<NicheKey, Case[]> = {
   medicos: medicosCases,
   dentistas: placeholderCases("Odontologia", ["Estratégia Digital", "Site", "Tráfego Pago"]),
   nutricionistas: placeholderCases("Nutrição", ["Estratégia Digital", "Site", "Tráfego Pago"]),
-  estetica: placeholderCases("Estética", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+  estetica: esteticaCases,
 };
 
 /** Dados vindos da seção "Resultados Construídos" de cada nicho. */
