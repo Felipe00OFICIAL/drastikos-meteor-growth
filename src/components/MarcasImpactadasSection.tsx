@@ -243,6 +243,28 @@ const esteticaCases: Case[] = [
   logoClass: "max-h-20 sm:max-h-24",
 }));
 
+const dentistasCases: Case[] = [
+  { n: "01", segmento: "Odontologia", nome: "Dra. Helena Condori", logo: helenaCondori.url },
+  { n: "02", segmento: "Ortodontia", nome: "Dra. Lidia Ricci", logo: lidiaRicci.url },
+  { n: "03", segmento: "Endodontia", nome: "Dra. Mariana Oliveira", logo: marianaOliveira.url },
+  { n: "04", segmento: "Prótese Dentária", nome: "Dr. Matheus Lopes", logo: matheusLopes.url },
+].map(({ n, segmento, nome, logo }) => ({
+  n,
+  segmento,
+  logo,
+  nome,
+  escopo: ["Estratégia Digital", "Site", "Tráfego Pago"],
+  conquistas: [
+    { label: "Valores Gerenciados em Campanhas", value: "Atualizando..." },
+    { label: "Crescimento Orgânico", value: "Atualizando..." },
+    { label: "Contatos Qualificados", value: "Atualizando..." },
+  ],
+  desde: "Atualizando...",
+  url: "",
+  accent: "#C89B3C",
+  logoClass: "max-h-20 sm:max-h-24",
+}));
+
 type NicheKey = "advogados" | "medicos" | "dentistas" | "nutricionistas" | "estetica";
 
 const NICHE_CASES: Record<NicheKey, Case[]> = {
