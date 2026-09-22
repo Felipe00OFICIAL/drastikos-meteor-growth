@@ -20,6 +20,11 @@ import helenaCondori from "@/assets/cases/Helena_Condori.png.asset.json";
 import lidiaRicci from "@/assets/cases/Lidia_Ricci.png.asset.json";
 import marianaOliveira from "@/assets/cases/Mariana_Oliveira.png.asset.json";
 import matheusLopes from "@/assets/cases/Matheus_Lopes.png.asset.json";
+import albertoBarreto from "@/assets/cases/Alberto_Barreto.png.asset.json";
+import institutoPerez from "@/assets/cases/Instituto_Perez.png.asset.json";
+import leniaSilva from "@/assets/cases/Lenia_Silva_2.png.asset.json";
+import mariaLuiza from "@/assets/cases/Maria_Luiza.png.asset.json";
+import hugoOliveira from "@/assets/cases/Hugo_Oliviveira.png.asset.json";
 
 const GOLD = "#C89B3C";
 
@@ -128,23 +133,6 @@ const cases: Case[] = [
   },
 ];
 
-/** Cases ainda sem material liberado: sem foto/logo e métricas em "Carregando...". */
-const placeholderCases = (segmento: string, escopo: string[]): Case[] =>
-  ["01", "02", "03", "04"].map((n) => ({
-    n,
-    segmento,
-    logo: "",
-    nome: "Carregando...",
-    escopo,
-    conquistas: [
-      { label: "Valores Gerenciados em Campanhas", value: "Carregando..." },
-      { label: "Crescimento Orgânico", value: "Carregando..." },
-      { label: "Contatos Qualificados", value: "Carregando..." },
-    ],
-    desde: "Carregando...",
-    url: "",
-    accent: "#C89B3C",
-  }));
 
 const medicosCases: Case[] = [
   {
@@ -265,13 +253,36 @@ const dentistasCases: Case[] = [
   logoClass: "max-h-20 sm:max-h-24",
 }));
 
+const nutricionistasCases: Case[] = [
+  { n: "01", segmento: "Nutrição Esportiva", nome: "Alberto Barreto", logo: albertoBarreto.url },
+  { n: "02", segmento: "Clínica Esportiva", nome: "Instituto Perez", logo: institutoPerez.url },
+  { n: "03", segmento: "Nutrição Clínica", nome: "Lenia Silva", logo: leniaSilva.url },
+  { n: "04", segmento: "Nutrição Vegetariana", nome: "Maria Luiza", logo: mariaLuiza.url },
+  { n: "05", segmento: "Nutrição Esportiva", nome: "Hugo Oliveira", logo: hugoOliveira.url },
+].map(({ n, segmento, nome, logo }) => ({
+  n,
+  segmento,
+  logo,
+  nome,
+  escopo: ["Estratégia Digital", "Site", "Tráfego Pago"],
+  conquistas: [
+    { label: "Valores Gerenciados em Campanhas", value: "Atualizando..." },
+    { label: "Crescimento Orgânico", value: "Atualizando..." },
+    { label: "Contatos Qualificados", value: "Atualizando..." },
+  ],
+  desde: "Atualizando...",
+  url: "",
+  accent: "#C89B3C",
+  logoClass: "max-h-20 sm:max-h-24",
+}));
+
 type NicheKey = "advogados" | "medicos" | "dentistas" | "nutricionistas" | "estetica";
 
 const NICHE_CASES: Record<NicheKey, Case[]> = {
   advogados: cases,
   medicos: medicosCases,
   dentistas: dentistasCases,
-  nutricionistas: placeholderCases("Nutrição", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+  nutricionistas: nutricionistasCases,
   estetica: esteticaCases,
 };
 
