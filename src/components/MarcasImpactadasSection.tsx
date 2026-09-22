@@ -78,7 +78,7 @@ const cases: Case[] = [
     nome: "Advocacia Ingrid Rodrigues",
     escopo: ["Estratégia Digital", "Site", "Tráfego Pago", "Redes Sociais"],
     conquistas: [
-      { label: "Projeto em Andamento", value: "Carregando..." },
+      { label: "Projeto em Andamento", value: "Atualizando..." },
       { label: "Contatos Qualificados", value: "+21%" },
     ],
     desde: "Cliente desde 2026",
@@ -108,9 +108,9 @@ const cases: Case[] = [
     nome: "Advocacia Queiroz Lima",
     escopo: ["Estratégia de Marketing", "Site", "Tráfego Pago", "Automação"],
     conquistas: [
-      { label: "Projeto em Andamento", value: "Carregando..." },
-      { label: "Crescimento Orgânico", value: "Carregando..." },
-      { label: "Contatos Qualificados", value: "Carregando..." },
+      { label: "Projeto em Andamento", value: "Atualizando..." },
+      { label: "Crescimento Orgânico", value: "Atualizando..." },
+      { label: "Contatos Qualificados", value: "Atualizando..." },
     ],
     desde: "Cliente desde 2026",
     url: "https://www.queirozlimaadv.com.br/",
@@ -123,9 +123,9 @@ const cases: Case[] = [
     nome: "Advocacia Calheiros",
     escopo: ["Site", "Tráfego Pago", "Branding", "Automação"],
     conquistas: [
-      { label: "Projeto em Andamento", value: "Carregando..." },
-      { label: "Crescimento Orgânico", value: "Carregando..." },
-      { label: "Contatos Qualificados", value: "Carregando..." },
+      { label: "Projeto em Andamento", value: "Atualizando..." },
+      { label: "Crescimento Orgânico", value: "Atualizando..." },
+      { label: "Contatos Qualificados", value: "Atualizando..." },
     ],
     desde: "Cliente Novo 2026",
     url: "https://www.calheirosadvocacia.com.br",
@@ -142,7 +142,7 @@ const medicosCases: Case[] = [
     nome: "Beatriz Costa Cardiologia",
     escopo: ["Site", "Tráfego Pago"],
     conquistas: [
-      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Crescimento Orgânico", value: "Atualizando..." },
       { label: "Contatos Qualificados", value: "+9%" },
     ],
     desde: "Cliente desde 2026",
@@ -184,7 +184,7 @@ const medicosCases: Case[] = [
     nome: "Lin Sato",
     escopo: ["Site", "Tráfego Pago", "Edição de Vídeos"],
     conquistas: [
-      { label: "Crescimento Orgânico", value: "Carregando..." },
+      { label: "Crescimento Orgânico", value: "Atualizando..." },
       { label: "Contatos Qualificados", value: "+3%" },
     ],
     desde: "Cliente desde 2026",
@@ -198,8 +198,8 @@ const medicosCases: Case[] = [
     nome: "Dr. Raphael Lins Otorrino",
     escopo: ["Site", "Tráfego Pago", "Social Media"],
     conquistas: [
-      { label: "Crescimento Orgânico", value: "Carregando..." },
-      { label: "Contatos Qualificados", value: "Carregando..." },
+      { label: "Crescimento Orgânico", value: "Atualizando..." },
+      { label: "Contatos Qualificados", value: "Atualizando..." },
     ],
     desde: "Cliente desde 2025",
     url: "https://www.otorrinolins.com.br",
@@ -420,7 +420,7 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                     aria-hidden
                   >
                     <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.16em] text-[#B0B0B0]">
-                      Carregando...
+                      Atualizando...
                     </span>
                   </div>
                 )}
