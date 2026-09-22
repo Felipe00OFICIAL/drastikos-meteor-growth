@@ -16,6 +16,10 @@ import auraPura from "@/assets/cases/Aura_Pura.png.asset.json";
 import fernandaMathias from "@/assets/cases/Fernanda_Mathias.jpeg.asset.json";
 import luzDaBeleza from "@/assets/cases/Luz_da_Beleza.png.asset.json";
 import yasminMiranda from "@/assets/cases/Yasmin_Miranda.png.asset.json";
+import helenaCondori from "@/assets/cases/Helena_Condori.png.asset.json";
+import lidiaRicci from "@/assets/cases/Lidia_Ricci.png.asset.json";
+import marianaOliveira from "@/assets/cases/Mariana_Oliveira.png.asset.json";
+import matheusLopes from "@/assets/cases/Matheus_Lopes.png.asset.json";
 
 const GOLD = "#C89B3C";
 
@@ -244,7 +248,7 @@ type NicheKey = "advogados" | "medicos" | "dentistas" | "nutricionistas" | "este
 const NICHE_CASES: Record<NicheKey, Case[]> = {
   advogados: cases,
   medicos: medicosCases,
-  dentistas: placeholderCases("Odontologia", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+  dentistas: dentistasCases,
   nutricionistas: placeholderCases("Nutrição", ["Estratégia Digital", "Site", "Tráfego Pago"]),
   estetica: esteticaCases,
 };
