@@ -16,6 +16,10 @@ import auraPura from "@/assets/cases/Aura_Pura.png.asset.json";
 import fernandaMathias from "@/assets/cases/Fernanda_Mathias.jpeg.asset.json";
 import luzDaBeleza from "@/assets/cases/Luz_da_Beleza.png.asset.json";
 import yasminMiranda from "@/assets/cases/Yasmin_Miranda.png.asset.json";
+import helenaCondori from "@/assets/cases/Helena_Condori.png.asset.json";
+import lidiaRicci from "@/assets/cases/Lidia_Ricci.png.asset.json";
+import marianaOliveira from "@/assets/cases/Mariana_Oliveira.png.asset.json";
+import matheusLopes from "@/assets/cases/Matheus_Lopes.png.asset.json";
 
 const GOLD = "#C89B3C";
 
@@ -239,12 +243,34 @@ const esteticaCases: Case[] = [
   logoClass: "max-h-20 sm:max-h-24",
 }));
 
+const dentistasCases: Case[] = [
+  { n: "01", segmento: "Odontologia", nome: "Dra. Helena Condori", logo: helenaCondori.url },
+  { n: "02", segmento: "Ortodontia", nome: "Dra. Lidia Ricci", logo: lidiaRicci.url },
+  { n: "03", segmento: "Endodontia", nome: "Dra. Mariana Oliveira", logo: marianaOliveira.url },
+  { n: "04", segmento: "Prótese Dentária", nome: "Dr. Matheus Lopes", logo: matheusLopes.url },
+].map(({ n, segmento, nome, logo }) => ({
+  n,
+  segmento,
+  logo,
+  nome,
+  escopo: ["Estratégia Digital", "Site", "Tráfego Pago"],
+  conquistas: [
+    { label: "Valores Gerenciados em Campanhas", value: "Atualizando..." },
+    { label: "Crescimento Orgânico", value: "Atualizando..." },
+    { label: "Contatos Qualificados", value: "Atualizando..." },
+  ],
+  desde: "Atualizando...",
+  url: "",
+  accent: "#C89B3C",
+  logoClass: "max-h-20 sm:max-h-24",
+}));
+
 type NicheKey = "advogados" | "medicos" | "dentistas" | "nutricionistas" | "estetica";
 
 const NICHE_CASES: Record<NicheKey, Case[]> = {
   advogados: cases,
   medicos: medicosCases,
-  dentistas: placeholderCases("Odontologia", ["Estratégia Digital", "Site", "Tráfego Pago"]),
+  dentistas: dentistasCases,
   nutricionistas: placeholderCases("Nutrição", ["Estratégia Digital", "Site", "Tráfego Pago"]),
   estetica: esteticaCases,
 };
