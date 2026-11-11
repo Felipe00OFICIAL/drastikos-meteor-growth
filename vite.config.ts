@@ -135,7 +135,11 @@ const ROUTE_META: Record<
   },
 };
 
-const PRERENDER_ROUTES = Object.keys(ROUTE_META);
+// Páginas de especialidade desativadas — não são geradas.
+const DISABLED_PREFIXES = ["/medico", "/advogados", "/dentistas", "/nutricionistas", "/estetica", "/mei", "/arquitetos"];
+const PRERENDER_ROUTES = Object.keys(ROUTE_META).filter(
+  (r) => !DISABLED_PREFIXES.some((p) => r === p || r.startsWith(p + "/") || r.startsWith(p + "s"))
+);
 
 function esc(s: string) {
   return s
