@@ -12,6 +12,10 @@ const TestimonialsCarousel = lazy(() => import("@/components/TestimonialsCarouse
 const ComparisonSection = lazy(() => import("@/components/ComparisonSection"));
 const FAQSection = lazy(() => import("@/components/FAQSection"));
 const FundadoresSection = lazy(() => import("@/components/FundadoresSection"));
+const MarcasImpactadasSection = lazy(() => import("@/components/MarcasImpactadasSection"));
+const SegmentosAtuamosDark = lazy(() => import("@/components/SegmentosAtuamosDark"));
+const BlogAdvogadosSection = lazy(() => import("@/components/BlogAdvogadosSection"));
+const ComplianceSection = lazy(() => import("@/components/ComplianceSection"));
 const CTASection = lazy(() => import("@/components/CTASection"));
 
 const SectionFallback = () => <div className="min-h-[200px]" aria-hidden="true" />;
@@ -32,12 +36,16 @@ const Index = () => {
             <SocialProofSection className="mx-3 sm:mx-[54px]" />
           </div>
           <Suspense fallback={<SectionFallback />}>
+            <MarcasImpactadasSection />
             <JourneyTimeline variant="institutional" />
             <TestimonialsCarousel />
+            <SegmentosAtuamosDark />
             <BlogContentSection />
             <ComparisonSection />
             <FAQSection />
             <FundadoresSection />
+            <BlogAdvogadosSection />
+            <ComplianceSection niche="advogados" />
             <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
           </Suspense>
         </main>
