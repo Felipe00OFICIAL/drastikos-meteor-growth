@@ -1,7 +1,7 @@
 import { lazy, Suspense } from "react";
 import Header from "@/components/Header";
 import SEO from "@/components/SEO";
-import HeroSection from "@/components/HeroSection";
+import NicheHero from "@/components/NicheHero";
 import SocialProofSection from "@/components/SocialProofSection";
 import Footer from "@/components/Footer";
 
@@ -31,7 +31,13 @@ const Index = () => {
       <div className="relative z-10">
         <Header />
         <main>
-          <HeroSection />
+          <NicheHero
+            specialty="Advogados"
+            authorityText={<>Líderes na construção de autoridade e credibilidade para escritórios de alto padrão.</>}
+            phrase={<>Seu escritório no <span className="text-gold-stripe">topo do Google</span>. Todos os dias.</>}
+            ctaMessage="Olá! Sou advogado(a) e quero atrair mais clientes com a Drastikos."
+            ctaTrackingLabel="hero_cta_home"
+          />
           <div className="py-2 sm:py-4 px-0">
             <SocialProofSection className="mx-3 sm:mx-[54px]" />
           </div>

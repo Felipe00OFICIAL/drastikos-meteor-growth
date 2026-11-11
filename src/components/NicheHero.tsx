@@ -1,7 +1,7 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { ArrowRight, Star, Handshake, Trophy } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { getWhatsAppUrl } from "@/lib/tracking";
+import { getWhatsAppUrl, trackWhatsAppClick } from "@/lib/tracking";
 
 const waLink = (msg: string) => getWhatsAppUrl(msg);
 
@@ -20,6 +20,7 @@ interface NicheHeroProps {
   ctaLabel?: string;
   ctaMessage?: string;
   authorityText?: ReactNode;
+  ctaTrackingLabel?: string;
 }
 
 
@@ -29,6 +30,7 @@ const NicheHero = ({
   ctaLabel = "Quero transformar meu negócio",
   ctaMessage = "Olá! Quero transformar meu negócio com a Drastikos.",
   authorityText,
+  ctaTrackingLabel,
 }: NicheHeroProps) => {
 
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -118,7 +120,14 @@ const NicheHero = ({
 
 
             <div className="flex flex-col sm:flex-row items-center gap-4">
-              <a href={waLink(ctaMessage)} target="_blank" rel="noopener noreferrer">
+              <a
+                href={waLink(ctaMessage)}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => {
+                  if (ctaTrackingLabel) trackWhatsAppClick(ctaTrackingLabel);
+                }}
+              >
                 <Button
                   size="lg"
                   className="rounded-full bg-gold-stripe text-white hover:brightness-110 px-5 py-5 sm:px-6 sm:py-6 text-[13px] sm:text-base font-semibold group shadow-lg whitespace-nowrap"
