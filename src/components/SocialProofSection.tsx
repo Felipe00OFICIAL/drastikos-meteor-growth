@@ -78,20 +78,6 @@ const SocialProofSection = ({ className }: { className?: string }) => {
           </div>
         </div>
 
-        <div className="mt-6 sm:mt-8 text-center">
-          <div ref={nichesHeading.ref} className={slideClass(nichesHeading.isVisible)}>
-            <h2 className="text-sm sm:text-3xl lg:text-4xl font-bold text-foreground mb-6 sm:mb-10 font-display">
-              Equipe de especialistas segmentada para:
-            </h2>
-          </div>
-          <div
-            ref={nichesGrid.ref}
-            className={cn(slideClass(nichesGrid.isVisible), "relative left-1/2 right-1/2 -mx-[50vw] w-screen")}
-            style={{ transitionDelay: "150ms" }}
-          >
-            <SocialCards cards={sectorCards} />
-          </div>
-        </div>
 
         <SectionCTA
           label="Quero esses resultados no meu negócio"
