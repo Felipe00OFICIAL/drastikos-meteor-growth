@@ -23,9 +23,9 @@ export default {
 				'3xl': '1700px'
 			},
 			fontFamily: {
-				sans: ['Montserrat', 'system-ui', 'sans-serif'],
-				display: ['Montserrat', 'system-ui', 'sans-serif'],
-				heading: ['Montserrat', 'system-ui', 'sans-serif'],
+				sans: ['Patua One', 'Georgia', 'serif'],
+				display: ['Patua One', 'Georgia', 'serif'],
+				heading: ['Patua One', 'Georgia', 'serif'],
 			},
 			colors: {
 				border: 'hsl(var(--border))',
