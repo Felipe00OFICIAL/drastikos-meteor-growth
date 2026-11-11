@@ -30,12 +30,12 @@ const SocialProofSection = ({ className }: { className?: string }) => {
   ];
 
   const sectorCards: FanCard[] = [
-    { title: "Nutricionistas", subtitle: "Pacientes particulares de alto ticket", alt: "Nutricionistas", href: "/nutricionistas", imgUrl: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&h=800&fit=crop" },
-    { title: "Dentistas", subtitle: "Agenda cheia com tráfego visual", alt: "Dentistas", href: "/dentistas", imgUrl: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&h=800&fit=crop" },
-    { title: "Advocacia", subtitle: "Credibilidade jurídica e captação ética", alt: "Advocacia", href: "/advogados", imgUrl: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=800&fit=crop" },
-    { title: "Médicos", subtitle: "Marketing dentro das normas do CFM", alt: "Médicos", href: "/medicos", imgUrl: consultorioMedico },
-    { title: "Esteticista", subtitle: "Pacientes premium para procedimentos", alt: "Esteticista", href: "/estetica", imgUrl: "https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=600&h=800&fit=crop" },
-    { title: "Clínicas / Escritórios / Empresas", subtitle: "Marketing sob medida para MEIs", alt: "MEIs no Geral", href: "/mei", imgUrl: "https://images.unsplash.com/photo-1556761175-4b46a572b786?w=600&h=800&fit=crop" },
+    { title: "Nutricionistas", subtitle: "Pacientes particulares de alto ticket", alt: "Nutricionistas", imgUrl: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&h=800&fit=crop" },
+    { title: "Dentistas", subtitle: "Agenda cheia com tráfego visual", alt: "Dentistas", imgUrl: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&h=800&fit=crop" },
+    { title: "Advocacia", subtitle: "Credibilidade jurídica e captação ética", alt: "Advocacia", imgUrl: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=800&fit=crop" },
+    { title: "Médicos", subtitle: "Marketing dentro das normas do CFM", alt: "Médicos", imgUrl: consultorioMedico },
+    { title: "Esteticista", subtitle: "Pacientes premium para procedimentos", alt: "Esteticista", imgUrl: "https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=600&h=800&fit=crop" },
+    { title: "Clínicas / Escritórios / Empresas", subtitle: "Marketing sob medida para MEIs", alt: "MEIs no Geral", imgUrl: "https://images.unsplash.com/photo-1556761175-4b46a572b786?w=600&h=800&fit=crop" },
   ];
 
   const heading = useScrollAnimation(0.15);

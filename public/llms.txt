@@ -11,15 +11,6 @@ A Drastikos é uma agência premium especializada em impulsionar negócios com e
 
 
 
-## Niche Landing Pages
-
-- [Médicos](/medicos): Marketing digital para médicos dentro das normas do CFM.
-- [Advogados](/advogados): Captação ética de clientes para escritórios de advocacia.
-- [Dentistas](/dentistas): Estratégias para lotar a agenda de consultórios odontológicos.
-- [Nutricionistas](/nutricionistas): Pacientes particulares de alto ticket para nutricionistas.
-- [Clínicas de Estética](/estetica): Pacientes premium para harmonização e procedimentos estéticos.
-- [MEI](/mei): Marketing digital sob medida para microempreendedores.
-
 ## Optional
 
 - [Política de Privacidade](/privacidade): Tratamento de dados em conformidade com a LGPD.
