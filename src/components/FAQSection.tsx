@@ -24,7 +24,7 @@ const baseFaqs: FAQItem[] = [
   {
     id: "exclusividade",
     q: "A Drastikos trabalha exclusivamente com advocacia?",
-    a: "Não. A Drastikos também atende outros segmentos, como saúde, estética e nutrição. A estratégia considera o contexto de cada área e as normas de divulgação aplicáveis à sua profissão.",
+    a: "Sim. Nossa equipe é formada por profissionais graduados em Direito, o que nos permite compreender as particularidades do setor jurídico e oferecer um serviço de marketing especializado, preciso e alinhado às exigências da advocacia.",
   },
   {
     id: "contrato",
