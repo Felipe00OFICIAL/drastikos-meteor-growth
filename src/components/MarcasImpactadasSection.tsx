@@ -346,7 +346,7 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
               id="marcas-impactadas"
               className="mt-2 text-xl sm:text-2xl lg:text-3xl font-bold leading-tight text-[#111111]"
             >
-              Marcas Impactadas com a Drastikos
+              Resultados que ajudam a contar nossa trajetória
             </h2>
             <div className="w-16 h-px mx-auto mt-3" style={{ backgroundColor: GOLD }} />
           </div>

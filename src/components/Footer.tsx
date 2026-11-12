@@ -23,7 +23,7 @@ const Footer = () => {
                 Drastikos
               </div>
             </Link>
-            <p className="text-white/80 dark:text-black/80 leading-relaxed mb-6 text-sm">Transformando negócios através do marketing digital. Sua marca merece decolar.</p>
+            <p className="text-white/80 dark:text-black/80 leading-relaxed mb-6 text-sm">Marketing jurídico estratégico: autoridade, presença digital e oportunidades qualificadas para escritórios de advocacia.</p>
             <div className="flex gap-3">
               {socialLinks.map((social) => (
                 <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-lg bg-white/10 dark:bg-black/10 flex items-center justify-center border border-white/10 dark:border-black/10" aria-label={social.label}>

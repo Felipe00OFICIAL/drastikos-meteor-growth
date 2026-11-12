@@ -25,7 +25,7 @@ const baseFaqs: FAQItem[] = [
   },
   {
     q: "Vocês garantem resultados?",
-    a: "Seria irresponsável prometer resultados garantidos, pois o sucesso depende de variáveis de mercado e do próprio modelo do negócio. O que garantimos é a aplicação de metodologias e processos validados, utilizados por grandes corporações do setor. Nosso compromisso é entregar a máxima qualidade técnica e estratégica para impulsionar os seus números.",
+    a: "Não prometemos resultados garantidos, porque o desempenho depende de variáveis de mercado e do próprio modelo do negócio. O que garantimos é a aplicação de metodologias e processos validados, com escopo documentado e acompanhamento de indicadores. Nosso compromisso é entregar a máxima qualidade técnica e estratégica para impulsionar os seus números.",
   },
   {
     q: "Vocês realizam serviços avulsos ou demandas pontuais?",
@@ -64,7 +64,7 @@ const overrides: Record<Exclude<FAQNiche, "default">, Partial<Record<number, FAQ
     },
     8: {
       q: "O trabalho da Drastikos respeita o Código de Ética e as normas da OAB?",
-      a: "Sim, rigorosamente. Todas as nossas estratégias de marketing e posicionamento são desenvolvidas em conformidade com o Provimento nº 205/2021 e as diretrizes éticas da OAB, garantindo um crescimento seguro e sem riscos ao seu registro profissional.",
+      a: "Sim, rigorosamente. Todas as nossas estratégias de marketing e posicionamento são desenvolvidas em conformidade com o Provimento nº 205/2021 e as diretrizes éticas da OAB, protegendo a sua reputação e o seu registro profissional.",
     },
   },
   medicos: {

@@ -36,25 +36,25 @@ const institutionalSteps = [
     number: "01",
     title: "Diagnóstico",
     description:
-      "Nós, Dr. e Dra., identificamos as dificuldades e os potenciais do seu negócio e desenhamos uma estratégia que caiba e faça sentido para a sua estrutura, sua rotina e sua operação.",
+      "Nós, Dr. e Dra., começamos entendendo a rotina do escritório, as especialidades que você deseja fortalecer e o que hoje limita sua presença digital. O resultado é um diagnóstico claro, com prioridades definidas para a sua estrutura e operação.",
   },
   {
     number: "02",
     title: "Proposta",
     description:
-      "Após uma conversa profunda sobre sua rotina, suas expectativas e sua operação, apresentamos nossa proposta — que pode ser um sim ou um não. Nem todo negócio está pronto para contratar ou se adaptar a novos processos. Transparência é essencial para que ambos os lados cresçam juntos.",
+      "Apresentamos o plano de ação, o escopo e o investimento envolvido — e a resposta pode ser um não. Nem todo escritório está pronto para mudar processos agora. Transparência protege os dois lados.",
   },
   {
     number: "03",
     title: "Alinhamento",
     description:
-      "É neste momento que sua rotina e suas perspectivas começam a mudar. Com estratégias desenhadas exclusivamente para o seu negócio, o seu momento e a sua demanda atual, criamos um ecossistema cujo foco é alavancar seus resultados. É criar oportunidades e fazer valer o seu investimento.",
+      "Começa a execução: posicionamento, canais e conteúdos desenhados para a sua especialidade e para o momento atual do mercado jurídico. Cada peça reforça a reputação que você construiu ao longo dos anos.",
   },
   {
     number: "04",
     title: "Entrega e Acompanhamento",
     description:
-      "Colocamos tudo em prática e refinamos cada etapa até atingirmos os resultados esperados. A partir daí, comparamos dados e projetamos novos desafios — para incentivar a evolução do seu negócio e expandir o que já foi conquistado.",
+      "Colocamos tudo em prática, acompanhamos os indicadores e ajustamos o que for necessário. Depois, comparamos os dados e projetamos os próximos passos do crescimento.",
   },
 ];
 
@@ -166,7 +166,7 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
           viewport={{ once: true, amount: 0.5 }}
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
-          Por que <span className="text-gold-stripe">GARANTIMOS</span> Resultados?
+          Como <span className="text-gold-stripe">trabalhamos</span> para construir resultados mensuráveis.
         </motion.h2>
 
         {variant !== "anchor" && (
@@ -177,7 +177,7 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
             viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.6, ease: "easeOut", delay: 0.15 }}
           >
-            Jornada em 4 Etapas
+            Conheça nossa metodologia
           </motion.p>
         )}
 
@@ -205,20 +205,25 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
           <h3 className="text-3xl font-bold text-foreground md:text-4xl">
-            {variant === "healthcare" ? "Vamos entender se faz sentido para o seu consultório?" : "Pronto para começar?"}
+            {variant === "healthcare" ? "Vamos entender se faz sentido para o seu consultório?" : "Vamos entender do que o seu escritório precisa?"}
           </h3>
           <Button
             type="button"
             size="lg"
             className="mt-7 bg-accent text-accent-foreground transition-transform duration-300 hover:-translate-y-0.5 hover:bg-accent/90"
             onClick={() =>
-              openWhatsApp(
-                "Olá! Quero agendar uma conversa com a Drastikos.",
-                "Jornada - Agendar conversa"
-              )
+              variant === "healthcare"
+                ? openWhatsApp(
+                    "Olá! Quero agendar uma conversa com a Drastikos.",
+                    "Jornada - Agendar conversa"
+                  )
+                : openWhatsApp(
+                    "Olá! Quero solicitar um diagnóstico estratégico para o meu escritório.",
+                    "Jornada - Solicitar diagnóstico"
+                  )
             }
           >
-            Agendar conversa
+            {variant === "healthcare" ? "Agendar conversa" : "Solicitar diagnóstico estratégico"}
           </Button>
         </motion.div>
       </div>

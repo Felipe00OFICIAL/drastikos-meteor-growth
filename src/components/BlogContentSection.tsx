@@ -37,11 +37,11 @@ const posts: Post[] = [
     image: serviceImageUrl(cardWebsites),
     href: "#",
     bullets: [
-      "Seja encontrado no Google antes dos seus concorrentes",
-      "Passe credibilidade desde o primeiro acesso",
-      "Transforme visitantes em clientes",
+      "Uma presença que apresenta suas especialidades com clareza",
+      "Transmite credibilidade desde o primeiro acesso",
+      "Facilita o contato de quem procura o seu escritório",
       "Carregamento rápido em qualquer dispositivo",
-      "Estrutura otimizada para SEO",
+      "Estrutura técnica preparada para mecanismos de busca",
       "Integração com WhatsApp e redes sociais",
     ],
   },
@@ -51,11 +51,11 @@ const posts: Post[] = [
     image: serviceImageUrl(cardIdentidade),
     href: "#",
     bullets: [
-      "Seja reconhecido instantaneamente",
-      "Aumente a percepção de valor da sua empresa",
-      "Transmita profissionalismo em todos os canais",
-      "Fortaleça sua autoridade no mercado",
-      "Diferencie-se da concorrência",
+      "Uma identidade consistente com a reputação da sua banca",
+      "Reconhecimento imediato em todos os canais",
+      "Comunicação alinhada ao seu posicionamento profissional",
+      "Padrão visual aplicado em site, redes e materiais",
+      "Diferenciação sustentável no mercado jurídico",
     ],
   },
   {
@@ -64,11 +64,11 @@ const posts: Post[] = [
     image: serviceImageUrl(cardTrafego),
     href: "#",
     bullets: [
-      "Alcance clientes no momento da decisão de compra",
-      "Gere mais contatos qualificados",
-      "Reduza desperdícios de investimento",
-      "Aumente suas oportunidades de venda",
-      "Escale seu faturamento com campanhas otimizadas",
+      "Campanhas planejadas para ampliar a visibilidade junto a públicos relevantes",
+      "Segmentação por área de atuação e região",
+      "Investimento acompanhado por indicadores claros",
+      "Otimização contínua a partir dos dados",
+      "Sempre dentro das normas de publicidade aplicáveis",
     ],
   },
   {
@@ -77,11 +77,11 @@ const posts: Post[] = [
     image: serviceImageUrl(cardConteudo),
     href: "#",
     bullets: [
-      "Mantenha sua marca sempre presente",
-      "Gere confiança antes da primeira conversa",
-      "Aumente seu reconhecimento no mercado",
-      "Produza conteúdo estratégico sem perder tempo",
-      "Construa autoridade continuamente",
+      "Comunicação informativa que valoriza o conhecimento da sua equipe",
+      "Presença consistente nos canais que importam",
+      "Gera confiança antes da primeira conversa",
+      "Conteúdo alinhado às normas de publicidade da advocacia",
+      "Autoridade construída ao longo do tempo",
     ],
   },
   {
@@ -92,10 +92,10 @@ const posts: Post[] = [
     bullets: [
       "Mapear gargalos e eliminar desperdícios",
       "Organizar processos e padronizar operações",
-      "Aumentar lucratividade com decisões baseadas em dados",
+      "Decidir com base em indicadores, não em intuição",
       "Reduzir custos operacionais",
-      "Implementar transformação digital de forma segura",
-      "Criar estratégias para crescimento sustentável",
+      "Apoiar a adoção de tecnologia de forma segura",
+      "Estruturar um crescimento sustentável",
       "Acompanhar indicadores que realmente importam",
     ],
   },
@@ -105,13 +105,13 @@ const posts: Post[] = [
     image: serviceImageUrl(automacoesImg),
     href: "#",
     bullets: [
-      "Reduzir tarefas repetitivas",
-      "Economizar horas de trabalho todos os dias",
+      "Organizar informações e otimizar o atendimento administrativo",
+      "Reduzir tarefas repetitivas do time",
+      "Responder mais rápido a quem procura o escritório",
       "Diminuir falhas operacionais",
       "Integrar sistemas e equipes",
-      "Automatizar atendimentos e processos internos",
-      "Aumentar produtividade sem contratar mais pessoas",
-      "Escalar sua operação com segurança",
+      "Acompanhar oportunidades sem perder contatos",
+      "Escalar a operação com segurança",
     ],
   },
   {
@@ -120,12 +120,12 @@ const posts: Post[] = [
     image: serviceImageUrl(edicaoVideoImg),
     href: "#",
     bullets: [
-      "Prenda a atenção nos primeiros segundos e evite que seu conteúdo seja ignorado",
-      "Transmita mais autoridade com vídeos que fortalecem a imagem da sua marca",
-      "Aumente o engajamento com cortes estratégicos, ritmo e legendas profissionais",
-      "Transforme gravações simples em conteúdo de alto impacto e muito mais valor percebido",
-      "Converta mais clientes — um vídeo bem editado vende confiança",
-      "Economize tempo enquanto especialistas cuidam de toda a pós-produção",
+      "Vídeos que reforçam a imagem profissional do escritório",
+      "Comunicação clara nos primeiros segundos",
+      "Cortes, ritmo e legendas com padrão profissional",
+      "Aproveitamento de gravações que você já tem",
+      "Presença consistente em vídeo nos seus canais",
+      "Pós-produção cuidada por especialistas",
     ],
   },
 ];
@@ -233,9 +233,9 @@ const BlogContentSection = () => {
           </h2>
 
           <p className="mt-5 text-gold-stripe lg:!bg-none lg:!bg-clip-border lg:!text-neutral-600 text-base md:text-[17px] leading-relaxed max-w-md">
-            A Drastikos possui um Portifólio completo que abrange todos os
-            serviços necessários para atender a sua necessidade, conforme sua
-            estratégia e Perfil de negócio.
+            Um portfólio completo de serviços de marketing jurídico — do site à
+            operação — desenhado conforme a estratégia, a especialidade e o
+            momento do seu escritório.
           </p>
 
         </div>
@@ -311,8 +311,8 @@ const BlogContentSection = () => {
           </div>
 
           <SectionCTA
-            label="Quero um serviço sob medida"
-            message="Olá! Vi os serviços da Drastikos e quero uma proposta personalizada para o meu negócio."
+            label="Conversar sobre meu escritório"
+            message="Olá! Vi os serviços da Drastikos e quero conversar sobre o marketing digital do meu escritório."
             trackLabel="cta_servicos"
             variant="dark"
           />

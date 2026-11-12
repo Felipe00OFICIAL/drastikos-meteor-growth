@@ -80,8 +80,8 @@ const SocialProofSection = ({ className }: { className?: string }) => {
 
 
         <SectionCTA
-          label="Quero esses resultados no meu negócio"
-          message="Olá! Vi os números e segmentos da Drastikos e quero conquistar resultados assim no meu negócio."
+          label="Conversar sobre meu escritório"
+          message="Olá! Vi os números da Drastikos e quero conversar sobre o marketing digital do meu escritório."
           trackLabel="cta_social_proof"
         />
       </div>

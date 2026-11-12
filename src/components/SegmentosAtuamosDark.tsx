@@ -24,11 +24,11 @@ const segmentos: SegmentoItem[] = [
     label: "Direito Trabalhista",
     headline: "Pós-reforma, sucumbência virou risco real — e casos ruins custam caro.",
     subtitle:
-      "Triagem que enche a pauta com clientes qualificados e causas viáveis, dentro do Provimento 205/2021.",
+      "Triagem de demandas, conteúdo técnico e presença estruturada — dentro do Provimento 205/2021.",
     image: imgTrabalhista,
     alt: "Direito Trabalhista",
     icon: Scale,
-    ctaMsg: "Olá! Quero atrair mais clientes para minha atuação em Direito Trabalhista.",
+    ctaMsg: "Olá! Quero fortalecer a presença digital da minha atuação em Direito Trabalhista.",
   },
   {
     id: "civel",
@@ -40,7 +40,7 @@ const segmentos: SegmentoItem[] = [
     image: imgCivel,
     alt: "Direito Cível",
     icon: FileText,
-    ctaMsg: "Olá! Quero atrair mais clientes para minha atuação em Direito Cível.",
+    ctaMsg: "Olá! Quero fortalecer a presença digital da minha atuação em Direito Cível.",
   },
   {
     id: "tributario",
@@ -52,7 +52,7 @@ const segmentos: SegmentoItem[] = [
     image: imgTributario,
     alt: "Direito Tributário",
     icon: Landmark,
-    ctaMsg: "Olá! Quero atrair mais clientes para minha atuação em Direito Tributário.",
+    ctaMsg: "Olá! Quero fortalecer a presença digital da minha atuação em Direito Tributário.",
   },
   {
     id: "familia",
@@ -64,7 +64,7 @@ const segmentos: SegmentoItem[] = [
     image: imgFamilia,
     alt: "Direito de Família e Sucessões",
     icon: Users,
-    ctaMsg: "Olá! Quero atrair mais clientes para minha atuação em Família e Sucessões.",
+    ctaMsg: "Olá! Quero fortalecer a presença digital da minha atuação em Família e Sucessões.",
   },
   {
     id: "imobiliario",
@@ -76,7 +76,7 @@ const segmentos: SegmentoItem[] = [
     image: imgImobiliario,
     alt: "Direito Imobiliário",
     icon: Building2,
-    ctaMsg: "Olá! Quero atrair mais clientes para minha atuação em Direito Imobiliário.",
+    ctaMsg: "Olá! Quero fortalecer a presença digital da minha atuação em Direito Imobiliário.",
   },
   {
     id: "previdenciario",
@@ -88,7 +88,7 @@ const segmentos: SegmentoItem[] = [
     image: imgPrevidenciario,
     alt: "Direito Previdenciário",
     icon: ShieldCheck,
-    ctaMsg: "Olá! Quero atrair mais clientes para minha atuação em Direito Previdenciário.",
+    ctaMsg: "Olá! Quero fortalecer a presença digital da minha atuação em Direito Previdenciário.",
   },
   {
     id: "criminal",
@@ -100,10 +100,16 @@ const segmentos: SegmentoItem[] = [
     image: imgCriminal,
     alt: "Direito Criminal",
     icon: Gavel,
-    ctaMsg: "Olá! Quero atrair mais clientes para minha atuação em Direito Criminal.",
+    ctaMsg: "Olá! Quero fortalecer a presença digital da minha atuação em Direito Criminal.",
   },
 ];
 
-const SegmentosAtuamosDark = () => <SegmentosAtuamos items={segmentos} />;
+const SegmentosAtuamosDark = () => (
+  <SegmentosAtuamos
+    eyebrow="Especialidades jurídicas"
+    description="Cada área do Direito tem um público, um vocabulário e um momento de decisão diferentes. A estratégia do seu escritório começa por essa diferença."
+    items={segmentos}
+  />
+);
 
 export default SegmentosAtuamosDark;

@@ -34,7 +34,7 @@ type Row = {
 };
 
 const rows: Row[] = [
-  { icon: Lock, criterio: "LGPD e Privacidade", drastikos: "Proteção de dados e sigilo total em todas as etapas.", mercado: "Processos sem padronização e sigilo variável." },
+  { icon: Lock, criterio: "LGPD e Privacidade", drastikos: "Proteção de dados e confidencialidade em todas as etapas.", mercado: "Processos sem padronização e sigilo variável." },
   { icon: Users, criterio: "Equipe", drastikos: "Equipe fixa e dedicada do início ao fim do projeto.", mercado: "Trocas frequentes de profissionais." },
   { icon: Clock, criterio: "Prazo de Entrega", drastikos: "20 a 75 dias, cronograma claro e realista.", mercado: "30 a 90 dias ou mais." },
   { icon: Lightbulb, criterio: "Estratégia", drastikos: "Projetos personalizados para o seu objetivo.", mercado: "Soluções prontas e genéricas." },
@@ -50,11 +50,11 @@ const rows: Row[] = [
 ];
 
 const differentials = [
-  "Metodologia própria e comprovada",
+  "Metodologia própria em 4 etapas",
   "Compliance e LGPD em todas as etapas",
   "Equipe dedicada e especializada",
-  "Tecnologia e automação de ponta",
-  "Foco total no crescimento do seu negócio",
+  "Tecnologia e automação aplicadas ao atendimento",
+  "Foco no crescimento estruturado do seu escritório",
 ];
 
 const ComparisonSection = ({ className = "" }: { className?: string }) => {
@@ -98,7 +98,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
               className="font-serif font-normal leading-[1.02] mb-6"
               style={{ fontSize: "clamp(40px, 5.4vw, 72px)", color: INK }}
             >
-              Eficiência.
+              Estratégia.
               <br />
               <span style={{ color: GOLD }}>Segurança.</span>
             </h2>
@@ -106,7 +106,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
               className="mb-6 max-w-md"
               style={{ color: MUTED, fontSize: "clamp(15px, 1.1vw, 17px)", lineHeight: 1.6 }}
             >
-              Processos inteligentes, dados protegidos e estratégias personalizadas para gerar resultados reais.
+              Processos documentados, dados protegidos e estratégias desenhadas para a realidade do seu escritório.
             </p>
             <div className="w-24 h-px mb-6" style={{ backgroundColor: GOLD }} />
             <ul className="space-y-3">
@@ -238,8 +238,8 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
         </div>
 
         <SectionCTA
-          label="Falar com um especialista Drastikos"
-          message="Olá! Quero entender por que a Drastikos é diferente das agências tradicionais."
+          label="Conversar sobre meu escritório"
+          message="Olá! Quero conversar sobre o posicionamento digital do meu escritório."
           trackLabel="cta_comparativo"
         />
       </div>

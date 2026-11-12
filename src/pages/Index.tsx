@@ -34,9 +34,13 @@ const Index = () => {
         <main>
           <NicheHero
             specialty="Advogados"
-            authorityText={<>Líderes na construção de autoridade e credibilidade para escritórios de alto padrão.</>}
-            phrase={<>Seu escritório no <span className="text-gold-stripe">topo do Google</span>. <span className="font-editorial font-normal">Todos os dias.</span></>}
-            ctaMessage="Olá! Sou advogado(a) e quero atrair mais clientes com a Drastikos."
+            eyebrowLabel="Marketing estratégico para"
+            title={<span>Sua reputação foi construída com <span className="text-gold-stripe">conhecimento</span>.</span>}
+            authorityText={<>Estratégias de marketing jurídico para escritórios de advocacia que desejam fortalecer sua autoridade, ampliar sua visibilidade e desenvolver novas oportunidades de negócio com consistência.</>}
+            phrase={<>Sua <span className="text-gold-stripe">presença digital</span> precisa demonstrar isso.</>}
+            ctaLabel="Solicitar diagnóstico estratégico"
+            ctaMessage="Olá! Quero solicitar um diagnóstico estratégico para o meu escritório."
+            helperText="Uma conversa inicial para entender seu escritório, seus objetivos e suas oportunidades de melhoria."
             ctaTrackingLabel="hero_cta_home"
           />
           <div className="py-2 sm:py-4 px-0">
@@ -52,7 +56,7 @@ const Index = () => {
             <SegmentosAtuamosDark />
             <BlogContentSection />
             <ComparisonSection />
-            <FAQSection />
+            <FAQSection niche="advogados" />
             <FundadoresSection />
             <BlogAdvogadosSection />
             <ComplianceSection niche="advogados" />
