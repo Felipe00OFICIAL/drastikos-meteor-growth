@@ -14,7 +14,66 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      lead_submissions: {
+        Row: {
+          area_juridica: string
+          created_at: string
+          email: string
+          escritorio: string | null
+          estrutura: string
+          id: string
+          nome: string
+          objetivo: string
+          situacao_atual: string
+          source_page: string | null
+          status_inicial: string
+          utm_campaign: string | null
+          utm_content: string | null
+          utm_medium: string | null
+          utm_source: string | null
+          utm_term: string | null
+          whatsapp: string
+        }
+        Insert: {
+          area_juridica: string
+          created_at?: string
+          email: string
+          escritorio?: string | null
+          estrutura: string
+          id?: string
+          nome: string
+          objetivo: string
+          situacao_atual: string
+          source_page?: string | null
+          status_inicial?: string
+          utm_campaign?: string | null
+          utm_content?: string | null
+          utm_medium?: string | null
+          utm_source?: string | null
+          utm_term?: string | null
+          whatsapp: string
+        }
+        Update: {
+          area_juridica?: string
+          created_at?: string
+          email?: string
+          escritorio?: string | null
+          estrutura?: string
+          id?: string
+          nome?: string
+          objetivo?: string
+          situacao_atual?: string
+          source_page?: string | null
+          status_inicial?: string
+          utm_campaign?: string | null
+          utm_content?: string | null
+          utm_medium?: string | null
+          utm_source?: string | null
+          utm_term?: string | null
+          whatsapp?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
