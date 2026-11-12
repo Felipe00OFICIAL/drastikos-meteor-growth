@@ -1,5 +1,5 @@
 import { ArrowRight } from "lucide-react";
-import { openWhatsApp } from "@/lib/tracking";
+import { openWhatsApp, trackCTAClick } from "@/lib/tracking";
 import { cn } from "@/lib/utils";
 
 interface SectionCTAProps {
