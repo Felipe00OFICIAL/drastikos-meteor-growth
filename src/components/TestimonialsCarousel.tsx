@@ -152,8 +152,8 @@ const TestimonialsCarousel = ({
 
       {showCta && (
         <SectionCTA
-          label="Quero ser o próximo case"
-          message="Olá! Li os depoimentos e quero ser o próximo case de sucesso da Drastikos."
+          label="Conversar sobre meu escritório"
+          message="Olá! Li os depoimentos e quero conversar sobre o marketing digital do meu escritório."
           trackLabel="cta_depoimentos"
         />
       )}

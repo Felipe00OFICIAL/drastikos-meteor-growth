@@ -14,7 +14,7 @@ const BlogAdvogadosSection = () => {
             Conteúdo para Advogados
           </h2>
           <p className="mt-4 text-base sm:text-lg text-foreground/70">
-            Artigos práticos sobre captação de clientes, posicionamento e tecnologia jurídica — sempre em conformidade com a OAB.
+            Artigos sobre posicionamento, autoridade digital e os limites éticos da comunicação jurídica — sempre em conformidade com a OAB.
           </p>
         </div>
 
