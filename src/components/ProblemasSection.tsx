@@ -100,9 +100,10 @@ const ProblemasSection = () => {
         </div>
 
         <SectionCTA
-          label="Solicitar diagnóstico estratégico"
-          message="Olá! Quero solicitar um diagnóstico estratégico para o meu escritório."
+          label="Entender como podemos ajudar"
+          message="Olá! Quero entender como a Drastikos pode ajudar meu escritório."
           trackLabel="cta_problema"
+          anchor="solucoes"
         />
       </div>
     </section>
