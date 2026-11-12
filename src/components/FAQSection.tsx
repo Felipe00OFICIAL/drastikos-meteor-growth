@@ -211,7 +211,7 @@ const FAQSection = ({ niche = "default" }: Props) => {
           <p className="eyebrow-premium text-accent mb-3">
             FAQ
           </p>
-          <h2 className="text-h2 font-bold text-white">
+          <h2 className="text-h2 font-bold text-foreground">
             Perguntas Frequentes
           </h2>
         </div>
@@ -222,7 +222,7 @@ const FAQSection = ({ niche = "default" }: Props) => {
             return (
               <div
                 key={item.id}
-                className="rounded-2xl border border-white/[0.12] bg-white/[0.06] backdrop-blur-xl shadow-[0_8px_32px_-12px_rgba(0,0,0,0.5)] overflow-hidden transition-all"
+                className="rounded-2xl border border-border bg-muted/50 overflow-hidden transition-all"
               >
                 <button
                   type="button"
@@ -243,7 +243,7 @@ const FAQSection = ({ niche = "default" }: Props) => {
                 </button>
                 {isOpen && (
                   <div className="px-5 sm:px-7 pb-5 sm:pb-6 animate-accordion-down">
-                    <p className="text-black bg-white/90 rounded-xl px-4 py-3 text-body leading-relaxed whitespace-pre-line">
+                    <p className="text-foreground bg-background border border-border rounded-xl px-5 py-4 text-body leading-relaxed whitespace-pre-line">
                       {item.a}
                     </p>
                   </div>

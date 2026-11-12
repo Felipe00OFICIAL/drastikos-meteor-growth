@@ -61,7 +61,7 @@ const Footer = () => {
 
       <div className="border-t border-white/10 dark:border-black/10">
         <div className="container-premium max-w-container py-6">
-          <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-aux text-white/75 dark:text-black/80">
+          <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-aux text-white/75 dark:text-black/80 sm:pr-28">
             <p>© 2024 Drastikos - CNPJ: 62.322.124/0001-40. Todos os direitos reservados.</p>
             <div className="flex flex-wrap justify-center gap-6 text-body">
               <Link to="/privacidade" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Política de Privacidade</Link>
