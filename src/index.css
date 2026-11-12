@@ -565,7 +565,7 @@ html {
 
   /* Rótulo dourado de abertura das seções */
   .eyebrow-premium {
-    font-size: clamp(0.75rem, 0.7rem + 0.15vw, 0.875rem);
+    font-size: clamp(0.875rem, 0.8rem + 0.2vw, 1rem);
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.28em;
