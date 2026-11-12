@@ -24,6 +24,7 @@ export type Database = {
           id: string
           nome: string
           objetivo: string
+          orcamento_atual: string | null
           situacao_atual: string
           source_page: string | null
           status_inicial: string
@@ -43,6 +44,7 @@ export type Database = {
           id?: string
           nome: string
           objetivo: string
+          orcamento_atual?: string | null
           situacao_atual: string
           source_page?: string | null
           status_inicial?: string
@@ -62,6 +64,7 @@ export type Database = {
           id?: string
           nome?: string
           objetivo?: string
+          orcamento_atual?: string | null
           situacao_atual?: string
           source_page?: string | null
           status_inicial?: string

@@ -11,9 +11,10 @@ import {
 } from "@/lib/tracking";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
+import { BUDGET_OPTIONS, isValidBudget } from "@/lib/qualification-budget";
 
 /* ------------------------------------------------------------------ *
- * Formulário de qualificação em 5 etapas.
+ * Formulário de qualificação em 6 etapas.
  * Cada resposta é gravada em public.lead_submissions; a confirmação só
  * aparece depois de uma gravação bem-sucedida.
  * ------------------------------------------------------------------ */
@@ -60,6 +61,7 @@ type Answers = {
   estrutura: string;
   objetivo: string;
   situacao_atual: string;
+  orcamento_atual: string;
   nome: string;
   escritorio: string;
   whatsapp: string;
@@ -71,6 +73,7 @@ const EMPTY: Answers = {
   estrutura: "",
   objetivo: "",
   situacao_atual: "",
+  orcamento_atual: "",
   nome: "",
   escritorio: "",
   whatsapp: "",
@@ -106,6 +109,13 @@ const STEPS = [
     options: SITUACOES,
     field: "situacao_atual" as const,
   },
+  {
+    key: "orcamento",
+    label: "Orçamento",
+    question: "Qual seu orçamento atual?",
+    options: BUDGET_OPTIONS,
+    field: "orcamento_atual" as const,
+  },
 ];
 
 const TOTAL_STEPS = STEPS.length + 1;
@@ -140,7 +150,7 @@ const readUTMs = () => {
 
 const LeadQualificationForm = () => {
   const heading = useScrollAnimation(0.15);
-  const [step, setStep] = useState(0); // 0..3 perguntas, 4 = contato
+  const [step, setStep] = useState(0); // 0..4 perguntas, 5 = contato
   const [answers, setAnswers] = useState<Answers>(EMPTY);
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
@@ -158,7 +168,9 @@ const LeadQualificationForm = () => {
       const saved = JSON.parse(raw) as { step?: number; answers?: Partial<Answers> };
       if (saved.answers) setAnswers({ ...EMPTY, ...saved.answers });
       if (typeof saved.step === "number" && saved.step >= 0 && saved.step < TOTAL_STEPS) {
-        setStep(saved.step);
+        // Rascunhos anteriores não tinham orçamento; a antiga etapa de
+        // contato agora abre a pergunta nova sem perder os dados salvos.
+        setStep(saved.step === 5 && !isValidBudget(saved.answers?.orcamento_atual ?? "") ? 4 : saved.step);
       }
     } catch {
       /* rascunho corrompido é apenas ignorado */
@@ -233,6 +245,12 @@ const LeadQualificationForm = () => {
       return;
     }
 
+    if (!isValidBudget(answers.orcamento_atual)) {
+      setStep(4);
+      setError("Selecione seu orçamento para continuar.");
+      return;
+    }
+
     const digits = onlyDigits(answers.whatsapp);
     const whatsapp = digits.startsWith("55") ? digits : `55${digits}`;
 
@@ -248,6 +266,7 @@ const LeadQualificationForm = () => {
       estrutura: answers.estrutura,
       objetivo: answers.objetivo,
       situacao_atual: answers.situacao_atual,
+      orcamento_atual: answers.orcamento_atual,
       source_page: typeof window !== "undefined" ? window.location.pathname : null,
       ...readUTMs(),
     });

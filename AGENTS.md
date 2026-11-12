@@ -7,3 +7,5 @@
 - Never put names, e-mails, phone numbers or form answers into analytics event parameters. Why: personal data in GA4/Meta payloads breaks LGPD commitments made in the privacy policy.
 - Use the Tailwind font-size token `text-card-title`, never `text-card`. Why: `text-card` already exists as the shadcn `card` color utility and silently renders white text on white cards.
 - The qualification form shows its success confirmation only after a database insert succeeds. Why: a confirmation without a stored lead loses the contact silently.
+- Store qualification budget in its own nullable, constrained lead column and validate against shared options before submission. Why: existing leads remain compatible while new answers persist independently.
+- Specialty autoplay is opt-in on the shared section and uses a cleaned-up timer with modulo indexing. Why: legal specialties cycle without changing other niche sections.

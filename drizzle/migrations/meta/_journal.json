@@ -8,6 +8,13 @@
       "when": 1794493153930,
       "tag": "0000_create_lead_submissions",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794494766664,
+      "tag": "0001_add_lead_budget",
+      "breakpoints": true
     }
   ]
 }
