@@ -1,0 +1,1 @@
+ALTER TABLE public.lead_submissions ADD COLUMN funcao text, ADD COLUMN prazo text, ADD COLUMN instagram text;

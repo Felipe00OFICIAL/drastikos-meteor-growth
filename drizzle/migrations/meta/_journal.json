@@ -15,6 +15,13 @@
       "when": 1794494766664,
       "tag": "0001_add_lead_budget",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794518495298,
+      "tag": "0002_add_lead_role_timeline_instagram",
+      "breakpoints": true
     }
   ]
 }
