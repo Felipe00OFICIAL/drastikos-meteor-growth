@@ -4,6 +4,7 @@ import SEO from "@/components/SEO";
 import NicheHero from "@/components/NicheHero";
 import SocialProofSection from "@/components/SocialProofSection";
 import Footer from "@/components/Footer";
+import { advogadosTestimonials } from "@/data/advogados-testimonials";
 
 // Below-the-fold sections are lazy-loaded to shrink the initial bundle.
 const BlogContentSection = lazy(() => import("@/components/BlogContentSection"));

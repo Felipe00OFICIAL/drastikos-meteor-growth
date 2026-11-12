@@ -16,6 +16,7 @@ import ComplianceSection from "@/components/ComplianceSection";
 import BlogContentSection from "@/components/BlogContentSection";
 import BlogAdvogadosSection from "@/components/BlogAdvogadosSection";
 import FAQSection from "@/components/FAQSection";
+import { advogadosTestimonials } from "@/data/advogados-testimonials";
 
 
 
