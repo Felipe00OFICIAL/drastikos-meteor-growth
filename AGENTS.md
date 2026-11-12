@@ -9,3 +9,4 @@
 - The qualification form shows its success confirmation only after a database insert succeeds. Why: a confirmation without a stored lead loses the contact silently.
 - Store qualification budget in its own nullable, constrained lead column and validate against shared options before submission. Why: existing leads remain compatible while new answers persist independently.
 - Specialty autoplay is opt-in on the shared section and uses a cleaned-up timer with modulo indexing. Why: legal specialties cycle without changing other niche sections.
+- The home lead form is the 11-step diagnostic imported from the Screenshot Perfect project; its step definitions and validation live in `src/lib/qualification.ts` and it inserts directly into `lead_submissions`. Why: one shared source of truth for questions and validation.
