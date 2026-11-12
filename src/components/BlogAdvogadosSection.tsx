@@ -1,7 +1,7 @@
-import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
 import { advogadosPosts } from "@/data/advogados-blog";
 
+// As páginas /advogados e /advogados/blog estão fora do ar: os cards abaixo
+// mostram o resumo dos artigos, sem link para uma página inexistente.
 const BlogAdvogadosSection = () => {
   return (
     <section className="section-pad bg-background">
@@ -20,10 +20,9 @@ const BlogAdvogadosSection = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
           {advogadosPosts.map((post) => (
-            <Link
+            <article
               key={post.slug}
-              to={`/advogados/blog/${post.slug}`}
-              className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-white/[0.01] backdrop-blur-sm transition-all duration-500 hover:-translate-y-1 hover:border-[#C89B3C]/40 hover:shadow-[0_20px_50px_-20px_rgba(200,155,60,0.4)]"
+              className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-white/[0.01] backdrop-blur-sm"
             >
               <div className="relative overflow-hidden aspect-[16/10]">
                 <img
@@ -38,21 +37,14 @@ const BlogAdvogadosSection = () => {
               </div>
 
               <div className="flex min-w-0 flex-col flex-1 card-pad">
-                <h3 className="text-card-title font-bold text-foreground group-hover:text-[#C89B3C] transition-colors">
+                <h3 className="text-card-title font-bold text-foreground">
                   {post.title}
                 </h3>
                 <p className="mt-3 text-body text-foreground/70 flex-1">
                   {post.summary}
                 </p>
-                <span className="mt-6 inline-flex items-center gap-2 text-body font-bold text-[#C89B3C]">
-                  Ler mais
-                  <ArrowRight
-                    size={18}
-                    className="w-5 h-5 shrink-0 transition-transform duration-300 group-hover:translate-x-1"
-                  />
-                </span>
               </div>
-            </Link>
+            </article>
           ))}
         </div>
       </div>
