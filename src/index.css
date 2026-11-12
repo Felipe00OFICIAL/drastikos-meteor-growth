@@ -532,3 +532,96 @@ html {
   color: transparent;
   -webkit-text-fill-color: transparent;
 }
+
+/* ============================================================
+   ETAPA 3 — SISTEMA VISUAL PREMIUM (tokens reutilizáveis)
+   Escala fluida com clamp(): containers, cards, botões, rótulos.
+   ============================================================ */
+@layer components {
+  /* Container largo: aproveita monitores grandes (1360–1440px) */
+  .container-premium {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 0.6rem + 1.2vw, 2.5rem);
+  }
+
+  /* Respiro vertical das seções */
+  .section-pad {
+    padding-block: clamp(4.5rem, 3rem + 3.5vw, 7rem);
+  }
+
+  /* Espaço interno generoso dos cards (24 → 44px) */
+  .card-pad {
+    padding: clamp(1.5rem, 1.05rem + 1.7vw, 2.75rem);
+  }
+
+  /* Card base: borda discreta e canto elegante */
+  .card-premium {
+    border: 1px solid hsl(var(--border));
+    background: hsl(var(--card));
+    border-radius: 1.25rem;
+  }
+
+  /* Rótulo dourado de abertura das seções */
+  .eyebrow-premium {
+    font-size: clamp(0.75rem, 0.7rem + 0.15vw, 0.875rem);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.28em;
+    line-height: 1.4;
+  }
+
+  /* CTA principal: 56–64px de altura no desktop */
+  .btn-premium {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    min-height: clamp(52px, 3rem + 0.8vw, 62px);
+    padding-inline: clamp(1.75rem, 1.3rem + 1.4vw, 2.75rem);
+    border-radius: 9999px;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-size: clamp(1rem, 0.92rem + 0.3vw, 1.125rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #000000;
+    background: linear-gradient(135deg, #F3D98A 0%, #D4A63E 45%, #C89B3C 100%);
+    box-shadow: 0 10px 28px -10px rgba(200, 155, 60, 0.75);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+    white-space: nowrap;
+  }
+  .btn-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 34px -10px rgba(200, 155, 60, 0.9);
+  }
+  .btn-premium:focus-visible {
+    outline: 2px solid rgba(200, 155, 60, 0.65);
+    outline-offset: 3px;
+  }
+
+  /* CTA secundário: mesma altura, leitura clara */
+  .btn-outline-premium {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    min-height: clamp(52px, 3rem + 0.8vw, 62px);
+    padding-inline: clamp(1.75rem, 1.3rem + 1.4vw, 2.75rem);
+    border-radius: 9999px;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-size: clamp(1rem, 0.92rem + 0.3vw, 1.125rem);
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    border: 1px solid hsl(var(--border));
+    color: hsl(var(--foreground));
+    background: transparent;
+    transition: border-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+    white-space: nowrap;
+  }
+  .btn-outline-premium:hover {
+    border-color: rgba(200, 155, 60, 0.6);
+    color: #C89B3C;
+  }
+}
