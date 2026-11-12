@@ -60,6 +60,14 @@ const App = () =>
             <Route path="/advogados/blog/:slug" element={<AdvogadosBlogPost />} />
             <Route path="/advogados/:anchor" element={<Advogados />} />
             <Route path="/privacidade" element={<Privacidade />} />
+
+            {/* Páginas comerciais de serviço */}
+            <Route path="/marketing-juridico" element={<MarketingJuridico />} />
+            <Route path="/google-ads-para-advogados" element={<GoogleAdsAdvogados />} />
+            <Route path="/sites-para-advogados" element={<SitesAdvogados />} />
+            <Route path="/seo-para-advogados" element={<SeoAdvogados />} />
+            <Route path="/branding-juridico" element={<BrandingJuridico />} />
+            <Route path="/automacao-juridica" element={<AutomacaoJuridica />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
