@@ -22,13 +22,13 @@ const About = () => {
         <Header />
         <main>
 
-        <section className="pt-16 pb-8">
-          <div className="container mx-auto px-4">
+        <section className="section-pad">
+          <div className="container-premium max-w-container">
             <h1 className="sr-only">Sobre a Drastikos: Autoridade em Marketing Digital</h1>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-6 sm:mb-10 text-foreground">
+            <h2 className="text-h2 font-bold text-center mb-6 sm:mb-10 text-foreground">
               Nossa História
             </h2>
-            <div className="max-w-5xl mx-auto rounded-2xl overflow-hidden border border-border bg-white">
+            <div className="max-w-container mx-auto rounded-2xl overflow-hidden border border-border bg-white">
               <img
                 src={nossaHistoria}
                 alt="Linha do tempo da Drastikos: marcos de 2019 a 2026"
@@ -39,50 +39,50 @@ const About = () => {
           </div>
         </section>
 
-        <section className="pt-8 pb-4">
-          <div className="container mx-auto px-4">
-            <h2 className="text-[clamp(0.95rem,4.8vw,1.5rem)] sm:text-3xl md:text-4xl font-bold text-center mb-6 sm:mb-16 flex flex-nowrap items-baseline justify-center gap-x-1.5 sm:gap-x-3 whitespace-nowrap">
+        <section className="section-pad">
+          <div className="container-premium max-w-container">
+            <h2 className="text-h2 font-bold text-center mb-6 sm:mb-16 flex flex-col sm:flex-row items-center sm:items-baseline justify-center gap-x-1.5 sm:gap-x-3 sm:whitespace-nowrap">
               <span className="text-foreground">Autoridade de Quem</span>
               <span className="text-gold-stripe">Entende</span>
             </h2>
-            <div className="grid grid-cols-4 md:grid-cols-4 gap-2 sm:gap-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
               {authorityStats.map((stat, index) => (
-                <div key={index} className="text-center p-2 sm:p-8 bg-background/80 border border-border rounded-lg sm:rounded-2xl">
-                  <div className="text-xl sm:text-4xl md:text-5xl font-bold text-gold-stripe mb-1 sm:mb-4">{stat.value}</div>
-                  <p className="text-[0.65rem] sm:text-lg text-muted-foreground font-medium leading-tight">{stat.label}</p>
+                <div key={index} className="text-center card-pad bg-background/80 border border-border rounded-lg sm:rounded-2xl">
+                  <div className="text-stat font-extrabold text-gold-stripe mb-1 sm:mb-4">{stat.value}</div>
+                  <p className="text-aux text-muted-foreground font-medium leading-tight">{stat.label}</p>
                 </div>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="py-8 sm:py-16">
+        <section className="section-pad">
           {/* Desktop: cards */}
-          <div className="hidden md:block container mx-auto px-4">
-            <div className="grid grid-cols-3 gap-6 max-w-5xl xl:max-w-6xl 2xl:max-w-7xl mx-auto">
+          <div className="hidden md:block container-premium max-w-container">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 max-w-container mx-auto">
               {[
                 { title: "Missão", text: "Democratizar o Marketing Digital de Alta Qualidade para Todos." },
                 { title: "Visão", text: "Ser a Maior Startup de Marketing Digital da América Latina até 2030." },
                 { title: "Compromissos", text: "Resultados Mensuráveis, Transparência Total e Relacionamento Duradouro com Nossos Clientes" },
               ].map((item, index) => (
-                <div key={index} className="text-center p-8 rounded-2xl bg-background/80 border border-border">
-                  <h3 className="text-2xl font-bold text-gold-stripe mb-3">{item.title}</h3>
-                  <p className="text-base leading-relaxed text-foreground">{item.text}</p>
+                <div key={index} className="text-center card-pad rounded-2xl bg-background/80 border border-border">
+                  <h3 className="text-card font-bold text-gold-stripe mb-3">{item.title}</h3>
+                  <p className="text-body text-foreground">{item.text}</p>
                 </div>
               ))}
             </div>
           </div>
           {/* Mobile: cards lado a lado */}
-          <div className="md:hidden container mx-auto px-3">
-            <div className="grid grid-cols-3 gap-2">
+          <div className="md:hidden container-premium max-w-container">
+            <div className="grid grid-cols-1 gap-4">
               {[
                 { title: "Missão", text: "Democratizar o marketing digital de alta qualidade" },
                 { title: "Visão", text: "Ser a maior startup de marketing da América Latina" },
                 { title: "Compromissos", text: "Resultados, transparência e relacionamento duradouro" },
               ].map((item, index) => (
-                <div key={index} className="text-center p-2 rounded-lg bg-background/80 border border-border">
-                  <h3 className="text-xs font-bold text-gold-stripe mb-1">{item.title}</h3>
-                  <p className="text-[10px] leading-snug text-foreground">{item.text}</p>
+                <div key={index} className="text-center card-pad rounded-lg bg-background/80 border border-border">
+                  <h3 className="text-card font-bold text-gold-stripe mb-1">{item.title}</h3>
+                  <p className="text-body text-foreground">{item.text}</p>
                 </div>
               ))}
             </div>
