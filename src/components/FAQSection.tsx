@@ -22,14 +22,24 @@ type FAQItem = { id: string; q: string; a: string };
 const baseFaqs: FAQItem[] = [
   // — Contratação
   {
+    id: "exclusividade",
+    q: "A Drastikos trabalha exclusivamente com advocacia?",
+    a: "Não. A Drastikos também atende outros segmentos, como saúde, estética e nutrição. A estratégia considera o contexto de cada área e as normas de divulgação aplicáveis à sua profissão.",
+  },
+  {
     id: "contrato",
-    q: "Vocês têm contrato e emitem Nota Fiscal?",
-    a: "Sim, com certeza. Prezamos pela transparência e segurança jurídica de ambas as partes. Trabalhamos com contrato formal de prestação de serviços e a Nota Fiscal é emitida após a quitação total do investimento do projeto.",
+    q: "Como funciona a contratação?",
+    a: "A primeira conversa serve para entender a realidade do seu escritório, seus objetivos e o momento da operação. A partir desse diagnóstico, definimos o escopo e o investimento da proposta. A contratação é formalizada em contrato formal de prestação de serviços, e a Nota Fiscal é emitida após a quitação total do investimento do projeto.",
   },
   {
     id: "avulsos",
-    q: "Vocês realizam serviços avulsos ou demandas pontuais?",
-    a: "Sim! Atendemos tanto projetos completos quanto demandas específicas. Basta entrar em contato com a nossa equipe para desenharmos uma solução sob medida para a sua necessidade atual.",
+    q: "Posso contratar somente um serviço?",
+    a: "Sim. Atendemos tanto projetos completos quanto demandas específicas. Basta entrar em contato com a nossa equipe para desenharmos uma solução sob medida para a sua necessidade atual.",
+  },
+  {
+    id: "servicos",
+    q: "Quais serviços podem fazer parte da estratégia?",
+    a: "Conforme o diagnóstico, a estratégia pode reunir site, conteúdo, anúncios pagos, social media, branding e automação de atendimento, com acompanhamento de indicadores. A combinação de serviços é definida na proposta, de acordo com os objetivos e as necessidades identificadas.",
   },
   {
     id: "cnpj",
@@ -44,7 +54,7 @@ const baseFaqs: FAQItem[] = [
   // — Investimento, prazo e participação
   {
     id: "investimento",
-    q: "Como sei quanto investir no meu escritório?",
+    q: "Quanto preciso investir em marketing jurídico?",
     a: "O investimento varia conforme o escopo, os canais escolhidos e o momento do escritório. Depois do diagnóstico, apresentamos o plano de ação com o escopo e o investimento envolvido — assim você decide com clareza sobre o que será feito.",
   },
   {
@@ -54,13 +64,23 @@ const baseFaqs: FAQItem[] = [
   },
   {
     id: "primeiros-resultados",
-    q: "Em quanto tempo começo a ver os primeiros resultados?",
-    a: "Isso depende da estratégia adotada. No entanto, em ações de tráfego e captação, os primeiros leads qualificados costumam surgir entre 15 e 30 dias após o início das campanhas. Conforme acumulam-se dados e aplicamos otimizações, o volume e a qualidade tendem a crescer.",
+    q: "Em quanto tempo consigo avaliar os primeiros indicadores?",
+    a: "Isso depende da estratégia adotada. Em ações de tráfego e captação, os primeiros leads qualificados costumam surgir entre 15 e 30 dias após o início das campanhas. Conforme acumulam-se dados e aplicamos otimizações, o volume e a qualidade tendem a crescer — o que permite uma análise mais consistente a partir desse primeiro período.",
+  },
+  {
+    id: "tamanhos",
+    q: "A Drastikos atende escritórios de diferentes tamanhos?",
+    a: "Sim. O porte do escritório é um dos fatores considerados na definição do escopo, junto com os objetivos, a estrutura disponível e o momento da operação. Na primeira conversa, avaliamos a adequação dos serviços à sua necessidade.",
+  },
+  {
+    id: "otimizacao",
+    q: "Já tenho um site e anúncios. Posso contratar uma otimização?",
+    a: "Sim. Quando já existem site e campanhas em operação, o primeiro passo é avaliar o que está no ar e identificar oportunidades de melhoria. Essa análise permite definir se o escopo deve contemplar ajustes pontuais, otimizações ou uma revisão mais ampla.",
   },
   // — Medição e acompanhamento
   {
     id: "medicao",
-    q: "Como a Drastikos acompanha o desempenho?",
+    q: "Como funciona o acompanhamento dos resultados?",
     a: "Os indicadores definidos no escopo do projeto são acompanhados durante a execução e revisados na etapa de Entrega e Acompanhamento da nossa metodologia. É a partir desses dados que ajustamos a estratégia e projetamos os próximos passos.",
   },
   // — Serviços e áreas de atuação
@@ -77,13 +97,18 @@ const baseFaqs: FAQItem[] = [
   // — Normas éticas e segurança de dados
   {
     id: "etica",
-    q: "O trabalho da Drastikos respeita o Código de Ética e as normas da OAB e do CFM?",
-    a: "Sim, rigorosamente. Entendemos a responsabilidade que envolve o marketing para advogados e médicos. Por isso, todas as nossas estratégias de posicionamento, anúncios e conteúdo são construídas em estrita conformidade com o Provimento nº 205/2021 da OAB e a Resolução CFM nº 2.336/2023 (nova resolução de publicidade médica).\n\nGarantimos um crescimento expressivo e elegante, protegendo sempre a sua reputação e o seu registro profissional.",
+    q: "As estratégias consideram as normas éticas da OAB?",
+    a: "Sim. Entendemos a responsabilidade que envolve o marketing para advogados e médicos. Por isso, todas as nossas estratégias de posicionamento, anúncios e conteúdo são construídas em conformidade com o Provimento nº 205/2021 da OAB e a Resolução CFM nº 2.336/2023 (publicidade médica).\n\nO objetivo é proteger a sua reputação e o seu registro profissional. Essa orientação não representa certificação nem garantia de ausência de questionamentos pelos órgãos competentes.",
   },
   {
     id: "dados",
-    q: "Como a Drastikos cuida da segurança dos dados do meu escritório?",
-    a: "Seguimos a LGPD e tratamos as informações do escritório com confidencialidade em todas as etapas do projeto, do diagnóstico à execução.",
+    q: "Como as informações do meu escritório são protegidas?",
+    a: "Seguimos a LGPD e tratamos as informações do escritório com confidencialidade em todas as etapas do projeto, do diagnóstico à execução. Antes de compartilhar dados, alinhamos quais informações serão utilizadas e quem precisará de acesso. Dados de clientes e informações sigilosas exigem atenção específica.",
+  },
+  {
+    id: "aprovacao",
+    q: "Quem aprova os conteúdos jurídicos?",
+    a: "O fluxo de aprovação e o responsável pela revisão jurídica são definidos na contratação. A revisão pelo advogado responsável é importante para verificar a precisão técnica, o sigilo profissional e a adequação às normas éticas antes da publicação.",
   },
 ];
 
@@ -99,8 +124,8 @@ const overrides: Record<
     },
     etica: {
       id: "etica",
-      q: "O trabalho da Drastikos respeita o Código de Ética e as normas da OAB?",
-      a: "Sim, rigorosamente. Todas as nossas estratégias de marketing e posicionamento são desenvolvidas em conformidade com o Provimento nº 205/2021 e as diretrizes éticas da OAB, protegendo a sua reputação e o seu registro profissional.",
+      q: "As estratégias consideram as normas éticas da OAB?",
+      a: "Sim. Todas as nossas estratégias de marketing e posicionamento são desenvolvidas em conformidade com o Provimento nº 205/2021 e as diretrizes éticas da OAB, protegendo a sua reputação e o seu registro profissional. Os conteúdos passam por revisão quanto à adequação ética antes da publicação.",
     },
   },
   medicos: {
