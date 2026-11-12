@@ -84,7 +84,7 @@ const Advogados = () => {
       <NicheHero
         specialty="Advogados"
         eyebrowLabel="Marketing estratégico para"
-        title={<>Sua reputação foi construída com <span className="text-gold-stripe">conhecimento</span>.</>}
+        title={<span>Sua reputação foi construída com <span className="text-gold-stripe">conhecimento</span>.</span>}
         authorityText={<>Estratégias de marketing jurídico para escritórios de advocacia que desejam fortalecer sua autoridade, ampliar sua visibilidade e desenvolver novas oportunidades de negócio com consistência.</>}
         phrase={<>Sua <span className="text-gold-stripe">presença digital</span> precisa demonstrar isso.</>}
         ctaLabel="Solicitar diagnóstico estratégico"
