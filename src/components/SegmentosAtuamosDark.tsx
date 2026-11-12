@@ -107,7 +107,14 @@ const segmentos: SegmentoItem[] = [
 const SegmentosAtuamosDark = () => (
   <SegmentosAtuamos
     eyebrow="Especialidades jurídicas"
-    description="Cada área do Direito tem um público, um vocabulário e um momento de decisão diferentes. A estratégia do seu escritório começa por essa diferença."
+    title={
+      <>
+        Estratégias para
+        <br />
+        diferentes áreas da advocacia.
+      </>
+    }
+    description="Cada especialidade jurídica possui características próprias de comunicação, pesquisa e atendimento."
     items={segmentos}
   />
 );
