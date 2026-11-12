@@ -55,7 +55,7 @@ const CTASection = ({ className }: CTASectionProps) => {
     >
       <div className="w-full">
         <p className="text-center text-accent text-xs sm:text-sm font-semibold uppercase tracking-[0.3em] mb-8">
-          Parceiros e Ferramentas
+          Tecnologias e ferramentas utilizadas
         </p>
 
         <div
