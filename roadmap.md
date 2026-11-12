@@ -1,22 +1,25 @@
-# Roadmap — Etapa 5 (SEO Avançado, GEO, Autoridade Digital)
+# Etapa 5 — SEO avançado, GEO e autoridade digital
 
-## Em andamento
-- [ ] Metadata individualizada: home (marketing jurídico), /sobre, /privacidade
-- [ ] Páginas de serviço: /marketing-juridico, /google-ads-para-advogados, /sites-para-advogados, /seo-para-advogados, /branding-juridico, /automacao-juridica
-- [ ] Dados estruturados: Organization/MarketingAgency enriquecido, Service, BreadcrumbList, WebSite
-- [ ] sitemap.xml com as rotas reais; llms.txt atualizado
-- [ ] og:image 1200x630 com a identidade da marca
-- [ ] Conteúdo estático (fallback) reescrito para marketing jurídico
-- [ ] Links internos: rodapé + páginas de serviço cruzadas; corrigir "Termos de Uso" morto
-- [ ] Performance: lazy loading/alt em imagens; medir web vitais
-- [ ] Planos editoriais e de monitoramento (documentos, sem publicar artigos)
+## Concluído
+- [x] Páginas comerciais de serviço criadas: /marketing-juridico, /google-ads-para-advogados, /sites-para-advogados, /seo-para-advogados, /branding-juridico, /automacao-juridica (conteúdo próprio, uma intenção por página, sem promessa de posição ou volume)
+- [x] Metadados individualizados por rota (título, descrição, canonical e og:url autorreferentes) na Home, /sobre, /privacidade, /advogados e nas seis páginas de serviço
+- [x] Dados estruturados: Organization/MarketingAgency + WebSite no site, Service + BreadcrumbList em cada página de serviço, Article nos artigos do blog
+- [x] sitemap.xml atualizado com as rotas ativas; robots.txt conferido
+- [x] llms.txt reescrito com o posicionamento atual e as páginas válidas
+- [x] Link interno: rodapé com coluna "Serviços" e links cruzados entre as páginas de serviço
+- [x] Link "Termos de Uso" morto removido do rodapé
+- [x] Imagem de compartilhamento recomposta em 1200x630 com a logo real
+- [x] Head sem tags duplicadas: título/descrição/og:url passam a ser por rota
+- [x] Lazy loading conferido em todas as imagens (só as de topo de artigo carregam antes)
+- [x] Plano editorial (§8) e plano de monitoramento (§18) escritos em content/
 
-## Pendências que dependem do dono
-- [ ] Google Search Console não conectado (instruções a apresentar)
-- [ ] Termos de Uso: precisa do texto real do dono para criar /termos
-- [ ] Páginas individuais de cases: faltam indicadores completos
-- [ ] Endereço comercial e Perfil da Empresa no Google: confirmar veracidade
+## Pendente — depende de você
+- [ ] Conectar e verificar o Google Search Console em lp.drastikos.com.br (sem isso não há como ler cliques, impressões, CTR, consultas nem páginas indexadas)
+- [ ] Confirmar endereço, horário e Perfil da Empresa no Google (usados nos dados estruturados a partir do rodapé já publicado)
+- [ ] Validar números, prazos, percentuais e casos citados nas páginas de serviço antes de publicar
+- [ ] Decidir se os 18 arquivos de imagem não usados em public/images (hero-mobile-*, hero-slide-*, ~5,5 MB) podem ser removidos
+- [ ] Revisar os temas do plano editorial antes de qualquer artigo ir ao ar
 
 ## Fora do escopo
-- [ ] Publicar em produção (proibido pela Etapa 5)
-- [ ] Etapa 6 / migração de domínio
+- Publicação (o projeto continua não publicado)
+- Etapa 6 / próximo estágio
