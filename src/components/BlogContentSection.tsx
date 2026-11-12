@@ -216,23 +216,23 @@ const BlogContentSection = () => {
         }}
       />
 
-      <div className="relative grid grid-cols-12 gap-6 px-6 py-20 md:px-12 md:py-28 lg:px-16">
+      <div className="relative container-premium max-w-container section-pad grid grid-cols-12 gap-6">
         {/* LEFT CONTENT */}
-        <div className="col-span-12 lg:col-span-4 flex flex-col justify-center pr-0 lg:pr-8">
+        <div className="col-span-12 lg:col-span-4 min-w-0 flex flex-col justify-center pr-0 lg:pr-8">
           <div className="flex items-center gap-3 mb-6">
-            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-black text-white">
-              <Menu size={16} strokeWidth={2.5} />
+            <span className="flex h-11 w-11 items-center justify-center rounded-full bg-black text-white">
+              <Menu size={20} strokeWidth={2.5} />
             </span>
-            <span className="text-xs uppercase tracking-[0.25em] text-gold-stripe font-semibold">
+            <span className="eyebrow-premium text-gold-stripe font-semibold">
               Serviços
             </span>
           </div>
 
-          <h2 className="font-heading text-4xl md:text-5xl leading-tight text-gold-stripe lg:text-black">
+          <h2 className="font-heading text-h2 font-bold text-gold-stripe lg:text-black">
             Nossos Serviços
           </h2>
 
-          <p className="mt-5 text-gold-stripe lg:!bg-none lg:!bg-clip-border lg:!text-neutral-600 text-base md:text-[17px] leading-relaxed max-w-md">
+          <p className="mt-5 text-gold-stripe lg:!bg-none lg:!bg-clip-border lg:!text-neutral-600 text-lead max-w-md">
             Um portfólio completo de serviços de marketing jurídico — do site à
             operação — desenhado conforme a estratégia, a especialidade e o
             momento do seu escritório.
@@ -241,28 +241,28 @@ const BlogContentSection = () => {
         </div>
 
         {/* RIGHT CAROUSEL */}
-        <div className="col-span-12 lg:col-span-8 relative">
+        <div className="col-span-12 lg:col-span-8 min-w-0 relative">
           {/* Nav arrows */}
           <div className="flex justify-end gap-3 mb-6">
             <button
               onClick={() => scrollByCards(-1)}
               aria-label="Anterior"
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-primary/70 text-white/90 transition-all hover:bg-primary hover:border-primary"
+              className="flex h-12 w-12 items-center justify-center rounded-full border border-primary/70 text-white/90 transition-all hover:bg-primary hover:border-primary"
             >
-              <ArrowLeft size={16} />
+              <ArrowLeft size={20} />
             </button>
             <button
               onClick={() => scrollByCards(1)}
               aria-label="Próximo"
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-primary/70 text-white/90 transition-all hover:bg-primary hover:border-primary"
+              className="flex h-12 w-12 items-center justify-center rounded-full border border-primary/70 text-white/90 transition-all hover:bg-primary hover:border-primary"
             >
-              <ArrowRight size={16} />
+              <ArrowRight size={20} />
             </button>
           </div>
 
           <div
             ref={scrollerRef}
-            className="flex gap-6 overflow-x-auto pb-4 -mr-6 md:-mr-12 lg:-mr-16 pr-6 md:pr-12 lg:pr-16 snap-x snap-mandatory scroll-smooth cursor-grab active:cursor-grabbing"
+            className="flex min-w-0 gap-6 overflow-x-auto pb-4 snap-x snap-mandatory scroll-smooth cursor-grab active:cursor-grabbing"
             style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
           >
             <style>{`
@@ -272,7 +272,7 @@ const BlogContentSection = () => {
               <article
                 key={i}
                 data-card
-                className={`snap-start shrink-0 w-[88%] sm:w-[54%] md:w-[42%] lg:w-[36%] xl:w-[30%] bg-white rounded-t-xl overflow-hidden shadow-md transition-all duration-500 ${
+                className={`snap-start shrink-0 w-[92%] sm:w-[72%] lg:w-[52%] xl:w-[44%] bg-white rounded-t-xl overflow-hidden shadow-md transition-all duration-500 ${
                   visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
                 } hover:-translate-y-1 hover:shadow-xl`}
                 style={{ transitionDelay: `${visible ? i * 80 : 0}ms` }}
@@ -286,19 +286,19 @@ const BlogContentSection = () => {
                     draggable={false}
                   />
                 </div>
-                <div className="p-3 pt-2">
-                  <h3 className="font-heading text-sm leading-tight text-black mb-1.5">
+                <div className="card-pad">
+                  <h3 className="font-heading text-card font-bold text-black mb-2">
                     {p.title}
                   </h3>
-                  <ul className="space-y-0.5 mb-1">
+                  <ul className="space-y-2 mb-1">
                     {p.bullets.map((b, bi) => (
                       <li
                         key={bi}
-                        className="flex gap-2 text-[9px] leading-tight text-neutral-700"
+                        className="flex gap-2 text-body text-neutral-700"
                       >
                         <Check
-                          size={9}
-                          className="mt-0.5 shrink-0 text-primary"
+                          size={16}
+                          className="mt-1 shrink-0 text-primary"
                           strokeWidth={3}
                         />
                         <span>{b}</span>

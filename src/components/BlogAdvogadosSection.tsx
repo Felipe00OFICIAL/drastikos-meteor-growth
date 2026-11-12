@@ -4,16 +4,16 @@ import { advogadosPosts } from "@/data/advogados-blog";
 
 const BlogAdvogadosSection = () => {
   return (
-    <section className="py-16 sm:py-24 bg-background">
-      <div className="container mx-auto px-4 sm:px-6">
-        <div className="text-center mb-10 sm:mb-14 max-w-3xl mx-auto">
-          <span className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-[#C89B3C]">
+    <section className="section-pad bg-background">
+      <div className="container-premium max-w-container">
+        <div className="text-center mb-10 sm:mb-14 max-w-container-narrow mx-auto">
+          <span className="eyebrow-premium text-[#C89B3C]">
             Conteúdo Estratégico
           </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold text-foreground">
+          <h2 className="mt-3 text-h2 font-bold text-foreground">
             Conteúdo para Advogados
           </h2>
-          <p className="mt-4 text-base sm:text-lg text-foreground/70">
+          <p className="mt-4 text-lead text-foreground/70">
             Artigos sobre posicionamento, autoridade digital e os limites éticos da comunicação jurídica — sempre em conformidade com a OAB.
           </p>
         </div>
@@ -37,18 +37,18 @@ const BlogAdvogadosSection = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
               </div>
 
-              <div className="flex flex-col flex-1 p-6 sm:p-7">
-                <h3 className="text-lg sm:text-xl font-bold text-foreground leading-snug group-hover:text-[#C89B3C] transition-colors">
+              <div className="flex min-w-0 flex-col flex-1 card-pad">
+                <h3 className="text-card font-bold text-foreground group-hover:text-[#C89B3C] transition-colors">
                   {post.title}
                 </h3>
-                <p className="mt-3 text-sm sm:text-[15px] text-foreground/70 leading-relaxed flex-1">
+                <p className="mt-3 text-body text-foreground/70 flex-1">
                   {post.summary}
                 </p>
-                <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#C89B3C]">
+                <span className="mt-6 inline-flex items-center gap-2 text-body font-bold text-[#C89B3C]">
                   Ler mais
                   <ArrowRight
-                    size={16}
-                    className="transition-transform duration-300 group-hover:translate-x-1"
+                    size={18}
+                    className="w-5 h-5 shrink-0 transition-transform duration-300 group-hover:translate-x-1"
                   />
                 </span>
               </div>
