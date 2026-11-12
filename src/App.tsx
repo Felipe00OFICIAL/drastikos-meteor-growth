@@ -17,9 +17,6 @@ const About = lazy(() => import("./pages/About"));
 
 const NotFound = lazy(() => import("./pages/NotFound"));
 
-const Advogados = lazy(() => import("./pages/Advogados"));
-const AdvogadosBlog = lazy(() => import("./pages/AdvogadosBlog"));
-const AdvogadosBlogPost = lazy(() => import("./pages/AdvogadosBlogPost"));
 const Privacidade = lazy(() => import("./pages/Privacidade"));
 
 // Páginas comerciais de serviço (Etapa 5)
@@ -49,16 +46,12 @@ const App = () =>
             <Route path="/" element={<Index />} />
             <Route path="/sobre" element={<About />} />
             {/* Páginas de especialidade desativadas: redirecionam para a inicial */}
-            {["/medico", "/medicos", "/dentistas", "/nutricionistas", "/estetica", "/mei"].flatMap((base) => [
+            {["/medico", "/medicos", "/dentistas", "/nutricionistas", "/estetica", "/mei", "/advogados"].flatMap((base) => [
               <Route key={base} path={base} element={<Navigate to="/" replace />} />,
               <Route key={`${base}/*`} path={`${base}/*`} element={<Navigate to="/" replace />} />,
             ])}
             
             
-            <Route path="/advogados" element={<Advogados />} />
-            <Route path="/advogados/blog" element={<AdvogadosBlog />} />
-            <Route path="/advogados/blog/:slug" element={<AdvogadosBlogPost />} />
-            <Route path="/advogados/:anchor" element={<Advogados />} />
             <Route path="/privacidade" element={<Privacidade />} />
 
             {/* Páginas comerciais de serviço */}

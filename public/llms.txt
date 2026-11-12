@@ -18,8 +18,6 @@ A agência não promete posição específica no Google nem volume de contatos. 
 ## Institucional
 
 - [Início](/): visão geral da agência, cases, números e formulário de qualificação.
-- [Advogados](/advogados): página dedicada a escritórios de advocacia.
-- [Blog para advogados](/advogados/blog): conteúdo sobre captação, posicionamento e tecnologia jurídica.
 - [Sobre a Drastikos](/sobre): quem somos e como trabalhamos.
 
 ## Metodologia
