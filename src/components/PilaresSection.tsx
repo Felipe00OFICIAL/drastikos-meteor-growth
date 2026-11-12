@@ -1,4 +1,5 @@
 import { ArrowRight, Check } from "lucide-react";
+import SectionCTA from "@/components/SectionCTA";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
 
