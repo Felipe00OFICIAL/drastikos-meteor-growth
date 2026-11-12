@@ -1,0 +1,2 @@
+ALTER TABLE public.lead_submissions ADD COLUMN orcamento_atual text;
+ALTER TABLE public.lead_submissions ADD CONSTRAINT lead_budget_valid CHECK (orcamento_atual IS NULL OR orcamento_atual IN ('3 a 5 Mil', '5 a 8 Mil', '8 a 11 Mil', 'Acima de 11 Mil'));

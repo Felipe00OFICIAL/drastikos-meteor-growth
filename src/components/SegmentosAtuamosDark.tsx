@@ -8,6 +8,7 @@ import {
   Gavel,
 } from "lucide-react";
 import SegmentosAtuamos, { type SegmentoItem } from "@/components/SegmentosAtuamos";
+import { SPECIALTY_ROTATION_MS } from "@/lib/specialty-rotation";
 
 import imgTrabalhista from "@/assets/advogados/especialidades/trabalhista.jpg";
 import imgCivel from "@/assets/advogados/especialidades/civel.jpg";
@@ -116,6 +117,7 @@ const SegmentosAtuamosDark = () => (
     }
     description="Cada especialidade jurídica possui características próprias de comunicação, pesquisa e atendimento."
     items={segmentos}
+    autoAdvanceMs={SPECIALTY_ROTATION_MS}
   />
 );
 

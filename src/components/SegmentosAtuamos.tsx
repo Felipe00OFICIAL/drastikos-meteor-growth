@@ -1,7 +1,9 @@
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { ArrowRight, type LucideIcon } from "lucide-react";
 import OptimizedImage from "@/components/OptimizedImage";
 import { openWhatsApp } from "@/lib/tracking";
+import { nextSpecialtyIndex } from "@/lib/specialty-rotation";
+import { Button } from "@/components/ui/button";
 
 export type SegmentoItem = {
   id: string;
@@ -56,6 +58,7 @@ interface Props {
   title?: ReactNode;
   description?: ReactNode;
   items: SegmentoItem[];
+  autoAdvanceMs?: number;
 }
 
 /**
@@ -73,8 +76,16 @@ const SegmentosAtuamos = ({
   ),
   description = "Cada especialidade tem um público, um vocabulário e um momento de decisão diferentes. A estratégia começa por essa diferença.",
   items,
+  autoAdvanceMs,
 }: Props) => {
   const [active, setActive] = useState(0);
+  useEffect(() => {
+    if (!autoAdvanceMs || items.length < 2) return;
+    const timer = window.setTimeout(() => {
+      setActive((current) => nextSpecialtyIndex(current, items.length));
+    }, autoAdvanceMs);
+    return () => window.clearTimeout(timer);
+  }, [active, autoAdvanceMs, items.length]);
   const item = items[active];
   const Icon = item.icon;
 
@@ -173,12 +184,14 @@ const SegmentosAtuamos = ({
                   const SIcon = s.icon;
                   const isActive = i === active;
                   return (
-                    <button
+                    <Button
+                      variant="ghost"
                       key={s.id}
                       type="button"
                       onClick={() => setActive(i)}
-                      className="shrink-0 md:shrink flex flex-col items-center gap-1.5 sm:gap-2 min-w-[80px] sm:min-w-[96px] md:min-w-0 focus:outline-none"
+                      className="h-auto p-0 whitespace-normal rounded-none hover:bg-transparent shrink-0 md:shrink flex flex-col items-center gap-1.5 sm:gap-2 min-w-[80px] sm:min-w-[96px] md:min-w-0"
                       aria-label={s.label}
+                      aria-pressed={isActive}
                     >
                       <span className="bg-black px-1">
                         <Hexagon Icon={SIcon} active={isActive} />
@@ -195,7 +208,7 @@ const SegmentosAtuamos = ({
                       >
                         {s.menu}
                       </span>
-                    </button>
+                    </Button>
                   );
                 })}
               </div>
