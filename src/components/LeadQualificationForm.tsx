@@ -98,7 +98,7 @@ const LeadQualificationForm = () => {
   const err = { "aria-invalid": !!error, "aria-describedby": error ? "dqf-error" : undefined };
 
   return (
-    <section id="diagnostico" className="dqf scroll-mt-24">
+    <section id="formulario" className="dqf scroll-mt-24">
       <div className="dqf-experience">
         <aside className="dqf-editorial">
           <img src={diagnosticImage.url} width={1343} height={1171} loading="lazy" alt="Meteorito escuro com fragmentos e detalhes luminosos" className="dqf-photo" />
