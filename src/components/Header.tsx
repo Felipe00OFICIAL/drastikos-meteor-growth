@@ -30,7 +30,7 @@ const Header = () => {
   };
 
   const handleWhatsAppClick = () => {
-    openWhatsApp("Olá! Gostaria de saber mais sobre os serviços da Drastikos.", "header_cta");
+    openWhatsApp("Olá! Quero solicitar um diagnóstico estratégico para o meu escritório.", "header_cta");
   };
 
   const navLinks = [
@@ -82,7 +82,7 @@ const Header = () => {
           </button>
 
           <Button className="bg-gold-stripe text-white border-0 font-semibold px-6" onClick={handleWhatsAppClick}>
-            Começar Agora
+            Solicitar diagnóstico
           </Button>
         </div>
 
@@ -125,7 +125,7 @@ const Header = () => {
                 </nav>
                 <div className="mt-auto">
                   <Button className="w-full bg-gold-stripe text-white border-0 py-6 text-lg font-semibold" onClick={() => { handleWhatsAppClick(); closeMenu(); }}>
-                    Começar Agora
+                    Solicitar diagnóstico
                   </Button>
                 </div>
               </div>

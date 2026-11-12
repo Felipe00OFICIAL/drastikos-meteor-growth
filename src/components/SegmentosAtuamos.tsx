@@ -71,7 +71,7 @@ const SegmentosAtuamos = ({
       já atuamos:
     </>
   ),
-  description = "Atuação estratégica e especializada para proteger seus direitos e impulsionar resultados.",
+  description = "Cada especialidade tem um público, um vocabulário e um momento de decisão diferentes. A estratégia começa por essa diferença.",
   items,
 }: Props) => {
   const [active, setActive] = useState(0);
@@ -154,7 +154,7 @@ const SegmentosAtuamos = ({
               className="group mt-6 sm:mt-8 inline-flex items-center gap-3 pb-2 text-[10px] sm:text-xs font-semibold uppercase tracking-[0.22em]"
               style={{ color: GOLD, borderBottom: `1px solid ${GOLD}` }}
             >
-              Saiba mais
+              Entender esta solução
               <ArrowRight
                 size={14}
                 className="sm:w-4 sm:h-4 transition-transform duration-300 group-hover:translate-x-1"
