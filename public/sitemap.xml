@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://lp.drastikos.com.br/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://lp.drastikos.com.br/sobre</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://lp.drastikos.com.br/marketing-juridico</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://lp.drastikos.com.br/google-ads-para-advogados</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://lp.drastikos.com.br/sites-para-advogados</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://lp.drastikos.com.br/seo-para-advogados</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://lp.drastikos.com.br/branding-juridico</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lp.drastikos.com.br/automacao-juridica</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lp.drastikos.com.br/advogados</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lp.drastikos.com.br/advogados/blog</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://lp.drastikos.com.br/advogados/blog/como-conseguir-primeiros-clientes-advocacia</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lp.drastikos.com.br/advogados/blog/como-atrair-clientes-alto-ticket-advocacia</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lp.drastikos.com.br/advogados/blog/software-juridico-automacao-prazos-intimacoes</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lp.drastikos.com.br/sobre</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://lp.drastikos.com.br/privacidade</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

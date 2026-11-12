@@ -1,16 +1,42 @@
 # Drastikos
 
-> Agência de marketing digital em São Paulo: tráfego pago, social media, branding e sites com time completo dedicado ao seu negócio.
+> Agência de marketing jurídico para escritórios de advocacia: posicionamento, Google Ads, SEO, sites profissionais, identidade visual e automação de atendimento.
 
-A Drastikos é uma agência premium especializada em impulsionar negócios com estratégias de marketing digital, criação de sites, gestão de redes sociais, branding e tráfego pago. Atendemos nichos como médicos, advogados, dentistas, nutricionistas, clínicas de estética e MEIs.
+A Drastikos é uma agência especializada em marketing jurídico. O trabalho começa por um diagnóstico do escritório — rotina, especialidades que se deseja fortalecer e o que limita a presença digital — e segue com proposta de escopo, alinhamento e acompanhamento de indicadores. A comunicação respeita as normas de publicidade aplicáveis à advocacia, como o Provimento 205/2021 da OAB, e o conteúdo jurídico é revisado pelo advogado responsável antes de publicar.
 
-## Pages
+A agência não promete posição específica no Google nem volume de contatos. Também atendemos outros segmentos, como saúde, estética e nutrição, com estratégia ajustada às normas de cada profissão.
 
-- [Home](/): Visão geral da agência, planos e diferenciais.
-- [Sobre](/sobre): Quem somos, missão e abordagem da Drastikos.
+## Serviços
 
+- [Marketing jurídico](/marketing-juridico): estratégia que organiza posicionamento, canais, conteúdo e atendimento do escritório.
+- [Google Ads para advogados](/google-ads-para-advogados): campanhas de pesquisa e tráfego pago segmentadas por área de atuação e região.
+- [Sites para advogados](/sites-para-advogados): criação de sites profissionais com estrutura por especialidade e preparo para busca.
+- [SEO para advogados](/seo-para-advogados): otimização orgânica e conteúdo por especialidade para construir autoridade.
+- [Branding jurídico](/branding-juridico): identidade visual e posicionamento aplicados com padrão em todos os canais.
+- [Automação jurídica](/automacao-juridica): organização do atendimento, CRM, respostas mais rápidas e indicadores de operação.
 
+## Institucional
+
+- [Início](/): visão geral da agência, cases, números e formulário de qualificação.
+- [Advogados](/advogados): página dedicada a escritórios de advocacia.
+- [Blog para advogados](/advogados/blog): conteúdo sobre captação, posicionamento e tecnologia jurídica.
+- [Sobre a Drastikos](/sobre): quem somos e como trabalhamos.
+
+## Metodologia
+
+1. Diagnóstico — rotina, especialidades e limitações da presença digital.
+2. Proposta — plano de ação, escopo e investimento.
+3. Alinhamento — posicionamento, canais e conteúdos desenhados para a especialidade.
+4. Entrega e acompanhamento — execução, leitura de indicadores e ajustes.
+
+## Contato
+
+- WhatsApp: +55 11 9 6543-9284
+- E-mail: contato@drastikos.com.br
+- Endereço: Av. Brig. Luís Antônio, 2367 — São Paulo/SP
+- CNPJ: 62.322.124/0001-40
+- Atendimento: segunda a sexta, 09:00 às 18:00; WhatsApp 24h
 
 ## Optional
 
-- [Política de Privacidade](/privacidade): Tratamento de dados em conformidade com a LGPD.
+- [Política de Privacidade](/privacidade): tratamento de dados em conformidade com a LGPD.

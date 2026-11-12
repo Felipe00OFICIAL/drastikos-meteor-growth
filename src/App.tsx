@@ -22,6 +22,14 @@ const AdvogadosBlog = lazy(() => import("./pages/AdvogadosBlog"));
 const AdvogadosBlogPost = lazy(() => import("./pages/AdvogadosBlogPost"));
 const Privacidade = lazy(() => import("./pages/Privacidade"));
 
+// Páginas comerciais de serviço (Etapa 5)
+const MarketingJuridico = lazy(() => import("./pages/MarketingJuridico"));
+const GoogleAdsAdvogados = lazy(() => import("./pages/GoogleAdsAdvogados"));
+const SitesAdvogados = lazy(() => import("./pages/SitesAdvogados"));
+const SeoAdvogados = lazy(() => import("./pages/SeoAdvogados"));
+const BrandingJuridico = lazy(() => import("./pages/BrandingJuridico"));
+const AutomacaoJuridica = lazy(() => import("./pages/AutomacaoJuridica"));
+
 const queryClient = new QueryClient();
 
 const RouteFallback = () => (
@@ -52,6 +60,14 @@ const App = () =>
             <Route path="/advogados/blog/:slug" element={<AdvogadosBlogPost />} />
             <Route path="/advogados/:anchor" element={<Advogados />} />
             <Route path="/privacidade" element={<Privacidade />} />
+
+            {/* Páginas comerciais de serviço */}
+            <Route path="/marketing-juridico" element={<MarketingJuridico />} />
+            <Route path="/google-ads-para-advogados" element={<GoogleAdsAdvogados />} />
+            <Route path="/sites-para-advogados" element={<SitesAdvogados />} />
+            <Route path="/seo-para-advogados" element={<SeoAdvogados />} />
+            <Route path="/branding-juridico" element={<BrandingJuridico />} />
+            <Route path="/automacao-juridica" element={<AutomacaoJuridica />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>

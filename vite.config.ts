@@ -14,12 +14,52 @@ const ROUTE_META: Record<
   { title: string; description: string }
 > = {
   "/": {
-    title: "Drastikos | Marketing Digital em São Paulo",
+    title: "Agência de Marketing Jurídico para Advogados | Drastikos",
     description:
-      "Agência de marketing digital em São Paulo: site, tráfego pago, social media e branding com time completo dedicado ao seu negócio.",
+      "Marketing jurídico para escritórios de advocacia. Estratégias de posicionamento, Google Ads, SEO, sites profissionais e automação para fortalecer sua presença digital.",
+  },
+  "/sobre": {
+    title: "Sobre a Drastikos | Agência Especializada em Marketing Jurídico",
+    description:
+      "Conheça a Drastikos: agência especializada em marketing jurídico para escritórios de advocacia, com estratégia, dados e execução.",
+  },
+  "/privacidade": {
+    title: "Política de Privacidade | Drastikos",
+    description:
+      "Política de privacidade da Drastikos: como coletamos, tratamos e protegemos seus dados em conformidade com a LGPD.",
+  },
+  "/marketing-juridico": {
+    title: "Marketing Jurídico: Estratégia para Advocacia | Drastikos",
+    description:
+      "Marketing jurídico é a estratégia que posiciona escritórios de advocacia no digital. Veja como a Drastikos organiza diagnóstico, canais, conteúdo e atendimento.",
+  },
+  "/google-ads-para-advogados": {
+    title: "Google Ads para Advogados | Gestão de Tráfego Pago | Drastikos",
+    description:
+      "Campanhas de Google Ads para escritórios de advocacia: segmentação por área e região, investimento acompanhado por indicadores e comunicação dentro das normas da OAB.",
+  },
+  "/sites-para-advogados": {
+    title: "Sites para Advogados: Criação de Sites Profissionais | Drastikos",
+    description:
+      "Criação de sites para advogados e escritórios de advocacia: estrutura por especialidade, carregamento rápido, preparo para busca e integração com WhatsApp.",
+  },
+  "/seo-para-advogados": {
+    title: "SEO para Advogados: Posicionamento Orgânico no Google | Drastikos",
+    description:
+      "SEO para escritórios de advocacia: estrutura técnica, conteúdo por especialidade e autoridade construída ao longo do tempo, dentro das normas da OAB.",
+  },
+  "/branding-juridico": {
+    title: "Branding Jurídico: Identidade Visual para Advocacia | Drastikos",
+    description:
+      "Identidade visual e posicionamento para escritórios de advocacia: marca consistente em site, redes e materiais, alinhada à reputação da banca.",
+  },
+  "/automacao-juridica": {
+    title: "Automação para Escritórios de Advocacia | Drastikos",
+    description:
+      "Automação de atendimento e processos para escritórios de advocacia: organização de contatos, respostas mais rápidas, CRM e indicadores de operação.",
   },
   "/advogados": {
-    title: "Marketing Digital para Advogados | Drastikos",
+    title: "Marketing Jurídico para Advogados | Drastikos",
     description:
       "Capte clientes qualificados para o seu escritório com tráfego pago, Google Meu Negócio e estratégias 100% dentro do Provimento 205/21 da OAB.",
   },
