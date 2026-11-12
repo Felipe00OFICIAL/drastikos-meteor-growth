@@ -28,6 +28,16 @@ import hugoOliveira from "@/assets/cases/Hugo_Oliviveira.png.asset.json";
 
 const GOLD = "#C89B3C";
 
+/**
+ * Valores ainda sem dado confirmado. Cards de projeto em andamento não
+ * exibem indicadores incompletos: mostram apenas o que já é real.
+ */
+const isPlaceholder = (value: string) =>
+  /^(Atualizando|Processando|Carregando)(?:\.{3}|…)?$/i.test(value.trim());
+
+const isInProgress = (value: string) =>
+  /projeto em andamento/i.test(value);
+
 type Case = {
   n: string;
   segmento: string;
@@ -435,24 +445,46 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                     {c.escopo.join("  •  ")}
                   </p>
 
-                  <div className="mt-3 pt-3 border-t border-[#EAEAEA]">
-                    <ul className="space-y-1.5">
-                      {c.conquistas.map((q) => (
-                        <li key={q.label} className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1">
-                          <span className="text-aux text-[#6B6B6B] leading-tight">
-                            {q.label}
-                          </span>
-                          <span
-                            className="text-xl sm:text-2xl font-extrabold leading-none whitespace-nowrap"
-                            style={{ color: GOLD }}
-                          >
-                            {q.value}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-                    <p className="mt-2 text-aux text-[#9A9A9A]">{c.desde}</p>
-                  </div>
+                  {(() => {
+                    const confirmed = c.conquistas.filter((q) => !isPlaceholder(q.value));
+                    const status = c.conquistas.find(
+                      (q) => isPlaceholder(q.value) && isInProgress(q.label)
+                    )?.label;
+                    const period = c.desde && !isPlaceholder(c.desde) ? c.desde : "";
+
+                    if (!confirmed.length && !status && !period) return null;
+
+                    return (
+                      <div className="mt-3 pt-3 border-t border-[#EAEAEA]">
+                        {status && (
+                          <p className="text-aux text-[#6B6B6B] leading-snug">{status}</p>
+                        )}
+                        {confirmed.length > 0 && (
+                          <ul className={status ? "mt-2 space-y-1.5" : "space-y-1.5"}>
+                            {confirmed.map((q) => (
+                              <li
+                                key={q.label}
+                                className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1"
+                              >
+                                <span className="text-aux text-[#6B6B6B] leading-tight">
+                                  {q.label}
+                                </span>
+                                <span
+                                  className="text-xl sm:text-2xl font-extrabold leading-none whitespace-nowrap"
+                                  style={{ color: GOLD }}
+                                >
+                                  {q.value}
+                                </span>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                        {period && (
+                          <p className="mt-2 text-aux text-[#9A9A9A]">{period}</p>
+                        )}
+                      </div>
+                    );
+                  })()}
 
                   {c.url && (
                     <a

@@ -68,7 +68,7 @@ const TestimonialCard = ({ t }: { t: Testimonial }) => (
       </div>
     </div>
     {/* Quote below */}
-    <p className="text-lead text-foreground/90">
+    <p className="text-lead text-foreground leading-relaxed">
       “{t.quote}”
     </p>
   </div>
@@ -89,7 +89,12 @@ const TestimonialsCarousel = ({
 }: TestimonialsCarouselProps = {}) => {
   const loop = [...items, ...items];
   const autoplay = useRef(
-    Autoplay({ delay: 10000, stopOnInteraction: false, stopOnMouseEnter: true })
+    Autoplay({
+      delay: 15000,
+      stopOnInteraction: true,
+      stopOnMouseEnter: true,
+      stopOnFocusIn: true,
+    })
   );
 
   return (
@@ -117,6 +122,9 @@ const TestimonialsCarousel = ({
       {/* Desktop: marquee */}
       <div
         className="relative group hidden md:block"
+        tabIndex={0}
+        role="region"
+        aria-label="Depoimentos de clientes"
         style={{
           maskImage:
             "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
@@ -124,14 +132,17 @@ const TestimonialsCarousel = ({
             "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
         }}
       >
-        <div className="flex w-max animate-marquee group-hover:[animation-play-state:paused]">
+        <div
+          className="flex w-max animate-marquee group-hover:[animation-play-state:paused] group-focus-within:[animation-play-state:paused] motion-reduce:animate-none"
+          style={{ animationDuration: "120s" }}
+        >
           {loop.map((t, i) => (
             <TestimonialCard key={i} t={t} />
           ))}
         </div>
       </div>
 
-      {/* Mobile: one-at-a-time carousel with arrows + 10s autoplay */}
+      {/* Mobile: one-at-a-time carousel with arrows + 15s autoplay */}
       <div className="md:hidden px-6">
         <Carousel
           opts={{ loop: true, align: "center" }}
