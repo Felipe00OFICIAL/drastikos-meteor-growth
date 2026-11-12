@@ -21,6 +21,7 @@ const TestimonialsCarousel = lazy(() => import("@/components/TestimonialsCarouse
 const BlogAdvogadosSection = lazy(() => import("@/components/BlogAdvogadosSection"));
 const FAQSection = lazy(() => import("@/components/FAQSection"));
 const FinalCTASection = lazy(() => import("@/components/FinalCTASection"));
+const LeadQualificationForm = lazy(() => import("@/components/LeadQualificationForm"));
 
 const SectionFallback = () => <div className="min-h-[200px]" aria-hidden="true" />;
 
@@ -46,6 +47,8 @@ const Index = () => {
             ctaMessage="Olá! Quero solicitar um diagnóstico estratégico para o meu escritório."
             helperText="Uma conversa inicial para entender seu escritório, seus objetivos e suas oportunidades de melhoria."
             ctaTrackingLabel="hero_cta_home"
+            secondaryLabel="Conhecer nossos projetos"
+            secondaryAnchor="cases"
           />
 
           <Suspense fallback={<SectionFallback />}>
@@ -103,6 +106,7 @@ const Index = () => {
             {/* 09 — Conversão final */}
             <div id="contato" className="scroll-mt-24">
               <FinalCTASection />
+              <LeadQualificationForm />
             </div>
           </Suspense>
         </main>

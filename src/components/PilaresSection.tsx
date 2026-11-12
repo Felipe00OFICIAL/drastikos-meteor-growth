@@ -1,4 +1,5 @@
 import { ArrowRight, Check } from "lucide-react";
+import SectionCTA from "@/components/SectionCTA";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
 
@@ -133,6 +134,13 @@ const PilaresSection = () => {
             />
           </button>
         </div>
+
+        <SectionCTA
+          label="Solicitar diagnóstico estratégico"
+          message="Olá! Quero solicitar um diagnóstico estratégico para o meu escritório."
+          trackLabel="cta_solucoes"
+          anchor="formulario"
+        />
       </div>
     </section>
   );
