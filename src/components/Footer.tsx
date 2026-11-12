@@ -63,7 +63,7 @@ const Footer = () => {
         <div className="container-premium max-w-container pt-6 pb-24 sm:pb-6">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-aux text-white/75 dark:text-black/80 pr-28 sm:pr-28">
             <p>© 2024 Drastikos - CNPJ: 62.322.124/0001-40. Todos os direitos reservados.</p>
-            <div className="flex flex-wrap justify-center gap-6 text-body">
+            <div className="flex flex-col sm:flex-row items-center sm:items-baseline gap-1 sm:gap-6 text-body">
               <Link to="/privacidade" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Política de Privacidade</Link>
               <a href="#">Termos de Uso</a>
             </div>
