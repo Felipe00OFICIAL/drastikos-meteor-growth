@@ -45,7 +45,10 @@ const Index = () => {
           <Suspense fallback={<SectionFallback />}>
             <MarcasImpactadasSection />
             <JourneyTimeline variant="institutional" />
-            <TestimonialsCarousel />
+            <TestimonialsCarousel
+              testimonials={advogadosTestimonials}
+              heading={<span>Depoimento dos nossos clientes</span>}
+            />
             <SegmentosAtuamosDark />
             <BlogContentSection />
             <ComparisonSection />
