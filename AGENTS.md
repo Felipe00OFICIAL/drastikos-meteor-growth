@@ -3,7 +3,7 @@
 ## Architecture
 
 - Lead submissions are stored in `public.lead_submissions` with RLS enabled, an anonymous **insert-only** policy and no read/update/delete policy, plus a `SECURITY DEFINER` trigger enforcing a 60-second per-e-mail cooldown. Why: the browser submits directly and the app has no server route, so writes must be allowed while reads are never exposed to visitors.
-- All analytics calls go through the helpers in `src/lib/tracking.ts`; GA4, Google Ads and Meta Pixel are each installed exactly once in `index.html`. Why: duplicate tags double-count page views and conversions.
+- Analytics event calls go through the helpers in `src/lib/tracking.ts` (the only direct `gtag`/`fbq` calls are the route page views in `src/components/PageTracker.tsx`); GA4, Google Ads and Meta Pixel are each installed exactly once in `index.html`. Why: duplicate tags double-count page views and conversions.
 - Never put names, e-mails, phone numbers or form answers into analytics event parameters. Why: personal data in GA4/Meta payloads breaks LGPD commitments made in the privacy policy.
 - Use the Tailwind font-size token `text-card-title`, never `text-card`. Why: `text-card` already exists as the shadcn `card` color utility and silently renders white text on white cards.
 - The qualification form shows its success confirmation only after a database insert succeeds. Why: a confirmation without a stored lead loses the contact silently.
