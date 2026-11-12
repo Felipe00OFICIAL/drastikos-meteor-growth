@@ -29,8 +29,8 @@ export const Hexagon = ({
   <span
     className={
       (size === "lg"
-        ? "w-11 h-11 sm:w-14 sm:h-14 lg:w-16 lg:h-16 "
-        : "w-9 h-9 sm:w-11 sm:h-11 lg:w-12 lg:h-12 ") +
+        ? "w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 "
+        : "w-11 h-11 sm:w-12 sm:h-12 lg:w-14 lg:h-14 ") +
       "inline-flex items-center justify-center transition-colors duration-300"
     }
     style={{
@@ -42,8 +42,8 @@ export const Hexagon = ({
     <Icon
       className={
         size === "lg"
-          ? "w-5 h-5 sm:w-6 sm:h-6 lg:w-7 lg:h-7"
-          : "w-4 h-4 sm:w-5 sm:h-5"
+          ? "w-6 h-6 sm:w-7 sm:h-7 lg:w-8 lg:h-8"
+          : "w-5 h-5 sm:w-6 sm:h-6"
       }
       strokeWidth={1.4}
       style={{ color: active ? "#000000" : GOLD }}
@@ -79,7 +79,7 @@ const SegmentosAtuamos = ({
   const Icon = item.icon;
 
   return (
-    <section className="relative bg-black text-white py-10 sm:py-24 overflow-hidden">
+    <section className="relative bg-black text-white section-pad overflow-hidden">
       {/* Right light half with diagonal wedge (desktop) */}
       <div
         aria-hidden
@@ -96,10 +96,10 @@ const SegmentosAtuamos = ({
         }}
       />
 
-      <div className="relative container mx-auto px-4 sm:px-6">
-        <div className="grid lg:grid-cols-2 gap-6 sm:gap-10 lg:gap-14 items-center">
+      <div className="relative container-premium max-w-container">
+        <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-16 items-center">
           {/* Image (first on mobile) */}
-          <div className="order-1 lg:order-2 relative">
+          <div className="order-1 lg:order-2 relative min-w-0">
             <div
               className="absolute -inset-2 sm:-inset-3 hidden sm:block pointer-events-none rounded-none"
               style={{ border: `1px solid rgba(201,164,92,0.35)` }}
@@ -109,55 +109,55 @@ const SegmentosAtuamos = ({
               key={item.id}
               src={item.image}
               alt={item.alt}
-              className="w-full h-[180px] sm:h-[340px] lg:h-[400px] object-cover rounded-none"
+              className="w-full h-[240px] sm:h-[400px] lg:h-[480px] object-cover rounded-none"
             />
           </div>
 
           {/* Text */}
-          <div className="order-2 lg:order-1 lg:pr-10">
+          <div className="order-2 lg:order-1 min-w-0 lg:pr-10">
             <span
-              className="block text-[9px] sm:text-xs font-semibold uppercase tracking-[0.3em]"
+              className="block eyebrow-premium font-semibold"
               style={{ color: GOLD }}
             >
               {eyebrow}
             </span>
-            <h2 className="mt-3 sm:mt-4 text-2xl sm:text-5xl font-bold leading-[1.1] text-white">
+            <h2 className="mt-3 sm:mt-4 text-h2 font-bold text-white [text-wrap:balance]">
               {title}
             </h2>
-            <p className="mt-3 sm:mt-4 text-xs sm:text-base text-white/60 leading-relaxed max-w-lg">
+            <p className="mt-3 sm:mt-4 text-lead text-white/60 max-w-lg">
               {description}
             </p>
 
             <div className="mt-6 sm:mt-10 flex items-center gap-3 sm:gap-4">
               <Hexagon Icon={Icon} size="lg" />
               <span
-                className="text-[9px] sm:text-xs font-semibold uppercase tracking-[0.25em]"
+                className="text-aux font-semibold uppercase tracking-[0.25em]"
                 style={{ color: GOLD }}
               >
                 {item.label}
               </span>
             </div>
 
-            <h3 className="mt-4 sm:mt-6 text-lg sm:text-3xl font-bold leading-snug text-white">
+            <h3 className="mt-4 sm:mt-6 text-card-title font-bold text-white [text-wrap:balance]">
               {item.headline}
             </h3>
 
-            <div className="mt-4 sm:mt-6 w-16 h-px" style={{ background: GOLD }} />
+            <div className="mt-4 sm:mt-6 w-24 h-px" style={{ background: GOLD }} />
 
-            <p className="mt-4 sm:mt-6 text-xs sm:text-base text-white/65 leading-relaxed max-w-lg">
+            <p className="mt-4 sm:mt-6 text-body text-white/65 max-w-lg">
               {item.subtitle}
             </p>
 
             <button
               type="button"
               onClick={() => openWhatsApp(item.ctaMsg, `cta_segmento_${item.id}`)}
-              className="group mt-6 sm:mt-8 inline-flex items-center gap-3 pb-2 text-[10px] sm:text-xs font-semibold uppercase tracking-[0.22em]"
+              className="group mt-6 sm:mt-8 inline-flex max-w-full items-center gap-3 pb-2 text-btn font-bold uppercase tracking-[0.22em]"
               style={{ color: GOLD, borderBottom: `1px solid ${GOLD}` }}
             >
               Entender esta solução
               <ArrowRight
-                size={14}
-                className="sm:w-4 sm:h-4 transition-transform duration-300 group-hover:translate-x-1"
+                size={18}
+                className="w-5 h-5 shrink-0 transition-transform duration-300 group-hover:translate-x-1"
               />
             </button>
 
@@ -177,7 +177,7 @@ const SegmentosAtuamos = ({
                       key={s.id}
                       type="button"
                       onClick={() => setActive(i)}
-                      className="shrink-0 md:shrink flex flex-col items-center gap-1.5 sm:gap-2 min-w-[64px] sm:min-w-[76px] md:min-w-0 focus:outline-none"
+                      className="shrink-0 md:shrink flex flex-col items-center gap-1.5 sm:gap-2 min-w-[80px] sm:min-w-[96px] md:min-w-0 focus:outline-none"
                       aria-label={s.label}
                     >
                       <span className="bg-black px-1">
@@ -189,7 +189,7 @@ const SegmentosAtuamos = ({
                       />
                       <span
                         className={
-                          "text-[9px] sm:text-[10px] text-center leading-tight transition-colors " +
+                          "text-aux text-center leading-tight [overflow-wrap:anywhere] transition-colors " +
                           (isActive ? "font-semibold text-white" : "text-white/50")
                         }
                       >

@@ -50,11 +50,11 @@ const SocialProofSection = ({ className }: { className?: string }) => {
     );
 
   return (
-    <section className={`relative py-3 sm:py-7 overflow-hidden ${className || ""}`}>
-      <div className="container mx-auto px-4 sm:px-6 relative z-10">
+    <section className={`relative section-pad overflow-hidden ${className || ""}`}>
+      <div className="container-premium max-w-container relative z-10">
         <div ref={heading.ref} className={slideClass(heading.isVisible)}>
           <div className="text-center mb-5 sm:mb-8">
-            <h2 className="text-[clamp(0.95rem,4.8vw,1.5rem)] sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 font-display flex flex-nowrap items-baseline justify-center gap-x-1.5 sm:gap-x-3 whitespace-nowrap">
+            <h2 className="text-h2 font-bold text-foreground mb-4 font-display flex flex-col sm:flex-row items-center sm:items-baseline justify-center gap-x-1.5 sm:gap-x-3 sm:whitespace-nowrap">
               <span>Números</span>
               <span className="text-gold-stripe">Impactantes</span>
             </h2>
@@ -66,13 +66,13 @@ const SocialProofSection = ({ className }: { className?: string }) => {
           className={slideClass(statsAnim.isVisible)}
           style={{ transitionDelay: "150ms" }}
         >
-          <div className="grid grid-cols-3 gap-2 sm:gap-8 lg:gap-16 max-w-4xl xl:max-w-5xl 2xl:max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 lg:gap-16 max-w-container-narrow mx-auto">
             {stats.map((stat, index) => (
               <div key={index} className="text-center">
-                <div className="text-2xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-1 sm:mb-2 font-display tracking-tight">
+                <div className="text-stat font-extrabold text-foreground mb-1 sm:mb-2 font-display tracking-tight">
                   <CountUp end={stat.value} prefix={stat.prefix} suffix={stat.suffix} />
                 </div>
-                <p className="text-gold-stripe font-semibold text-[0.6rem] sm:text-base tracking-wide uppercase leading-tight">{stat.label}</p>
+                <p className="text-gold-stripe font-semibold text-aux tracking-wide uppercase leading-tight">{stat.label}</p>
               </div>
             ))}
           </div>

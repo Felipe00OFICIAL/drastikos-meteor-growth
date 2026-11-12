@@ -42,6 +42,22 @@ export default {
 				'7xl': ['clamp(2.75rem, 1.9rem + 3.6vw, 5rem)', { lineHeight: '1.05' }],
 				'8xl': ['clamp(3rem, 2rem + 4.4vw, 5.5rem)', { lineHeight: '1.04' }],
 				'9xl': ['clamp(3.5rem, 2.2rem + 5.5vw, 7rem)', { lineHeight: '1' }],
+				// Etapa 3 — escala premium (fluida com clamp)
+				h1: ['clamp(2.5rem, 1.6rem + 3.8vw, 5.25rem)', { lineHeight: '1.03' }],
+				h2: ['clamp(2rem, 1.35rem + 2.6vw, 3.75rem)', { lineHeight: '1.06' }],
+				h3: ['clamp(1.5625rem, 1.1rem + 1.5vw, 2.25rem)', { lineHeight: '1.12' }],
+				'card-title': ['clamp(1.375rem, 1rem + 1.1vw, 1.875rem)', { lineHeight: '1.18' }],
+				lead: ['clamp(1.0625rem, 0.95rem + 0.6vw, 1.375rem)', { lineHeight: '1.55' }],
+				body: ['clamp(1rem, 0.9rem + 0.45vw, 1.1875rem)', { lineHeight: '1.65' }],
+				stat: ['clamp(2.75rem, 1.7rem + 3.4vw, 5rem)', { lineHeight: '0.95' }],
+				btn: ['clamp(1rem, 0.92rem + 0.3vw, 1.125rem)', { lineHeight: '1.2' }],
+				aux: ['clamp(0.875rem, 0.82rem + 0.2vw, 1rem)', { lineHeight: '1.5' }],
+				eyebrow: ['clamp(0.75rem, 0.7rem + 0.15vw, 0.875rem)', { lineHeight: '1.4' }],
+			},
+			maxWidth: {
+				container: '1440px',
+				'container-narrow': '1180px',
+				'container-text': '840px',
 			},
 			colors: {
 				border: 'hsl(var(--border))',

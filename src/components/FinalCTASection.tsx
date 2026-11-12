@@ -10,12 +10,12 @@ const FinalCTASection = () => {
   const anim = useScrollAnimation(0.2);
 
   return (
-    <section className="relative bg-background py-16 sm:py-24 px-4 sm:px-6">
-      <div className="container mx-auto max-w-4xl">
+    <section className="relative bg-background section-pad">
+      <div className="container-premium max-w-container-narrow">
         <div
           ref={anim.ref}
           className={cn(
-            "relative overflow-hidden rounded-3xl border border-border bg-card px-6 py-12 sm:px-12 sm:py-16 text-center transition-all duration-700 ease-out",
+            "relative overflow-hidden rounded-3xl border border-border bg-card card-pad text-center transition-all duration-700 ease-out",
             anim.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           )}
         >
@@ -28,14 +28,14 @@ const FinalCTASection = () => {
             }}
           />
 
-          <p className="relative text-accent uppercase tracking-[0.25em] text-xs sm:text-sm font-semibold mb-5">
+          <p className="relative eyebrow-premium text-accent mb-5">
             Próxima etapa
           </p>
-          <h2 className="relative text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight">
+          <h2 className="relative text-h2 font-bold text-foreground">
             Sua próxima etapa começa com uma{" "}
             <span className="text-gold-stripe">estratégia</span>.
           </h2>
-          <p className="relative mt-5 mx-auto max-w-2xl text-sm sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
+          <p className="relative mt-5 mx-auto max-w-2xl text-lead text-muted-foreground">
             Conte-nos sobre seu escritório, seus desafios e seus objetivos.
             Vamos entender como a Drastikos pode contribuir para o seu
             posicionamento digital.
@@ -51,8 +51,7 @@ const FinalCTASection = () => {
                 )
               }
               className={cn(
-                "group relative inline-flex items-center gap-2 rounded-full px-7 py-3.5",
-                "text-xs sm:text-sm font-semibold uppercase tracking-[0.12em] text-black",
+                "group relative btn-premium max-w-full",
                 "shadow-[0_10px_28px_-10px_rgba(200,155,60,0.75)]",
                 "transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_34px_-10px_rgba(200,155,60,0.9)]",
                 "focus:outline-none focus:ring-2 focus:ring-accent/60 focus:ring-offset-2 focus:ring-offset-card"
@@ -74,9 +73,9 @@ const FinalCTASection = () => {
               href="https://wa.me/5511965439284"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              className="inline-flex items-center gap-2 text-body text-muted-foreground transition-colors hover:text-foreground"
             >
-              <Phone size={14} className="text-accent" />
+              <Phone size={18} className="text-accent" />
               +55 (11) 9 6543-9284
             </a>
           </div>

@@ -77,7 +77,7 @@ const Header = () => {
 
   return (
     <header className="w-full fixed top-0 z-50 bg-background border-b border-border">
-      <div className="container mx-auto sm:px-6 items-center justify-between px-[20px] flex flex-row py-[6px]">
+      <div className="container-premium items-center justify-between flex flex-row py-[6px]">
         <Link to="/" className="flex items-center" onClick={handleLogoClick}>
           <img
             src={isDark ? logoWhite : logoBlack}
@@ -95,7 +95,7 @@ const Header = () => {
         <nav className="hidden lg:flex items-center gap-4 xl:gap-7">
           <Link
             to="/"
-            className="text-foreground/70 hover:text-[#E8A23C] text-sm font-medium"
+            className="text-foreground/70 hover:text-[#E8A23C] text-body font-semibold"
             onClick={handleInicioClick}
           >
             Início
@@ -104,7 +104,7 @@ const Header = () => {
             <a
               key={section.id}
               href={`#${section.id}`}
-              className="text-foreground/70 hover:text-[#E8A23C] text-sm font-medium"
+              className="text-foreground/70 hover:text-[#E8A23C] text-body font-semibold"
               onClick={(e) => handleSectionClick(e, section.id)}
             >
               {section.label}
@@ -112,13 +112,13 @@ const Header = () => {
           ))}
           <Link
             to="/sobre"
-            className="text-foreground/70 hover:text-[#E8A23C] text-sm font-medium"
+            className="text-foreground/70 hover:text-[#E8A23C] text-body font-semibold"
           >
             Sobre Nós
           </Link>
           <Link
             to="/privacidade"
-            className="hidden xl:inline text-foreground/70 hover:text-[#E8A23C] text-sm font-medium"
+            className="hidden xl:inline text-foreground/70 hover:text-[#E8A23C] text-body font-semibold"
           >
             Privacidade
           </Link>
@@ -133,7 +133,7 @@ const Header = () => {
             {isDark ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
           </button>
 
-          <Button className="bg-gold-stripe text-white border-0 font-semibold px-6" onClick={handleWhatsAppClick}>
+          <Button className="bg-gold-stripe text-white border-0 font-bold px-8" onClick={handleWhatsAppClick}>
             Solicitar diagnóstico
           </Button>
         </div>
@@ -160,7 +160,7 @@ const Header = () => {
                     <a
                       key={section.id}
                       href={`#${section.id}`}
-                      className="text-foreground/80 hover:text-[#E8A23C] text-xl font-medium py-4 px-4 rounded-lg"
+                      className="text-foreground/80 hover:text-[#E8A23C] text-xl font-semibold py-4 px-4 rounded-lg"
                       onClick={(e) => handleSectionClick(e, section.id)}
                     >
                       {section.label}
@@ -170,7 +170,7 @@ const Header = () => {
                     <Link
                       key={link.to}
                       to={link.to}
-                      className="text-foreground/80 hover:text-[#E8A23C] text-xl font-medium py-4 px-4 rounded-lg"
+                      className="text-foreground/80 hover:text-[#E8A23C] text-xl font-semibold py-4 px-4 rounded-lg"
                       onClick={(e) => {
                         if (link.label === "Início" && !isHome) {
                           e.preventDefault();
@@ -186,7 +186,7 @@ const Header = () => {
                   ))}
                 </nav>
                 <div className="mt-auto">
-                  <Button className="w-full bg-gold-stripe text-white border-0 py-6 text-lg font-semibold" onClick={() => { handleWhatsAppClick(); closeMenu(); }}>
+                  <Button className="w-full bg-gold-stripe text-white border-0 font-bold" onClick={() => { handleWhatsAppClick(); closeMenu(); }}>
                     Solicitar diagnóstico
                   </Button>
                 </div>

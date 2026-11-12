@@ -22,18 +22,18 @@ const WhatsAppButton = () => {
             window.gtag_report_conversion("tel:+5511965439284");
           }
         }}
-        className="bg-blue-600 text-white rounded-full p-4 shadow-lg hover:bg-blue-700 transition-colors flex items-center justify-center mb-3"
+        className="bg-blue-600 text-white rounded-full w-14 h-14 flex items-center justify-center shadow-lg hover:bg-blue-700 transition-colors mb-3"
         aria-label="Ligar agora"
       >
-        <Phone className="w-6 h-6" />
+        <Phone className="w-7 h-7" />
       </a>
 
       <button
         onClick={handleClick}
-        className="bg-green-500 text-white rounded-full p-4 shadow-lg hover:bg-green-600 transition-colors"
+        className="bg-green-500 text-white rounded-full w-14 h-14 flex items-center justify-center shadow-lg hover:bg-green-600 transition-colors"
         aria-label="Entrar em contato via WhatsApp"
       >
-        <MessageCircle className="w-6 h-6" />
+        <MessageCircle className="w-7 h-7" />
       </button>
     </div>
   );

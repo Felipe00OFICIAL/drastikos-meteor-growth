@@ -32,14 +32,14 @@ const LogoItem = ({ logo }: { logo: Logo }) => {
   const logoUrl = `https://img.logo.dev/${logo.domain}?token=${encodeURIComponent(publishableKey)}&size=160&format=png`;
 
   return (
-    <div className="flex h-14 w-32 shrink-0 items-center justify-center sm:h-16 sm:w-40">
+    <div className="flex h-20 w-44 shrink-0 items-center justify-center sm:h-24 sm:w-52">
       <img
         src={logoUrl}
         alt={`Logo ${logo.name}`}
         loading="lazy"
         width="160"
         height="64"
-        className="h-10 w-full object-contain sm:h-12"
+        className="h-14 w-full object-contain sm:h-16"
       />
     </div>
   );
@@ -50,11 +50,11 @@ const CTASection = ({ className }: CTASectionProps) => {
   return (
     <section
       className={
-        className || "py-10 sm:py-14 bg-white border-y border-neutral-200"
+        className || "section-pad bg-white border-y border-neutral-200"
       }
     >
       <div className="w-full">
-        <p className="text-center text-accent text-xs sm:text-sm font-semibold uppercase tracking-[0.3em] mb-8">
+        <p className="text-center eyebrow-premium text-accent font-semibold mb-10">
           Tecnologias e ferramentas utilizadas
         </p>
 
@@ -71,7 +71,7 @@ const CTASection = ({ className }: CTASectionProps) => {
             {loop.map((logo, i) => (
               <div
                 key={`${logo.name}-${i}`}
-                className="flex items-center justify-center px-5 sm:px-8"
+                className="flex items-center justify-center px-6 sm:px-10"
               >
                 <LogoItem logo={logo} />
               </div>
