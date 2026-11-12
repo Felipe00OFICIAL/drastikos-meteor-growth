@@ -401,7 +401,7 @@ export const servicePages: ServicePage[] = [
     ],
     problemas: [
       "Cada canal comunica de um jeito: o escritório parece menor do que é.",
-      "Material produced sem padrão: cores, fontes e formatos diferentes.",
+      "Material produzido sem padrão: cores, fontes e formatos diferentes.",
       "A marca não representa a especialidade nem o público que se quer atrair.",
       "Reposicionamento sem continuidade: muda a marca, a estratégia não muda.",
     ],
