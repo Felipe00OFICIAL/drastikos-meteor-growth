@@ -89,7 +89,7 @@ const ProblemasSection = () => {
                   {p.n}
                 </span>
               </div>
-              <h3 className="text-card font-bold text-foreground">
+              <h3 className="text-card-title font-bold text-foreground">
                 {p.title}
               </h3>
               <p className="mt-3 text-body text-muted-foreground">

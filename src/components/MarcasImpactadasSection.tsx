@@ -427,7 +427,7 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
 
 
                 <div className="px-5 pt-4 pb-5 flex flex-col flex-1">
-                  <h3 className="text-card font-extrabold text-[#111111] leading-tight line-clamp-2 min-h-[2.2em]">
+                  <h3 className="text-card-title font-extrabold text-[#111111] leading-tight line-clamp-2 min-h-[2.2em]">
                     {c.nome}
                   </h3>
 

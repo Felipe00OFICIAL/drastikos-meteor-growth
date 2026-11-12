@@ -138,7 +138,7 @@ const SegmentosAtuamos = ({
               </span>
             </div>
 
-            <h3 className="mt-4 sm:mt-6 text-card font-bold text-white [text-wrap:balance]">
+            <h3 className="mt-4 sm:mt-6 text-card-title font-bold text-white [text-wrap:balance]">
               {item.headline}
             </h3>
 

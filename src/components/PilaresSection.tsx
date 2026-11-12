@@ -101,7 +101,7 @@ const PilaresSection = () => {
               <span className="text-3xl sm:text-4xl font-bold text-gold-stripe leading-none">
                 {p.n}
               </span>
-              <h3 className="mt-4 text-card font-bold text-foreground">
+              <h3 className="mt-4 text-card-title font-bold text-foreground">
                 {p.title}
               </h3>
               <p className="mt-3 text-body text-muted-foreground">

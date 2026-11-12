@@ -66,7 +66,7 @@ const About = () => {
                 { title: "Compromissos", text: "Resultados Mensuráveis, Transparência Total e Relacionamento Duradouro com Nossos Clientes" },
               ].map((item, index) => (
                 <div key={index} className="text-center card-pad rounded-2xl bg-background/80 border border-border">
-                  <h3 className="text-card font-bold text-gold-stripe mb-3">{item.title}</h3>
+                  <h3 className="text-card-title font-bold text-gold-stripe mb-3">{item.title}</h3>
                   <p className="text-body text-foreground">{item.text}</p>
                 </div>
               ))}
@@ -81,7 +81,7 @@ const About = () => {
                 { title: "Compromissos", text: "Resultados, transparência e relacionamento duradouro" },
               ].map((item, index) => (
                 <div key={index} className="text-center card-pad rounded-lg bg-background/80 border border-border">
-                  <h3 className="text-card font-bold text-gold-stripe mb-1">{item.title}</h3>
+                  <h3 className="text-card-title font-bold text-gold-stripe mb-1">{item.title}</h3>
                   <p className="text-body text-foreground">{item.text}</p>
                 </div>
               ))}

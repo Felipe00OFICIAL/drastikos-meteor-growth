@@ -58,7 +58,7 @@ const TestimonialCard = ({ t }: { t: Testimonial }) => (
         <User className="w-6 h-6" />
       </div>
       <div className="flex flex-col">
-        <span className="font-extrabold text-foreground text-card">{t.name}</span>
+        <span className="font-extrabold text-foreground text-card-title">{t.name}</span>
         <span className="text-muted-foreground text-aux">{t.area}</span>
         <div className="flex gap-0.5 mt-1">
           {Array.from({ length: 5 }).map((_, idx) => (

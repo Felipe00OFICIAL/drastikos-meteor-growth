@@ -126,7 +126,7 @@ const FundadoresSection = () => {
               </div>
 
               <h3
-                className="text-card font-bold leading-snug"
+                className="text-card-title font-bold leading-snug"
                 style={{ color: "#FFFFFF" }}
               >
                 {f.role}

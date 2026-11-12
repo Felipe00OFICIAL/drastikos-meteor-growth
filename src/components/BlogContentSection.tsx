@@ -287,7 +287,7 @@ const BlogContentSection = () => {
                   />
                 </div>
                 <div className="card-pad">
-                  <h3 className="font-heading text-card font-bold text-black mb-2">
+                  <h3 className="font-heading text-card-title font-bold text-black mb-2">
                     {p.title}
                   </h3>
                   <ul className="space-y-2 mb-1">

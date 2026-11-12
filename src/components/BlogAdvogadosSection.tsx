@@ -38,7 +38,7 @@ const BlogAdvogadosSection = () => {
               </div>
 
               <div className="flex min-w-0 flex-col flex-1 card-pad">
-                <h3 className="text-card font-bold text-foreground group-hover:text-[#C89B3C] transition-colors">
+                <h3 className="text-card-title font-bold text-foreground group-hover:text-[#C89B3C] transition-colors">
                   {post.title}
                 </h3>
                 <p className="mt-3 text-body text-foreground/70 flex-1">

@@ -80,7 +80,7 @@ const ComplianceSection = ({ niche }: ComplianceSectionProps) => {
           <span className="inline-flex items-center justify-center w-11 h-11 sm:w-12 sm:h-12 rounded-full border border-[#C6A86A]/60 bg-background/60 backdrop-blur">
             <NicheIcon className="w-5 h-5 sm:w-6 sm:h-6 text-[#C6A86A]" strokeWidth={2.2} />
           </span>
-          <h3 className="text-card font-bold text-foreground">
+          <h3 className="text-card-title font-bold text-foreground">
             {data.title}
           </h3>
         </div>
