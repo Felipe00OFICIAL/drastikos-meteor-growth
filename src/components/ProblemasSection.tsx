@@ -52,19 +52,19 @@ const ProblemasSection = () => {
     );
 
   return (
-    <section className="relative bg-background py-16 sm:py-24 px-4 sm:px-6">
-      <div className="container mx-auto max-w-6xl">
+    <section className="relative bg-background section-pad">
+      <div className="container-premium max-w-container">
         <div ref={heading.ref} className={cn("text-center mx-auto max-w-3xl", slide(heading.isVisible))}>
-          <p className="text-accent uppercase tracking-[0.25em] text-xs sm:text-sm font-semibold mb-4">
+          <p className="eyebrow-premium text-accent mb-4">
             O problema
           </p>
-          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight">
+          <h2 className="text-h2 font-bold text-foreground">
             Seu escritório construiu uma reputação.{" "}
             <span className="text-gold-stripe">
               Mas ela está sendo percebida no ambiente digital?
             </span>
           </h2>
-          <p className="mt-5 text-sm sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
+          <p className="mt-5 text-lead text-muted-foreground">
             Muitos escritórios possuem experiência e conhecimento relevantes,
             mas ainda dependem excessivamente de indicações para alcançar novos
             potenciais clientes.
@@ -81,18 +81,18 @@ const ProblemasSection = () => {
           {PROBLEMAS.map((p) => (
             <article
               key={p.n}
-              className="flex flex-col rounded-2xl border border-border bg-card p-6 sm:p-7 transition-colors duration-300 hover:border-accent/50"
+              className="flex flex-col rounded-2xl border border-border bg-card card-pad transition-colors duration-300 hover:border-accent/50"
             >
               <div className="flex items-center justify-between mb-5">
                 <Hexagon Icon={p.icon} />
-                <span className="text-xs font-bold tracking-[0.2em] text-muted-foreground/60">
+                <span className="text-aux font-bold tracking-[0.2em] text-muted-foreground/60">
                   {p.n}
                 </span>
               </div>
-              <h3 className="text-base sm:text-lg font-bold text-foreground leading-snug">
+              <h3 className="text-card font-bold text-foreground">
                 {p.title}
               </h3>
-              <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+              <p className="mt-3 text-body text-muted-foreground">
                 {p.text}
               </p>
             </article>

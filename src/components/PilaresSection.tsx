@@ -71,16 +71,16 @@ const PilaresSection = () => {
     );
 
   return (
-    <section className="relative bg-muted py-16 sm:py-24 px-4 sm:px-6">
-      <div className="container mx-auto max-w-6xl">
+    <section className="relative bg-muted section-pad">
+      <div className="container-premium max-w-container">
         <div ref={heading.ref} className={cn("text-center mx-auto max-w-3xl", slide(heading.isVisible))}>
-          <p className="text-accent uppercase tracking-[0.25em] text-xs sm:text-sm font-semibold mb-4">
+          <p className="eyebrow-premium text-accent mb-4">
             Como atuamos
           </p>
-          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight">
+          <h2 className="text-h2 font-bold text-foreground">
             Soluções <span className="text-gold-stripe">estratégicas</span>
           </h2>
-          <p className="mt-5 text-sm sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
+          <p className="mt-5 text-lead text-muted-foreground">
             Os serviços da Drastikos se organizam em três pilares, conforme o
             objetivo do escritório em cada momento.
           </p>
@@ -96,21 +96,21 @@ const PilaresSection = () => {
           {PILARES.map((p) => (
             <article
               key={p.n}
-              className="flex flex-col rounded-2xl border border-border bg-card p-6 sm:p-8 transition-colors duration-300 hover:border-accent/50"
+              className="flex flex-col rounded-2xl border border-border bg-card card-pad transition-colors duration-300 hover:border-accent/50"
             >
               <span className="text-3xl sm:text-4xl font-bold text-gold-stripe leading-none">
                 {p.n}
               </span>
-              <h3 className="mt-4 text-lg sm:text-xl font-bold text-foreground leading-snug">
+              <h3 className="mt-4 text-card font-bold text-foreground">
                 {p.title}
               </h3>
-              <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+              <p className="mt-3 text-body text-muted-foreground">
                 {p.description}
               </p>
               <ul className="mt-5 pt-5 border-t border-border space-y-2">
                 {p.items.map((item) => (
-                  <li key={item} className="flex items-start gap-2 text-sm text-foreground/90">
-                    <Check size={14} strokeWidth={3} className="mt-1 shrink-0 text-accent" />
+                  <li key={item} className="flex items-start gap-2 text-body text-foreground/90">
+                    <Check size={16} strokeWidth={3} className="mt-1.5 shrink-0 text-accent" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -123,11 +123,11 @@ const PilaresSection = () => {
           <button
             type="button"
             onClick={goToServicos}
-            className="group inline-flex items-center gap-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.18em] text-accent transition-colors hover:text-foreground"
+            className="group inline-flex items-center gap-2 text-btn font-semibold uppercase tracking-[0.18em] text-accent transition-colors hover:text-foreground"
           >
             Ver os serviços em detalhe
             <ArrowRight
-              size={14}
+              size={18}
               strokeWidth={2.5}
               className="transition-transform duration-300 group-hover:translate-x-1"
             />
