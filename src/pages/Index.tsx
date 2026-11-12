@@ -29,8 +29,8 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
       <SEO
-        title="Drastikos | Marketing Digital em São Paulo"
-        description="Agência de marketing digital em São Paulo: site, tráfego pago, social media e branding com time completo a partir de  ."
+        title="Agência de Marketing Jurídico para Advogados | Drastikos"
+        description="Marketing jurídico para escritórios de advocacia. Estratégias de posicionamento, Google Ads, SEO, sites profissionais e automação para fortalecer sua presença digital."
         path="/"
       />
       <div className="relative z-10">

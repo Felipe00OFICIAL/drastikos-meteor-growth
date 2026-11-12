@@ -59,7 +59,7 @@ const ROUTE_META: Record<
       "Automação de atendimento e processos para escritórios de advocacia: organização de contatos, respostas mais rápidas, CRM e indicadores de operação.",
   },
   "/advogados": {
-    title: "Marketing Digital para Advogados | Drastikos",
+    title: "Marketing Jurídico para Advogados | Drastikos",
     description:
       "Capte clientes qualificados para o seu escritório com tráfego pago, Google Meu Negócio e estratégias 100% dentro do Provimento 205/21 da OAB.",
   },

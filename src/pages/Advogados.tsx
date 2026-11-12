@@ -72,7 +72,7 @@ const Advogados = () => {
   return (
     <main className="min-h-screen bg-background">
       <SEO
-        title="Marketing Digital para Advogados | Drastikos"
+        title="Marketing Jurídico para Advogados | Drastikos"
         description="Capte clientes qualificados para o seu escritório com tráfego pago, Google Meu Negócio e estratégias 100% dentro do Provimento 205/21 da OAB."
         path="/advogados"
         jsonLd={{"@context": "https://schema.org", "@type": "Service", "name": "Marketing Jur\u00eddico para Advogados", "description": "Posicionamento de autoridade e capta\u00e7\u00e3o de clientes em conformidade com o Provimento 205 da OAB.", "provider": {"@type": "Organization", "name": "Drastikos", "url": "https://lp.drastikos.com.br"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "url": "https://lp.drastikos.com.br/advogados"}}
