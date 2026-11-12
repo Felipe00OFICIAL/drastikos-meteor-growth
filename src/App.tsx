@@ -6,6 +6,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Index from "./pages/Index";
 import WhatsAppButton from "./components/WhatsAppButton";
+import LeadFormModal from "./components/LeadFormModal";
 import ScrollToTop from "./components/ScrollToTop";
 import PageTracker from "./components/PageTracker";
 
@@ -66,6 +67,7 @@ const App = () =>
           </Routes>
         </Suspense>
         <WhatsAppButton />
+        <LeadFormModal />
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>;

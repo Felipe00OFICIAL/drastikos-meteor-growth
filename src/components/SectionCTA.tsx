@@ -1,3 +1,4 @@
+import { openLeadForm } from "@/lib/lead-form-modal";
 import { ArrowRight } from "lucide-react";
 import { openWhatsApp, trackCTAClick } from "@/lib/tracking";
 import { cn } from "@/lib/utils";
@@ -29,10 +30,7 @@ const SectionCTA = ({
 }: SectionCTAProps) => {
   const handleAnchor = () => {
     trackCTAClick(trackLabel || label);
-    document.getElementById(anchor as string)?.scrollIntoView({
-      behavior: "smooth",
-      block: "start",
-    });
+    openLeadForm();
   };
 
   if (anchor) {
