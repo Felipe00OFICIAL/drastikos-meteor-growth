@@ -205,13 +205,13 @@ const FAQSection = ({ niche = "default" }: Props) => {
   const faqs = buildFaqs(niche);
 
   return (
-    <section className="bg-background py-16 sm:py-24 px-4 sm:px-6">
-      <div className="max-w-4xl mx-auto">
+    <section className="bg-background section-pad">
+      <div className="container-premium max-w-container-narrow">
         <div className="text-center mb-10 sm:mb-14">
-          <p className="text-accent uppercase tracking-[0.2em] text-xs sm:text-sm font-semibold mb-3">
+          <p className="eyebrow-premium text-accent mb-3">
             FAQ
           </p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white">
+          <h2 className="text-h2 font-bold text-white">
             Perguntas Frequentes
           </h2>
         </div>
@@ -228,22 +228,22 @@ const FAQSection = ({ niche = "default" }: Props) => {
                   type="button"
                   onClick={() => setOpenIndex(isOpen ? null : i)}
                   aria-expanded={isOpen}
-                  className="w-full flex items-center justify-between gap-3 px-5 sm:px-7 py-5 sm:py-6 text-left"
+                  className="w-full flex items-center justify-between gap-3 card-pad text-left"
                 >
                   <h3
-                    className="text-[13px] sm:text-base md:text-lg font-semibold leading-snug"
+                    className="text-body font-bold leading-snug"
                     style={{ color: GOLD }}
                   >
                     {item.q}
                   </h3>
                   <ChevronDown
-                    className={`w-5 h-5 shrink-0 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
+                    className={`w-6 h-6 shrink-0 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
                     style={{ color: GOLD }}
                   />
                 </button>
                 {isOpen && (
                   <div className="px-5 sm:px-7 pb-5 sm:pb-6 animate-accordion-down">
-                    <p className="text-black bg-white/90 rounded-xl px-4 py-3 text-sm sm:text-base leading-relaxed whitespace-pre-line">
+                    <p className="text-black bg-white/90 rounded-xl px-4 py-3 text-body leading-relaxed whitespace-pre-line">
                       {item.a}
                     </p>
                   </div>
