@@ -22,6 +22,14 @@ const AdvogadosBlog = lazy(() => import("./pages/AdvogadosBlog"));
 const AdvogadosBlogPost = lazy(() => import("./pages/AdvogadosBlogPost"));
 const Privacidade = lazy(() => import("./pages/Privacidade"));
 
+// Páginas comerciais de serviço (Etapa 5)
+const MarketingJuridico = lazy(() => import("./pages/MarketingJuridico"));
+const GoogleAdsAdvogados = lazy(() => import("./pages/GoogleAdsAdvogados"));
+const SitesAdvogados = lazy(() => import("./pages/SitesAdvogados"));
+const SeoAdvogados = lazy(() => import("./pages/SeoAdvogados"));
+const BrandingJuridico = lazy(() => import("./pages/BrandingJuridico"));
+const AutomacaoJuridica = lazy(() => import("./pages/AutomacaoJuridica"));
+
 const queryClient = new QueryClient();
 
 const RouteFallback = () => (
