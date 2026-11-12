@@ -16,7 +16,7 @@ const Footer = () => {
   return (
     <footer className="bg-foreground text-white dark:bg-white dark:text-black">
       <div className="container-premium max-w-container py-8 sm:py-16">
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-10 lg:gap-12">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
           <div className="sm:col-span-2 lg:col-span-1">
             <Link to="/" onClick={handleLinkClick}>
               <div className="text-h3 font-extrabold text-white dark:text-black inline-block mb-4 font-display">
@@ -31,6 +31,21 @@ const Footer = () => {
                 </a>
               ))}
             </div>
+          </div>
+
+
+          <div>
+            <h3 className="eyebrow-premium text-white dark:text-black mb-6 font-display">
+              Serviços
+            </h3>
+            <ul className="space-y-3 text-body text-white/80 dark:text-black/80">
+              <li><Link to="/marketing-juridico" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Marketing jurídico</Link></li>
+              <li><Link to="/google-ads-para-advogados" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Google Ads para advogados</Link></li>
+              <li><Link to="/sites-para-advogados" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Sites para advogados</Link></li>
+              <li><Link to="/seo-para-advogados" onClick={handleLinkClick} className="hover:text-[#E8A23C]">SEO para advogados</Link></li>
+              <li><Link to="/branding-juridico" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Branding jurídico</Link></li>
+              <li><Link to="/automacao-juridica" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Automação jurídica</Link></li>
+            </ul>
           </div>
 
 
@@ -65,7 +80,6 @@ const Footer = () => {
             <p>© 2024 Drastikos - CNPJ: 62.322.124/0001-40. Todos os direitos reservados.</p>
             <div className="flex flex-col sm:flex-row items-center sm:items-baseline gap-1 sm:gap-6 text-body">
               <Link to="/privacidade" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Política de Privacidade</Link>
-              <a href="#">Termos de Uso</a>
             </div>
           </div>
         </div>
