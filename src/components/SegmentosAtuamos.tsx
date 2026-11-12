@@ -189,7 +189,7 @@ const SegmentosAtuamos = ({
                       key={s.id}
                       type="button"
                       onClick={() => setActive(i)}
-                      className="h-auto p-0 rounded-none hover:bg-transparent shrink-0 md:shrink flex flex-col items-center gap-1.5 sm:gap-2 min-w-[80px] sm:min-w-[96px] md:min-w-0"
+                      className="h-auto p-0 whitespace-normal rounded-none hover:bg-transparent shrink-0 md:shrink flex flex-col items-center gap-1.5 sm:gap-2 min-w-[80px] sm:min-w-[96px] md:min-w-0"
                       aria-label={s.label}
                       aria-pressed={isActive}
                     >

@@ -1,9 +1,9 @@
 # Etapa 5 — SEO avançado, GEO e autoridade digital
 
 ## Ajustes atuais — especialidades e formulário
-- [ ] Alternar especialidades e fotos automaticamente a cada 5 segundos.
-- [ ] Inserir orçamento como etapa 5, mantendo contato como etapa 6 e gravando a resposta.
-- [ ] Verificar alternância, navegação e envio real com orçamento.
+- [x] Alternar especialidades e fotos automaticamente a cada 5 segundos.
+- [x] Inserir orçamento como etapa 5, mantendo contato como etapa 6 e gravando a resposta.
+- [x] Verificar alternância, navegação e envio real com orçamento.
 
 ## Concluído
 - [x] Páginas comerciais de serviço criadas: /marketing-juridico, /google-ads-para-advogados, /sites-para-advogados, /seo-para-advogados, /branding-juridico, /automacao-juridica (conteúdo próprio, uma intenção por página, sem promessa de posição ou volume)
