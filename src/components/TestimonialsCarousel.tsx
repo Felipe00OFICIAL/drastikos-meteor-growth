@@ -51,24 +51,24 @@ const testimonials: Testimonial[] = [
 ];
 
 const TestimonialCard = ({ t }: { t: Testimonial }) => (
-  <div className="w-[300px] sm:w-[380px] shrink-0 bg-card border border-border rounded-xl px-5 py-5 flex flex-col gap-4 shadow-sm mx-3">
+  <div className="w-[320px] sm:w-[420px] shrink-0 bg-card border border-border rounded-xl card-pad flex flex-col gap-4 shadow-sm mx-3">
     {/* Header: avatar left, name/profession/stars right */}
     <div className="flex items-center gap-3">
-      <div className="w-10 h-10 shrink-0 rounded-full bg-gradient-to-br from-accent to-primary flex items-center justify-center text-white">
-        <User className="w-5 h-5" />
+      <div className="w-12 h-12 shrink-0 rounded-full bg-gradient-to-br from-accent to-primary flex items-center justify-center text-white">
+        <User className="w-6 h-6" />
       </div>
       <div className="flex flex-col">
-        <span className="font-semibold text-foreground text-sm">{t.name}</span>
-        <span className="text-muted-foreground text-xs">{t.area}</span>
+        <span className="font-extrabold text-foreground text-card">{t.name}</span>
+        <span className="text-muted-foreground text-aux">{t.area}</span>
         <div className="flex gap-0.5 mt-1">
           {Array.from({ length: 5 }).map((_, idx) => (
-            <Star key={idx} className="w-3 h-3 fill-yellow-400 text-yellow-400" />
+            <Star key={idx} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
           ))}
         </div>
       </div>
     </div>
     {/* Quote below */}
-    <p className="text-foreground/90 text-sm leading-relaxed">
+    <p className="text-lead text-foreground/90">
       “{t.quote}”
     </p>
   </div>
@@ -93,20 +93,20 @@ const TestimonialsCarousel = ({
   );
 
   return (
-    <section className="py-8 sm:py-12 relative overflow-hidden">
-      <div className="container mx-auto px-4 sm:px-6 mb-6">
+    <section className="section-pad relative overflow-hidden">
+      <div className="container-premium max-w-container mb-6">
         <div className="text-center">
           {eyebrow && (
-            <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-accent mb-2 sm:mb-3">
+            <span className="inline-block eyebrow-premium text-accent mb-2 sm:mb-3">
               {eyebrow}
             </span>
           )}
           {heading ? (
-            <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground font-display">
+            <h2 className="text-h2 font-bold text-foreground font-display">
               {heading}
             </h2>
           ) : (
-            <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground font-display flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-3">
+            <h2 className="text-h2 font-bold text-foreground font-display flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-3">
               <span>O que dizem nossos</span>
               <span className="text-gold-stripe">Clientes</span>
             </h2>
