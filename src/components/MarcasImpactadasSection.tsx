@@ -332,23 +332,23 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
 
   return (
     <section aria-labelledby="marcas-impactadas" className="w-full bg-white text-[#111111]">
-      <div className="w-full px-3 sm:px-4 lg:px-6 py-8 sm:py-10 lg:py-12">
-        <div className="max-w-[1280px] mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-8">
+      <div className="w-full container-premium section-pad">
+        <div className="max-w-container mx-auto">
+          <div className="text-center max-w-container-narrow mx-auto mb-6 sm:mb-8">
 
             <span
-              className="inline-block text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.22em]"
+              className="inline-block eyebrow-premium font-semibold"
               style={{ color: GOLD }}
             >
               Cases reais
             </span>
             <h2
               id="marcas-impactadas"
-              className="mt-2 text-xl sm:text-2xl lg:text-3xl font-bold leading-tight text-[#111111]"
+              className="mt-2 text-h2 font-bold text-[#111111]"
             >
               Resultados que ajudam a contar nossa trajetória
             </h2>
-            <div className="w-16 h-px mx-auto mt-3" style={{ backgroundColor: GOLD }} />
+            <div className="w-24 h-px mx-auto mt-4" style={{ backgroundColor: GOLD }} />
           </div>
 
           <div
@@ -365,7 +365,7 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
             {[...list, ...list].map((c, i) => (
               <article
                 key={`${c.n}-${i}`}
-                className="relative mx-1.5 sm:mx-2 w-[46vw] sm:w-[260px] shrink-0 flex flex-col overflow-hidden rounded-xl bg-white border border-[#EAEAEA] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_32px_-20px_rgba(0,0,0,0.28)] hover:border-[#C89B3C]/40"
+                className="relative mx-2 sm:mx-3 w-[78vw] sm:w-[340px] lg:w-[380px] shrink-0 flex flex-col overflow-hidden rounded-xl bg-white border border-[#EAEAEA] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_32px_-20px_rgba(0,0,0,0.28)] hover:border-[#C89B3C]/40"
               >
 
                 <span
@@ -374,11 +374,11 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                   aria-hidden
                 />
 
-                <div className="flex items-center justify-between px-3 pt-3">
-                  <span className="text-[8px] font-semibold uppercase tracking-[0.16em]" style={{ color: GOLD }}>
+                <div className="flex items-center justify-between px-5 pt-5">
+                  <span className="text-aux font-semibold uppercase tracking-[0.16em]" style={{ color: GOLD }}>
                     Case {c.n}
                   </span>
-                  <span className="text-[8px] font-semibold uppercase tracking-[0.16em] text-[#6B6B6B]">
+                  <span className="text-aux font-semibold uppercase tracking-[0.16em] text-[#6B6B6B]">
                     {c.segmento}
                   </span>
                 </div>
@@ -397,18 +397,18 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                     return (
                       <Wrapper
                         {...linkProps}
-                        className={`group relative mx-3 mt-2 flex items-center justify-center rounded-lg border border-[#F0F0F0] bg-[#FCFBF9] h-28 sm:h-32 overflow-hidden ${c.containerClass || ""}`}
+                        className={`group relative mx-5 mt-3 flex items-center justify-center rounded-lg border border-[#F0F0F0] bg-[#FCFBF9] h-40 sm:h-48 overflow-hidden ${c.containerClass || ""}`}
                       >
                         <img
                           src={c.logo}
                           alt={`Logo ${c.nome}`}
                           loading="lazy"
-                          className={`w-auto max-w-[92%] object-contain transition-transform duration-300 group-hover:scale-105 ${c.logoClass || "max-h-24 sm:max-h-28"}`}
+                          className={`w-auto max-w-[92%] object-contain transition-transform duration-300 group-hover:scale-105 ${c.logoClass || "max-h-36 sm:max-h-44"}`}
                         />
 
                         {c.url && (
-                          <span className="absolute top-1.5 right-1.5 inline-flex items-center justify-center w-5 h-5 rounded-full bg-white border border-[#EAEAEA] opacity-0 translate-y-0.5 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0">
-                            <ArrowUpRight className="w-2.5 h-2.5" style={{ color: GOLD }} />
+                          <span className="absolute top-2 right-2 inline-flex items-center justify-center w-7 h-7 rounded-full bg-white border border-[#EAEAEA] opacity-0 translate-y-0.5 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0">
+                            <ArrowUpRight className="w-4 h-4" style={{ color: GOLD }} />
                           </span>
                         )}
                       </Wrapper>
@@ -416,34 +416,34 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                   })()
                 ) : (
                   <div
-                    className="mx-3 mt-2 flex items-center justify-center rounded-lg border border-dashed border-[#EAEAEA] bg-[#FCFBF9] h-28 sm:h-32"
+                    className="mx-5 mt-3 flex items-center justify-center rounded-lg border border-dashed border-[#EAEAEA] bg-[#FCFBF9] h-40 sm:h-48"
                     aria-hidden
                   >
-                    <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.16em] text-[#B0B0B0]">
+                    <span className="text-aux uppercase tracking-[0.16em] text-[#B0B0B0]">
                       Atualizando...
                     </span>
                   </div>
                 )}
 
 
-                <div className="px-3 pt-3 pb-3 flex flex-col flex-1">
-                  <h3 className="text-xs sm:text-sm font-bold text-[#111111] leading-tight line-clamp-2 min-h-[2.2em]">
+                <div className="px-5 pt-4 pb-5 flex flex-col flex-1">
+                  <h3 className="text-card font-extrabold text-[#111111] leading-tight line-clamp-2 min-h-[2.2em]">
                     {c.nome}
                   </h3>
 
-                  <p className="mt-1.5 text-[9px] sm:text-[10px] text-[#6B6B6B] leading-snug line-clamp-1">
+                  <p className="mt-2 text-aux text-[#6B6B6B] leading-snug">
                     {c.escopo.join("  •  ")}
                   </p>
 
-                  <div className="mt-2 pt-2 border-t border-[#EAEAEA]">
-                    <ul className="space-y-1">
+                  <div className="mt-3 pt-3 border-t border-[#EAEAEA]">
+                    <ul className="space-y-1.5">
                       {c.conquistas.map((q) => (
-                        <li key={q.label} className="flex items-baseline justify-between gap-2">
-                          <span className="text-[8px] sm:text-[9px] text-[#6B6B6B] leading-tight line-clamp-1">
+                        <li key={q.label} className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1">
+                          <span className="text-aux text-[#6B6B6B] leading-tight">
                             {q.label}
                           </span>
                           <span
-                            className="text-xs sm:text-sm font-bold leading-none whitespace-nowrap"
+                            className="text-xl sm:text-2xl font-extrabold leading-none whitespace-nowrap"
                             style={{ color: GOLD }}
                           >
                             {q.value}
@@ -451,7 +451,7 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                         </li>
                       ))}
                     </ul>
-                    <p className="mt-1.5 text-[8px] text-[#9A9A9A]">{c.desde}</p>
+                    <p className="mt-2 text-aux text-[#9A9A9A]">{c.desde}</p>
                   </div>
 
                   {c.url && (
@@ -459,11 +459,11 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                       href={c.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-auto pt-2 inline-flex items-center gap-1 text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.12em] transition-transform duration-200 hover:translate-x-0.5"
+                      className="mt-auto pt-3 inline-flex items-center gap-1.5 text-aux font-bold uppercase tracking-[0.12em] transition-transform duration-200 hover:translate-x-0.5"
                       style={{ color: GOLD }}
                     >
                       Conhecer
-                      <ArrowUpRight className="w-3 h-3" />
+                      <ArrowUpRight className="w-4 h-4" />
                     </a>
                   )}
 
@@ -480,18 +480,18 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                 const Icon = STAT_ICONS[i % STAT_ICONS.length];
                 return (
 
-                <div key={label} className="flex flex-col items-center justify-center text-center gap-2 px-4 py-5">
+                <div key={label} className="flex flex-col items-center justify-center text-center gap-3 px-6 py-8">
                   <span
-                    className="inline-flex items-center justify-center w-10 h-10 rounded-full border"
+                    className="inline-flex items-center justify-center w-12 h-12 rounded-full border"
                     style={{ borderColor: "rgba(200,155,60,0.45)" }}
                   >
-                    <Icon className="w-4 h-4" style={{ color: GOLD }} strokeWidth={1.6} />
+                    <Icon className="w-5 h-5" style={{ color: GOLD }} strokeWidth={1.6} />
                   </span>
                   <div>
-                    <div className="text-sm sm:text-base font-bold text-[#111111] leading-none">
+                    <div className="text-3xl sm:text-5xl font-extrabold text-[#111111] leading-none">
                       {value}
                     </div>
-                    <div className="mt-1 text-[9px] sm:text-[10px] text-[#6B6B6B] leading-snug">
+                    <div className="mt-2 text-aux text-[#6B6B6B] leading-snug">
                       {label}
                     </div>
                   </div>
