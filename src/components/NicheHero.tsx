@@ -58,12 +58,12 @@ const NicheHero = ({
       {/* Mobile: badge fixo no canto superior esquerdo, sobre o vídeo */}
       {specialty && (
         <div className="lg:hidden absolute top-[68px] left-3 z-20">
-          <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/90 border border-[#C6A86A]/40 shadow-md backdrop-blur-sm">
-            <span className="text-[10px] uppercase tracking-[0.15em] text-white/80 font-medium">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/90 border border-[#C6A86A]/40 shadow-md backdrop-blur-sm">
+            <span className="text-xs uppercase tracking-[0.15em] text-white/80 font-medium">
               {eyebrowLabel}
             </span>
-            <span className="w-px h-2.5 bg-[#C6A86A]/60" aria-hidden />
-            <span className="text-xs font-bold text-[#C6A86A]">
+            <span className="w-px h-3 bg-[#C6A86A]/60" aria-hidden />
+            <span className="text-sm font-bold text-[#C6A86A]">
               {specialty}
             </span>
           </div>
