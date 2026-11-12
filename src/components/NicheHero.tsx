@@ -154,17 +154,17 @@ const NicheHero = ({
               </p>
             )}
 
-            <div className="grid grid-cols-3 gap-x-2 sm:gap-x-6 gap-y-3 pt-4 w-full max-w-xl lg:max-w-none mx-auto lg:mx-0">
+            <div className="grid grid-cols-3 gap-x-1 sm:gap-x-6 gap-y-3 pt-4 w-full max-w-xl lg:max-w-none mx-auto lg:mx-0">
               {stats.map((stat) => {
                 const Icon = stat.icon;
                 return (
-                  <div key={stat.label} className="flex items-center justify-center gap-2 sm:gap-3">
-                    <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-accent shrink-0" strokeWidth={2.5} />
-                    <div className="text-center leading-none">
-                      <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-black whitespace-nowrap">
+                  <div key={stat.label} className="flex items-center justify-center gap-1.5 sm:gap-3">
+                    <Icon className="w-4 h-4 sm:w-6 sm:h-6 text-accent shrink-0" strokeWidth={2.5} />
+                    <div className="text-center leading-none min-w-0">
+                      <div className="text-xl sm:text-3xl lg:text-4xl font-extrabold text-black whitespace-nowrap">
                         {stat.value}
                       </div>
-                      <div className="mt-1 text-aux text-muted-foreground whitespace-nowrap">
+                      <div className="mt-1 text-aux text-muted-foreground leading-tight whitespace-normal sm:whitespace-nowrap">
                         {stat.label}
                       </div>
                     </div>
