@@ -38,7 +38,7 @@ const founders = [
 
 const FundadoresSection = () => {
   return (
-    <section className="relative py-20 sm:py-28 overflow-hidden">
+    <section className="relative section-pad overflow-hidden">
       {/* geometric premium background */}
       <img
         src={toAbsoluteUrl(fundadoresBg.url)}
@@ -55,26 +55,26 @@ const FundadoresSection = () => {
         className="absolute inset-0 bg-black/20 pointer-events-none"
       />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6">
+      <div className="relative container-premium max-w-container">
         <div className="text-center mb-14 sm:mb-16">
-          <p className="text-[11px] sm:text-xs uppercase tracking-[0.3em] text-[#C6A86A] mb-4">
+          <p className="eyebrow-premium text-[#C6A86A] mb-4">
             Liderança
           </p>
-          <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight" style={{ color: "#FFFFFF" }}>
+          <h2 className="text-h2 font-extrabold tracking-tight" style={{ color: "#FFFFFF" }}>
             Fundadores
           </h2>
-          <p className="mt-4 text-sm sm:text-base max-w-2xl mx-auto" style={{ color: "#FFFFFF" }}>
+          <p className="mt-4 text-lead max-w-2xl mx-auto" style={{ color: "#FFFFFF" }}>
             O time que construiu a Drastikos — direção estratégica em cada área
             que sustenta a agência.
           </p>
-          <div className="mt-6 mx-auto h-px w-16 bg-gradient-to-r from-transparent via-[#C6A86A] to-transparent" />
+          <div className="mt-6 mx-auto h-px w-24 bg-gradient-to-r from-transparent via-[#C6A86A] to-transparent" />
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {founders.map((f, i) => (
             <div
               key={i}
-              className="group relative rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-1"
+              className="group relative rounded-2xl card-pad flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-1"
               style={{
                 background: "rgba(255,255,255,0.04)",
                 border: "1px solid rgba(255,255,255,0.08)",
@@ -100,7 +100,7 @@ const FundadoresSection = () => {
                   aria-hidden
                 />
                 <div
-                  className="relative h-28 w-28 rounded-full overflow-hidden"
+                  className="relative h-36 w-36 rounded-full overflow-hidden"
                   style={{ border: "1px solid rgba(198,168,106,0.35)" }}
                 >
                   <img
@@ -116,24 +116,24 @@ const FundadoresSection = () => {
               </div>
 
               <div
-                className="mb-4 inline-flex h-9 w-9 items-center justify-center rounded-full"
+                className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-full"
                 style={{
                   background: "rgba(198,168,106,0.1)",
                   border: "1px solid rgba(198,168,106,0.25)",
                 }}
               >
-                <f.Icon className="h-4 w-4 text-[#C6A86A]" strokeWidth={1.75} />
+                <f.Icon className="h-5 w-5 text-[#C6A86A]" strokeWidth={1.75} />
               </div>
 
               <h3
-                className="text-[1.05rem] sm:text-[1.15rem] font-semibold leading-snug"
+                className="text-card font-bold leading-snug"
                 style={{ color: "#FFFFFF" }}
               >
                 {f.role}
               </h3>
               <div className="mt-2 h-px w-8 bg-[#C6A86A]/40" />
               <p
-                className="mt-3 text-xs sm:text-sm leading-relaxed"
+                className="mt-3 text-body leading-relaxed"
                 style={{ color: "#FFFFFF" }}
               >
                 {f.area}
