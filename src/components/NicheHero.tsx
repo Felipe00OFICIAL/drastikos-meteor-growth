@@ -53,11 +53,11 @@ const NicheHero = ({
       {specialty && (
         <div className="lg:hidden absolute top-[68px] left-3 z-20">
           <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/90 border border-[#C6A86A]/40 shadow-md backdrop-blur-sm">
-            <span className="text-[8px] uppercase tracking-[0.15em] text-white/80 font-medium">
+            <span className="text-[10px] uppercase tracking-[0.15em] text-white/80 font-medium">
               Marketing especialista para
             </span>
             <span className="w-px h-2.5 bg-[#C6A86A]/60" aria-hidden />
-            <span className="text-[10px] font-bold text-[#C6A86A]">
+            <span className="text-xs font-bold text-[#C6A86A]">
               {specialty}
             </span>
           </div>
@@ -85,7 +85,7 @@ const NicheHero = ({
           </div>
 
           <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-4 lg:gap-7">
-            <h1 className="font-heading text-xl sm:text-2xl lg:text-4xl font-normal text-black leading-tight max-w-md text-center lg:text-left flex items-center flex-wrap justify-center lg:justify-start gap-x-2 gap-y-1">
+            <h1 className="font-heading text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-tight text-black leading-[1.05] max-w-2xl text-center lg:text-left flex items-center flex-wrap justify-center lg:justify-start gap-x-2 gap-y-1">
               <span>Estratégia</span>
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#C6A86A]" aria-hidden />
               <span>Inovação</span>
@@ -94,7 +94,7 @@ const NicheHero = ({
             </h1>
 
             {authorityText && (
-              <p className="text-[12px] sm:text-sm lg:text-base font-medium text-black/70 leading-snug max-w-md text-center lg:text-left -mt-2">
+              <p className="text-base lg:text-xl font-medium text-black/70 leading-relaxed max-w-xl text-center lg:text-left -mt-2">
                 {authorityText}
               </p>
             )}
@@ -114,7 +114,7 @@ const NicheHero = ({
               </div>
             )}
 
-            <h3 className="font-heading text-sm sm:text-base lg:text-xl font-normal text-black/80 leading-snug max-w-md text-center lg:text-left">
+            <h3 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold text-black leading-tight max-w-xl text-center lg:text-left">
               {phrase}
             </h3>
 
@@ -130,7 +130,7 @@ const NicheHero = ({
               >
                 <Button
                   size="lg"
-                  className="rounded-full bg-gold-stripe text-white hover:brightness-110 px-5 py-5 sm:px-6 sm:py-6 text-[13px] sm:text-base font-semibold group shadow-lg whitespace-nowrap"
+                  className="rounded-full bg-gold-stripe text-white hover:brightness-110 px-7 py-6 sm:px-10 sm:py-8 text-base sm:text-lg font-semibold group shadow-lg whitespace-nowrap"
                 >
                   {ctaLabel}
                   <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
@@ -145,10 +145,10 @@ const NicheHero = ({
                   <div key={stat.label} className="flex items-center justify-center gap-1 sm:gap-2">
                     <Icon className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-accent shrink-0" strokeWidth={2.5} />
                     <div className="text-center leading-none">
-                      <div className="text-[8px] sm:text-sm md:text-base font-bold text-black whitespace-nowrap">
+                      <div className="text-xs sm:text-base md:text-xl font-extrabold text-black whitespace-nowrap">
                         {stat.value}
                       </div>
-                      <div className="text-[7px] sm:text-[10px] md:text-xs text-muted-foreground whitespace-nowrap">
+                      <div className="text-[10px] sm:text-xs md:text-sm text-muted-foreground whitespace-nowrap">
                         {stat.label}
                       </div>
                     </div>

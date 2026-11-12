@@ -12,10 +12,10 @@ export default {
 	theme: {
 		container: {
 			center: true,
-			padding: '2rem',
+			padding: { DEFAULT: '1.25rem', sm: '1.5rem', lg: '2.5rem', xl: '3rem' },
 			screens: {
-				'2xl': '1536px',
-				'3xl': '1720px'
+				sm: '640px', md: '768px', lg: '1024px', xl: '1280px',
+				'2xl': '1440px'
 			}
 		},
 		extend: {
@@ -23,9 +23,25 @@ export default {
 				'3xl': '1700px'
 			},
 			fontFamily: {
-				sans: ['Patua One', 'Georgia', 'serif'],
-				display: ['Patua One', 'Georgia', 'serif'],
-				heading: ['Patua One', 'Georgia', 'serif'],
+				sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+				display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+				heading: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+				editorial: ['Instrument Serif', 'Georgia', 'serif'],
+			},
+			fontSize: {
+				xs: ['clamp(0.8125rem, 0.78rem + 0.15vw, 0.875rem)', { lineHeight: '1.5' }],
+				sm: ['clamp(0.9375rem, 0.9rem + 0.15vw, 1rem)', { lineHeight: '1.55' }],
+				base: ['clamp(1rem, 0.95rem + 0.25vw, 1.125rem)', { lineHeight: '1.6' }],
+				lg: ['clamp(1.0625rem, 1rem + 0.3vw, 1.25rem)', { lineHeight: '1.6' }],
+				xl: ['clamp(1.1875rem, 1.1rem + 0.4vw, 1.375rem)', { lineHeight: '1.45' }],
+				'2xl': ['clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem)', { lineHeight: '1.25' }],
+				'3xl': ['clamp(1.5625rem, 1.3rem + 1vw, 2.125rem)', { lineHeight: '1.15' }],
+				'4xl': ['clamp(1.875rem, 1.5rem + 1.5vw, 2.625rem)', { lineHeight: '1.1' }],
+				'5xl': ['clamp(2.125rem, 1.6rem + 2.2vw, 3.5rem)', { lineHeight: '1.08' }],
+				'6xl': ['clamp(2.375rem, 1.7rem + 3vw, 4.25rem)', { lineHeight: '1.06' }],
+				'7xl': ['clamp(2.75rem, 1.9rem + 3.6vw, 5rem)', { lineHeight: '1.05' }],
+				'8xl': ['clamp(3rem, 2rem + 4.4vw, 5.5rem)', { lineHeight: '1.04' }],
+				'9xl': ['clamp(3.5rem, 2.2rem + 5.5vw, 7rem)', { lineHeight: '1' }],
 			},
 			colors: {
 				border: 'hsl(var(--border))',
