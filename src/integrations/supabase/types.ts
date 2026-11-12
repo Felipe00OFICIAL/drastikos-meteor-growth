@@ -21,10 +21,13 @@ export type Database = {
           email: string
           escritorio: string | null
           estrutura: string
+          funcao: string | null
           id: string
+          instagram: string | null
           nome: string
           objetivo: string
           orcamento_atual: string | null
+          prazo: string | null
           situacao_atual: string
           source_page: string | null
           status_inicial: string
@@ -41,10 +44,13 @@ export type Database = {
           email: string
           escritorio?: string | null
           estrutura: string
+          funcao?: string | null
           id?: string
+          instagram?: string | null
           nome: string
           objetivo: string
           orcamento_atual?: string | null
+          prazo?: string | null
           situacao_atual: string
           source_page?: string | null
           status_inicial?: string
@@ -61,10 +67,13 @@ export type Database = {
           email?: string
           escritorio?: string | null
           estrutura?: string
+          funcao?: string | null
           id?: string
+          instagram?: string | null
           nome?: string
           objetivo?: string
           orcamento_atual?: string | null
+          prazo?: string | null
           situacao_atual?: string
           source_page?: string | null
           status_inicial?: string
