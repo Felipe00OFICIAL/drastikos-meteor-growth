@@ -21,6 +21,9 @@ interface NicheHeroProps {
   ctaMessage?: string;
   authorityText?: ReactNode;
   ctaTrackingLabel?: string;
+  eyebrowLabel?: string;
+  title?: ReactNode;
+  helperText?: string;
 }
 
 
@@ -31,6 +34,9 @@ const NicheHero = ({
   ctaMessage = "Olá! Quero transformar meu negócio com a Drastikos.",
   authorityText,
   ctaTrackingLabel,
+  eyebrowLabel = "Marketing especialista para",
+  title,
+  helperText,
 }: NicheHeroProps) => {
 
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -54,7 +60,7 @@ const NicheHero = ({
         <div className="lg:hidden absolute top-[68px] left-3 z-20">
           <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/90 border border-[#C6A86A]/40 shadow-md backdrop-blur-sm">
             <span className="text-[10px] uppercase tracking-[0.15em] text-white/80 font-medium">
-              Marketing especialista para
+              {eyebrowLabel}
             </span>
             <span className="w-px h-2.5 bg-[#C6A86A]/60" aria-hidden />
             <span className="text-xs font-bold text-[#C6A86A]">
@@ -86,11 +92,15 @@ const NicheHero = ({
 
           <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-4 lg:gap-7">
             <h1 className="font-heading text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-tight text-black leading-[1.05] max-w-2xl text-center lg:text-left flex items-center flex-wrap justify-center lg:justify-start gap-x-2 gap-y-1">
-              <span>Estratégia</span>
-              <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#C6A86A]" aria-hidden />
-              <span>Inovação</span>
-              <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#C6A86A]" aria-hidden />
-              <span>Resultado</span>
+              {title ?? (
+                <>
+                  <span>Estratégia</span>
+                  <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#C6A86A]" aria-hidden />
+                  <span>Inovação</span>
+                  <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#C6A86A]" aria-hidden />
+                  <span>Resultado</span>
+                </>
+              )}
             </h1>
 
             {authorityText && (
@@ -105,7 +115,7 @@ const NicheHero = ({
             {specialty && (
               <div className="hidden lg:inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-black border border-[#C6A86A]/40 shadow-md -mt-1">
                 <span className="text-xs uppercase tracking-[0.2em] text-white/80 font-medium">
-                  Marketing especialista para
+                  {eyebrowLabel}
                 </span>
                 <span className="w-px h-3 bg-[#C6A86A]/60" aria-hidden />
                 <span className="text-sm font-bold text-[#C6A86A]">
@@ -137,6 +147,12 @@ const NicheHero = ({
                 </Button>
               </a>
             </div>
+
+            {helperText && (
+              <p className="text-xs sm:text-sm leading-relaxed text-black/60 max-w-sm text-center lg:text-left -mt-1">
+                {helperText}
+              </p>
+            )}
 
             <div className="grid grid-cols-3 gap-x-1 sm:gap-x-4 gap-y-3 pt-2 w-full max-w-md lg:max-w-none mx-auto lg:mx-0">
               {stats.map((stat) => {
