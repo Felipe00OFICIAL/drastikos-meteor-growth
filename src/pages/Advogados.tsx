@@ -88,7 +88,7 @@ const Advogados = () => {
       <NicheHero
         specialty="Advogados"
         authorityText={<>Líderes na construção de autoridade e credibilidade para escritórios de alto padrão.</>}
-        phrase={<>Seu escritório no <span className="text-gold-stripe">topo do Google</span>. Todos os dias.</>}
+        phrase={<>Seu escritório no <span className="text-gold-stripe">topo do Google</span>. <span className="font-editorial font-normal">Todos os dias.</span></>}
         ctaMessage="Olá! Sou advogado(a) e quero atrair mais clientes com a Drastikos."
       />
 

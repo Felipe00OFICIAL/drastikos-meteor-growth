@@ -127,7 +127,7 @@ const Mei = () => {
   const orgRadius = "24px 4px 24px 4px";
 
   return (
-    <main ref={ref} className="min-h-screen" style={{ backgroundColor: C.cream, color: C.ink, fontFamily: "'Patua One', Georgia, serif" }}>
+    <main ref={ref} className="min-h-screen" style={{ backgroundColor: C.cream, color: C.ink, fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif" }}>
       <SEO
         title="Marketing e Automação para MEIs | Drastikos"
         description="Transforme seu MEI em uma marca forte, organizada e lucrativa. Tráfego, Instagram, Google e automação no WhatsApp para microempreendedores que querem crescer."
@@ -136,7 +136,7 @@ const Mei = () => {
       />
 
       <style>{`
-        .font-display{font-family:'Patua One', Georgia, serif;}
+        .font-display{font-family:'Plus Jakarta Sans', system-ui, sans-serif;}
         .img-soft{filter:saturate(0.95) contrast(1.03);}
         .img-soft-wrap{position:relative; overflow:hidden;}
         .img-soft-wrap::after{content:""; position:absolute; inset:0; background:${C.tealSoft}; transition:opacity .5s ease; pointer-events:none;}
