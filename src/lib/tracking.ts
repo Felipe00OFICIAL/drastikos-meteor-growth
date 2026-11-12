@@ -1,3 +1,4 @@
+import { openLeadForm } from "./lead-form-modal";
 // Tracking helper para Google Ads, GA4 e Meta Pixel
 declare global {
   interface Window {
@@ -70,24 +71,10 @@ export const getWhatsAppUrl = (message: string) => {
     : `https://wa.me/${WHATSAPP_PHONE}?text=${encoded}`;
 };
 
-export const openWhatsApp = async (message: string, label?: string) => {
-  trackWhatsAppClick(label);
-  const url = getWhatsAppUrl(message);
-
-  const isAdvogados =
-    typeof window !== 'undefined' &&
-    window.location.pathname.toLowerCase().startsWith('/advogados');
-
-  if (isAdvogados) {
-    await trackAdvogadosConversion();
-  }
-
-  // whatsapp:// precisa de navegação direta; wa.me pode abrir em nova aba
-  if (url.startsWith("whatsapp://")) {
-    window.location.href = url;
-  } else {
-    window.open(url, '_blank');
-  }
+export const openWhatsApp = (_message: string, label?: string) => {
+  // Todo CTA abre o pop-up do formulário de diagnóstico.
+  trackCTAClick(label || "cta");
+  openLeadForm();
 };
 
 /* ------------------------------------------------------------------ *

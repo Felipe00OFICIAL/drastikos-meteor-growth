@@ -1,3 +1,4 @@
+import { openLeadForm } from "@/lib/lead-form-modal";
 import { ArrowRight, Phone } from "lucide-react";
 import { trackCTAClick } from "@/lib/tracking";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
@@ -46,9 +47,7 @@ const FinalCTASection = () => {
               type="button"
               onClick={() => {
                 trackCTAClick("cta_final_form");
-                document
-                  .getElementById("formulario")
-                  ?.scrollIntoView({ behavior: "smooth", block: "start" });
+                openLeadForm();
               }}
               className={cn(
                 "group relative btn-premium max-w-full",
