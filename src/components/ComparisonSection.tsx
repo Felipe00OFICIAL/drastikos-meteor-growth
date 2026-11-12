@@ -83,28 +83,28 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
       className={`w-full bg-white ${className}`}
       style={{ color: INK }}
     >
-      <div className="w-full px-4 sm:px-6 lg:px-12 py-16 sm:py-20 lg:py-28">
-        <div className="max-w-[1280px] mx-auto grid lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.35fr)] gap-10 lg:gap-16 items-start">
+      <div className="w-full container-premium section-pad">
+        <div className="max-w-container mx-auto grid lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.35fr)] gap-10 lg:gap-16 items-start">
           {/* LEFT */}
           <div className="lg:pt-6">
             <span
-              className="inline-block text-[11px] sm:text-xs font-semibold uppercase tracking-[0.28em] mb-6"
+              className="inline-block eyebrow-premium font-semibold mb-6"
               style={{ color: GOLD }}
             >
               O que nos torna diferentes
             </span>
             <h2
               id="por-que-drastikos"
-              className="font-serif font-normal leading-[1.02] mb-6"
-              style={{ fontSize: "clamp(40px, 5.4vw, 72px)", color: INK }}
+              className="font-heading text-h2 font-extrabold mb-6"
+              style={{ color: INK }}
             >
               Estratégia.
               <br />
               <span style={{ color: GOLD }}>Segurança.</span>
             </h2>
             <p
-              className="mb-6 max-w-md"
-              style={{ color: MUTED, fontSize: "clamp(15px, 1.1vw, 17px)", lineHeight: 1.6 }}
+              className="mb-6 max-w-md text-lead"
+              style={{ color: MUTED }}
             >
               Processos documentados, dados protegidos e estratégias desenhadas para a realidade do seu escritório.
             </p>
@@ -119,7 +119,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                   >
                     <Check className="w-3 h-3 text-white" strokeWidth={3} />
                   </span>
-                  <span className="text-sm sm:text-[15px]" style={{ color: INK }}>
+                  <span className="text-body font-semibold" style={{ color: INK }}>
                     {d}
                   </span>
                 </li>
@@ -128,9 +128,9 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
           </div>
 
           {/* RIGHT — carousel */}
-          <div className="relative">
+          <div className="relative min-w-0">
             <div
-              className="relative rounded-2xl p-5 sm:p-8 lg:p-10"
+              className="relative min-w-0 rounded-2xl card-pad"
               style={{
                 background: `linear-gradient(180deg, ${SOFT} 0%, #FFFFFF 100%)`,
                 border: `1px solid ${LINE}`,
@@ -142,51 +142,51 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
                   return (
                     <article
                       key={r.criterio}
-                      className="bg-white rounded-xl overflow-hidden flex flex-col"
+                      className="bg-white min-w-0 rounded-xl overflow-hidden flex flex-col"
                       style={{
                         border: `1px solid ${LINE}`,
                         boxShadow: "0 1px 2px rgba(0,0,0,0.04)",
                       }}
                     >
-                      <div className="flex flex-col items-center text-center pt-6 sm:pt-8 pb-5 px-4">
-                        <Icon className="w-7 h-7 sm:w-8 sm:h-8 mb-3" strokeWidth={1.5} style={{ color: GOLD }} />
+                      <div className="flex flex-col items-center text-center card-pad">
+                        <Icon className="w-9 h-9 mb-3" strokeWidth={1.5} style={{ color: GOLD }} />
                         <h3
-                          className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em]"
+                          className="text-body font-bold uppercase tracking-[0.2em] break-words"
                           style={{ color: INK }}
                         >
                           {r.criterio}
                         </h3>
                       </div>
-                      <div className="grid grid-cols-2 border-t" style={{ borderColor: LINE }}>
-                        <div className="p-4 sm:p-5 flex flex-col items-center text-center gap-3 border-r" style={{ borderColor: LINE }}>
-                          <span className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.18em]" style={{ color: MUTED }}>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 border-t" style={{ borderColor: LINE }}>
+                        <div className="card-pad min-w-0 flex flex-col items-center text-center gap-3 border-b sm:border-b-0 sm:border-r" style={{ borderColor: LINE }}>
+                          <span className="text-aux font-semibold uppercase tracking-[0.18em]" style={{ color: MUTED }}>
                             Mercado
                             <br />
                             Tradicional
                           </span>
                           <span
-                            className="inline-flex items-center justify-center w-7 h-7 rounded-full"
+                            className="inline-flex items-center justify-center w-9 h-9 rounded-full"
                             style={{ backgroundColor: "#EDEDED" }}
                             aria-hidden
                           >
-                            <X className="w-3.5 h-3.5" strokeWidth={3} style={{ color: "#9A9A9A" }} />
+                            <X className="w-5 h-5" strokeWidth={3} style={{ color: "#9A9A9A" }} />
                           </span>
-                          <p className="text-[11px] sm:text-xs leading-snug" style={{ color: MUTED }}>
+                          <p className="text-body font-semibold leading-snug" style={{ color: MUTED }}>
                             {r.mercado}
                           </p>
                         </div>
-                        <div className="p-4 sm:p-5 flex flex-col items-center text-center gap-3">
-                          <span className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.18em]" style={{ color: GOLD }}>
+                        <div className="card-pad min-w-0 flex flex-col items-center text-center gap-3">
+                          <span className="text-aux font-semibold uppercase tracking-[0.18em]" style={{ color: GOLD }}>
                             Drastikos
                           </span>
                           <span
-                            className="inline-flex items-center justify-center w-7 h-7 rounded-full"
+                            className="inline-flex items-center justify-center w-9 h-9 rounded-full"
                             style={{ backgroundColor: GOLD }}
                             aria-hidden
                           >
-                            <Check className="w-3.5 h-3.5 text-white" strokeWidth={3} />
+                            <Check className="w-5 h-5 text-white" strokeWidth={3} />
                           </span>
-                          <p className="text-[11px] sm:text-xs leading-snug" style={{ color: INK }}>
+                          <p className="text-body font-semibold leading-snug" style={{ color: INK }}>
                             {r.drastikos}
                           </p>
                         </div>
