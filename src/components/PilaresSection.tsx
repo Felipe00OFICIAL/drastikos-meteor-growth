@@ -133,6 +133,13 @@ const PilaresSection = () => {
             />
           </button>
         </div>
+
+        <SectionCTA
+          label="Solicitar diagnóstico estratégico"
+          message="Olá! Quero solicitar um diagnóstico estratégico para o meu escritório."
+          trackLabel="cta_solucoes"
+          anchor="formulario"
+        />
       </div>
     </section>
   );

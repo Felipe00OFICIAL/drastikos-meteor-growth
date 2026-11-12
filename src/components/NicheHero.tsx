@@ -1,7 +1,7 @@
 import { useEffect, useRef, type ReactNode } from "react";
-import { ArrowRight, Star, Handshake, Trophy } from "lucide-react";
+import { ArrowRight, ArrowDown, Star, Handshake, Trophy } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { getWhatsAppUrl, trackWhatsAppClick } from "@/lib/tracking";
+import { getWhatsAppUrl, trackCTAClick, trackWhatsAppClick } from "@/lib/tracking";
 
 const waLink = (msg: string) => getWhatsAppUrl(msg);
 
@@ -24,6 +24,9 @@ interface NicheHeroProps {
   eyebrowLabel?: string;
   title?: ReactNode;
   helperText?: string;
+  /** Caminho secundário: leva a uma seção da própria página (ex.: cases). */
+  secondaryLabel?: string;
+  secondaryAnchor?: string;
 }
 
 
@@ -37,6 +40,8 @@ const NicheHero = ({
   eyebrowLabel = "Marketing especialista para",
   title,
   helperText,
+  secondaryLabel,
+  secondaryAnchor,
 }: NicheHeroProps) => {
 
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -152,6 +157,24 @@ const NicheHero = ({
               <p className="text-aux leading-relaxed text-black/60 max-w-md text-center lg:text-left -mt-1">
                 {helperText}
               </p>
+            )}
+
+            {secondaryLabel && secondaryAnchor && (
+              <button
+                type="button"
+                onClick={() => {
+                  trackCTAClick(
+                    ctaTrackingLabel ? `${ctaTrackingLabel}_secundario` : "cta_secundario"
+                  );
+                  document
+                    .getElementById(secondaryAnchor)
+                    ?.scrollIntoView({ behavior: "smooth", block: "start" });
+                }}
+                className="inline-flex items-center gap-2 text-body font-semibold text-muted-foreground underline-offset-4 transition-colors hover:text-foreground hover:underline"
+              >
+                {secondaryLabel}
+                <ArrowDown size={16} strokeWidth={2.5} aria-hidden />
+              </button>
             )}
 
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-x-3 sm:gap-x-6 gap-y-3 pt-4 w-full max-w-xl lg:max-w-none mx-auto lg:mx-0">

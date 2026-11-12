@@ -47,6 +47,8 @@ const Index = () => {
             ctaMessage="Olá! Quero solicitar um diagnóstico estratégico para o meu escritório."
             helperText="Uma conversa inicial para entender seu escritório, seus objetivos e suas oportunidades de melhoria."
             ctaTrackingLabel="hero_cta_home"
+            secondaryLabel="Conhecer nossos projetos"
+            secondaryAnchor="cases"
           />
 
           <Suspense fallback={<SectionFallback />}>
