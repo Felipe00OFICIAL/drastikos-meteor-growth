@@ -1,5 +1,5 @@
 import { ArrowRight, Phone } from "lucide-react";
-import { openWhatsApp } from "@/lib/tracking";
+import { trackCTAClick } from "@/lib/tracking";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
 
@@ -32,24 +32,24 @@ const FinalCTASection = () => {
             Próxima etapa
           </p>
           <h2 className="relative text-h2 font-bold text-foreground">
-            Sua próxima etapa começa com uma{" "}
-            <span className="text-gold-stripe">estratégia</span>.
+            Seu escritório merece uma estratégia à altura da sua{" "}
+            <span className="text-gold-stripe">reputação</span>.
           </h2>
           <p className="relative mt-5 mx-auto max-w-2xl text-lead text-muted-foreground">
-            Conte-nos sobre seu escritório, seus desafios e seus objetivos.
-            Vamos entender como a Drastikos pode contribuir para o seu
-            posicionamento digital.
+            Vamos conhecer os objetivos do seu escritório e avaliar como uma
+            estratégia de marketing jurídico pode contribuir para fortalecer seu
+            posicionamento e sua presença digital.
           </p>
 
           <div className="relative mt-8 flex flex-col items-center gap-4">
             <button
               type="button"
-              onClick={() =>
-                openWhatsApp(
-                  "Olá! Quero conversar sobre o marketing digital do meu escritório.",
-                  "cta_final"
-                )
-              }
+              onClick={() => {
+                trackCTAClick("cta_final_form");
+                document
+                  .getElementById("formulario")
+                  ?.scrollIntoView({ behavior: "smooth", block: "start" });
+              }}
               className={cn(
                 "group relative btn-premium max-w-full",
                 "shadow-[0_10px_28px_-10px_rgba(200,155,60,0.75)]",
@@ -61,13 +61,17 @@ const FinalCTASection = () => {
                   "linear-gradient(135deg, #F3D98A 0%, #D4A63E 45%, #C89B3C 100%)",
               }}
             >
-              Conversar sobre meu escritório
+              Solicitar diagnóstico estratégico
               <ArrowRight
                 size={16}
                 strokeWidth={2.5}
                 className="transition-transform duration-300 group-hover:translate-x-1"
               />
             </button>
+
+            <p className="relative text-aux text-muted-foreground">
+              Uma conversa inicial com foco nas necessidades do seu escritório.
+            </p>
 
             <a
               href="https://wa.me/5511965439284"
