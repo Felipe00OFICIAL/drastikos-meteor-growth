@@ -1,7 +1,7 @@
 import { describe, it as test } from "node:test";
 import { strict as assert } from "node:assert";
-import { BUDGET_OPTIONS, isValidBudget } from "./qualification-budget";
-import { SPECIALTY_ROTATION_MS, nextSpecialtyIndex } from "./specialty-rotation";
+import { BUDGET_OPTIONS, isValidBudget } from "../src/lib/qualification-budget";
+import { SPECIALTY_ROTATION_MS, nextSpecialtyIndex } from "../src/lib/specialty-rotation";
 
 describe("requested qualification and rotation rules", () => {
   test("specialties advance every five seconds", () => {
