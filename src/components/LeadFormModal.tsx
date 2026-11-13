@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useState } from "react";
 import { X } from "lucide-react";
-import { OPEN_LEAD_FORM_EVENT, isLeadFormLink } from "@/lib/lead-form-modal";
+import { OPEN_LEAD_FORM_EVENT, isLeadFormLink, recordCtaClick } from "@/lib/lead-form-modal";
 
 const LeadQualificationForm = lazy(() => import("@/components/LeadQualificationForm"));
 
@@ -11,6 +11,7 @@ const LeadFormModal = () => {
   useEffect(() => {
     const show = () => { setSession((s) => s + 1); setOpen(true); };
     const onClick = (e: MouseEvent) => {
+      recordCtaClick(e.target);
       const a = (e.target as HTMLElement | null)?.closest?.("a");
       const href = a?.getAttribute("href");
       if (!href || !isLeadFormLink(href)) return;
@@ -20,7 +21,7 @@ const LeadFormModal = () => {
     };
     window.addEventListener(OPEN_LEAD_FORM_EVENT, show);
     document.addEventListener("click", onClick, true);
-    if (window.location.hash === "#formulario") show();
+    if (window.location.hash === "#formulario") { show(); }
     return () => {
       window.removeEventListener(OPEN_LEAD_FORM_EVENT, show);
       document.removeEventListener("click", onClick, true);
