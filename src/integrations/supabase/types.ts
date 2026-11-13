@@ -24,13 +24,16 @@ export type Database = {
           funcao: string | null
           id: string
           instagram: string | null
+          n8n_status: string | null
           nome: string
           objetivo: string
           orcamento_atual: string | null
+          origem_cta: string | null
           prazo: string | null
           situacao_atual: string
           source_page: string | null
           status_inicial: string
+          submission_id: string | null
           utm_campaign: string | null
           utm_content: string | null
           utm_medium: string | null
@@ -47,13 +50,16 @@ export type Database = {
           funcao?: string | null
           id?: string
           instagram?: string | null
+          n8n_status?: string | null
           nome: string
           objetivo: string
           orcamento_atual?: string | null
+          origem_cta?: string | null
           prazo?: string | null
           situacao_atual: string
           source_page?: string | null
           status_inicial?: string
+          submission_id?: string | null
           utm_campaign?: string | null
           utm_content?: string | null
           utm_medium?: string | null
@@ -70,13 +76,16 @@ export type Database = {
           funcao?: string | null
           id?: string
           instagram?: string | null
+          n8n_status?: string | null
           nome?: string
           objetivo?: string
           orcamento_atual?: string | null
+          origem_cta?: string | null
           prazo?: string | null
           situacao_atual?: string
           source_page?: string | null
           status_inicial?: string
+          submission_id?: string | null
           utm_campaign?: string | null
           utm_content?: string | null
           utm_medium?: string | null

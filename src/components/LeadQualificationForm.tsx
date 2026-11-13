@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, Check, LockKeyhole, LoaderCircle, ShieldCheck } 
 import { supabase } from "@/integrations/supabase/client";
 import diagnosticImage from "@/assets/diagnostico-meteorito.png.asset.json";
 import { countries, emptyAnswers, steps, validateStep, type Answers } from "@/lib/qualification";
+import { getLastCta } from "@/lib/lead-form-modal";
 import { trackFormError, trackFormStart, trackFormSubmit } from "@/lib/tracking";
 
 const LAST = steps.length - 1;
@@ -19,6 +20,7 @@ const LeadQualificationForm = () => {
   const busy = useRef(false);
   const started = useRef(false);
   const website = useRef<HTMLInputElement>(null);
+  const submissionId = useRef<string>("");
   const firstRender = useRef(true);
   const entry = steps[step];
 
@@ -60,25 +62,15 @@ const LeadQualificationForm = () => {
     const params = new URLSearchParams(window.location.search);
     const utm: Record<string, string> = {};
     UTM_KEYS.forEach((k) => { const v = params.get(k); if (v) utm[k] = v.slice(0, 200); });
-    const a = answers;
-    const { error: dbError } = await supabase.from("lead_submissions").insert({
-      nome: a.name.trim(),
-      email: a.email.trim().toLowerCase(),
-      whatsapp: `${a.phone.countryCode.replace("+", "")}${a.phone.number}`,
-      area_juridica: a.sector.trim(),
-      estrutura: a.organizationSize,
-      funcao: a.role === "Outro" ? `Outro: ${a.roleOther.trim()}` : a.role,
-      objetivo: a.objective === "Outro objetivo" ? `Outro: ${a.objectiveOther.trim()}` : a.objective,
-      situacao_atual: a.description.trim(),
-      orcamento_atual: a.budget,
-      prazo: a.timeline,
-      instagram: a.instagram.trim() || null,
-      source_page: window.location.pathname,
-      ...utm,
+    if (!submissionId.current) submissionId.current = crypto.randomUUID();
+    const { data, error: fnError } = await supabase.functions.invoke("submit-lead", {
+      body: { submission_id: submissionId.current, origem_cta: getLastCta(), source_page: window.location.pathname, utm, answers },
     });
     setSending(false); busy.current = false;
-    if (dbError) {
-      const cooldown = dbError.message?.toLowerCase().includes("lead_cooldown");
+    if (fnError || !data?.ok) {
+      let code = "";
+      try { code = fnError && "context" in fnError ? (await (fnError as { context: Response }).context.json())?.error ?? "" : ""; } catch { /* ignore */ }
+      const cooldown = code === "cooldown";
       setError(cooldown ? "Já recebemos suas informações há pouco tempo. Se preferir, fale com a gente pelo WhatsApp." : "Não foi possível enviar. Tente novamente.");
       trackFormError(cooldown ? "cooldown" : "banco");
       return;
