@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import { findServicePage, servicePages } from "@/data/service-pages";
+import { openLeadForm } from "@/lib/lead-form-modal";
 
 const SITE_URL = "https://lp.drastikos.com.br";
 
@@ -33,7 +34,6 @@ const ServicePageLayout = ({ slug }: { slug: string }) => {
       "@type": "Organization",
       name: "Drastikos",
       url: `${SITE_URL}/`,
-      telephone: "+5511965439284",
       email: "contato@drastikos.com.br",
     },
     areaServed: { "@type": "Country", name: "Brasil" },
@@ -142,17 +142,14 @@ const ServicePageLayout = ({ slug }: { slug: string }) => {
               </div>
 
               <div className="mt-10 flex flex-wrap items-center gap-4">
-                <a
-                  href={`https://wa.me/5511965439284?text=${encodeURIComponent(
-                    `Olá! Quero conversar sobre ${page.h1.toLowerCase()}.`,
-                  )}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  type="button"
+                  onClick={() => openLeadForm()}
                   className="inline-flex items-center gap-2 rounded-full bg-accent px-7 py-4 text-btn font-semibold uppercase tracking-[0.14em] text-white transition-opacity hover:opacity-90"
                 >
                   Solicitar diagnóstico estratégico
                   <ArrowRight size={18} strokeWidth={2.5} aria-hidden />
-                </a>
+                </button>
                 <Link
                   to="/#formulario"
                   className="inline-flex items-center gap-2 text-body font-semibold text-muted-foreground underline-offset-4 transition-colors hover:text-foreground hover:underline"
@@ -286,16 +283,13 @@ const ServicePageLayout = ({ slug }: { slug: string }) => {
                 apresentamos o que faz sentido para a sua especialidade.
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-4">
-                <a
-                  href={`https://wa.me/5511965439284?text=${encodeURIComponent(
-                    "Olá! Quero solicitar um diagnóstico estratégico para o meu escritório.",
-                  )}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  type="button"
+                  onClick={() => openLeadForm()}
                   className="inline-flex items-center gap-2 rounded-full bg-accent px-7 py-4 text-btn font-semibold uppercase tracking-[0.14em] text-white transition-opacity hover:opacity-90"
                 >
                   Solicitar diagnóstico estratégico
-                </a>
+                </button>
                 <Link
                   to="/#formulario"
                   className="inline-flex items-center gap-2 rounded-full border border-white/30 px-7 py-4 text-btn font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white/10"
