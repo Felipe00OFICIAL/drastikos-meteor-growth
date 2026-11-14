@@ -1,5 +1,5 @@
 import { openLeadForm } from "@/lib/lead-form-modal";
-import { ArrowRight, Phone } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { trackCTAClick } from "@/lib/tracking";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
@@ -72,15 +72,6 @@ const FinalCTASection = () => {
               Uma conversa inicial com foco nas necessidades do seu escritório.
             </p>
 
-            <a
-              href="https://wa.me/5511965439284"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-body text-muted-foreground transition-colors hover:text-foreground"
-            >
-              <Phone size={18} className="text-accent" />
-              +55 (11) 9 6543-9284
-            </a>
           </div>
         </div>
       </div>
