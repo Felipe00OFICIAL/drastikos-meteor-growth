@@ -350,19 +350,18 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
               className="inline-block eyebrow-premium font-semibold"
               style={{ color: GOLD }}
             >
-              Experiência na advocacia
+              Nossa experiência
             </span>
             <h2
               id="marcas-impactadas"
               className="mt-2 text-h2 font-bold text-[#111111]"
             >
-              Estratégias reais. Projetos reais. Resultados que podem ser analisados.
+              Não basta prometer.{" "}
+              <span className="font-editorial text-gold-stripe">É preciso demonstrar.</span>
             </h2>
             <div className="w-24 h-px mx-auto mt-4" style={{ backgroundColor: GOLD }} />
             <p className="mt-5 text-lead text-[#111111]/70 max-w-3xl mx-auto">
-              Cada escritório possui características próprias, desafios diferentes e objetivos específicos.
-              Nossa experiência em projetos de marketing jurídico orienta a construção de estratégias
-              adaptadas à realidade de cada operação.
+              Conheça escritórios que confiaram seus projetos à Drastikos.
             </p>
           </div>
 
