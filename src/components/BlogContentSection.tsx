@@ -33,10 +33,11 @@ type Post = {
 const posts: Post[] = [
   {
     category: "SERVIÇO",
-    title: "Criação de WebSite Premium",
+    title: "Websites e landing pages",
     image: serviceImageUrl(cardWebsites),
     href: "#",
     bullets: [
+      "Páginas profissionais desenvolvidas para apresentar o escritório com clareza, transmitir credibilidade e facilitar o contato de potenciais clientes.",
       "Uma presença que apresenta suas especialidades com clareza",
       "Transmite credibilidade desde o primeiro acesso",
       "Facilita o contato de quem procura o seu escritório",
@@ -47,10 +48,11 @@ const posts: Post[] = [
   },
   {
     category: "SERVIÇO",
-    title: "Identidade Visual",
+    title: "Branding e identidade visual",
     image: serviceImageUrl(cardIdentidade),
     href: "#",
     bullets: [
+      "Uma presença visual consistente com a imagem, a experiência e o posicionamento profissional do escritório.",
       "Uma identidade consistente com a reputação da sua banca",
       "Reconhecimento imediato em todos os canais",
       "Comunicação alinhada ao seu posicionamento profissional",
@@ -60,24 +62,20 @@ const posts: Post[] = [
   },
   {
     category: "SERVIÇO",
-    title: "Tráfego Pago",
+    title: "SEO e presença orgânica",
     image: serviceImageUrl(cardTrafego),
     href: "#",
     bullets: [
-      "Campanhas planejadas para ampliar a visibilidade junto a públicos relevantes",
-      "Segmentação por área de atuação e região",
-      "Investimento acompanhado por indicadores claros",
-      "Otimização contínua a partir dos dados",
-      "Sempre dentro das normas de publicidade aplicáveis",
+      "Melhorias técnicas e editoriais para fortalecer a visibilidade do escritório nos mecanismos de busca ao longo do tempo.",
     ],
   },
   {
     category: "SERVIÇO",
-    title: "Gerenciamento de Conteúdo",
+    title: "Gestão de conteúdo",
     image: serviceImageUrl(cardConteudo),
     href: "#",
     bullets: [
-      "Comunicação informativa que valoriza o conhecimento da sua equipe",
+      "Comunicação informativa para valorizar o conhecimento dos profissionais e manter uma presença digital coerente com a atuação jurídica.",
       "Presença consistente nos canais que importam",
       "Gera confiança antes da primeira conversa",
       "Conteúdo alinhado às normas de publicidade da advocacia",
@@ -86,10 +84,11 @@ const posts: Post[] = [
   },
   {
     category: "SERVIÇO",
-    title: "Advisory & Consulting",
+    title: "Consultoria estratégica",
     image: serviceImageUrl(advisoryImg),
     href: "#",
     bullets: [
+      "Planejamento, análise de indicadores e orientação para integrar as iniciativas digitais aos objetivos do escritório.",
       "Mapear gargalos e eliminar desperdícios",
       "Organizar processos e padronizar operações",
       "Decidir com base em indicadores, não em intuição",
@@ -101,11 +100,11 @@ const posts: Post[] = [
   },
   {
     category: "SERVIÇO",
-    title: "Automação & Inteligência Artificial",
+    title: "Automação e CRM",
     image: serviceImageUrl(automacoesImg),
     href: "#",
     bullets: [
-      "Organizar informações e otimizar o atendimento administrativo",
+      "Soluções para organizar informações, apoiar o atendimento inicial, acompanhar oportunidades e reduzir atividades administrativas repetitivas.",
       "Reduzir tarefas repetitivas do time",
       "Responder mais rápido a quem procura o escritório",
       "Diminuir falhas operacionais",
@@ -224,18 +223,20 @@ const BlogContentSection = () => {
               <Menu size={20} strokeWidth={2.5} />
             </span>
             <span className="eyebrow-premium text-gold-stripe font-semibold">
-              Serviços
+              Um ecossistema de soluções
             </span>
           </div>
 
           <h2 className="font-heading text-h2 font-bold text-gold-stripe lg:text-black">
-            Nossos Serviços
+            O tráfego atrai atenção. A estrutura do seu escritório precisa estar preparada.
           </h2>
 
           <p className="mt-5 text-gold-stripe lg:!bg-none lg:!bg-clip-border lg:!text-neutral-600 text-lead max-w-md">
-            Um portfólio completo de serviços de marketing jurídico — do site à
-            operação — desenhado conforme a estratégia, a especialidade e o
-            momento do seu escritório.
+            Uma estratégia eficiente de aquisição não depende exclusivamente dos anúncios.
+            Sites, posicionamento, atendimento e tecnologia podem contribuir diretamente para a
+            experiência de quem chega ao seu escritório. Por isso, a Drastikos oferece soluções
+            complementares que podem ser integradas à estratégia principal conforme a necessidade
+            de cada projeto.
           </p>
 
         </div>
@@ -310,8 +311,11 @@ const BlogContentSection = () => {
             ))}
           </div>
 
+          <p className="mt-8 text-center text-lead font-semibold text-gold-stripe lg:!bg-none lg:!bg-clip-border lg:!text-neutral-800">
+            Cada solução tem uma função. Todas devem fazer sentido dentro da estratégia do escritório.
+          </p>
           <SectionCTA
-            label="Conversar sobre meu escritório"
+            label="Conhecer todas as soluções"
             message="Olá! Vi os serviços da Drastikos e quero conversar sobre o marketing digital do meu escritório."
             trackLabel="cta_servicos"
             variant="dark"

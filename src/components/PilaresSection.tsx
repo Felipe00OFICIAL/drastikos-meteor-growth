@@ -1,66 +1,43 @@
-import { ArrowRight, Check } from "lucide-react";
+import { BarChart3, Compass, Search, UserCheck } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import SectionCTA from "@/components/SectionCTA";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
 
-type Pilar = {
-  n: string;
-  title: string;
-  description: string;
-  items: string[];
-};
+type Pilar = { n: string; title: string; description: string; icon: LucideIcon };
 
 const PILARES: Pilar[] = [
   {
     n: "01",
-    title: "Posicionamento e autoridade",
+    title: "Planejamento estratégico",
+    icon: Compass,
     description:
-      "A base que traduz o conhecimento do escritório em uma presença digital consistente.",
-    items: [
-      "Branding",
-      "Sites profissionais",
-      "Otimização para mecanismos de busca",
-      "Conteúdo estratégico",
-      "Presença digital",
-    ],
+      "Entendemos a realidade do escritório, suas especialidades, região de atuação, posicionamento e objetivos antes de estruturar as campanhas.",
   },
   {
     n: "02",
-    title: "Visibilidade e oportunidades",
+    title: "Google Ads e aquisição",
+    icon: Search,
     description:
-      "Canais e campanhas que ampliam o alcance junto a públicos realmente relevantes.",
-    items: [
-      "Google Ads",
-      "Tráfego pago",
-      "Estratégias de descoberta",
-      "Otimização de campanhas",
-      "Análise de contatos",
-    ],
+      "Planejamos campanhas de pesquisa para ampliar a presença do escritório em buscas relevantes, considerando intenção de pesquisa, localização e regras aplicáveis à publicidade jurídica.",
   },
   {
     n: "03",
-    title: "Inteligência e performance",
+    title: "Gestão e otimização",
+    icon: BarChart3,
     description:
-      "Rotina, dados e atendimento organizados para decisões mais rápidas.",
-    items: [
-      "Automação",
-      "Inteligência artificial",
-      "CRM e processos de atendimento",
-      "Acompanhamento de indicadores",
-      "Consultoria estratégica",
-    ],
+      "Acompanhamos o desempenho das campanhas, analisamos indicadores e realizamos ajustes para buscar maior eficiência no uso da verba publicitária.",
+  },
+  {
+    n: "04",
+    title: "Qualidade das oportunidades",
+    icon: UserCheck,
+    description:
+      "Mais do que contabilizar cliques e mensagens, buscamos compreender se os contatos gerados estão alinhados ao perfil e aos objetivos do escritório.",
   },
 ];
 
-const goToServicos = () => {
-  const el = document.getElementById("servicos");
-  if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-};
-
-/**
- * Introdução estratégica ao portfólio: três pilares que agrupam os serviços
- * detalhados logo abaixo.
- */
+/** Serviço principal: gestão estratégica de tráfego pago (maior destaque visual). */
 const PilaresSection = () => {
   const heading = useScrollAnimation(0.15);
   const grid = useScrollAnimation(0.1);
@@ -74,71 +51,48 @@ const PilaresSection = () => {
   return (
     <section className="relative bg-muted section-pad">
       <div className="container-premium max-w-container">
-        <div ref={heading.ref} className={cn("text-center mx-auto max-w-3xl", slide(heading.isVisible))}>
-          <p className="eyebrow-premium text-accent mb-4">
-            Como atuamos
-          </p>
+        <div ref={heading.ref} className={cn("text-center mx-auto max-w-4xl", slide(heading.isVisible))}>
+          <p className="eyebrow-premium text-accent mb-4">Nossa principal especialidade</p>
           <h2 className="text-h2 font-bold text-foreground">
-            Soluções <span className="text-gold-stripe">estratégicas</span>
+            Tráfego pago não é apenas anunciar.{" "}
+            <span className="font-editorial text-gold-stripe">É investir com estratégia.</span>
           </h2>
           <p className="mt-5 text-lead text-muted-foreground">
-            Os serviços da Drastikos se organizam em três pilares, conforme o
-            objetivo do escritório em cada momento.
+            A Drastikos desenvolve e gerencia campanhas de tráfego pago para escritórios de advocacia
+            que desejam ampliar sua visibilidade e atrair contatos alinhados às suas áreas de atuação.
+          </p>
+          <p className="mt-4 text-lead text-muted-foreground">
+            Nossa gestão combina planejamento, segmentação, análise de dados e otimização contínua
+            para utilizar o investimento publicitário com mais inteligência.
           </p>
         </div>
 
         <div
           ref={grid.ref}
-          className={cn(
-            "mt-10 sm:mt-14 grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6",
-            slide(grid.isVisible)
-          )}
+          className={cn("mt-10 sm:mt-14 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6", slide(grid.isVisible))}
         >
-          {PILARES.map((p) => (
-            <article
-              key={p.n}
-              className="flex flex-col rounded-2xl border border-border bg-card card-pad transition-colors duration-300 hover:border-accent/50"
-            >
-              <span className="text-3xl sm:text-4xl font-bold text-gold-stripe leading-none">
-                {p.n}
-              </span>
-              <h3 className="mt-4 text-card-title font-bold text-foreground">
-                {p.title}
-              </h3>
-              <p className="mt-3 text-body text-muted-foreground">
-                {p.description}
-              </p>
-              <ul className="mt-5 pt-5 border-t border-border space-y-2">
-                {p.items.map((item) => (
-                  <li key={item} className="flex items-start gap-2 text-body text-foreground/90">
-                    <Check size={16} strokeWidth={3} className="mt-1.5 shrink-0 text-accent" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </article>
-          ))}
-        </div>
-
-        <div className="mt-10 flex justify-center">
-          <button
-            type="button"
-            onClick={goToServicos}
-            className="group inline-flex items-center gap-2 text-btn font-semibold uppercase tracking-[0.18em] text-accent transition-colors hover:text-foreground"
-          >
-            Ver os serviços em detalhe
-            <ArrowRight
-              size={18}
-              strokeWidth={2.5}
-              className="transition-transform duration-300 group-hover:translate-x-1"
-            />
-          </button>
+          {PILARES.map((p) => {
+            const Icon = p.icon;
+            return (
+              <article
+                key={p.n}
+                className="flex flex-col rounded-2xl border border-accent/40 bg-card card-pad shadow-lg transition-colors duration-300 hover:border-accent"
+              >
+                <div className="flex items-center justify-between">
+                  <span className="text-3xl sm:text-4xl font-bold text-gold-stripe leading-none">{p.n}</span>
+                  <Icon size={28} strokeWidth={2} className="text-accent" aria-hidden />
+                </div>
+                <h3 className="mt-4 text-card-title font-bold text-foreground">{p.title}</h3>
+                <p className="mt-3 text-body text-muted-foreground">{p.description}</p>
+              </article>
+            );
+          })}
         </div>
 
         <SectionCTA
-          label="Solicitar diagnóstico estratégico"
-          message="Olá! Quero solicitar um diagnóstico estratégico para o meu escritório."
-          trackLabel="cta_solucoes"
+          label="Quero melhorar meu investimento em marketing"
+          message="Olá! Quero melhorar o investimento em marketing do meu escritório."
+          trackLabel="cta_trafego_pago"
           anchor="formulario"
         />
       </div>

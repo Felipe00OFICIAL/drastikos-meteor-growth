@@ -32,30 +32,10 @@ const anchorSteps = [
 ];
 
 const institutionalSteps = [
-  {
-    number: "01",
-    title: "Diagnóstico",
-    description:
-      "Nós, Dr. e Dra., começamos entendendo a rotina do escritório, as especialidades que você deseja fortalecer e o que hoje limita sua presença digital. O resultado é um diagnóstico claro, com prioridades definidas para a sua estrutura e operação.",
-  },
-  {
-    number: "02",
-    title: "Proposta",
-    description:
-      "Apresentamos o plano de ação, o escopo e o investimento envolvido — e a resposta pode ser um não. Nem todo escritório está pronto para mudar processos agora. Transparência protege os dois lados.",
-  },
-  {
-    number: "03",
-    title: "Alinhamento",
-    description:
-      "Começa a execução: posicionamento, canais e conteúdos desenhados para a sua especialidade e para o momento atual do mercado jurídico. Cada peça reforça a reputação que você construiu ao longo dos anos.",
-  },
-  {
-    number: "04",
-    title: "Entrega e Acompanhamento",
-    description:
-      "Colocamos tudo em prática, acompanhamos os indicadores e ajustamos o que for necessário. Depois, comparamos os dados e projetamos os próximos passos do crescimento.",
-  },
+  { number: "01", title: "Diagnóstico estratégico", description: "Conhecemos a estrutura do escritório, suas áreas de atuação, presença digital, investimentos atuais e objetivos. Identificamos oportunidades e pontos que precisam de atenção antes de iniciar ou ampliar campanhas." },
+  { number: "02", title: "Planejamento e proposta", description: "Desenvolvemos uma proposta com prioridades, canais, escopo de gestão e indicadores de acompanhamento. A estratégia é construída considerando o perfil e a realidade de cada escritório." },
+  { number: "03", title: "Implementação e otimização", description: "Estruturamos as campanhas, definimos segmentações e acompanhamos os primeiros indicadores de desempenho. Os ajustes são realizados com base em dados, respeitando as regras aplicáveis à comunicação jurídica." },
+  { number: "04", title: "Gestão e evolução contínua", description: "Acompanhamos as campanhas, avaliamos oportunidades de melhoria e refinamos as estratégias conforme os indicadores e os objetivos estabelecidos." },
 ];
 
 const healthcareSteps = [
@@ -166,7 +146,11 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
           viewport={{ once: true, amount: 0.5 }}
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
-          Como <span className="text-gold-stripe">trabalhamos</span> para construir resultados mensuráveis.
+          {variant === "institutional" ? (
+            <>Uma estratégia de crescimento começa <span className="text-gold-stripe">muito antes do primeiro anúncio.</span></>
+          ) : (
+            <>Como <span className="text-gold-stripe">trabalhamos</span> para construir resultados mensuráveis.</>
+          )}
         </motion.h2>
 
         {variant !== "anchor" && (
@@ -177,8 +161,15 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
             viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.6, ease: "easeOut", delay: 0.15 }}
           >
-            Conheça nossa metodologia
+            {variant === "institutional" ? "Como trabalhamos" : "Conheça nossa metodologia"}
           </motion.p>
+        )}
+        {variant === "institutional" && (
+          <p className="mx-auto mt-4 max-w-3xl text-center text-base text-muted-foreground md:text-lg">
+            Não acreditamos em campanhas padronizadas para escritórios com realidades diferentes. Nossa
+            metodologia considera as particularidades do negócio, seus objetivos e as condições necessárias
+            para desenvolver uma estratégia consistente.
+          </p>
         )}
 
         <div ref={timelineRef} className="relative mt-10 md:mt-16">
@@ -205,7 +196,7 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
           <h3 className="text-3xl font-bold text-foreground md:text-4xl">
-            {variant === "healthcare" ? "Vamos entender se faz sentido para o seu consultório?" : "Vamos entender do que o seu escritório precisa?"}
+            {variant === "healthcare" ? "Vamos entender se faz sentido para o seu consultório?" : variant === "institutional" ? "Nosso trabalho não termina quando uma campanha entra no ar. É nesse momento que começa a gestão dos resultados." : "Vamos entender do que o seu escritório precisa?"}
           </h3>
           <Button
             type="button"
@@ -223,7 +214,7 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
                   )
             }
           >
-            {variant === "healthcare" ? "Agendar conversa" : "Solicitar diagnóstico estratégico"}
+            {variant === "healthcare" ? "Agendar conversa" : variant === "institutional" ? "Conversar sobre meu escritório" : "Solicitar diagnóstico estratégico"}
           </Button>
         </motion.div>
       </div>

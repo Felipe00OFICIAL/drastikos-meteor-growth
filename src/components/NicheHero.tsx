@@ -27,6 +27,7 @@ interface NicheHeroProps {
   /** Caminho secundário: leva a uma seção da própria página (ex.: cases). */
   secondaryLabel?: string;
   secondaryAnchor?: string;
+  highlights?: string[];
 }
 
 
@@ -42,6 +43,7 @@ const NicheHero = ({
   helperText,
   secondaryLabel,
   secondaryAnchor,
+  highlights,
 }: NicheHeroProps) => {
 
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -175,6 +177,16 @@ const NicheHero = ({
                 {secondaryLabel}
                 <ArrowDown size={16} strokeWidth={2.5} aria-hidden />
               </button>
+            )}
+
+            {highlights && highlights.length > 0 && (
+              <ul className="flex flex-wrap justify-center lg:justify-start gap-2 max-w-2xl">
+                {highlights.map((h) => (
+                  <li key={h} className="rounded-full border border-accent/40 px-3 py-1 text-aux font-semibold text-black/80">
+                    {h}
+                  </li>
+                ))}
+              </ul>
             )}
 
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-x-3 sm:gap-x-6 gap-y-3 pt-4 w-full max-w-xl lg:max-w-none mx-auto lg:mx-0">

@@ -30,16 +30,17 @@ const FinalCTASection = () => {
           />
 
           <p className="relative eyebrow-premium text-accent mb-5">
-            Próxima etapa
+            O próximo passo
           </p>
           <h2 className="relative text-h2 font-bold text-foreground">
-            Seu escritório merece uma estratégia à altura da sua{" "}
-            <span className="text-gold-stripe">reputação</span>.
+            O crescimento do seu escritório merece mais do que{" "}
+            <span className="text-gold-stripe">campanhas isoladas</span>.
           </h2>
           <p className="relative mt-5 mx-auto max-w-2xl text-lead text-muted-foreground">
-            Vamos conhecer os objetivos do seu escritório e avaliar como uma
-            estratégia de marketing jurídico pode contribuir para fortalecer seu
-            posicionamento e sua presença digital.
+            Uma estratégia de marketing precisa conectar investimento, posicionamento e
+            oportunidades. Se o seu escritório busca uma gestão mais estruturada de tráfego pago,
+            a Drastikos pode ajudar a avaliar os caminhos para desenvolver sua presença digital e
+            sua aquisição de contatos.
           </p>
 
           <div className="relative mt-8 flex flex-col items-center gap-4">
@@ -60,7 +61,7 @@ const FinalCTASection = () => {
                   "linear-gradient(135deg, #F3D98A 0%, #D4A63E 45%, #C89B3C 100%)",
               }}
             >
-              Solicitar diagnóstico estratégico
+              Conversar sobre meu escritório
               <ArrowRight
                 size={16}
                 strokeWidth={2.5}
@@ -68,9 +69,16 @@ const FinalCTASection = () => {
               />
             </button>
 
-            <p className="relative text-aux text-muted-foreground">
-              Uma conversa inicial com foco nas necessidades do seu escritório.
-            </p>
+            <button
+              type="button"
+              onClick={() => {
+                trackCTAClick("cta_final_resultados");
+                document.getElementById("cases")?.scrollIntoView({ behavior: "smooth", block: "start" });
+              }}
+              className="text-body font-semibold text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+            >
+              Conhecer nossos resultados
+            </button>
 
           </div>
         </div>

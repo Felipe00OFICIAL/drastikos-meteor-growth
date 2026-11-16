@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Briefcase, ClipboardList, Cpu, Wallet } from "lucide-react";
 import felipeAsset from "@/assets/fundadores/felipe.webp.asset.json";
 import catherineAsset from "@/assets/fundadores/catherine.webp.asset.json";
@@ -58,14 +59,16 @@ const FundadoresSection = () => {
       <div className="relative container-premium max-w-container">
         <div className="text-center mb-14 sm:mb-16">
           <p className="eyebrow-premium text-[#C6A86A] mb-4">
-            Liderança
+            Quem está por trás da estratégia
           </p>
           <h2 className="text-h2 font-extrabold tracking-tight" style={{ color: "#FFFFFF" }}>
-            Fundadores
+            Tecnologia, gestão e estratégia a serviço do seu escritório.
           </h2>
           <p className="mt-4 text-lead max-w-2xl mx-auto" style={{ color: "#FFFFFF" }}>
-            O time que construiu a Drastikos — direção estratégica em cada área
-            que sustenta a agência.
+            A Drastikos reúne competências de marketing, tecnologia e gestão para desenvolver
+            soluções alinhadas às necessidades do mercado jurídico. Nossa atuação combina
+            planejamento, execução e acompanhamento, com atenção tanto à comunicação quanto à
+            estrutura necessária para sustentar os projetos.
           </p>
           <div className="mt-6 mx-auto h-px w-24 bg-gradient-to-r from-transparent via-[#C6A86A] to-transparent" />
         </div>
@@ -140,6 +143,14 @@ const FundadoresSection = () => {
               </p>
             </div>
           ))}
+        </div>
+        <div className="mt-12 flex justify-center">
+          <Link
+            to="/sobre"
+            className="inline-flex items-center gap-2 text-btn font-semibold uppercase tracking-[0.18em] text-[#C6A86A] hover:text-white transition-colors"
+          >
+            Conhecer a Drastikos
+          </Link>
         </div>
       </div>
     </section>
