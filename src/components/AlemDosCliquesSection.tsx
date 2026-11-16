@@ -35,18 +35,18 @@ const AlemDosCliquesSection = () => {
           </p>
         </div>
 
-        <ol
+        <div
           ref={grid.ref}
           className={cn("mt-10 sm:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6", slide(grid.isVisible))}
         >
           {ETAPAS.map((e) => (
-            <li key={e.n} className="rounded-2xl border border-border bg-card card-pad">
+            <article key={e.n} className="rounded-2xl border border-border bg-card card-pad">
               <span className="text-3xl font-bold text-gold-stripe leading-none">{e.n}</span>
               <h3 className="mt-4 text-card-title font-bold text-foreground">{e.title}</h3>
               <p className="mt-3 text-body text-muted-foreground">{e.text}</p>
-            </li>
+            </article>
           ))}
-        </ol>
+        </div>
 
         <p className="mt-10 sm:mt-14 text-center text-h3 font-bold text-foreground max-w-3xl mx-auto">
           Não buscamos apenas mais tráfego. Buscamos fazer com que cada investimento tenha um propósito claro.
