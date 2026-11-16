@@ -67,12 +67,13 @@ const ComplianceSection = ({ niche }: ComplianceSectionProps) => {
             <ShieldCheck className="w-6 h-6 sm:w-7 sm:h-7 text-black" strokeWidth={2.4} />
           </span>
           <h2 className="text-h2 font-bold text-foreground">
-            Compliance <span className="text-gold-stripe">Regulatório</span>
+            Performance e ética precisam <span className="text-gold-stripe">caminhar juntas.</span>
           </h2>
         </div>
 
+        <p className="eyebrow-premium text-accent mb-3">Estratégia com responsabilidade</p>
         <p className="text-lead text-foreground/85 max-w-3xl mx-auto mb-6 sm:mb-14">
-          Desenvolvemos estratégias específicas para profissionais regulamentados, respeitando integralmente as normas de publicidade, ética e comunicação definidas pelos respectivos Conselhos Profissionais.
+          Marketing jurídico exige planejamento, critério e respeito às normas profissionais.
         </p>
 
         {/* Niche-specific block */}
