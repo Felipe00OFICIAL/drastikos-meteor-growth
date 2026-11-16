@@ -14,9 +14,9 @@ const ROUTE_META: Record<
   { title: string; description: string }
 > = {
   "/": {
-    title: "Agência de Marketing Jurídico para Advogados | Drastikos",
+    title: "Tráfego Pago e Marketing Jurídico | Drastikos",
     description:
-      "Marketing jurídico para escritórios de advocacia. Estratégias de posicionamento, Google Ads, SEO, sites profissionais e automação para fortalecer sua presença digital.",
+      "Gestão estratégica de tráfego pago para advogados e escritórios de advocacia. Google Ads, inteligência de dados e marketing orientado ao crescimento.",
   },
   "/sobre": {
     title: "Sobre a Drastikos | Agência Especializada em Marketing Jurídico",
