@@ -9,31 +9,27 @@ type Pilar = { n: string; title: string; description: string; icon: LucideIcon }
 const PILARES: Pilar[] = [
   {
     n: "01",
-    title: "Planejamento estratégico",
+    title: "Estratégia",
     icon: Compass,
-    description:
-      "Entendemos a realidade do escritório, suas especialidades, região de atuação, posicionamento e objetivos antes de estruturar as campanhas.",
+    description: "Cada campanha começa com um objetivo claro.",
   },
   {
     n: "02",
-    title: "Google Ads e aquisição",
+    title: "Google Ads",
     icon: Search,
-    description:
-      "Planejamos campanhas de pesquisa para ampliar a presença do escritório em buscas relevantes, considerando intenção de pesquisa, localização e regras aplicáveis à publicidade jurídica.",
+    description: "Presença em pesquisas relevantes para sua atuação.",
   },
   {
     n: "03",
-    title: "Gestão e otimização",
+    title: "Otimização",
     icon: BarChart3,
-    description:
-      "Acompanhamos o desempenho das campanhas, analisamos indicadores e realizamos ajustes para buscar maior eficiência no uso da verba publicitária.",
+    description: "Dados que orientam cada ajuste.",
   },
   {
     n: "04",
-    title: "Qualidade das oportunidades",
+    title: "Qualificação",
     icon: UserCheck,
-    description:
-      "Mais do que contabilizar cliques e mensagens, buscamos compreender se os contatos gerados estão alinhados ao perfil e aos objetivos do escritório.",
+    description: "Foco em contatos alinhados ao seu escritório.",
   },
 ];
 
@@ -52,18 +48,13 @@ const PilaresSection = () => {
     <section className="relative bg-muted section-pad">
       <div className="container-premium max-w-container">
         <div ref={heading.ref} className={cn("text-center mx-auto max-w-4xl", slide(heading.isVisible))}>
-          <p className="eyebrow-premium text-accent mb-4">Nossa principal especialidade</p>
+          <p className="eyebrow-premium text-accent mb-4">Gestão estratégica de tráfego pago</p>
           <h2 className="text-h2 font-bold text-foreground">
-            Tráfego pago não é apenas anunciar.{" "}
-            <span className="font-editorial text-gold-stripe">É investir com estratégia.</span>
+            Menos cliques vazios.{" "}
+            <span className="font-editorial text-gold-stripe">Mais oportunidades relevantes.</span>
           </h2>
           <p className="mt-5 text-lead text-muted-foreground">
-            A Drastikos desenvolve e gerencia campanhas de tráfego pago para escritórios de advocacia
-            que desejam ampliar sua visibilidade e atrair contatos alinhados às suas áreas de atuação.
-          </p>
-          <p className="mt-4 text-lead text-muted-foreground">
-            Nossa gestão combina planejamento, segmentação, análise de dados e otimização contínua
-            para utilizar o investimento publicitário com mais inteligência.
+            Seu escritório merece campanhas planejadas para alcançar as pessoas certas, no momento certo.
           </p>
         </div>
 
@@ -90,8 +81,8 @@ const PilaresSection = () => {
         </div>
 
         <SectionCTA
-          label="Quero melhorar meu investimento em marketing"
-          message="Olá! Quero melhorar o investimento em marketing do meu escritório."
+          label="Quero uma estratégia para meu escritório"
+          message="Olá! Quero uma estratégia de tráfego pago para o meu escritório."
           trackLabel="cta_trafego_pago"
           anchor="formulario"
         />

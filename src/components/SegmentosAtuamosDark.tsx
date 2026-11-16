@@ -107,15 +107,15 @@ const segmentos: SegmentoItem[] = [
 
 const SegmentosAtuamosDark = () => (
   <SegmentosAtuamos
-    eyebrow="Exclusivamente para o mercado jurídico"
+    eyebrow="Exclusivamente para advogados"
     title={
       <>
-        Cada área da advocacia possui uma realidade.
+        Cada especialidade
         <br />
-        Sua estratégia precisa considerar isso.
+        exige uma estratégia.
       </>
     }
-    description="A maneira como as pessoas pesquisam, procuram informações e entram em contato com um escritório pode variar conforme a especialidade jurídica. Por isso, analisamos o contexto de cada área para desenvolver estratégias de presença digital e tráfego pago compatíveis com as necessidades da operação. Seu escritório não precisa de uma campanha genérica. Precisa de uma estratégia construída a partir de sua realidade."
+    description="O que funciona para uma área jurídica pode não funcionar para outra. Mantemos campanhas alinhadas à realidade, ao público e aos objetivos do seu escritório. Seu escritório não é genérico. Seu marketing também não deveria ser."
     items={segmentos}
     autoAdvanceMs={SPECIALTY_ROTATION_MS}
   />

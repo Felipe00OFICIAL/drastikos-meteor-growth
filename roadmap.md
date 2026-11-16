@@ -1,6 +1,11 @@
 # Etapa 5 — SEO avançado, GEO e autoridade digital
 
-## Ajustes atuais — especialidades e formulário
+## Ajustes atuais — copy enxuta de alta conversão
+- [x] Nova copy aplicada nas 20 seções da Home (hero, desafio, tráfego pago, além dos anúncios, cases, números, indicadores, metodologia, soluções, especialidades, diferenciais, tecnologias, compliance, depoimentos, equipe, FAQ com 17 perguntas, conteúdos, diagnóstico, chamada final e rodapé).
+- [x] Cards "Tema em produção" removidos da seção de conteúdos, conforme o documento.
+- [x] Verificado no preview (desktop 1280 e mobile 390): todos os textos presentes, sem overflow, sem erros; FAQ com 17 perguntas.
+
+## Ajustes anteriores — especialidades e formulário
 - [x] Alternar especialidades e fotos automaticamente a cada 5 segundos.
 - [x] Inserir orçamento como etapa 5, mantendo contato como etapa 6 e gravando a resposta.
 - [x] Verificar alternância, navegação e envio real com orçamento.

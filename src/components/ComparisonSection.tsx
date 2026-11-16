@@ -50,12 +50,12 @@ const rows: Row[] = [
 ];
 
 const differentials = [
-  { t: "Especialização no mercado jurídico", d: "Atuação voltada exclusivamente a advogados e escritórios de advocacia." },
-  { t: "Visão estratégica", d: "Planejamento de campanhas considerando áreas de atuação, objetivos e perfil do escritório." },
-  { t: "Inteligência de dados", d: "Acompanhamento de indicadores para orientar decisões e identificar oportunidades de otimização." },
-  { t: "Soluções integradas", d: "Capacidade de complementar a estratégia de mídia com sites, identidade visual, conteúdo e automação." },
-  { t: "Atendimento consultivo", d: "Construção de estratégias considerando as necessidades e prioridades de cada projeto." },
-  { t: "Responsabilidade profissional", d: "Planejamento de comunicação com atenção às normas éticas aplicáveis à publicidade na advocacia." },
+  { t: "Especialização jurídica", d: "Conhecemos as particularidades da advocacia." },
+  { t: "Planejamento", d: "Cada decisão tem um objetivo." },
+  { t: "Inteligência de dados", d: "Menos achismos. Mais análise." },
+  { t: "Soluções integradas", d: "Tudo conectado à sua estratégia." },
+  { t: "Atendimento consultivo", d: "Uma gestão próxima da sua realidade." },
+  { t: "Responsabilidade", d: "Marketing com atenção às normas profissionais." },
 ];
 
 const ComparisonSection = ({ className = "" }: { className?: string }) => {
@@ -92,23 +92,17 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
               className="inline-block eyebrow-premium font-semibold mb-6"
               style={{ color: GOLD }}
             >
-              Nosso diferencial
+              Por que Drastikos?
             </span>
             <h2
               id="por-que-drastikos"
               className="font-heading text-h2 font-extrabold mb-6"
               style={{ color: INK }}
             >
-              Não somos apenas gestores de anúncios.
+              Você não contrata só anúncios.
               <br />
-              <span style={{ color: GOLD }}>Somos parceiros da sua estratégia.</span>
+              <span style={{ color: GOLD }}>Contrata direção estratégica.</span>
             </h2>
-            <p
-              className="mb-6 max-w-md text-lead"
-              style={{ color: MUTED }}
-            >
-              O tráfego pago é nossa principal especialidade, mas nossa abordagem considera o contexto comercial e operacional em que as campanhas estão inseridas.
-            </p>
             <div className="w-24 h-px mb-6" style={{ backgroundColor: GOLD }} />
             <ul className="space-y-3">
               {differentials.map((d) => (
@@ -128,7 +122,7 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
               ))}
             </ul>
             <p className="mt-8 text-lead font-semibold max-w-md" style={{ color: INK }}>
-              Mais do que administrar campanhas, queremos ajudar seu escritório a tomar decisões de marketing com mais clareza.
+              Seu crescimento merece mais do que campanhas no piloto automático.
             </p>
           </div>
 
@@ -243,8 +237,8 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
         </div>
 
         <SectionCTA
-          label="Conversar sobre meu escritório"
-          message="Olá! Quero conversar sobre o posicionamento digital do meu escritório."
+          label="Conversar com a Drastikos"
+          message="Olá! Quero conversar com a Drastikos sobre o meu escritório."
           trackLabel="cta_comparativo"
         />
       </div>

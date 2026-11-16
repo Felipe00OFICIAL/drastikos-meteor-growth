@@ -32,10 +32,10 @@ const anchorSteps = [
 ];
 
 const institutionalSteps = [
-  { number: "01", title: "Diagnóstico estratégico", description: "Conhecemos a estrutura do escritório, suas áreas de atuação, presença digital, investimentos atuais e objetivos. Identificamos oportunidades e pontos que precisam de atenção antes de iniciar ou ampliar campanhas." },
-  { number: "02", title: "Planejamento e proposta", description: "Desenvolvemos uma proposta com prioridades, canais, escopo de gestão e indicadores de acompanhamento. A estratégia é construída considerando o perfil e a realidade de cada escritório." },
-  { number: "03", title: "Implementação e otimização", description: "Estruturamos as campanhas, definimos segmentações e acompanhamos os primeiros indicadores de desempenho. Os ajustes são realizados com base em dados, respeitando as regras aplicáveis à comunicação jurídica." },
-  { number: "04", title: "Gestão e evolução contínua", description: "Acompanhamos as campanhas, avaliamos oportunidades de melhoria e refinamos as estratégias conforme os indicadores e os objetivos estabelecidos." },
+  { number: "01", title: "Diagnóstico", description: "Entendemos seu escritório e seus objetivos." },
+  { number: "02", title: "Estratégia", description: "Definimos o caminho e as prioridades." },
+  { number: "03", title: "Execução", description: "Criamos campanhas e otimizamos continuamente." },
+  { number: "04", title: "Evolução", description: "Acompanhamos dados e ajustamos a rota." },
 ];
 
 const healthcareSteps = [
@@ -147,7 +147,7 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
           {variant === "institutional" ? (
-            <>Uma estratégia de crescimento começa <span className="text-gold-stripe">muito antes do primeiro anúncio.</span></>
+            <>O resultado começa <span className="text-gold-stripe">antes do clique.</span></>
           ) : (
             <>Como <span className="text-gold-stripe">trabalhamos</span> para construir resultados mensuráveis.</>
           )}
@@ -161,15 +161,8 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
             viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.6, ease: "easeOut", delay: 0.15 }}
           >
-            {variant === "institutional" ? "Como trabalhamos" : "Conheça nossa metodologia"}
+            {variant === "institutional" ? "Nossa forma de trabalhar" : "Conheça nossa metodologia"}
           </motion.p>
-        )}
-        {variant === "institutional" && (
-          <p className="mx-auto mt-4 max-w-3xl text-center text-base text-muted-foreground md:text-lg">
-            Não acreditamos em campanhas padronizadas para escritórios com realidades diferentes. Nossa
-            metodologia considera as particularidades do negócio, seus objetivos e as condições necessárias
-            para desenvolver uma estratégia consistente.
-          </p>
         )}
 
         <div ref={timelineRef} className="relative mt-10 md:mt-16">
@@ -196,7 +189,7 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
           <h3 className="text-3xl font-bold text-foreground md:text-4xl">
-            {variant === "healthcare" ? "Vamos entender se faz sentido para o seu consultório?" : variant === "institutional" ? "Nosso trabalho não termina quando uma campanha entra no ar. É nesse momento que começa a gestão dos resultados." : "Vamos entender do que o seu escritório precisa?"}
+            {variant === "healthcare" ? "Vamos entender se faz sentido para o seu consultório?" : variant === "institutional" ? "Não basta colocar campanhas no ar. É preciso saber conduzi-las." : "Vamos entender do que o seu escritório precisa?"}
           </h3>
           <Button
             type="button"
@@ -214,7 +207,7 @@ const JourneyTimeline = ({ variant = "anchor" }: JourneyTimelineProps) => {
                   )
             }
           >
-            {variant === "healthcare" ? "Agendar conversa" : variant === "institutional" ? "Conversar sobre meu escritório" : "Solicitar diagnóstico estratégico"}
+            {variant === "healthcare" ? "Agendar conversa" : variant === "institutional" ? "Conhecer nosso método" : "Solicitar diagnóstico estratégico"}
           </Button>
         </motion.div>
       </div>

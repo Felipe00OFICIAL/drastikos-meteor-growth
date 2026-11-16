@@ -59,16 +59,13 @@ const FundadoresSection = () => {
       <div className="relative container-premium max-w-container">
         <div className="text-center mb-14 sm:mb-16">
           <p className="eyebrow-premium text-[#C6A86A] mb-4">
-            Quem está por trás da estratégia
+            Quem faz acontecer
           </p>
           <h2 className="text-h2 font-extrabold tracking-tight" style={{ color: "#FFFFFF" }}>
-            Tecnologia, gestão e estratégia a serviço do seu escritório.
+            Estratégia tem pessoas por trás.
           </h2>
           <p className="mt-4 text-lead max-w-2xl mx-auto" style={{ color: "#FFFFFF" }}>
-            A Drastikos reúne competências de marketing, tecnologia e gestão para desenvolver
-            soluções alinhadas às necessidades do mercado jurídico. Nossa atuação combina
-            planejamento, execução e acompanhamento, com atenção tanto à comunicação quanto à
-            estrutura necessária para sustentar os projetos.
+            Profissionais de marketing, tecnologia e gestão conectados aos objetivos do seu escritório.
           </p>
           <div className="mt-6 mx-auto h-px w-24 bg-gradient-to-r from-transparent via-[#C6A86A] to-transparent" />
         </div>

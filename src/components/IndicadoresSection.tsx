@@ -2,12 +2,12 @@ import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
 
 const INDICADORES = [
-  { title: "Investimento publicitário", text: "Quanto está sendo investido e como a verba é distribuída entre as campanhas." },
-  { title: "Custo por contato", text: "Quanto custa gerar uma solicitação de contato atribuída às campanhas." },
-  { title: "Qualidade dos contatos", text: "Quais oportunidades correspondem ao perfil de atuação do escritório." },
-  { title: "Taxa de conversão", text: "Qual proporção dos acessos resulta nas ações que foram definidas como relevantes." },
-  { title: "Desempenho por campanha", text: "Quais estratégias apresentam melhores resultados de acordo com os objetivos estabelecidos." },
-  { title: "Resultados comerciais", text: "Quando há integração e dados disponíveis, acompanhamos a evolução das oportunidades no processo comercial do escritório." },
+  { title: "Investimento", text: "Para onde vai sua verba." },
+  { title: "Custo por contato", text: "Quanto custa cada oportunidade inicial." },
+  { title: "Qualificação", text: "Quem realmente faz sentido." },
+  { title: "Conversão", text: "O que acontece depois do clique." },
+  { title: "Performance", text: "Quais campanhas funcionam melhor." },
+  { title: "Resultados comerciais", text: "A evolução das oportunidades, quando mensurável." },
 ];
 
 /** Indicadores explicativos — sem números fictícios. */
@@ -21,13 +21,12 @@ const IndicadoresSection = () => {
     <section className="relative bg-muted section-pad">
       <div className="container-premium max-w-container">
         <div ref={heading.ref} className={cn("text-center mx-auto max-w-4xl", slide(heading.isVisible))}>
-          <p className="eyebrow-premium text-accent mb-4">Gestão orientada por dados</p>
+          <p className="eyebrow-premium text-accent mb-4">Inteligência em cada decisão</p>
           <h2 className="text-h2 font-bold text-foreground">
-            O que realmente importa na gestão das suas campanhas?
+            Chega de investir no escuro.
           </h2>
           <p className="mt-5 text-lead text-muted-foreground">
-            Investir sem acompanhar resultados dificulta decisões. Por isso, trabalhamos com indicadores
-            que ajudam a compreender a eficiência das campanhas e as oportunidades de melhoria.
+            Acompanhamos o que importa para melhorar suas campanhas.
           </p>
         </div>
 
@@ -44,7 +43,7 @@ const IndicadoresSection = () => {
         </div>
 
         <p className="mt-10 sm:mt-14 text-center text-h3 font-bold text-foreground max-w-3xl mx-auto">
-          Decisões melhores começam com dados que fazem sentido para o seu negócio.
+          Dados não são apenas relatórios. São direção.
         </p>
       </div>
     </section>

@@ -2,25 +2,19 @@ import { advogadosPosts } from "@/data/advogados-blog";
 
 // As páginas /advogados e /advogados/blog estão fora do ar: os cards abaixo
 // mostram o resumo dos artigos, sem link para uma página inexistente.
-const TEMAS_EM_PRODUCAO = [
-  "Google Ads para advogados: como avaliar o investimento?",
-  "Por que seu escritório recebe contatos, mas nem todos se transformam em oportunidades?",
-  "Como identificar se a gestão de tráfego pago está funcionando?",
-];
-
 const BlogAdvogadosSection = () => {
   return (
     <section className="section-pad bg-background">
       <div className="container-premium max-w-container">
         <div className="text-center mb-10 sm:mb-14 max-w-container-narrow mx-auto">
           <span className="eyebrow-premium text-[#C89B3C]">
-            Conhecimento para decisões melhores
+            Conhecimento que gera decisões
           </span>
           <h2 className="mt-3 text-h2 font-bold text-foreground">
-            Marketing jurídico, performance e crescimento de escritórios.
+            Seu próximo avanço pode começar por aqui.
           </h2>
           <p className="mt-4 text-lead text-foreground/70">
-            Conteúdos para advogados que desejam compreender melhor seus investimentos em marketing, avaliar estratégias de aquisição e desenvolver uma presença digital mais estruturada.
+            Estratégias e insights sobre tráfego pago, performance e crescimento na advocacia.
           </p>
         </div>
 
@@ -54,14 +48,6 @@ const BlogAdvogadosSection = () => {
           ))}
         </div>
 
-        <div className="mt-6 sm:mt-8 grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
-          {TEMAS_EM_PRODUCAO.map((t) => (
-            <article key={t} className="flex flex-col rounded-2xl border border-white/10 card-pad">
-              <span className="eyebrow-premium text-[#C89B3C]">Tema em produção</span>
-              <h3 className="mt-3 text-card-title font-bold text-foreground">{t}</h3>
-            </article>
-          ))}
-        </div>
       </div>
     </section>
   );
