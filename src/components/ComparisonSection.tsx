@@ -50,11 +50,12 @@ const rows: Row[] = [
 ];
 
 const differentials = [
-  "Metodologia própria em 4 etapas",
-  "Compliance e LGPD em todas as etapas",
-  "Equipe dedicada e especializada",
-  "Tecnologia e automação aplicadas ao atendimento",
-  "Foco no crescimento estruturado do seu escritório",
+  { t: "Especialização no mercado jurídico", d: "Atuação voltada exclusivamente a advogados e escritórios de advocacia." },
+  { t: "Visão estratégica", d: "Planejamento de campanhas considerando áreas de atuação, objetivos e perfil do escritório." },
+  { t: "Inteligência de dados", d: "Acompanhamento de indicadores para orientar decisões e identificar oportunidades de otimização." },
+  { t: "Soluções integradas", d: "Capacidade de complementar a estratégia de mídia com sites, identidade visual, conteúdo e automação." },
+  { t: "Atendimento consultivo", d: "Construção de estratégias considerando as necessidades e prioridades de cada projeto." },
+  { t: "Responsabilidade profissional", d: "Planejamento de comunicação com atenção às normas éticas aplicáveis à publicidade na advocacia." },
 ];
 
 const ComparisonSection = ({ className = "" }: { className?: string }) => {
@@ -91,40 +92,44 @@ const ComparisonSection = ({ className = "" }: { className?: string }) => {
               className="inline-block eyebrow-premium font-semibold mb-6"
               style={{ color: GOLD }}
             >
-              O que nos torna diferentes
+              Nosso diferencial
             </span>
             <h2
               id="por-que-drastikos"
               className="font-heading text-h2 font-extrabold mb-6"
               style={{ color: INK }}
             >
-              Estratégia.
+              Não somos apenas gestores de anúncios.
               <br />
-              <span style={{ color: GOLD }}>Segurança.</span>
+              <span style={{ color: GOLD }}>Somos parceiros da sua estratégia.</span>
             </h2>
             <p
               className="mb-6 max-w-md text-lead"
               style={{ color: MUTED }}
             >
-              Processos documentados, dados protegidos e estratégias desenhadas para a realidade do seu escritório.
+              O tráfego pago é nossa principal especialidade, mas nossa abordagem considera o contexto comercial e operacional em que as campanhas estão inseridas.
             </p>
             <div className="w-24 h-px mb-6" style={{ backgroundColor: GOLD }} />
             <ul className="space-y-3">
               {differentials.map((d) => (
-                <li key={d} className="flex items-center gap-3">
+                <li key={d.t} className="flex items-start gap-3">
                   <span
-                    className="inline-flex items-center justify-center w-5 h-5 rounded-full shrink-0"
+                    className="mt-1 inline-flex items-center justify-center w-5 h-5 rounded-full shrink-0"
                     style={{ backgroundColor: GOLD }}
                     aria-hidden
                   >
                     <Check className="w-3 h-3 text-white" strokeWidth={3} />
                   </span>
-                  <span className="text-body font-semibold" style={{ color: INK }}>
-                    {d}
+                  <span className="text-body" style={{ color: MUTED }}>
+                    <strong className="block font-semibold" style={{ color: INK }}>{d.t}</strong>
+                    {d.d}
                   </span>
                 </li>
               ))}
             </ul>
+            <p className="mt-8 text-lead font-semibold max-w-md" style={{ color: INK }}>
+              Mais do que administrar campanhas, queremos ajudar seu escritório a tomar decisões de marketing com mais clareza.
+            </p>
           </div>
 
           {/* RIGHT — carousel */}
