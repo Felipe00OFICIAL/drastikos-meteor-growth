@@ -190,20 +190,17 @@ const BlogContentSection = () => {
               <Menu size={20} strokeWidth={2.5} />
             </span>
             <span className="eyebrow-premium text-gold-stripe font-semibold">
-              Um ecossistema de soluções
+              Tudo conectado ao crescimento
             </span>
           </div>
 
           <h2 className="font-heading text-h2 font-bold text-gold-stripe lg:text-black">
-            O tráfego atrai atenção. A estrutura do seu escritório precisa estar preparada.
+            Tráfego atrai. Estrutura converte oportunidades.
           </h2>
 
           <p className="mt-5 text-gold-stripe lg:!bg-none lg:!bg-clip-border lg:!text-neutral-600 text-lead max-w-md">
-            Uma estratégia eficiente de aquisição não depende exclusivamente dos anúncios.
-            Sites, posicionamento, atendimento e tecnologia podem contribuir diretamente para a
-            experiência de quem chega ao seu escritório. Por isso, a Drastikos oferece soluções
-            complementares que podem ser integradas à estratégia principal conforme a necessidade
-            de cada projeto.
+            Além dos anúncios, oferecemos soluções que fortalecem a presença digital
+            e a operação do escritório.
           </p>
 
         </div>
@@ -278,12 +275,9 @@ const BlogContentSection = () => {
             ))}
           </div>
 
-          <p className="mt-8 text-center text-lead font-semibold text-gold-stripe lg:!bg-none lg:!bg-clip-border lg:!text-neutral-800">
-            Cada solução tem uma função. Todas devem fazer sentido dentro da estratégia do escritório.
-          </p>
           <SectionCTA
-            label="Conhecer todas as soluções"
-            message="Olá! Vi os serviços da Drastikos e quero conversar sobre o marketing digital do meu escritório."
+            label="Conhecer nossas soluções"
+            message="Olá! Quero conhecer as soluções da Drastikos para o meu escritório."
             trackLabel="cta_servicos"
             variant="dark"
           />
