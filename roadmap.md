@@ -7,6 +7,7 @@
 - [x] Resposta de "A Drastikos trabalha exclusivamente com advocacia?" atualizada no FAQ e no texto de SEO estático.
 - [x] /advogados e /advogados/blog* fora do ar novamente: redirecionam para "/", saem do sitemap/llms e o bloco "Conteúdo para Advogados" da Home ficou sem links.
 - [x] Logos dos cards D'Urso e Borges, Ingrid Rodrigues e Queiroz Lima substituídas pelas enviadas, com fundo removido para o painel claro.
+- [x] Logos dos cases com carregamento imediato (eager) para não ficarem em branco no carrossel do celular; varredura mobile completa sem overflow nem erros.
 
 ## Concluído
 - [x] Páginas comerciais de serviço criadas: /marketing-juridico, /google-ads-para-advogados, /sites-para-advogados, /seo-para-advogados, /branding-juridico, /automacao-juridica (conteúdo próprio, uma intenção por página, sem promessa de posição ou volume)
