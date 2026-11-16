@@ -14,26 +14,26 @@ type Problema = {
 const PROBLEMAS: Problema[] = [
   {
     n: "01",
-    title: "Dependência de indicações",
-    text: "O escritório tem qualidade técnica, mas poucas ações estruturadas para ampliar sua visibilidade.",
+    title: "Investimento sem clareza",
+    text: "Seu escritório investe em anúncios, mas não consegue identificar com precisão quais campanhas realmente contribuem para gerar oportunidades relevantes.",
     icon: Share2,
   },
   {
     n: "02",
-    title: "Autoridade pouco percebida",
-    text: "A experiência dos profissionais nem sempre está representada adequadamente no site, nas buscas e nos conteúdos digitais.",
+    title: "Contatos sem qualificação",
+    text: "O telefone toca, o WhatsApp recebe mensagens, mas parte das solicitações não corresponde às especialidades ou ao perfil de atendimento do escritório.",
     icon: Award,
   },
   {
     n: "03",
-    title: "Contatos sem aderência",
-    text: "A equipe dedica tempo a solicitações que não correspondem às especialidades, à localização ou ao perfil de atendimento do escritório.",
+    title: "Dependência de indicações",
+    text: "As recomendações continuam importantes, mas seu escritório ainda não desenvolveu uma presença digital estruturada para ampliar as possibilidades de ser encontrado.",
     icon: Filter,
   },
   {
     n: "04",
-    title: "Marketing sem direção",
-    text: "Existem publicações, anúncios e investimentos, mas faltam indicadores e uma estratégia integrada.",
+    title: "Falta de estratégia",
+    text: "Existem campanhas, redes sociais e um site, mas as ações não estão conectadas a objetivos comerciais e indicadores consistentes.",
     icon: Compass,
   },
 ];
@@ -56,18 +56,21 @@ const ProblemasSection = () => {
       <div className="container-premium max-w-container">
         <div ref={heading.ref} className={cn("text-center mx-auto max-w-3xl", slide(heading.isVisible))}>
           <p className="eyebrow-premium text-accent mb-4">
-            O problema
+            O desafio dos escritórios
           </p>
           <h2 className="text-h2 font-bold text-foreground">
-            Seu escritório construiu uma reputação.{" "}
+            Seu escritório investe em marketing.{" "}
             <span className="text-gold-stripe">
-              Mas ela está sendo percebida no ambiente digital?
+              Mas sabe o que esse investimento está gerando?
             </span>
           </h2>
           <p className="mt-5 text-lead text-muted-foreground">
-            Muitos escritórios possuem experiência e conhecimento relevantes,
-            mas ainda dependem excessivamente de indicações para alcançar novos
-            potenciais clientes.
+            Estar presente na internet é importante. Porém, presença digital e
+            resultados comerciais são coisas diferentes.
+          </p>
+          <p className="mt-4 text-lead text-muted-foreground">
+            Para crescer com consistência, seu escritório precisa de uma estratégia capaz de
+            conectar visibilidade, interesse, contatos qualificados e acompanhamento de oportunidades.
           </p>
         </div>
 
@@ -98,6 +101,10 @@ const ProblemasSection = () => {
             </article>
           ))}
         </div>
+
+        <p className="mt-10 sm:mt-14 text-center text-h3 font-bold text-foreground max-w-3xl mx-auto">
+          Mais importante do que aumentar o número de cliques é entender o que acontece depois deles.
+        </p>
 
         <SectionCTA
           label="Entender como podemos ajudar"

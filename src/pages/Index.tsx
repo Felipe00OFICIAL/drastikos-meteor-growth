@@ -52,7 +52,7 @@ const Index = () => {
             secondaryLabel="Conhecer nossos resultados"
             secondaryAnchor="cases"
             highlights={["Especialização em advocacia", "Gestão estratégica de tráfego pago", "Decisões orientadas por dados", "Atendimento consultivo"]}
-          />}
+          />
 
           <Suspense fallback={<SectionFallback />}>
             {/* 02 — Problemas */}
