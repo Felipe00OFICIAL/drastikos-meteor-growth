@@ -216,23 +216,28 @@ const overrides: Record<
 };
 
 const advogadosFaqs: FAQItem[] = [
-  { id: "advogados-exclusividade", q: "A Drastikos trabalha exclusivamente com advogados?", a: "Sim. A Drastikos direciona sua atuação a advogados e escritórios de advocacia, desenvolvendo estratégias de marketing adaptadas às particularidades desse mercado." },
-  { id: "advogados-trafego", q: "O principal serviço da Drastikos é tráfego pago?", a: "Sim. A gestão estratégica de tráfego pago é nosso principal foco. Também oferecemos soluções complementares, como sites, branding, SEO, conteúdo e automação, conforme as necessidades de cada projeto." },
-  { id: "advogados-crescimento", q: "O tráfego pago pode ajudar meu escritório a crescer?", a: "Uma estratégia de tráfego pago pode ampliar a visibilidade do escritório, gerar contatos e desenvolver oportunidades comerciais. Os resultados dependem de fatores como concorrência, investimento, segmentação, demanda e qualidade do atendimento." },
-  { id: "advogados-garantias", q: "Vocês garantem novos clientes ou aumento de faturamento?", a: "Não garantimos números específicos de contratos ou faturamento. Trabalhamos com planejamento, acompanhamento de indicadores e otimização contínua para buscar melhores resultados e contribuir para o desenvolvimento comercial do escritório." },
-  { id: "advogados-investimento", q: "Quanto preciso investir em tráfego pago?", a: "O investimento depende das áreas de atuação, região, concorrência e objetivos do escritório. A verba destinada aos anúncios e os custos de gestão são apresentados conforme a proposta comercial." },
-  { id: "advogados-otimizacao", q: "Meu escritório já anuncia no Google. Vocês podem assumir ou otimizar a gestão?", a: "Podemos avaliar a estrutura atual das campanhas e identificar oportunidades de melhoria. A proposta dependerá do diagnóstico e das condições do projeto." },
-  { id: "advogados-resultados", q: "Em quanto tempo posso começar a avaliar os resultados?", a: "Os primeiros indicadores podem ser acompanhados após o início das campanhas, mas não existe um prazo único para resultados comerciais. O período de análise varia conforme a estratégia, o mercado e o comportamento dos contatos." },
-  { id: "advogados-site", q: "É necessário ter um site para investir em tráfego pago?", a: "Depende da estratégia e da estrutura disponível. Um site ou landing page bem desenvolvido pode contribuir para a credibilidade, apresentação das especialidades e experiência de contato." },
-  { id: "advogados-oab", q: "O trabalho da Drastikos considera as normas da OAB?", a: "Sim. A estratégia deve considerar as normas profissionais aplicáveis, incluindo as regras de publicidade da advocacia. As peças e conteúdos jurídicos precisam ser submetidos à validação do advogado responsável, quando pertinente." },
-  { id: "advogados-acompanhamento", q: "Como funciona o acompanhamento das campanhas?", a: "Acompanhamos os indicadores definidos para cada projeto e utilizamos os dados disponíveis para avaliar desempenho e oportunidades de melhoria. A rotina e os entregáveis são estabelecidos na proposta." },
-  { id: "advogados-complementares", q: "A Drastikos também faz sites, identidade visual e automações?", a: "Sim. Esses serviços fazem parte das soluções complementares e podem apoiar o posicionamento digital, a experiência dos potenciais clientes e a organização dos processos do escritório." },
-  { id: "advogados-proposta", q: "Como posso solicitar uma proposta?", a: "O primeiro passo é solicitar um diagnóstico estratégico e compartilhar algumas informações sobre seu escritório, seus objetivos e suas necessidades. A partir disso, avaliamos a possibilidade de desenvolver uma proposta adequada." },
+  { id: "advogados-exclusividade", q: "A Drastikos trabalha exclusivamente com advogados?", a: "Sim. Nossa atuação é dedicada a advogados e escritórios de advocacia." },
+  { id: "advogados-trafego", q: "O principal serviço é tráfego pago?", a: "Sim. Google Ads e gestão estratégica são nosso foco principal." },
+  { id: "advogados-crescimento", q: "Tráfego pago pode ajudar meu escritório a crescer?", a: "Pode ampliar a visibilidade e gerar oportunidades. Os resultados dependem da estratégia e da operação." },
+  { id: "advogados-garantias", q: "Vocês garantem clientes ou faturamento?", a: "Não. Trabalhamos com metas, dados e otimização, sem prometer resultados específicos." },
+  { id: "advogados-investimento", q: "Quanto preciso investir?", a: "Depende da sua área, região e objetivos. Avaliamos isso no diagnóstico." },
+  { id: "advogados-otimizacao", q: "Já anuncio no Google. Vocês podem assumir?", a: "Podemos analisar suas campanhas e propor melhorias." },
+  { id: "advogados-resultados", q: "Em quanto tempo posso avaliar resultados?", a: "Os indicadores começam a ser acompanhados após o início das campanhas. Resultados comerciais variam." },
+  { id: "advogados-site", q: "Preciso ter um site?", a: "Depende da estratégia. Um bom site pode fortalecer a confiança e facilitar contatos." },
+  { id: "advogados-oab", q: "Vocês seguem as regras da OAB?", a: "Planejamos as estratégias considerando as normas aplicáveis à publicidade jurídica." },
+  { id: "advogados-acompanhamento", q: "Como acompanho as campanhas?", a: "Por meio dos indicadores e relatórios definidos na proposta." },
+  { id: "advogados-complementares", q: "Vocês também oferecem outros serviços?", a: "Sim. Sites, branding, SEO, automação, conteúdo e consultoria." },
+  { id: "advogados-proposta", q: "Como solicitar uma proposta?", a: "Comece pelo nosso diagnóstico de crescimento." },
+  { id: "advogados-contrato", q: "Como funciona a contratação?", a: "Após o diagnóstico, apresentamos uma proposta adequada ao projeto." },
+  { id: "advogados-avulsos", q: "Posso contratar apenas um serviço?", a: "As possibilidades são avaliadas conforme a necessidade do escritório." },
+  { id: "advogados-cnpj", q: "Preciso ter faturamento mínimo ou CNPJ?", a: "Avaliamos o perfil e a estrutura de cada projeto." },
+  { id: "advogados-cancelamento", q: "Posso cancelar a contratação?", a: "As condições são definidas no contrato." },
+  { id: "advogados-prazo", q: "Quanto tempo leva a entrega?", a: "O prazo depende do serviço e é informado na proposta." },
 ];
 
 function buildFaqs(niche: FAQNiche): FAQItem[] {
   if (niche === "advogados") {
-    return [...advogadosFaqs, ...baseFaqs.filter((f) => ["contrato", "avulsos", "cnpj", "cancelamento", "prazo"].includes(f.id))];
+    return advogadosFaqs;
   }
   if (niche === "default") return baseFaqs;
   const map = overrides[niche];
@@ -255,7 +260,8 @@ const FAQSection = ({ niche = "default" }: Props) => {
             FAQ
           </p>
           <h2 className="text-h2 font-bold text-foreground">
-            Perguntas Frequentes
+            Ainda tem dúvidas?{" "}
+            <span className="font-editorial text-gold-stripe">Vamos direto ao ponto.</span>
           </h2>
         </div>
 
