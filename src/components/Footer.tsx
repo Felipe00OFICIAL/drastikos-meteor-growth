@@ -69,7 +69,6 @@ const Footer = () => {
             <div className="space-y-3 text-body text-white/80 dark:text-black/80">
               <p>Segunda a Sexta</p>
               <p className="text-h3 font-extrabold text-gold-stripe">09:00 - 18:00</p>
-              <p>Atendimento via WhatsApp 24h</p>
             </div>
           </div>
         </div>
