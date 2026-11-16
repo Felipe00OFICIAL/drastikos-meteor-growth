@@ -54,9 +54,9 @@ const SocialProofSection = ({ className }: { className?: string }) => {
       <div className="container-premium max-w-container relative z-10">
         <div ref={heading.ref} className={slideClass(heading.isVisible)}>
           <div className="text-center mb-5 sm:mb-8">
-            <h2 className="text-h2 font-bold text-foreground mb-4 font-display flex flex-col sm:flex-row items-center sm:items-baseline justify-center gap-x-1.5 sm:gap-x-3 sm:whitespace-nowrap">
-              <span>Números</span>
-              <span className="text-gold-stripe">Impactantes</span>
+            <p className="eyebrow-premium text-accent mb-4">Resultados em perspectiva</p>
+            <h2 className="text-h2 font-bold text-foreground mb-4 font-display">
+              Experiência que vai <span className="text-gold-stripe">além dos anúncios.</span>
             </h2>
           </div>
         </div>
