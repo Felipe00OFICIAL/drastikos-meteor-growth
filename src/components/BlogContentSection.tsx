@@ -37,13 +37,7 @@ const posts: Post[] = [
     image: serviceImageUrl(cardWebsites),
     href: "#",
     bullets: [
-      "Páginas profissionais desenvolvidas para apresentar o escritório com clareza, transmitir credibilidade e facilitar o contato de potenciais clientes.",
-      "Uma presença que apresenta suas especialidades com clareza",
-      "Transmite credibilidade desde o primeiro acesso",
-      "Facilita o contato de quem procura o seu escritório",
-      "Carregamento rápido em qualquer dispositivo",
-      "Estrutura técnica preparada para mecanismos de busca",
-      "Integração com WhatsApp e redes sociais",
+      "Uma presença digital preparada para gerar confiança e facilitar contatos.",
     ],
   },
   {
@@ -52,12 +46,7 @@ const posts: Post[] = [
     image: serviceImageUrl(cardIdentidade),
     href: "#",
     bullets: [
-      "Uma presença visual consistente com a imagem, a experiência e o posicionamento profissional do escritório.",
-      "Uma identidade consistente com a reputação da sua banca",
-      "Reconhecimento imediato em todos os canais",
-      "Comunicação alinhada ao seu posicionamento profissional",
-      "Padrão visual aplicado em site, redes e materiais",
-      "Diferenciação sustentável no mercado jurídico",
+      "Sua reputação merece uma imagem à altura.",
     ],
   },
   {
@@ -66,7 +55,7 @@ const posts: Post[] = [
     image: serviceImageUrl(cardTrafego),
     href: "#",
     bullets: [
-      "Melhorias técnicas e editoriais para fortalecer a visibilidade do escritório nos mecanismos de busca ao longo do tempo.",
+      "Mais visibilidade nas pesquisas relevantes.",
     ],
   },
   {
@@ -75,11 +64,7 @@ const posts: Post[] = [
     image: serviceImageUrl(cardConteudo),
     href: "#",
     bullets: [
-      "Comunicação informativa para valorizar o conhecimento dos profissionais e manter uma presença digital coerente com a atuação jurídica.",
-      "Presença consistente nos canais que importam",
-      "Gera confiança antes da primeira conversa",
-      "Conteúdo alinhado às normas de publicidade da advocacia",
-      "Autoridade construída ao longo do tempo",
+      "Autoridade construída com consistência.",
     ],
   },
   {
@@ -88,14 +73,7 @@ const posts: Post[] = [
     image: serviceImageUrl(advisoryImg),
     href: "#",
     bullets: [
-      "Planejamento, análise de indicadores e orientação para integrar as iniciativas digitais aos objetivos do escritório.",
-      "Mapear gargalos e eliminar desperdícios",
-      "Organizar processos e padronizar operações",
-      "Decidir com base em indicadores, não em intuição",
-      "Reduzir custos operacionais",
-      "Apoiar a adoção de tecnologia de forma segura",
-      "Estruturar um crescimento sustentável",
-      "Acompanhar indicadores que realmente importam",
+      "Decisões mais inteligentes para sua operação.",
     ],
   },
   {
@@ -104,13 +82,7 @@ const posts: Post[] = [
     image: serviceImageUrl(automacoesImg),
     href: "#",
     bullets: [
-      "Soluções para organizar informações, apoiar o atendimento inicial, acompanhar oportunidades e reduzir atividades administrativas repetitivas.",
-      "Reduzir tarefas repetitivas do time",
-      "Responder mais rápido a quem procura o escritório",
-      "Diminuir falhas operacionais",
-      "Integrar sistemas e equipes",
-      "Acompanhar oportunidades sem perder contatos",
-      "Escalar a operação com segurança",
+      "Menos tarefas repetitivas. Mais organização.",
     ],
   },
   {
@@ -119,12 +91,7 @@ const posts: Post[] = [
     image: serviceImageUrl(edicaoVideoImg),
     href: "#",
     bullets: [
-      "Vídeos que reforçam a imagem profissional do escritório",
-      "Comunicação clara nos primeiros segundos",
-      "Cortes, ritmo e legendas com padrão profissional",
-      "Aproveitamento de gravações que você já tem",
-      "Presença consistente em vídeo nos seus canais",
-      "Pós-produção cuidada por especialistas",
+      "Conteúdos profissionais que valorizam sua marca.",
     ],
   },
 ];
