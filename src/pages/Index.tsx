@@ -77,7 +77,7 @@ const Index = () => {
             <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
             <ComplianceSection niche="advogados" />
             {/* 11 — Depoimentos */}
-            <TestimonialsCarousel testimonials={advogadosTestimonials} heading={<span>A confiança se constrói ao longo do trabalho.</span>} />
+            <TestimonialsCarousel testimonials={advogadosTestimonials} heading={<span>A confiança se constrói ao longo do trabalho.</span>} eyebrow="A experiência dos nossos clientes" description="A experiência de quem já trabalhou com a Drastikos ajuda a demonstrar como conduzimos nossos projetos e relacionamentos." ctaLabel="Conhecer nossos projetos" />
             {/* 12 — Liderança */}
             <FundadoresSection />
             {/* 13 — FAQ */}

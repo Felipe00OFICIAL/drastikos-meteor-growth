@@ -78,6 +78,8 @@ interface TestimonialsCarouselProps {
   testimonials?: Testimonial[];
   heading?: React.ReactNode;
   eyebrow?: string;
+  description?: string;
+  ctaLabel?: string;
   showCta?: boolean;
 }
 
@@ -85,6 +87,8 @@ const TestimonialsCarousel = ({
   testimonials: items = testimonials,
   heading,
   eyebrow,
+  description,
+  ctaLabel = "Conversar sobre meu escritório",
   showCta = true,
 }: TestimonialsCarouselProps = {}) => {
   const loop = [...items, ...items];
@@ -115,6 +119,9 @@ const TestimonialsCarousel = ({
               <span>O que dizem nossos</span>
               <span className="text-gold-stripe">Clientes</span>
             </h2>
+          )}
+          {description && (
+            <p className="mt-4 mx-auto max-w-2xl text-lead text-muted-foreground">{description}</p>
           )}
         </div>
       </div>
@@ -163,7 +170,7 @@ const TestimonialsCarousel = ({
 
       {showCta && (
         <SectionCTA
-          label="Conversar sobre meu escritório"
+          label={ctaLabel}
           message="Olá! Li os depoimentos e quero conversar sobre o marketing digital do meu escritório."
           trackLabel="cta_depoimentos"
         />
