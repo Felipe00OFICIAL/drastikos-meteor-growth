@@ -14,26 +14,26 @@ type Problema = {
 const PROBLEMAS: Problema[] = [
   {
     n: "01",
-    title: "Investimento sem clareza",
-    text: "Seu escritório investe em anúncios, mas não consegue identificar com precisão quais campanhas realmente contribuem para gerar oportunidades relevantes.",
+    title: "Anúncios sem direção",
+    text: "Você investe, mas não sabe o que funciona.",
     icon: Share2,
   },
   {
     n: "02",
-    title: "Contatos sem qualificação",
-    text: "O telefone toca, o WhatsApp recebe mensagens, mas parte das solicitações não corresponde às especialidades ou ao perfil de atendimento do escritório.",
+    title: "Contatos que não avançam",
+    text: "Muitas mensagens. Poucas oportunidades relevantes.",
     icon: Award,
   },
   {
     n: "03",
     title: "Dependência de indicações",
-    text: "As recomendações continuam importantes, mas seu escritório ainda não desenvolveu uma presença digital estruturada para ampliar as possibilidades de ser encontrado.",
+    text: "Seu crescimento ainda depende de quem indica.",
     icon: Filter,
   },
   {
     n: "04",
     title: "Falta de estratégia",
-    text: "Existem campanhas, redes sociais e um site, mas as ações não estão conectadas a objetivos comerciais e indicadores consistentes.",
+    text: "Campanhas, site e atendimento sem conexão.",
     icon: Compass,
   },
 ];
@@ -56,21 +56,16 @@ const ProblemasSection = () => {
       <div className="container-premium max-w-container">
         <div ref={heading.ref} className={cn("text-center mx-auto max-w-3xl", slide(heading.isVisible))}>
           <p className="eyebrow-premium text-accent mb-4">
-            O desafio dos escritórios
+            O que está travando seu crescimento?
           </p>
           <h2 className="text-h2 font-bold text-foreground">
-            Seu escritório investe em marketing.{" "}
+            Você investe em marketing.{" "}
             <span className="text-gold-stripe">
-              Mas sabe o que esse investimento está gerando?
+              Mas está crescendo?
             </span>
           </h2>
           <p className="mt-5 text-lead text-muted-foreground">
-            Estar presente na internet é importante. Porém, presença digital e
-            resultados comerciais são coisas diferentes.
-          </p>
-          <p className="mt-4 text-lead text-muted-foreground">
-            Para crescer com consistência, seu escritório precisa de uma estratégia capaz de
-            conectar visibilidade, interesse, contatos qualificados e acompanhamento de oportunidades.
+            Oportunidades não aparecem apenas porque seus anúncios estão ativos.
           </p>
         </div>
 
@@ -103,12 +98,12 @@ const ProblemasSection = () => {
         </div>
 
         <p className="mt-10 sm:mt-14 text-center text-h3 font-bold text-foreground max-w-3xl mx-auto">
-          Mais importante do que aumentar o número de cliques é entender o que acontece depois deles.
+          O problema não é apenas quanto você investe. É como investe.
         </p>
 
         <SectionCTA
-          label="Entender como podemos ajudar"
-          message="Olá! Quero entender como a Drastikos pode ajudar meu escritório."
+          label="Quero mudar esse cenário"
+          message="Olá! Quero mudar o cenário do marketing do meu escritório."
           trackLabel="cta_problema"
           anchor="solucoes"
         />
