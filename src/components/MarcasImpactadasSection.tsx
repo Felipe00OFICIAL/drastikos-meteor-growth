@@ -417,7 +417,8 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                         <img
                           src={c.logo}
                           alt={`Logo ${c.nome}`}
-                          loading="lazy"
+                          loading="eager"
+                          decoding="async"
                           className={`w-auto max-w-[92%] object-contain transition-transform duration-300 group-hover:scale-105 ${c.logoClass || "max-h-36 sm:max-h-44"}`}
                         />
 
