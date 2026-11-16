@@ -40,18 +40,17 @@ const Index = () => {
         <main>
           {/* 01 — Hero */}
           <NicheHero
-            specialty="Crescimento"
-            eyebrowLabel="Marketing jurídico • Tráfego pago"
-            title={<span>Seu escritório tem potencial para crescer.</span>}
-            phrase={<>Seu marketing precisa <span className="font-editorial text-gold-stripe">acompanhar.</span></>}
-            authorityText={<>Desenvolvemos estratégias de tráfego pago para escritórios de advocacia que querem atrair contatos mais qualificados, aproveitar melhor seus investimentos e criar novas oportunidades de crescimento. Com planejamento, gestão especializada e inteligência de dados, conectamos a presença digital do seu escritório aos seus objetivos comerciais.</>}
+            specialty="Advogados"
+            eyebrowLabel="Tráfego pago para"
+            title={<span>Seu escritório não precisa de mais cliques.</span>}
+            phrase={<span className="font-editorial text-gold-stripe">Precisa de oportunidades.</span>}
+            authorityText={<>Gestão estratégica de Google Ads para atrair contatos mais alinhados ao seu escritório e apoiar seu crescimento comercial.</>}
             ctaLabel="Solicitar diagnóstico de crescimento"
             ctaMessage="Olá! Quero solicitar um diagnóstico de crescimento para o meu escritório."
-            helperText="Estratégias personalizadas para escritórios de advocacia, com atenção às normas profissionais e acompanhamento contínuo."
             ctaTrackingLabel="hero_cta_home"
             secondaryLabel="Conhecer nossos resultados"
             secondaryAnchor="cases"
-            highlights={["Especialização em advocacia", "Gestão estratégica de tráfego pago", "Decisões orientadas por dados", "Atendimento consultivo"]}
+            highlights={["Especialistas em advocacia", "Gestão estratégica", "Decisões baseadas em dados"]}
           />
 
           <Suspense fallback={<SectionFallback />}>
@@ -77,7 +76,7 @@ const Index = () => {
             <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
             <ComplianceSection niche="advogados" />
             {/* 11 — Depoimentos */}
-            <TestimonialsCarousel testimonials={advogadosTestimonials} heading={<span>A confiança se constrói ao longo do trabalho.</span>} eyebrow="A experiência dos nossos clientes" description="A experiência de quem já trabalhou com a Drastikos ajuda a demonstrar como conduzimos nossos projetos e relacionamentos." ctaLabel="Conhecer nossos projetos" />
+            <TestimonialsCarousel testimonials={advogadosTestimonials} heading={<span>Experiências que merecem ser compartilhadas.</span>} eyebrow="Quem confiou na Drastikos" description="Relatos de clientes que trabalharam com a Drastikos, preservados em seu conteúdo integral." ctaLabel="Conhecer nossos projetos" />
             {/* 12 — Liderança */}
             <FundadoresSection />
             {/* 13 — FAQ */}
