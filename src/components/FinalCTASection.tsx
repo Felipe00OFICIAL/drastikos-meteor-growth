@@ -30,18 +30,12 @@ const FinalCTASection = () => {
           />
 
           <p className="relative eyebrow-premium text-accent mb-5">
-            O próximo passo
+            Seu próximo passo
           </p>
           <h2 className="relative text-h2 font-bold text-foreground">
-            O crescimento do seu escritório merece mais do que{" "}
-            <span className="text-gold-stripe">campanhas isoladas</span>.
+            Crescer exige mais do que aparecer.{" "}
+            <span className="font-editorial text-gold-stripe">Comece pela estratégia.</span>
           </h2>
-          <p className="relative mt-5 mx-auto max-w-2xl text-lead text-muted-foreground">
-            Uma estratégia de marketing precisa conectar investimento, posicionamento e
-            oportunidades. Se o seu escritório busca uma gestão mais estruturada de tráfego pago,
-            a Drastikos pode ajudar a avaliar os caminhos para desenvolver sua presença digital e
-            sua aquisição de contatos.
-          </p>
 
           <div className="relative mt-8 flex flex-col items-center gap-4">
             <button
@@ -61,7 +55,7 @@ const FinalCTASection = () => {
                   "linear-gradient(135deg, #F3D98A 0%, #D4A63E 45%, #C89B3C 100%)",
               }}
             >
-              Conversar sobre meu escritório
+              Solicitar diagnóstico de crescimento
               <ArrowRight
                 size={16}
                 strokeWidth={2.5}
@@ -77,7 +71,7 @@ const FinalCTASection = () => {
               }}
               className="text-body font-semibold text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
             >
-              Conhecer nossos resultados
+              Ver nossos resultados
             </button>
 
           </div>
