@@ -53,14 +53,6 @@ const Index = () => {
             secondaryAnchor="cases"
             highlights={["Especialização em advocacia", "Gestão estratégica de tráfego pago", "Decisões orientadas por dados", "Atendimento consultivo"]}
           />}
-            phrase={<>Sua <span className="font-editorial text-gold-stripe">presença digital</span> precisa demonstrar isso.</>}
-            ctaLabel="Solicitar diagnóstico estratégico"
-            ctaMessage="Olá! Quero solicitar um diagnóstico estratégico para o meu escritório."
-            helperText="Uma conversa inicial para entender seu escritório, seus objetivos e suas oportunidades de melhoria."
-            ctaTrackingLabel="hero_cta_home"
-            secondaryLabel="Conhecer nossos projetos"
-            secondaryAnchor="cases"
-          />
 
           <Suspense fallback={<SectionFallback />}>
             {/* 02 — Problemas */}
