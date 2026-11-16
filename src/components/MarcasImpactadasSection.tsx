@@ -1,9 +1,9 @@
 import { ArrowUpRight, Building2, Globe, TrendingUp, Users } from "lucide-react";
 import bsof from "@/assets/cases/BSOF.png.asset.json";
 import calheiros from "@/assets/cases/Calheiros.png.asset.json";
-import durso from "@/assets/cases/Durso_Borges_trasnparente.png.asset.json";
-import ingrid from "@/assets/cases/Ingrd.png.asset.json";
-import queirozLima from "@/assets/cases/Queiroz_Lima.png.asset.json";
+import durso from "@/assets/cases/Durso_Borges_logo.png.asset.json";
+import ingrid from "@/assets/cases/Ingrid_logo.png.asset.json";
+import queirozLima from "@/assets/cases/Queiroz_Lima_logo.png.asset.json";
 import tozzini from "@/assets/cases/TozziniFilho_Transparente.png.asset.json";
 import beatrizCosta from "@/assets/cases/Beatriz_Costa_Cardiologia.png.asset.json";
 import dianaReis from "@/assets/cases/Diana_Reis_Ginecologia.png.asset.json";
