@@ -1,11 +1,45 @@
 {
   "redirects": [
-    { "source": "/medicos", "destination": "https://lp.drastikos.com.br/medicos", "permanent": false },
-    { "source": "/advogados", "destination": "https://lp.drastikos.com.br/", "permanent": false },
-    { "source": "/advogados/:path*", "destination": "https://lp.drastikos.com.br/", "permanent": false },
-    { "source": "/dentistas", "destination": "https://lp.drastikos.com.br/dentistas", "permanent": false },
-    { "source": "/nutricionistas", "destination": "https://lp.drastikos.com.br/nutricionistas", "permanent": false },
-    { "source": "/estetica", "destination": "https://lp.drastikos.com.br/estetica", "permanent": false },
-    { "source": "/mei", "destination": "https://lp.drastikos.com.br/mei", "permanent": false }
+    {
+      "source": "/medicos",
+      "destination": "https://lp.drastikos.com.br/medicos",
+      "permanent": false
+    },
+    {
+      "source": "/advogados",
+      "destination": "https://lp.drastikos.com.br/",
+      "permanent": false
+    },
+    {
+      "source": "/advogados/:path*",
+      "destination": "https://lp.drastikos.com.br/",
+      "permanent": false
+    },
+    {
+      "source": "/dentistas",
+      "destination": "https://lp.drastikos.com.br/dentistas",
+      "permanent": false
+    },
+    {
+      "source": "/nutricionistas",
+      "destination": "https://lp.drastikos.com.br/nutricionistas",
+      "permanent": false
+    },
+    {
+      "source": "/estetica",
+      "destination": "https://lp.drastikos.com.br/estetica",
+      "permanent": false
+    },
+    {
+      "source": "/mei",
+      "destination": "https://lp.drastikos.com.br/mei",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/__l5e/:path*",
+      "destination": "https://lp.drastikos.com.br/__l5e/:path*"
+    }
   ]
 }
