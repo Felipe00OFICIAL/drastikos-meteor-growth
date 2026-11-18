@@ -23,6 +23,8 @@ const Body = z.object({
     role: opt(ROLE),
     roleOther: s(200).default(""),
     sector: s(200).min(2),
+    cnpj: z.string().trim().regex(/^\d{14}$/),
+    oab: s(30).min(3),
     objective: opt(OBJ),
     objectiveOther: s(500).default(""),
     description: s(2000).min(20),
@@ -57,6 +59,7 @@ Deno.serve(async (req) => {
     const { error } = await db.from("lead_submissions").insert({
       submission_id, nome: a.name, email: a.email, whatsapp: `${a.phone.countryCode.replace("+", "")}${a.phone.number}`,
       area_juridica: a.sector, estrutura: a.organizationSize, funcao, objetivo, situacao_atual: a.description,
+      cnpj: a.cnpj, oab: a.oab,
       orcamento_atual: a.budget, prazo: a.timeline, instagram: a.instagram || null,
       source_page: source_page || null, origem_cta: origem_cta || null, n8n_status: "pending", ...utm,
     });
@@ -76,6 +79,7 @@ Deno.serve(async (req) => {
     organizationSize: a.organizationSize, organizationSize_codigo: code(ORG, a.organizationSize),
     role: a.role, role_codigo: code(ROLE, a.role),
     sector: a.sector,
+    cnpj: a.cnpj, oab: a.oab,
     objective: a.objective, objective_codigo: code(OBJ, a.objective),
     description: a.description,
     budget: a.budget, budget_codigo: code(BUDGET, a.budget),

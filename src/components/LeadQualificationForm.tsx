@@ -132,6 +132,11 @@ const LeadQualificationForm = () => {
                         <select aria-label="Código internacional" className="dqf-field" value={answers.phone.countryCode} onChange={(e) => update("phone", { ...answers.phone, countryCode: e.target.value as Answers["phone"]["countryCode"] })}>{countries.map(([flag, code]) => <option key={code} value={code}>{flag} {code}</option>)}</select>
                         <input className="dqf-field" aria-labelledby="dqf-question" {...err} inputMode="tel" autoComplete="tel-national" placeholder={entry.placeholder} value={phoneDisplay()} maxLength={22} onChange={(e) => update("phone", { ...answers.phone, number: e.target.value.replace(/\D/g, "").slice(0, 15) })} />
                       </div>
+                    ) : entry.key === "cnpj" ? (
+                      <div className="dqf-phone">
+                        <input className="dqf-field" aria-label="CNPJ do escritório" {...err} inputMode="numeric" placeholder="CNPJ (apenas números)" maxLength={18} value={answers.cnpj} onChange={(e) => update("cnpj", e.target.value.replace(/\D/g, "").slice(0, 14))} />
+                        <input className="dqf-field" aria-label="Número de OAB com UF" {...err} placeholder="OAB (ex.: 123.456/SP)" maxLength={30} value={answers.oab} onChange={(e) => update("oab", e.target.value)} />
+                      </div>
                     ) : entry.key === "description" ? (
                       <textarea className="dqf-field" aria-labelledby="dqf-question" {...err} rows={5} maxLength={5000} placeholder={entry.placeholder} value={answers.description} onChange={(e) => update("description", e.target.value)} />
                     ) : (

@@ -17,6 +17,7 @@ export type Database = {
       lead_submissions: {
         Row: {
           area_juridica: string
+          cnpj: string | null
           created_at: string
           email: string
           escritorio: string | null
@@ -26,6 +27,7 @@ export type Database = {
           instagram: string | null
           n8n_status: string | null
           nome: string
+          oab: string | null
           objetivo: string
           orcamento_atual: string | null
           origem_cta: string | null
@@ -43,6 +45,7 @@ export type Database = {
         }
         Insert: {
           area_juridica: string
+          cnpj?: string | null
           created_at?: string
           email: string
           escritorio?: string | null
@@ -52,6 +55,7 @@ export type Database = {
           instagram?: string | null
           n8n_status?: string | null
           nome: string
+          oab?: string | null
           objetivo: string
           orcamento_atual?: string | null
           origem_cta?: string | null
@@ -69,6 +73,7 @@ export type Database = {
         }
         Update: {
           area_juridica?: string
+          cnpj?: string | null
           created_at?: string
           email?: string
           escritorio?: string | null
@@ -78,6 +83,7 @@ export type Database = {
           instagram?: string | null
           n8n_status?: string | null
           nome?: string
+          oab?: string | null
           objetivo?: string
           orcamento_atual?: string | null
           origem_cta?: string | null
