@@ -16,6 +16,7 @@ const LeadQualificationForm = () => {
   const [error, setError] = useState("");
   const [sending, setSending] = useState(false);
   const [success, setSuccess] = useState(false);
+  const [whatsConsent, setWhatsConsent] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const busy = useRef(false);
   const started = useRef(false);
@@ -64,7 +65,7 @@ const LeadQualificationForm = () => {
     UTM_KEYS.forEach((k) => { const v = params.get(k); if (v) utm[k] = v.slice(0, 200); });
     if (!submissionId.current) submissionId.current = crypto.randomUUID();
     const { data, error: fnError } = await supabase.functions.invoke("submit-lead", {
-      body: { submission_id: submissionId.current, origem_cta: getLastCta(), source_page: window.location.pathname, utm, answers },
+      body: { submission_id: submissionId.current, origem_cta: getLastCta(), source_page: window.location.pathname, utm, consentimento_whatsapp: whatsConsent === true, answers },
     });
     setSending(false); busy.current = false;
     if (fnError || !data?.ok) {
@@ -146,6 +147,7 @@ const LeadQualificationForm = () => {
                 )}
                 {extra && <div><label className="dqf-extra-label" htmlFor="dqf-extra">{extra === "roleOther" ? "Especifique sua função:" : "Descreva seu objetivo:"}</label><input id="dqf-extra" className="dqf-field" value={answers[extra]} onChange={(e) => update(extra, e.target.value)} maxLength={extra === "roleOther" ? 200 : 500} {...err} /></div>}
                 {error && <p id="dqf-error" className="dqf-error" role="alert">{error}</p>}
+                {step === LAST && (<div className="dqf-consent"><label className="dqf-consent-label"><input type="checkbox" className="dqf-consent-box" checked={whatsConsent} onChange={(e) => setWhatsConsent(e.target.checked)} /><span>Autorizo a Drastikos a entrar em contato comigo pelo WhatsApp para dar continuidade ao meu Diagnóstico Estratégico, esclarecer dúvidas e tratar sobre os serviços solicitados. Estou ciente de que o atendimento poderá ser realizado inicialmente por um assistente virtual.</span></label>{!whatsConsent && <p className="dqf-consent-note">Sem essa autorização, seu diagnóstico será recebido normalmente, mas não haverá contato automático pelo WhatsApp.</p>}</div>)}
                 {step === LAST && <p className="dqf-privacy">Seus dados serão utilizados pela Drastikos para analisar sua solicitação e entrar em contato. Consulte nossa <a href="/privacidade" target="_blank" rel="noreferrer">Política de Privacidade.</a></p>}
                 <div className="dqf-actions">
                   {step > 0 && <button type="button" className="dqf-back" onClick={back} disabled={sending}><ArrowLeft size={16} />Voltar</button>}

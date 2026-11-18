@@ -15,6 +15,7 @@ const Body = z.object({
   origem_cta: s(200).optional().default(""),
   source_page: s(500).optional().default(""),
   utm: z.record(s(200)).optional().default({}),
+  consentimento_whatsapp: z.boolean().optional().default(false),
   answers: z.object({
     name: s(200).min(2),
     email: z.string().trim().toLowerCase().email().max(254),
@@ -45,7 +46,7 @@ Deno.serve(async (req) => {
   try { raw = await req.json(); } catch { return json({ error: "invalid_json" }, 400); }
   const parsed = Body.safeParse(raw);
   if (!parsed.success) return json({ error: "validation", details: parsed.error.flatten().fieldErrors }, 400);
-  const { submission_id, origem_cta, source_page, answers: a } = parsed.data;
+  const { submission_id, origem_cta, source_page, consentimento_whatsapp, answers: a } = parsed.data;
   const utm: Record<string, string> = {};
   for (const k of UTM) if (parsed.data.utm[k]) utm[k] = parsed.data.utm[k];
 
@@ -85,6 +86,7 @@ Deno.serve(async (req) => {
     budget: a.budget, budget_codigo: code(BUDGET, a.budget),
     timeline: a.timeline, timeline_codigo: code(TIME, a.timeline),
     aviso_privacidade_exibido: true,
+    consentimento_whatsapp: consentimento_whatsapp === true,
   };
   if (a.role === "Outro" && a.roleOther) payload.roleOther = a.roleOther;
   if (a.objective === "Outro objetivo" && a.objectiveOther) payload.objectiveOther = a.objectiveOther;
