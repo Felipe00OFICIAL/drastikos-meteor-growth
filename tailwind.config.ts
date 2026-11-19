@@ -66,6 +66,7 @@ export default {
 				'deep-green': 'hsl(var(--deep-green))',
 				gold: 'hsl(var(--gold))',
 				manifesto: 'hsl(var(--manifesto))',
+				paper: 'hsl(var(--paper))',
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
 				ring: 'hsl(var(--ring))',

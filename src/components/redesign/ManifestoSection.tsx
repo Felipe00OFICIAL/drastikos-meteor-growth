@@ -29,7 +29,7 @@ const ManifestoSection = () => {
 
   return (
     <section ref={ref} aria-label="Manifesto" className="relative flex min-h-[60vh] lg:min-h-[85vh] items-center justify-center overflow-hidden bg-manifesto py-24">
-      <span aria-hidden="true" className="pointer-events-none select-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap font-condensed uppercase leading-none text-card text-[clamp(7rem,27vw,34rem)]">
+      <span aria-hidden="true" className="pointer-events-none select-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap font-condensed uppercase leading-none text-paper text-[clamp(7rem,27vw,34rem)]">
         Drastikos
       </span>
       <p className="relative z-10 mx-auto max-w-5xl px-6 text-center font-sans font-bold text-charcoal text-[clamp(2rem,5vw,4.75rem)] leading-[1.08] tracking-tight">

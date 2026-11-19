@@ -19,8 +19,8 @@ const Marquee = ({ terms }: { terms: string[] }) => {
   const row = (hidden: boolean) => (
     <ul className="flex shrink-0 items-center" aria-hidden={hidden || undefined}>
       {terms.map((t) => (
-        <li key={t} className="flex items-center whitespace-nowrap text-[11px] font-semibold uppercase tracking-[0.08em] text-muted-foreground">
-          <span className="px-3">{t}</span><span className="h-3 w-px bg-border" />
+        <li key={t} className="flex items-center whitespace-nowrap text-[11px] font-semibold uppercase tracking-[0.08em] text-charcoal/60">
+          <span className="px-3">{t}</span><span className="h-3 w-px bg-charcoal/20" />
         </li>
       ))}
     </ul>
@@ -43,17 +43,17 @@ const ServicosCardsSection = () => {
             Tráfego pago no centro. Estrutura completa ao redor.
           </h2>
         </div>
-        <div className="grid gap-5 sm:gap-6 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="grid grid-cols-1 gap-5 sm:gap-6 sm:grid-cols-2 xl:grid-cols-4">
           {cards.map((c, i) => (
             <motion.article
               key={c.title}
               initial={reduce ? false : { opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.25 }}
+              viewport={{ once: true, amount: 0.1 }}
               transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1], delay: i * 0.09 }}
-              className={`group flex flex-col rounded-[32px] bg-card p-6 sm:p-8 shadow-[0_1px_0_hsl(var(--border))] transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_-30px_hsl(var(--charcoal)/0.35)] ${c.featured ? "ring-1 ring-gold/50" : ""}`}
+              className={`group min-w-0 flex flex-col rounded-[32px] bg-paper p-6 sm:p-8 shadow-[0_1px_0_hsl(var(--charcoal)/0.08)] transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_-30px_hsl(var(--charcoal)/0.35)] ${c.featured ? "ring-1 ring-gold/50" : ""}`}
             >
-              <span className={`self-start rounded-full border px-4 py-2 text-xs font-medium uppercase tracking-wide shadow-sm ${c.featured ? "border-gold/50 text-gold" : "border-border text-muted-foreground"}`}>
+              <span className={`self-start rounded-full border px-4 py-2 text-xs font-medium uppercase tracking-wide shadow-sm ${c.featured ? "border-gold/50 text-gold" : "border-charcoal/15 text-charcoal/60"}`}>
                 {c.chip}
               </span>
               <div className="my-6 flex aspect-square items-center justify-center overflow-hidden">

@@ -3,14 +3,14 @@ import { advogadosTestimonials, type Depoimento } from "@/data/advogados-testimo
 import SectionCTA from "@/components/SectionCTA";
 
 const Card = ({ t }: { t: Depoimento }) => (
-  <figure className="rounded-3xl bg-card p-6 sm:p-7 shadow-[0_1px_0_hsl(var(--border))]">
+  <figure className="rounded-3xl bg-paper p-6 sm:p-7 shadow-[0_1px_0_hsl(var(--charcoal)/0.08)]">
     <div className="flex gap-0.5 mb-4" aria-label="Avaliação 5 de 5">
       {Array.from({ length: 5 }).map((_, i) => <Star key={i} className="h-4 w-4 fill-gold text-gold" aria-hidden="true" />)}
     </div>
     <blockquote className="text-[15px] leading-relaxed text-charcoal">“{t.quote}”</blockquote>
     <figcaption className="mt-5">
       <span className="block font-bold text-charcoal">{t.name}</span>
-      <span className="text-sm text-muted-foreground">{t.area}</span>
+      <span className="text-sm text-charcoal/60">{t.area}</span>
     </figcaption>
   </figure>
 );
@@ -43,7 +43,7 @@ const DepoimentosColunasSection = () => {
           {all.map((t) => <li key={t.name}>{t.name}, {t.area}: {t.quote}</li>)}
         </ul>
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3" aria-hidden="true">
-          <Column items={cols[0]} duration={42} />
+          <Column items={cols[0]} duration={42} className="min-w-0" />
           <Column items={cols[1]} duration={50} className="hidden md:block" />
           <Column items={cols[2]} duration={46} className="hidden lg:block" />
         </div>
