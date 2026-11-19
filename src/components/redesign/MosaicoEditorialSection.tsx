@@ -5,10 +5,10 @@ import estrategia from "@/assets/redesign/mosaico-estrategia.jpg";
 import autoridade from "@/assets/redesign/mosaico-autoridade.jpg";
 
 const panels = [
-  { img: marca, alt: "Meteorito de obsidiana com veios dourados sobre fundo verde", label: "Marca & Presença" },
-  { img: execucao, alt: "Monograma D em metal escovado sobre azul-marinho", label: "Execução" },
-  { img: estrategia, alt: "Escadaria de pedra em preto e branco", word: "Estratégia.", gray: true },
-  { img: autoridade, alt: "Escritório de advocacia sofisticado ao anoitecer", label: "Autoridade" },
+  { img: marca, alt: "Meteorito de obsidiana com veios dourados sobre fundo verde", word: "Diagnóstico" },
+  { img: execucao, alt: "Monograma D em metal escovado sobre azul-marinho", word: "Estratégia" },
+  { img: estrategia, alt: "Escadaria de pedra em preto e branco", word: "Execução", gray: true },
+  { img: autoridade, alt: "Escritório de advocacia sofisticado ao anoitecer", word: "Autoridade" },
 ];
 
 const MosaicoEditorialSection = () => {
@@ -30,16 +30,9 @@ const MosaicoEditorialSection = () => {
           >
           <img src={p.img} alt={p.alt} width={1600} height={1000} loading="lazy" decoding="async"
             className={`h-full w-full object-cover scale-[1.04] transition-transform duration-700 ease-out group-hover:scale-[1.075] ${p.gray ? "grayscale" : ""}`} />
-          {p.word && (
-            <figcaption className="absolute inset-0 flex items-center justify-center">
-              <span className="font-condensed uppercase leading-none text-ice text-[clamp(3.5rem,10vw,10rem)] tracking-tight drop-shadow-lg">{p.word}</span>
-            </figcaption>
-          )}
-          {p.label && (
-            <figcaption className="absolute left-5 bottom-5 rounded-full border border-ice/30 bg-charcoal/40 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-ice backdrop-blur-md">
-              {p.label}
-            </figcaption>
-          )}
+          <figcaption className="absolute inset-0 flex items-center justify-center">
+            <span className="font-condensed uppercase leading-none text-ice text-[clamp(3.5rem,10vw,10rem)] tracking-tight drop-shadow-lg">{p.word}</span>
+          </figcaption>
           </motion.div>
         </motion.figure>
       ))}
