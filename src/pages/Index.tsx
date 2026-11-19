@@ -7,11 +7,9 @@ import Footer from "@/components/Footer";
 // Below-the-fold sections are lazy-loaded to shrink the initial bundle.
 const MarcasImpactadasSection = lazy(() => import("@/components/MarcasImpactadasSection"));
 const SocialProofSection = lazy(() => import("@/components/SocialProofSection"));
-const SegmentosAtuamosDark = lazy(() => import("@/components/SegmentosAtuamosDark"));
-const ComparisonSection = lazy(() => import("@/components/ComparisonSection"));
-const FundadoresSection = lazy(() => import("@/components/FundadoresSection"));
 const CTASection = lazy(() => import("@/components/CTASection"));
 const ComplianceSection = lazy(() => import("@/components/ComplianceSection"));
+const FundadoresSection = lazy(() => import("@/components/FundadoresSection"));
 const ServicosCardsSection = lazy(() => import("@/components/redesign/ServicosCardsSection"));
 const ManifestoSection = lazy(() => import("@/components/redesign/ManifestoSection"));
 const MosaicoEditorialSection = lazy(() => import("@/components/redesign/MosaicoEditorialSection"));
@@ -53,10 +51,6 @@ const Index = () => {
             {/* 05 — Cases */}
             <div id="cases" className="scroll-mt-24"><MarcasImpactadasSection /></div>
             <div className="py-2 sm:py-4 px-0"><SocialProofSection className="mx-3 sm:mx-[54px]" /></div>
-            {/* 09 — Especialização */}
-            <div id="especializacao" className="scroll-mt-24"><SegmentosAtuamosDark /></div>
-            {/* 10 — Diferenciais */}
-            <div id="diferenciais" className="scroll-mt-24"><ComparisonSection /></div>
             <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
             <ComplianceSection niche="advogados" />
             {/* 11 — Depoimentos */}
