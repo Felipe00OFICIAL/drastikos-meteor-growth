@@ -1,18 +1,26 @@
 import { motion, useReducedMotion } from "framer-motion";
-import marca from "@/assets/redesign/mosaico-marca.jpg";
-import execucao from "@/assets/redesign/mosaico-execucao.jpg";
+import atuacao from "@/assets/redesign/mosaico-atuacao.jpg.asset.json";
+import honorarios from "@/assets/redesign/mosaico-honorarios.jpg.asset.json";
 import estrategia from "@/assets/redesign/mosaico-estrategia.jpg";
 import autoridade from "@/assets/redesign/mosaico-autoridade.jpg";
 
-const panels = [
+const panels: {
+  img: string;
+  alt: string;
+  gray?: boolean;
+  scrim?: string;
+  lines: string[];
+}[] = [
   {
-    img: marca,
-    alt: "Meteorito de obsidiana com veios dourados sobre fundo verde",
+    img: atuacao.url,
+    alt: "Mosaico de pontos com degradê de azul, verde e amarelo",
+    scrim: "bg-charcoal/45",
     lines: ["Atuação em todo o Brasil.", "+7 anos de mercado.", "90% de satisfação."],
   },
   {
-    img: execucao,
-    alt: "Monograma D em metal escovado sobre azul-marinho",
+    img: honorarios.url,
+    alt: "Mãos ajustando placa metálica em painel de escritórios, com relatório financeiro à frente",
+    scrim: "bg-charcoal/45",
     lines: ["42 Escritórios Atendidos Ativamente.", "+R$ 7M em Honorários Gerados.", "1 Escritório Internacional."],
   },
   {
@@ -54,6 +62,7 @@ const MosaicoEditorialSection = () => {
               decoding="async"
               className={`h-full w-full object-cover scale-[1.04] transition-transform duration-700 ease-out group-hover:scale-[1.075] ${p.gray ? "grayscale" : ""}`}
             />
+            {p.scrim ? <div aria-hidden className={`pointer-events-none absolute inset-0 ${p.scrim}`} /> : null}
             <figcaption className="absolute inset-0 flex items-center justify-center px-5 text-center">
               <span className="flex flex-col items-center gap-[0.42em] font-condensed uppercase leading-[1.05] tracking-tight text-ice [text-shadow:0_0_14px_rgba(0,0,0,0.7),0_2px_22px_rgba(0,0,0,0.55)]">
                 {p.lines.map((line) => (
