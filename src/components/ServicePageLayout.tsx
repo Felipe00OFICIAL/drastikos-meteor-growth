@@ -87,7 +87,7 @@ const ServicePageLayout = ({ slug }: { slug: string }) => {
       {items.map((item) => (
         <li
           key={item}
-          className="flex items-start gap-3 rounded-xl border border-border bg-card card-pad"
+          className="flex items-start gap-3 rounded-xl border border-gold/40 bg-card card-pad"
         >
           <Check size={18} strokeWidth={3} className="mt-1 shrink-0 text-accent" />
           <span className="text-body text-foreground/90">{item}</span>
@@ -128,7 +128,7 @@ const ServicePageLayout = ({ slug }: { slug: string }) => {
                 </ol>
               </nav>
 
-              <p className="eyebrow-premium text-accent mb-4">{page.eyebrow}</p>
+              <p className="eyebrow-premium text-foreground/70 mb-4">{page.eyebrow}</p>
               <h1 className="text-h1 font-bold text-foreground max-w-3xl">
                 {page.h1}
               </h1>
@@ -145,7 +145,7 @@ const ServicePageLayout = ({ slug }: { slug: string }) => {
                 <button
                   type="button"
                   onClick={() => openLeadForm()}
-                  className="inline-flex items-center gap-2 rounded-full bg-accent px-7 py-4 text-btn font-semibold uppercase tracking-[0.14em] text-white transition-opacity hover:opacity-90"
+                  className="inline-flex items-center gap-2 rounded-full bg-gold-stripe px-7 py-4 text-btn font-semibold uppercase tracking-[0.14em] text-charcoal transition-opacity hover:brightness-110"
                 >
                   Solicitar diagnóstico estratégico
                   <ArrowRight size={18} strokeWidth={2.5} aria-hidden />
@@ -181,9 +181,9 @@ const ServicePageLayout = ({ slug }: { slug: string }) => {
               {page.entregaveis.map((item, i) => (
                 <li
                   key={item}
-                  className="rounded-xl border border-border bg-card card-pad"
+                  className="rounded-xl border border-gold/40 bg-card card-pad"
                 >
-                  <span className="text-2xl font-bold text-gold-stripe leading-none">
+                  <span className="text-2xl font-bold text-foreground leading-none">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <p className="mt-3 text-body text-foreground/90">{item}</p>
@@ -200,7 +200,7 @@ const ServicePageLayout = ({ slug }: { slug: string }) => {
                   key={step.title}
                   className="grid gap-3 sm:grid-cols-[auto_1fr] sm:gap-6 border-b border-border pb-6 last:border-0"
                 >
-                  <span className="text-3xl font-bold text-gold-stripe leading-none">
+                  <span className="text-3xl font-bold text-foreground leading-none">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
@@ -230,7 +230,7 @@ const ServicePageLayout = ({ slug }: { slug: string }) => {
             <div className="mt-6">
               <Link
                 to="/#cases"
-                className="inline-flex items-center gap-2 text-body font-semibold text-accent underline-offset-4 hover:underline"
+                className="inline-flex items-center gap-2 text-body font-semibold text-foreground underline-offset-4 hover:underline"
               >
                 Ver os projetos publicados
                 <ArrowRight size={16} strokeWidth={2.5} aria-hidden />
@@ -286,7 +286,7 @@ const ServicePageLayout = ({ slug }: { slug: string }) => {
                 <button
                   type="button"
                   onClick={() => openLeadForm()}
-                  className="inline-flex items-center gap-2 rounded-full bg-accent px-7 py-4 text-btn font-semibold uppercase tracking-[0.14em] text-white transition-opacity hover:opacity-90"
+                  className="inline-flex items-center gap-2 rounded-full bg-gold-stripe px-7 py-4 text-btn font-semibold uppercase tracking-[0.14em] text-charcoal transition-opacity hover:brightness-110"
                 >
                   Solicitar diagnóstico estratégico
                 </button>
@@ -313,9 +313,9 @@ const ServicePageLayout = ({ slug }: { slug: string }) => {
                       <li key={r.slug}>
                         <Link
                           to={r.slug}
-                          className="block h-full rounded-xl border border-border bg-card card-pad transition-colors hover:border-accent/60"
+                          className="block h-full rounded-xl border border-gold/40 bg-card card-pad transition-colors hover:border-gold"
                         >
-                          <span className="eyebrow-premium text-accent">{r.eyebrow}</span>
+                          <span className="eyebrow-premium text-foreground/70">{r.eyebrow}</span>
                           <span className="mt-3 block text-card-title font-bold text-foreground">
                             {r.h1.replace(/:.*/, "")}
                           </span>

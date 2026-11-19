@@ -4,7 +4,7 @@ const STYLES = [
   "font-condensed uppercase",
   "font-editorial",
   "font-sans font-extrabold",
-  "font-editorial text-gold",
+  "font-editorial",
   "font-sans font-light italic",
 ];
 

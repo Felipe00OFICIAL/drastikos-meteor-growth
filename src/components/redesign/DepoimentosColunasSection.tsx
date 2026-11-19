@@ -35,7 +35,7 @@ const DepoimentosColunasSection = () => {
     <section aria-labelledby="depoimentos-title" className="bg-ice py-16 sm:py-24">
       <div className="container-premium">
         <div className="mb-12 max-w-3xl">
-          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">Quem confiou na Drastikos</span>
+          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-charcoal">Quem confiou na Drastikos</span>
           <h2 id="depoimentos-title" className="mt-3 text-charcoal text-[clamp(2.5rem,5vw,4.5rem)]">Experiências que merecem ser compartilhadas.</h2>
         </div>
         {/* Lista acessível: cada depoimento uma única vez */}

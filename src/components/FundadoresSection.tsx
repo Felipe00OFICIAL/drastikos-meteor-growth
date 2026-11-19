@@ -58,7 +58,7 @@ const FundadoresSection = () => {
 
       <div className="relative container-premium max-w-container">
         <div className="text-center mb-14 sm:mb-16">
-          <p className="eyebrow-premium text-[#C6A86A] mb-4">
+          <p className="eyebrow-premium text-white mb-4">
             Quem faz acontecer
           </p>
           <h2 className="text-h2 font-extrabold tracking-tight" style={{ color: "#FFFFFF" }}>
@@ -144,7 +144,7 @@ const FundadoresSection = () => {
         <div className="mt-12 flex justify-center">
           <Link
             to="/sobre"
-            className="inline-flex items-center gap-2 text-btn font-semibold uppercase tracking-[0.18em] text-[#C6A86A] hover:text-white transition-colors"
+            className="inline-flex items-center gap-2 text-btn font-semibold uppercase tracking-[0.18em] text-white hover:opacity-80 transition-opacity"
           >
             Conhecer a Drastikos
           </Link>

@@ -40,7 +40,7 @@ const ServicosCardsSection = () => {
         <div className="mb-10 sm:mb-14 flex flex-col gap-3 max-w-3xl">
           <span
             id="servicos-cards-title"
-            className="text-xs font-semibold uppercase tracking-[0.2em] text-gold"
+            className="text-xs font-semibold uppercase tracking-[0.2em] text-charcoal"
           >
             Soluções
           </span>
@@ -53,9 +53,9 @@ const ServicosCardsSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.1 }}
               transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1], delay: i * 0.09 }}
-              className={`group min-w-0 flex flex-col rounded-[32px] bg-paper p-6 sm:p-8 shadow-[0_1px_0_hsl(var(--charcoal)/0.08)] transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_-30px_hsl(var(--charcoal)/0.35)] ${c.featured ? "ring-1 ring-gold/50" : ""}`}
+              className={`group min-w-0 flex flex-col rounded-[32px] bg-paper p-6 sm:p-8 border border-gold/40 shadow-[0_1px_0_hsl(var(--charcoal)/0.08)] transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_-30px_hsl(var(--charcoal)/0.35)] ${c.featured ? "ring-1 ring-gold" : ""}`}
             >
-              <span className={`self-start rounded-full border px-4 py-2 text-xs font-medium uppercase tracking-wide shadow-sm ${c.featured ? "border-gold/50 text-gold" : "border-charcoal/15 text-charcoal/60"}`}>
+              <span className={`self-start rounded-full border px-4 py-2 text-xs font-medium uppercase tracking-wide shadow-sm ${c.featured ? "border-gold/50 text-charcoal" : "border-charcoal/15 text-charcoal/60"}`}>
                 {c.chip}
               </span>
               <div className="my-6 flex aspect-square items-center justify-center overflow-hidden">

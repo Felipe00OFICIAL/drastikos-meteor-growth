@@ -40,7 +40,7 @@ const Privacidade = () => {
 
           <div className="space-y-6 text-foreground/80 text-body">
             <p>
-              Bem-vindo à Drastikos, inscrita no CNPJ 62.322.124/0001-40, com sede na Av. Brig. Luís Antônio, 2367 - São Paulo, SP. Nosso compromisso é com a integridade e a segurança dos dados pessoais dos nossos usuários e clientes. Esta Política de Privacidade aplica-se a todas as interações digitais realizadas em nosso site <a href="https://www.drastikos.com.br/" className="text-accent hover:underline">https://www.drastikos.com.br/</a>, serviços associados, aplicativos móveis e outras plataformas digitais sob nosso controle.
+              Bem-vindo à Drastikos, inscrita no CNPJ 62.322.124/0001-40, com sede na Av. Brig. Luís Antônio, 2367 - São Paulo, SP. Nosso compromisso é com a integridade e a segurança dos dados pessoais dos nossos usuários e clientes. Esta Política de Privacidade aplica-se a todas as interações digitais realizadas em nosso site <a href="https://www.drastikos.com.br/" className="text-foreground underline">https://www.drastikos.com.br/</a>, serviços associados, aplicativos móveis e outras plataformas digitais sob nosso controle.
             </p>
 
             <p>
@@ -64,7 +64,7 @@ const Privacidade = () => {
 
             <h2 className="text-h2 font-bold text-foreground font-display pt-6">Uso de Cookies e Tecnologias de Rastreamento</h2>
             <p>
-              A Drastikos utiliza cookies, que são pequenos arquivos de texto armazenados no seu dispositivo, e outras tecnologias de rastreamento para melhorar a experiência do usuário em nosso site <a href="https://www.drastikos.com.br/" className="text-accent hover:underline">https://www.drastikos.com.br/</a>, entender como nossos serviços são utilizados e otimizar nossas estratégias de marketing.
+              A Drastikos utiliza cookies, que são pequenos arquivos de texto armazenados no seu dispositivo, e outras tecnologias de rastreamento para melhorar a experiência do usuário em nosso site <a href="https://www.drastikos.com.br/" className="text-foreground underline">https://www.drastikos.com.br/</a>, entender como nossos serviços são utilizados e otimizar nossas estratégias de marketing.
             </p>
 
             <h3 className="text-h3 font-bold text-foreground font-display pt-2">Tipos de Cookies Utilizados:</h3>
@@ -111,7 +111,7 @@ const Privacidade = () => {
               <li>O direito de retirar seu consentimento a qualquer momento, quando o processamento for baseado em consentimento.</li>
             </ul>
             <p>
-              Para exercer esses direitos, entre em contato conosco através de <a href="mailto:contato@drastikos.com.br" className="text-accent hover:underline">contato@drastikos.com.br</a>.
+              Para exercer esses direitos, entre em contato conosco através de <a href="mailto:contato@drastikos.com.br" className="text-foreground underline">contato@drastikos.com.br</a>.
             </p>
 
             <h2 className="text-h2 font-bold text-foreground font-display pt-6">Segurança dos Dados</h2>
@@ -126,7 +126,7 @@ const Privacidade = () => {
 
             <h2 className="text-h2 font-bold text-foreground font-display pt-6">Contato</h2>
             <p>
-              Se tiver dúvidas ou preocupações sobre nossa Política de Privacidade ou práticas de dados, por favor, não hesite em nos contatar em <a href="mailto:contato@drastikos.com.br" className="text-accent hover:underline">contato@drastikos.com.br</a>. Estamos comprometidos em resolver quaisquer questões relacionadas à privacidade de nossos usuários e clientes.
+              Se tiver dúvidas ou preocupações sobre nossa Política de Privacidade ou práticas de dados, por favor, não hesite em nos contatar em <a href="mailto:contato@drastikos.com.br" className="text-foreground underline">contato@drastikos.com.br</a>. Estamos comprometidos em resolver quaisquer questões relacionadas à privacidade de nossos usuários e clientes.
             </p>
 
             <div className="mt-12 bg-background/80 backdrop-blur-sm rounded-2xl card-pad border border-border max-w-container-narrow mx-auto text-center">
@@ -135,7 +135,7 @@ const Privacidade = () => {
               </div>
               <h2 className="text-h3 font-bold text-foreground mb-2 font-display">Compromisso com a Privacidade e Ética</h2>
               <p className="text-body text-foreground/70 max-w-container-narrow mx-auto">
-                Na Drastikos, todos os dados coletados em nossas campanhas e sites são tratados sob os mais rigorosos padrões da <span className="text-accent font-medium">LGPD (Lei 13.709/2018)</span>. Garantimos a segurança das informações de seus clientes e a conformidade ética junto aos conselhos de classe <span className="text-accent font-medium">(OAB, CRM, CRO)</span>.
+                Na Drastikos, todos os dados coletados em nossas campanhas e sites são tratados sob os mais rigorosos padrões da <span className="text-foreground font-medium">LGPD (Lei 13.709/2018)</span>. Garantimos a segurança das informações de seus clientes e a conformidade ética junto aos conselhos de classe <span className="text-foreground font-medium">(OAB, CRM, CRO)</span>.
               </p>
             </div>
           </div>

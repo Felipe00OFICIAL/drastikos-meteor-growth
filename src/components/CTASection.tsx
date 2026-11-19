@@ -54,7 +54,7 @@ const CTASection = ({ className }: CTASectionProps) => {
       }
     >
       <div className="w-full">
-        <p className="text-center eyebrow-premium text-accent font-semibold mb-10">
+        <p className="text-center eyebrow-premium text-charcoal font-semibold mb-10">
           Tecnologia a favor da performance
         </p>
 

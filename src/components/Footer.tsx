@@ -24,7 +24,7 @@ const Footer = () => {
               </div>
             </Link>
             <p className="text-body text-white/80 dark:text-black/80 mb-3">DRASTIKOS — Tráfego pago e gestão estratégica para escritórios de advocacia.</p>
-            <p className="text-body font-semibold text-gold-stripe mb-6">Estratégia que impulsiona oportunidades.</p>
+            <p className="text-body font-semibold text-white dark:text-black mb-6">Estratégia que impulsiona oportunidades.</p>
             <div className="flex gap-3">
               {socialLinks.map((social) => (
                 <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer" className="w-11 h-11 rounded-lg bg-white/10 dark:bg-black/10 flex items-center justify-center border border-white/10 dark:border-black/10" aria-label={social.label}>
@@ -67,7 +67,7 @@ const Footer = () => {
             </h3>
             <div className="space-y-3 text-body text-white/80 dark:text-black/80">
               <p>Segunda a Sexta</p>
-              <p className="text-h3 font-extrabold text-gold-stripe">09:00 - 18:00</p>
+              <p className="text-h3 font-extrabold text-white dark:text-black">09:00 - 18:00</p>
             </div>
           </div>
         </div>

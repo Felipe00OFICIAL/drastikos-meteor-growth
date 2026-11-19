@@ -81,7 +81,7 @@ const NicheHero = ({
               {eyebrowLabel}
             </span>
             <span className="w-px h-3 bg-[#C6A86A]/60" aria-hidden />
-            <span className="text-sm font-bold text-[#C6A86A]">
+            <span className="text-sm font-bold text-white">
               {specialty}
             </span>
           </div>
@@ -153,7 +153,7 @@ const NicheHero = ({
                   {eyebrowLabel}
                 </span>
                 <span className="w-px h-3.5 bg-[#C6A86A]/60" aria-hidden />
-                <span className="text-base font-bold text-[#C6A86A]">
+                <span className="text-base font-bold text-white">
                   {specialty}
                 </span>
               </div>

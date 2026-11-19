@@ -54,9 +54,9 @@ const SocialProofSection = ({ className }: { className?: string }) => {
       <div className="container-premium max-w-container relative z-10">
         <div ref={heading.ref} className={slideClass(heading.isVisible)}>
           <div className="text-center mb-5 sm:mb-8">
-            <p className="eyebrow-premium text-accent mb-4">Resultados em perspectiva</p>
+            <p className="eyebrow-premium text-foreground/70 mb-4">Resultados em perspectiva</p>
             <h2 className="text-h2 font-bold text-foreground mb-4 font-display">
-              Experiência que vai <span className="text-gold-stripe">além dos anúncios.</span>
+              Experiência que vai <span className="text-foreground">além dos anúncios.</span>
             </h2>
           </div>
         </div>
@@ -72,7 +72,7 @@ const SocialProofSection = ({ className }: { className?: string }) => {
                 <div className="text-stat font-extrabold text-foreground mb-1 sm:mb-2 font-display tracking-tight">
                   <CountUp end={stat.value} prefix={stat.prefix} suffix={stat.suffix} />
                 </div>
-                <p className="text-gold-stripe font-semibold text-aux tracking-wide uppercase leading-tight">{stat.label}</p>
+                <p className="text-muted-foreground font-semibold text-aux tracking-wide uppercase leading-tight">{stat.label}</p>
               </div>
             ))}
           </div>

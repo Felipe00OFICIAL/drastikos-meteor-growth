@@ -189,16 +189,16 @@ const BlogContentSection = () => {
             <span className="flex h-11 w-11 items-center justify-center rounded-full bg-black text-white">
               <Menu size={20} strokeWidth={2.5} />
             </span>
-            <span className="eyebrow-premium text-gold-stripe font-semibold">
+            <span className="eyebrow-premium text-black font-semibold">
               Tudo conectado ao crescimento
             </span>
           </div>
 
-          <h2 className="font-heading text-h2 font-bold text-gold-stripe lg:text-black">
+          <h2 className="font-heading text-h2 font-bold text-black">
             Tráfego atrai. Estrutura converte oportunidades.
           </h2>
 
-          <p className="mt-5 text-gold-stripe lg:!bg-none lg:!bg-clip-border lg:!text-neutral-600 text-lead max-w-md">
+          <p className="mt-5 text-neutral-600 text-lead max-w-md">
             Além dos anúncios, oferecemos soluções que fortalecem a presença digital
             e a operação do escritório.
           </p>

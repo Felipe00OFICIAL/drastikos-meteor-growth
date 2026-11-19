@@ -67,11 +67,11 @@ const ComplianceSection = ({ niche }: ComplianceSectionProps) => {
             <ShieldCheck className="w-6 h-6 sm:w-7 sm:h-7 text-black" strokeWidth={2.4} />
           </span>
           <h2 className="text-h2 font-bold text-foreground">
-            Performance e ética precisam <span className="text-gold-stripe">caminhar juntas.</span>
+             Performance e ética precisam <span className="text-foreground">caminhar juntas.</span>
           </h2>
         </div>
 
-        <p className="eyebrow-premium text-accent mb-3">Estratégia com responsabilidade</p>
+        <p className="eyebrow-premium text-foreground/70 mb-3">Estratégia com responsabilidade</p>
         <p className="text-lead text-foreground/85 max-w-3xl mx-auto mb-6 sm:mb-14">
           Marketing jurídico exige planejamento, critério e respeito às normas profissionais.
         </p>

@@ -146,7 +146,7 @@ const Header = () => {
             {isDark ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
           </button>
 
-          <Button className="rounded-full bg-deep-green text-primary-foreground hover:bg-deep-green/90 border-0 font-bold px-7" onClick={handleWhatsAppClick}>
+          <Button className="rounded-full bg-gold-stripe text-charcoal hover:brightness-110 border-0 font-bold px-7" onClick={handleWhatsAppClick}>
             Fale com a Drastikos
           </Button>
         </div>

@@ -256,12 +256,12 @@ const FAQSection = ({ niche = "default" }: Props) => {
     <section className="bg-background section-pad">
       <div className="container-premium max-w-container-narrow">
         <div className="text-center mb-10 sm:mb-14">
-          <p className="eyebrow-premium text-accent mb-3">
+          <p className="eyebrow-premium text-foreground/70 mb-3">
             FAQ
           </p>
           <h2 className="text-h2 font-bold text-foreground">
             Ainda tem dúvidas?{" "}
-            <span className="font-editorial text-gold-stripe">Vamos direto ao ponto.</span>
+            <span className="font-editorial">Vamos direto ao ponto.</span>
           </h2>
         </div>
 
@@ -280,14 +280,12 @@ const FAQSection = ({ niche = "default" }: Props) => {
                   className="w-full flex items-center justify-between gap-3 card-pad text-left"
                 >
                   <h3
-                    className="text-body font-bold leading-snug"
-                    style={{ color: GOLD }}
+                    className="text-body font-bold leading-snug text-foreground"
                   >
                     {item.q}
                   </h3>
                   <ChevronDown
-                    className={`w-6 h-6 shrink-0 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
-                    style={{ color: GOLD }}
+                    className={`w-6 h-6 shrink-0 text-foreground transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
                   />
                 </button>
                 {isOpen && (

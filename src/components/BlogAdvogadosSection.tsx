@@ -7,7 +7,7 @@ const BlogAdvogadosSection = () => {
     <section className="section-pad bg-background">
       <div className="container-premium max-w-container">
         <div className="text-center mb-10 sm:mb-14 max-w-container-narrow mx-auto">
-          <span className="eyebrow-premium text-[#C89B3C]">
+          <span className="eyebrow-premium text-foreground/70">
             Conhecimento que gera decisões
           </span>
           <h2 className="mt-3 text-h2 font-bold text-foreground">
@@ -22,7 +22,7 @@ const BlogAdvogadosSection = () => {
           {advogadosPosts.map((post) => (
             <article
               key={post.slug}
-              className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-white/[0.01] backdrop-blur-sm"
+              className="group relative flex flex-col overflow-hidden rounded-2xl border border-gold/40 bg-gradient-to-br from-white/[0.04] to-white/[0.01] backdrop-blur-sm"
             >
               <div className="relative overflow-hidden aspect-[16/10]">
                 <img

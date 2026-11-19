@@ -347,8 +347,7 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
           <div className="text-center max-w-container-narrow mx-auto mb-6 sm:mb-8">
 
             <span
-              className="inline-block eyebrow-premium font-semibold"
-              style={{ color: GOLD }}
+              className="inline-block eyebrow-premium font-semibold text-[#111111]"
             >
               Nossa experiência
             </span>
@@ -357,7 +356,7 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
               className="mt-2 text-h2 font-bold text-[#111111]"
             >
               Não basta prometer.{" "}
-              <span className="font-editorial text-gold-stripe">É preciso demonstrar.</span>
+              <span className="font-editorial">É preciso demonstrar.</span>
             </h2>
             <div className="w-24 h-px mx-auto mt-4" style={{ backgroundColor: GOLD }} />
             <p className="mt-5 text-lead text-[#111111]/70 max-w-3xl mx-auto">
@@ -389,7 +388,7 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                 />
 
                 <div className="flex items-center justify-between px-5 pt-5">
-                  <span className="text-aux font-semibold uppercase tracking-[0.16em]" style={{ color: GOLD }}>
+                  <span className="text-aux font-semibold uppercase tracking-[0.16em] text-[#111111]">
                     Case {c.n}
                   </span>
                   <span className="text-aux font-semibold uppercase tracking-[0.16em] text-[#6B6B6B]">
@@ -475,8 +474,7 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                                   {q.label}
                                 </span>
                                 <span
-                                  className="text-xl sm:text-2xl font-extrabold leading-none whitespace-nowrap"
-                                  style={{ color: GOLD }}
+                                  className="text-xl sm:text-2xl font-extrabold leading-none whitespace-nowrap text-[#111111]"
                                 >
                                   {q.value}
                                 </span>
@@ -496,8 +494,7 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                       href={c.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-auto pt-3 inline-flex items-center gap-1.5 text-aux font-bold uppercase tracking-[0.12em] transition-transform duration-200 hover:translate-x-0.5"
-                      style={{ color: GOLD }}
+                      className="mt-auto pt-3 inline-flex items-center gap-1.5 text-aux font-bold uppercase tracking-[0.12em] text-[#111111] transition-transform duration-200 hover:translate-x-0.5"
                     >
                       Conhecer
                       <ArrowUpRight className="w-4 h-4" />

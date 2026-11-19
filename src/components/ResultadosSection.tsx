@@ -125,14 +125,7 @@ const ResultadosSection = ({ niche = "advogados" }: Props) => {
               }}
             >
               <div
-                className="text-[2.2rem] sm:text-[2.8rem] font-black leading-none mb-2"
-                style={{
-                  background:
-                    "hsl(var(--gold-solid))",
-                  WebkitBackgroundClip: "text",
-                  WebkitTextFillColor: "transparent",
-                  backgroundClip: "text",
-                }}
+                className="text-[2.2rem] sm:text-[2.8rem] font-black leading-none mb-2 text-black"
               >
                 {s.value}
               </div>
@@ -191,14 +184,7 @@ const ResultadosSection = ({ niche = "advogados" }: Props) => {
               }}
             >
               <div
-                className="text-[2.4rem] sm:text-[2.8rem] font-black leading-none mb-2"
-                style={{
-                  background:
-                    "hsl(var(--gold-solid))",
-                  WebkitBackgroundClip: "text",
-                  WebkitTextFillColor: "transparent",
-                  backgroundClip: "text",
-                }}
+                className="text-[2.4rem] sm:text-[2.8rem] font-black leading-none mb-2 text-black"
               >
                 {t.value}
               </div>
