@@ -215,7 +215,7 @@ const overrides: Record<
   },
 };
 
-const advogadosFaqs: FAQItem[] = [
+export const advogadosFaqs: FAQItem[] = [
   { id: "advogados-exclusividade", q: "A Drastikos trabalha exclusivamente com advogados?", a: "Sim. Nossa atuação é dedicada a advogados e escritórios de advocacia." },
   { id: "advogados-trafego", q: "O principal serviço é tráfego pago?", a: "Sim. Google Ads e gestão estratégica são nosso foco principal." },
   { id: "advogados-crescimento", q: "Tráfego pago pode ajudar meu escritório a crescer?", a: "Pode ampliar a visibilidade e gerar oportunidades. Os resultados dependem da estratégia e da operação." },
