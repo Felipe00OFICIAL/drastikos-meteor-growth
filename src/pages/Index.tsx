@@ -3,7 +3,7 @@ import Header from "@/components/Header";
 import SEO from "@/components/SEO";
 import NicheHero from "@/components/NicheHero";
 import Footer from "@/components/Footer";
-import heroLawFirmLogos from "@/assets/hero-law-firm-logos.png.asset.json";
+import heroLawFirmLogos from "@/assets/hero-law-firm-medallions.png.asset.json";
 
 // Below-the-fold sections are lazy-loaded to shrink the initial bundle.
 const MarcasImpactadasSection = lazy(() => import("@/components/MarcasImpactadasSection"));
@@ -36,7 +36,7 @@ const Index = () => {
             eyebrowLabel="Tráfego pago para"
             title={<span>Resultado. Garantido.</span>}
             aboveTitleImage={heroLawFirmLogos.url}
-            aboveTitleImageAlt="Logos de escritórios de advocacia: Almeida & Rocha Advocacia, Marques Advogados, Fontes & Barros Advocacia e Pereira Advogados Associados"
+            aboveTitleImageAlt="Medalhões circulares com os logos de escritórios de advocacia clientes da Drastikos"
             aboveTitleSide={
               <span className="flex flex-col leading-none">
                 <span className="font-heading text-[22px] sm:text-[25px] text-charcoal whitespace-nowrap">

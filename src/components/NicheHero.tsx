@@ -114,8 +114,8 @@ const NicheHero = ({
                 <img
                   src={aboveTitleImage}
                   alt={aboveTitleImageAlt}
-                  width={1799}
-                  height={473}
+                  width={1778}
+                  height={295}
                   loading="eager"
                   decoding="async"
                   className="block h-10 sm:h-[52px] w-auto object-contain shrink-0"
