@@ -24,9 +24,10 @@ export default {
 			},
 			fontFamily: {
 				sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-				display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+				display: ['Anton', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
 				heading: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
 				editorial: ['Instrument Serif', 'Georgia', 'serif'],
+				condensed: ['Anton', 'Impact', 'sans-serif'],
 			},
 			fontSize: {
 				xs: ['clamp(0.8125rem, 0.78rem + 0.15vw, 0.875rem)', { lineHeight: '1.5' }],
@@ -60,6 +61,11 @@ export default {
 				'container-text': '840px',
 			},
 			colors: {
+				ice: 'hsl(var(--ice))',
+				charcoal: 'hsl(var(--charcoal))',
+				'deep-green': 'hsl(var(--deep-green))',
+				gold: 'hsl(var(--gold))',
+				manifesto: 'hsl(var(--manifesto))',
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
 				ring: 'hsl(var(--ring))',

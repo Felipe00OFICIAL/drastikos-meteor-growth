@@ -43,10 +43,9 @@ const Header = () => {
   // Âncoras das seções da página inicial.
   const sectionLinks = [
     { id: "solucoes", label: "Soluções" },
-    { id: "cases", label: "Cases" },
-    { id: "metodologia", label: "Metodologia" },
-    { id: "conteudos", label: "Conteúdos" },
-    { id: "contato", label: "Contato" },
+    { id: "metodologia", label: "Método" },
+    { id: "cases", label: "Resultados" },
+    { id: "formulario-entrada", label: "Diagnóstico" },
   ];
 
   const scrollToSection = (id: string) => {
@@ -76,8 +75,8 @@ const Header = () => {
   };
 
   return (
-    <header className="w-full fixed top-0 z-50 bg-background border-b border-border">
-      <div className="container-premium items-center justify-between flex flex-row py-[6px]">
+    <header className="w-full fixed top-0 z-50 px-3 sm:px-6 pt-3">
+      <div className="mx-auto max-w-[1280px] items-center justify-between flex flex-row py-1.5 pl-5 pr-2 rounded-full border border-foreground/10 bg-background/95 supports-[backdrop-filter]:bg-background/60 backdrop-blur-xl backdrop-saturate-150 shadow-[0_10px_40px_-20px_hsl(var(--charcoal)/0.35)]">
         <Link to="/" className="flex items-center" onClick={handleLogoClick}>
           <img
             src={isDark ? logoWhite : logoBlack}
@@ -87,7 +86,7 @@ const Header = () => {
             {...({ fetchpriority: "high" } as Record<string, string>)}
             width={140}
             height={56}
-            className="h-10 sm:h-12 lg:h-14 object-contain"
+            className="h-9 sm:h-10 lg:h-11 object-contain mix-blend-multiply dark:mix-blend-normal"
             style={{ aspectRatio: "2.5/1" }}
           />
         </Link>
@@ -95,7 +94,7 @@ const Header = () => {
         <nav className="hidden lg:flex items-center gap-4 xl:gap-7">
           <Link
             to="/"
-            className="text-foreground/70 hover:text-[#E8A23C] text-body font-semibold"
+            className="text-foreground/70 hover:text-gold text-body font-semibold"
             onClick={handleInicioClick}
           >
             Início
@@ -104,7 +103,7 @@ const Header = () => {
             <a
               key={section.id}
               href={`#${section.id}`}
-              className="text-foreground/70 hover:text-[#E8A23C] text-body font-semibold"
+              className="text-foreground/70 hover:text-gold text-body font-semibold"
               onClick={(e) => handleSectionClick(e, section.id)}
             >
               {section.label}
@@ -112,13 +111,13 @@ const Header = () => {
           ))}
           <Link
             to="/sobre"
-            className="text-foreground/70 hover:text-[#E8A23C] text-body font-semibold"
+            className="text-foreground/70 hover:text-gold text-body font-semibold"
           >
-            Sobre Nós
+            Sobre
           </Link>
           <Link
             to="/privacidade"
-            className="hidden xl:inline text-foreground/70 hover:text-[#E8A23C] text-body font-semibold"
+            className="hidden xl:inline text-foreground/70 hover:text-gold text-body font-semibold"
           >
             Privacidade
           </Link>
@@ -133,8 +132,8 @@ const Header = () => {
             {isDark ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
           </button>
 
-          <Button className="bg-gold-stripe text-white border-0 font-bold px-8" onClick={handleWhatsAppClick}>
-            Solicitar diagnóstico
+          <Button className="rounded-full bg-deep-green text-primary-foreground hover:bg-deep-green/90 border-0 font-bold px-7" onClick={handleWhatsAppClick}>
+            Fale com a Drastikos
           </Button>
         </div>
 
@@ -160,7 +159,7 @@ const Header = () => {
                     <a
                       key={section.id}
                       href={`#${section.id}`}
-                      className="text-foreground/80 hover:text-[#E8A23C] text-xl font-semibold py-4 px-4 rounded-lg"
+                      className="text-foreground/80 hover:text-gold text-xl font-semibold py-4 px-4 rounded-lg"
                       onClick={(e) => handleSectionClick(e, section.id)}
                     >
                       {section.label}
@@ -170,7 +169,7 @@ const Header = () => {
                     <Link
                       key={link.to}
                       to={link.to}
-                      className="text-foreground/80 hover:text-[#E8A23C] text-xl font-semibold py-4 px-4 rounded-lg"
+                      className="text-foreground/80 hover:text-gold text-xl font-semibold py-4 px-4 rounded-lg"
                       onClick={(e) => {
                         if (link.label === "Início" && !isHome) {
                           e.preventDefault();

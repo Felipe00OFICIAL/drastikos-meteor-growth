@@ -3,7 +3,6 @@ import Header from "@/components/Header";
 import SEO from "@/components/SEO";
 import NicheHero from "@/components/NicheHero";
 import Footer from "@/components/Footer";
-import { advogadosTestimonials } from "@/data/advogados-testimonials";
 
 // Below-the-fold sections are lazy-loaded to shrink the initial bundle.
 const ProblemasSection = lazy(() => import("@/components/ProblemasSection"));
@@ -17,7 +16,10 @@ const ComparisonSection = lazy(() => import("@/components/ComparisonSection"));
 const FundadoresSection = lazy(() => import("@/components/FundadoresSection"));
 const CTASection = lazy(() => import("@/components/CTASection"));
 const ComplianceSection = lazy(() => import("@/components/ComplianceSection"));
-const TestimonialsCarousel = lazy(() => import("@/components/TestimonialsCarousel"));
+const ServicosCardsSection = lazy(() => import("@/components/redesign/ServicosCardsSection"));
+const ManifestoSection = lazy(() => import("@/components/redesign/ManifestoSection"));
+const MosaicoEditorialSection = lazy(() => import("@/components/redesign/MosaicoEditorialSection"));
+const DepoimentosColunasSection = lazy(() => import("@/components/redesign/DepoimentosColunasSection"));
 const BlogAdvogadosSection = lazy(() => import("@/components/BlogAdvogadosSection"));
 const FAQSection = lazy(() => import("@/components/FAQSection"));
 const AlemDosCliquesSection = lazy(() => import("@/components/AlemDosCliquesSection"));
@@ -42,10 +44,10 @@ const Index = () => {
           <NicheHero
             specialty="Advogados"
             eyebrowLabel="Tráfego pago para"
-            title={<span>Seu escritório não precisa de mais cliques.</span>}
-            phrase={<span className="font-editorial text-gold-stripe">Precisa de oportunidades.</span>}
-            authorityText={<>Gestão estratégica de Google Ads para atrair contatos mais alinhados ao seu escritório e apoiar seu crescimento comercial.</>}
-            ctaLabel="Solicitar diagnóstico de crescimento"
+            title={<span>Sua próxima fase de crescimento começa com estratégia.</span>}
+            phrase={<span className="font-editorial text-gold-stripe">Marketing para advocacia.</span>}
+            authorityText={<>Tráfego pago e posicionamento para escritórios que querem crescer com direção.</>}
+            ctaLabel="Fale com a Drastikos"
             ctaMessage="Olá! Quero solicitar um diagnóstico de crescimento para o meu escritório."
             ctaTrackingLabel="hero_cta_home"
             secondaryLabel="Conhecer nossos resultados"
@@ -57,7 +59,10 @@ const Index = () => {
             {/* 02 — Problemas */}
             <div id="problema" className="scroll-mt-24"><ProblemasSection /></div>
             {/* 03 — Solução principal: tráfego pago */}
-            <div id="solucoes" className="scroll-mt-24"><PilaresSection /></div>
+            <div id="solucoes" className="scroll-mt-24"><ServicosCardsSection /></div>
+            <ManifestoSection />
+            <PilaresSection />
+            <MosaicoEditorialSection />
             {/* 04 — Além dos cliques */}
             <AlemDosCliquesSection />
             {/* 05 — Cases */}
@@ -76,7 +81,7 @@ const Index = () => {
             <CTASection className="mx-0 px-0 my-[4px] mb-0 py-0 mt-0" />
             <ComplianceSection niche="advogados" />
             {/* 11 — Depoimentos */}
-            <TestimonialsCarousel testimonials={advogadosTestimonials} heading={<span>Experiências que merecem ser compartilhadas.</span>} eyebrow="Quem confiou na Drastikos" description="Relatos de clientes que trabalharam com a Drastikos, preservados em seu conteúdo integral." ctaLabel="Conhecer nossos projetos" />
+            <div id="resultados" className="scroll-mt-24"><DepoimentosColunasSection /></div>
             {/* 12 — Liderança */}
             <FundadoresSection />
             {/* 13 — FAQ */}

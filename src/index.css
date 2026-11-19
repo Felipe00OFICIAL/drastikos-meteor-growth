@@ -19,17 +19,17 @@ html {
 @layer base {
   :root {
     /* Core Palette - Light Mode */
-    --background: 0 0% 100%;
-    --foreground: 0 0% 0%;
+    --background: 140 14% 96%;
+    --foreground: 140 7% 8%;
 
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 0%;
+    --card-foreground: 140 7% 8%;
 
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 0%;
 
     /* Preto - Primary */
-    --primary: 0 0% 0%;
+    --primary: 153 42% 18%;
     --primary-foreground: 0 0% 100%;
 
     /* Branco - Secondary */
@@ -37,11 +37,11 @@ html {
     --secondary-foreground: 0 0% 0%;
 
     /* Muted */
-    --muted: 0 0% 96%;
-    --muted-foreground: 0 0% 32%;
+    --muted: 140 10% 92%;
+    --muted-foreground: 140 5% 32%;
 
-    /* Dourado (Accent) - substitui o azul-acinzentado por gradiente gold */
-    --accent: 35 80% 52%;
+    /* Dourado (Accent) */
+    --accent: 44 67% 46%;
     --accent-foreground: 0 0% 100%;
 
     /* Destructive */
@@ -49,9 +49,16 @@ html {
     --destructive-foreground: 0 0% 100%;
 
     /* Borders & Inputs */
-    --border: 0 0% 90%;
-    --input: 0 0% 90%;
-    --ring: 35 80% 52%;
+    --border: 140 8% 87%;
+    --input: 140 8% 87%;
+    --ring: 44 67% 46%;
+
+    /* Redesign 02 */
+    --ice: 140 14% 96%;
+    --charcoal: 140 7% 8%;
+    --deep-green: 153 42% 18%;
+    --gold: 44 67% 46%;
+    --manifesto: 0 0% 95%;
 
     /* Gradients — paleta dourada (brasa/fogo) unificada */
     --gradient-hero: linear-gradient(165deg, hsl(0 0% 0%) 0%, hsl(0 0% 5%) 50%, hsl(0 0% 10%) 100%);
@@ -83,10 +90,10 @@ html {
   }
 
   .dark {
-    --background: 0 0% 2%;
-    --foreground: 0 0% 98%;
+    --background: 140 7% 8%;
+    --foreground: 140 14% 96%;
 
-    --card: 0 0% 5%;
+    --card: 140 6% 11%;
     --card-foreground: 0 0% 98%;
 
     --popover: 0 0% 5%;
@@ -150,6 +157,13 @@ html {
     line-height: 1.08;
   }
 
+  h1, h2 {
+    font-family: 'Anton', 'Plus Jakarta Sans', system-ui, sans-serif !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.005em;
+    line-height: 1.02;
+    text-transform: uppercase;
+  }
   h3, h4, h5, h6 { font-weight: 700; letter-spacing: -0.015em; line-height: 1.15; }
 
   p { line-height: 1.6; }
@@ -707,3 +721,14 @@ textarea.dqf-field { min-height:155px; resize:vertical; }
 .dqf-close { position:absolute; top:14px; right:14px; z-index:2; width:40px; height:40px; display:grid; place-items:center; border-radius:999px; color:hsl(0 0% 100%); background:hsl(240 3% 12%); border:1px solid hsl(240 3% 22%); }
 .dqf-close:hover { border-color:hsl(40 62% 63%); }
 @media (max-width:767px) { .dqf-overlay { padding:0; } .dqf-modal { max-height:100dvh; height:100dvh; border-radius:0; border:0; } .dqf-modal .dqf-region { min-height:0; padding-top:64px; } }
+
+/* Redesign 02 — marquees */
+.rd-marquee { -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.rd-marquee-track { animation: rd-x 22s linear infinite; }
+.rd-marquee:hover .rd-marquee-track, .rd-marquee:focus-visible .rd-marquee-track { animation-play-state: paused; }
+@keyframes rd-x { to { transform: translateX(-50%); } }
+.rd-vcol { -webkit-mask-image: linear-gradient(180deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(180deg, transparent, #000 12%, #000 88%, transparent); }
+.rd-vtrack { animation: rd-y 45s linear infinite; }
+.rd-vcol:hover .rd-vtrack { animation-play-state: paused; }
+@keyframes rd-y { to { transform: translateY(calc(-50% - 0.625rem)); } }
+@media (prefers-reduced-motion: reduce) { .rd-marquee-track, .rd-vtrack { animation: none; } }
