@@ -72,7 +72,7 @@ const NicheHero = ({
   }, []);
 
   return (
-    <section className="relative w-full bg-[#F9FAF8] overflow-hidden pt-24 lg:pt-20">
+    <section className="relative w-full bg-[#F3F4F2] overflow-hidden pt-24 lg:pt-20">
       {/* Mobile: badge fixo no canto superior esquerdo, sobre o vídeo */}
       {specialty && (
         <div className="lg:hidden absolute top-[84px] left-3 z-20">
@@ -101,7 +101,7 @@ const NicheHero = ({
               preload="auto"
               aria-hidden="true"
               tabIndex={-1}
-              className="block w-full h-auto max-w-[320px] sm:max-w-[440px] lg:max-w-none lg:w-[95%] max-h-[70vh] object-contain mix-blend-multiply [clip-path:inset(2px)]"
+              className="block w-full h-auto max-w-[320px] sm:max-w-[440px] lg:max-w-none lg:w-[95%] max-h-[70vh] object-contain bg-transparent border-0 shadow-none [filter:brightness(0.976)]"
             >
               <source src={heroVideoWebmSrc} type="video/webm" />
               <source src={heroVideoMp4Src} type="video/mp4" />
