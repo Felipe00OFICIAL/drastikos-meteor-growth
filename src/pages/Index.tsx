@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import SEO from "@/components/SEO";
 import NicheHero from "@/components/NicheHero";
 import Footer from "@/components/Footer";
+import heroLawFirmLogos from "@/assets/hero-law-firm-logos.png.asset.json";
 
 // Below-the-fold sections are lazy-loaded to shrink the initial bundle.
 const MarcasImpactadasSection = lazy(() => import("@/components/MarcasImpactadasSection"));
@@ -16,8 +17,6 @@ const MosaicoEditorialSection = lazy(() => import("@/components/redesign/Mosaico
 const DepoimentosColunasSection = lazy(() => import("@/components/redesign/DepoimentosColunasSection"));
 const BlogAdvogadosSection = lazy(() => import("@/components/BlogAdvogadosSection"));
 const FAQSection = lazy(() => import("@/components/FAQSection"));
-const DiagnosticoEntrySection = lazy(() => import("@/components/DiagnosticoEntrySection"));
-const FinalCTASection = lazy(() => import("@/components/FinalCTASection"));
 
 const SectionFallback = () => <div className="min-h-[200px]" aria-hidden="true" />;
 
@@ -37,6 +36,9 @@ const Index = () => {
             specialty="Advogados"
             eyebrowLabel="Tráfego pago para"
             title={<span>Resultado. Garantido.</span>}
+            aboveTitleImage={heroLawFirmLogos.url}
+            aboveTitleImageAlt="Logos de escritórios de advocacia: Almeida & Rocha Advocacia, Marques Advogados, Fontes & Barros Advocacia e Pereira Advogados Associados"
+            authorityText="Soluções inteligentes para crescimento em escala"
             ctaLabel="Fale com a Drastikos"
             ctaMessage="Olá! Quero solicitar um diagnóstico de crescimento para o meu escritório."
             ctaTrackingLabel="hero_cta_home"
@@ -61,10 +63,6 @@ const Index = () => {
             <div id="faq" className="scroll-mt-24"><FAQSection niche="advogados" /></div>
             {/* 14 — Conteúdos */}
             <div id="conteudos" className="scroll-mt-24"><BlogAdvogadosSection /></div>
-            {/* 15 — Diagnóstico */}
-            <div id="formulario-entrada" className="scroll-mt-24"><DiagnosticoEntrySection /></div>
-            {/* 16 — CTA final */}
-            <div id="contato" className="scroll-mt-24"><FinalCTASection /></div>
           </Suspense>
         </main>
         <Footer />

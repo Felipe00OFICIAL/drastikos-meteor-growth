@@ -30,6 +30,9 @@ interface NicheHeroProps {
   highlights?: string[];
   /** Exibe a faixa de números (anos de mercado, satisfação etc.). Padrão: true. */
   showStats?: boolean;
+  /** Faixa de imagem exibida acima do título (ex.: logos de escritórios). */
+  aboveTitleImage?: string;
+  aboveTitleImageAlt?: string;
 }
 
 
@@ -47,6 +50,8 @@ const NicheHero = ({
   secondaryAnchor,
   highlights,
   showStats = true,
+  aboveTitleImage,
+  aboveTitleImageAlt = "",
 }: NicheHeroProps) => {
 
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -101,6 +106,18 @@ const NicheHero = ({
           </div>
 
           <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-4 lg:gap-7">
+            {aboveTitleImage && (
+              <img
+                src={aboveTitleImage}
+                alt={aboveTitleImageAlt}
+                width={1799}
+                height={473}
+                loading="eager"
+                decoding="async"
+                className="block w-full max-w-[520px] lg:max-w-[620px] h-auto object-contain"
+              />
+            )}
+
             <h1 className="font-heading text-h1 font-extrabold tracking-tighter text-black max-w-3xl text-center lg:text-left flex items-center flex-wrap justify-center lg:justify-start gap-x-2 gap-y-1">
               {title ?? (
                 <>

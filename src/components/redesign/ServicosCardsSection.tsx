@@ -38,10 +38,12 @@ const ServicosCardsSection = () => {
     <section aria-labelledby="servicos-cards-title" className="bg-ice py-16 sm:py-24">
       <div className="mx-auto max-w-[1920px] px-4 sm:px-8">
         <div className="mb-10 sm:mb-14 flex flex-col gap-3 max-w-3xl">
-          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">Soluções</span>
-          <h2 id="servicos-cards-title" className="text-charcoal text-[clamp(2.5rem,5vw,4.5rem)]">
-            Tráfego pago no centro. Estrutura completa ao redor.
-          </h2>
+          <span
+            id="servicos-cards-title"
+            className="text-xs font-semibold uppercase tracking-[0.2em] text-gold"
+          >
+            Soluções
+          </span>
         </div>
         <div className="grid grid-cols-1 gap-5 sm:gap-6 sm:grid-cols-2 xl:grid-cols-4">
           {cards.map((c, i) => (

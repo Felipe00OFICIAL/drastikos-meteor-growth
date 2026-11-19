@@ -6,6 +6,8 @@ import { Menu, Moon, Sun } from "lucide-react";
 import logoWhite from "@/assets/logo-white.png";
 import logoBlack from "@/assets/logo-black.jpg";
 import { openWhatsApp } from "@/lib/tracking";
+import { openLeadForm } from "@/lib/lead-form-modal";
+import { trackCTAClick } from "@/lib/tracking";
 import { useTheme } from "@/hooks/use-theme";
 
 const Header = () => {
@@ -44,8 +46,14 @@ const Header = () => {
   const sectionLinks = [
     { id: "solucoes", label: "Soluções" },
     { id: "cases", label: "Resultados" },
-    { id: "formulario-entrada", label: "Diagnóstico" },
   ];
+
+  // "Diagnóstico" abre o pop-up do formulário (a seção própria foi retirada da Home).
+  const handleDiagnosticoClick = () => {
+    closeMenu();
+    trackCTAClick("menu_diagnostico");
+    openLeadForm();
+  };
 
   const scrollToSection = (id: string) => {
     const el = document.getElementById(id);
@@ -108,6 +116,13 @@ const Header = () => {
               {section.label}
             </a>
           ))}
+          <button
+            type="button"
+            onClick={handleDiagnosticoClick}
+            className="text-foreground/70 hover:text-gold text-body font-semibold"
+          >
+            Diagnóstico
+          </button>
           <Link
             to="/sobre"
             className="text-foreground/70 hover:text-gold text-body font-semibold"
@@ -164,6 +179,13 @@ const Header = () => {
                       {section.label}
                     </a>
                   ))}
+                  <button
+                    type="button"
+                    onClick={handleDiagnosticoClick}
+                    className="text-foreground/80 hover:text-gold text-xl font-semibold py-4 px-4 rounded-lg text-left"
+                  >
+                    Diagnóstico
+                  </button>
                   {navLinks.map((link) => (
                     <Link
                       key={link.to}
