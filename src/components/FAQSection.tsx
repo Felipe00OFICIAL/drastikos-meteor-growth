@@ -252,10 +252,45 @@ const FAQSection = ({ niche = "default" }: Props) => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const faqs = buildFaqs(niche);
 
+  // 3 colunas de 5 cards lado a lado + os restantes centralizados embaixo
+  const columns = [faqs.slice(0, 5), faqs.slice(5, 10), faqs.slice(10, 15)];
+  const extra = faqs.slice(15);
+
+  const renderCard = (item: FAQItem, i: number) => {
+    const isOpen = openIndex === i;
+    return (
+      <div
+        key={item.id}
+        className="rounded-2xl border border-border bg-muted/50 overflow-hidden transition-all"
+      >
+        <button
+          type="button"
+          onClick={() => setOpenIndex(isOpen ? null : i)}
+          aria-expanded={isOpen}
+          className="w-full flex items-start justify-between gap-3 px-4 py-4 lg:px-5 lg:py-4 text-left"
+        >
+          <h3 className="text-body font-bold leading-snug text-foreground lg:text-[1.02rem]">
+            {item.q}
+          </h3>
+          <ChevronDown
+            className={`w-5 h-5 shrink-0 mt-0.5 text-foreground transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
+          />
+        </button>
+        {isOpen && (
+          <div className="px-4 pb-4 lg:px-5 lg:pb-5 animate-accordion-down">
+            <p className="text-foreground bg-background border border-border rounded-xl px-4 py-3.5 text-body leading-relaxed whitespace-pre-line lg:text-[0.95rem]">
+              {item.a}
+            </p>
+          </div>
+        )}
+      </div>
+    );
+  };
+
   return (
     <section className="bg-background section-pad">
-      <div className="container-premium max-w-container-narrow">
-        <div className="text-center mb-10 sm:mb-14">
+      <div className="container-premium">
+        <div className="text-center mb-10 sm:mb-14 max-w-3xl mx-auto">
           <p className="eyebrow-premium text-foreground/70 mb-3">
             FAQ
           </p>
@@ -265,40 +300,19 @@ const FAQSection = ({ niche = "default" }: Props) => {
           </h2>
         </div>
 
-        <div className="w-full space-y-4">
-          {faqs.map((item, i) => {
-            const isOpen = openIndex === i;
-            return (
-              <div
-                key={item.id}
-                className="rounded-2xl border border-border bg-muted/50 overflow-hidden transition-all"
-              >
-                <button
-                  type="button"
-                  onClick={() => setOpenIndex(isOpen ? null : i)}
-                  aria-expanded={isOpen}
-                  className="w-full flex items-center justify-between gap-3 card-pad text-left"
-                >
-                  <h3
-                    className="text-body font-bold leading-snug text-foreground"
-                  >
-                    {item.q}
-                  </h3>
-                  <ChevronDown
-                    className={`w-6 h-6 shrink-0 text-foreground transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
-                  />
-                </button>
-                {isOpen && (
-                  <div className="px-5 sm:px-7 pb-5 sm:pb-6 animate-accordion-down">
-                    <p className="text-foreground bg-background border border-border rounded-xl px-5 py-4 text-body leading-relaxed whitespace-pre-line">
-                      {item.a}
-                    </p>
-                  </div>
-                )}
-              </div>
-            );
-          })}
+        <div className="flex flex-col lg:flex-row gap-4">
+          {columns.map((column, colIndex) => (
+            <div key={colIndex} className="flex-1 min-w-0 flex flex-col gap-4">
+              {column.map((item, i) => renderCard(item, colIndex * 5 + i))}
+            </div>
+          ))}
         </div>
+
+        {extra.length > 0 && (
+          <div className="mt-4 mx-auto w-full max-w-3xl grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {extra.map((item, i) => renderCard(item, 15 + i))}
+          </div>
+        )}
       </div>
     </section>
   );
