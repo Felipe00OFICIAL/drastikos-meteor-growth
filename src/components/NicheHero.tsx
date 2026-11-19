@@ -15,7 +15,7 @@ const stats = [
 ];
 
 interface NicheHeroProps {
-  phrase: ReactNode;
+  phrase?: ReactNode;
   specialty?: string;
   ctaLabel?: string;
   ctaMessage?: string;
@@ -28,6 +28,8 @@ interface NicheHeroProps {
   secondaryLabel?: string;
   secondaryAnchor?: string;
   highlights?: string[];
+  /** Exibe a faixa de números (anos de mercado, satisfação etc.). Padrão: true. */
+  showStats?: boolean;
 }
 
 
@@ -44,6 +46,7 @@ const NicheHero = ({
   secondaryLabel,
   secondaryAnchor,
   highlights,
+  showStats = true,
 }: NicheHeroProps) => {
 
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -78,7 +81,7 @@ const NicheHero = ({
       )}
 
       <div className="container-premium py-10 lg:py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center min-h-[60vh] lg:min-h-[78vh]">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-start min-h-[60vh] lg:min-h-[56vh]">
           <div className="order-1 lg:order-2 w-full flex justify-center lg:justify-end">
             <video
               key={heroVideoWebmSrc}
@@ -90,7 +93,7 @@ const NicheHero = ({
               preload="auto"
               aria-hidden="true"
               tabIndex={-1}
-              className="block w-full h-auto max-h-[38vh] sm:max-h-[50vh] lg:max-h-[80vh] max-w-[280px] sm:max-w-[360px] lg:max-w-none object-cover rounded-lg [clip-path:inset(2px)]"
+              className="block w-full h-auto max-h-[38vh] sm:max-h-[50vh] lg:max-h-[52vh] max-w-[280px] sm:max-w-[360px] lg:max-w-none object-cover rounded-lg [clip-path:inset(2px)]"
             >
               <source src={heroVideoWebmSrc} type="video/webm" />
               <source src={heroVideoMp4Src} type="video/mp4" />
@@ -131,9 +134,11 @@ const NicheHero = ({
               </div>
             )}
 
-            <h3 className="font-heading text-h3 font-bold text-black max-w-2xl text-center lg:text-left">
-              {phrase}
-            </h3>
+            {phrase && (
+              <h3 className="font-heading text-h3 font-bold text-black max-w-2xl text-center lg:text-left">
+                {phrase}
+              </h3>
+            )}
 
 
             <div className="flex flex-col sm:flex-row items-center gap-4">
@@ -189,24 +194,26 @@ const NicheHero = ({
               </ul>
             )}
 
-            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-x-3 sm:gap-x-6 gap-y-3 pt-4 w-full max-w-xl lg:max-w-none mx-auto lg:mx-0">
-              {stats.map((stat) => {
-                const Icon = stat.icon;
-                return (
-                  <div key={stat.label} className="flex items-center justify-center gap-1.5 sm:gap-3 shrink-0">
-                    <Icon className="w-4 h-4 sm:w-6 sm:h-6 text-accent shrink-0" strokeWidth={2.5} />
-                    <div className="text-center leading-none min-w-0">
-                      <div className="text-xl sm:text-3xl font-extrabold text-black whitespace-nowrap">
-                        {stat.value}
-                      </div>
-                      <div className="mt-1 text-aux text-muted-foreground leading-tight whitespace-normal sm:whitespace-nowrap">
-                        {stat.label}
+            {showStats && (
+              <div className="flex flex-wrap items-center justify-center lg:justify-start gap-x-3 sm:gap-x-6 gap-y-3 pt-4 w-full max-w-xl lg:max-w-none mx-auto lg:mx-0">
+                {stats.map((stat) => {
+                  const Icon = stat.icon;
+                  return (
+                    <div key={stat.label} className="flex items-center justify-center gap-1.5 sm:gap-3 shrink-0">
+                      <Icon className="w-4 h-4 sm:w-6 sm:h-6 text-accent shrink-0" strokeWidth={2.5} />
+                      <div className="text-center leading-none min-w-0">
+                        <div className="text-xl sm:text-3xl font-extrabold text-black whitespace-nowrap">
+                          {stat.value}
+                        </div>
+                        <div className="mt-1 text-aux text-muted-foreground leading-tight whitespace-normal sm:whitespace-nowrap">
+                          {stat.label}
+                        </div>
                       </div>
                     </div>
-                  </div>
-                );
-              })}
-            </div>
+                  );
+                })}
+              </div>
+            )}
           </div>
         </div>
       </div>

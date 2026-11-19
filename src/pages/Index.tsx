@@ -44,15 +44,11 @@ const Index = () => {
           <NicheHero
             specialty="Advogados"
             eyebrowLabel="Tráfego pago para"
-            title={<span>Sua próxima fase de crescimento começa com estratégia.</span>}
-            phrase={<span className="font-editorial text-gold-stripe">Marketing para advocacia.</span>}
-            authorityText={<>Tráfego pago e posicionamento para escritórios que querem crescer com direção.</>}
+            title={<span>Resultado. Garantido.</span>}
             ctaLabel="Fale com a Drastikos"
             ctaMessage="Olá! Quero solicitar um diagnóstico de crescimento para o meu escritório."
             ctaTrackingLabel="hero_cta_home"
-            secondaryLabel="Conhecer nossos resultados"
-            secondaryAnchor="cases"
-            highlights={["Especialistas em advocacia", "Gestão estratégica", "Decisões baseadas em dados"]}
+            showStats={false}
           />
 
           <Suspense fallback={<SectionFallback />}>
