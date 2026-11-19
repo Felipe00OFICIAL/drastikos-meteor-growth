@@ -7,8 +7,6 @@ import Footer from "@/components/Footer";
 // Below-the-fold sections are lazy-loaded to shrink the initial bundle.
 const MarcasImpactadasSection = lazy(() => import("@/components/MarcasImpactadasSection"));
 const SocialProofSection = lazy(() => import("@/components/SocialProofSection"));
-const BlogContentSection = lazy(() => import("@/components/BlogContentSection"));
-const JourneyTimeline = lazy(() => import("@/components/JourneyTimeline"));
 const SegmentosAtuamosDark = lazy(() => import("@/components/SegmentosAtuamosDark"));
 const ComparisonSection = lazy(() => import("@/components/ComparisonSection"));
 const FundadoresSection = lazy(() => import("@/components/FundadoresSection"));
@@ -55,10 +53,6 @@ const Index = () => {
             {/* 05 — Cases */}
             <div id="cases" className="scroll-mt-24"><MarcasImpactadasSection /></div>
             <div className="py-2 sm:py-4 px-0"><SocialProofSection className="mx-3 sm:mx-[54px]" /></div>
-            {/* 07 — Metodologia */}
-            <div id="metodologia" className="scroll-mt-24"><JourneyTimeline variant="institutional" /></div>
-            {/* 08 — Serviços complementares */}
-            <div id="servicos" className="scroll-mt-24"><BlogContentSection /></div>
             {/* 09 — Especialização */}
             <div id="especializacao" className="scroll-mt-24"><SegmentosAtuamosDark /></div>
             {/* 10 — Diferenciais */}
