@@ -1,3 +1,5 @@
+import { useState } from "react";
+import { ChevronDown } from "lucide-react";
 import fundadoresBg from "@/assets/fundadores/fundadores-bg.png.asset.json";
 import { advogadosFaqs } from "@/components/FAQSection";
 
@@ -5,10 +7,55 @@ const assetOrigin = "https://drastikos-meteor-growth.lovable.app";
 const toAbsoluteUrl = (url: string) =>
   url.startsWith("/__l5e/assets-v1/") ? `${assetOrigin}${url}` : url;
 
-const questions = advogadosFaqs.map((f) => f.q);
-const columns = [questions.slice(0, 6), questions.slice(6, 12), questions.slice(12)];
+const columns = [
+  advogadosFaqs.slice(0, 6),
+  advogadosFaqs.slice(6, 12),
+  advogadosFaqs.slice(12),
+];
 
 const FundadoresSection = () => {
+  const [open, setOpen] = useState<string | null>(null);
+
+  const renderCard = (item: (typeof advogadosFaqs)[number]) => {
+    const isOpen = open === item.id;
+    return (
+      <div
+        key={item.id}
+        className="rounded-2xl border border-[#C6A86A]/25 bg-black/35 backdrop-blur-sm overflow-hidden transition-colors hover:border-[#C6A86A]/60"
+      >
+        <button
+          type="button"
+          onClick={() => setOpen(isOpen ? null : item.id)}
+          aria-expanded={isOpen}
+          className="w-full flex items-start justify-between gap-3 px-4 py-3.5 text-left"
+        >
+          <h3
+            className="text-body font-bold leading-snug"
+            style={{ color: "#FFFFFF" }}
+          >
+            {item.q}
+          </h3>
+          <ChevronDown
+            className={`w-5 h-5 shrink-0 mt-0.5 transition-transform duration-300 ${
+              isOpen ? "rotate-180" : ""
+            }`}
+            style={{ color: "#C6A86A" }}
+          />
+        </button>
+        {isOpen && (
+          <div className="px-4 pb-4 animate-accordion-down">
+            <p
+              className="rounded-xl border border-white/10 bg-black/45 px-4 py-3.5 text-body leading-relaxed whitespace-pre-line"
+              style={{ color: "#FFFFFF" }}
+            >
+              {item.a}
+            </p>
+          </div>
+        )}
+      </div>
+    );
+  };
+
   return (
     <section className="relative section-pad overflow-hidden">
       {/* geometric premium background */}
@@ -35,23 +82,11 @@ const FundadoresSection = () => {
           <div className="mt-6 mx-auto h-px w-24 bg-gradient-to-r from-transparent via-[#C6A86A] to-transparent" />
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-x-10 gap-y-3">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
           {columns.map((column, colIndex) => (
-            <ul key={colIndex} className="flex flex-col gap-3">
-              {column.map((q) => (
-                <li
-                  key={q}
-                  className="flex items-start gap-3 text-body font-medium leading-relaxed"
-                  style={{ color: "#FFFFFF" }}
-                >
-                  <span
-                    aria-hidden
-                    className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[#C6A86A]"
-                  />
-                  <span>{q}</span>
-                </li>
-              ))}
-            </ul>
+            <div key={colIndex} className="flex flex-col gap-4 min-w-0">
+              {column.map(renderCard)}
+            </div>
           ))}
         </div>
       </div>
