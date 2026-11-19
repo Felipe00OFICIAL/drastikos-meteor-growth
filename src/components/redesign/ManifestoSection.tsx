@@ -40,7 +40,7 @@ const ManifestoSection = () => {
             <span key={s} aria-hidden="true" className={`invisible col-start-1 row-start-1 ${s}`}>verdade.</span>
           ))}
           {STYLES.map((s, i) => (
-            <span key={s + i} aria-hidden={i !== idx} className={`col-start-1 row-start-1 text-left transition-opacity duration-150 ${s} ${i === idx ? "opacity-100" : "opacity-0"}`}>
+            <span key={s + i} aria-hidden={i !== idx} className={`col-start-1 row-start-1 text-left ${s} ${i === idx ? "opacity-100" : "opacity-0"}`}>
               verdade.
             </span>
           ))}
