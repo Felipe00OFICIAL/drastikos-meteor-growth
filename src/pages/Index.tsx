@@ -5,10 +5,8 @@ import NicheHero from "@/components/NicheHero";
 import Footer from "@/components/Footer";
 
 // Below-the-fold sections are lazy-loaded to shrink the initial bundle.
-const ProblemasSection = lazy(() => import("@/components/ProblemasSection"));
 const MarcasImpactadasSection = lazy(() => import("@/components/MarcasImpactadasSection"));
 const SocialProofSection = lazy(() => import("@/components/SocialProofSection"));
-const PilaresSection = lazy(() => import("@/components/PilaresSection"));
 const BlogContentSection = lazy(() => import("@/components/BlogContentSection"));
 const JourneyTimeline = lazy(() => import("@/components/JourneyTimeline"));
 const SegmentosAtuamosDark = lazy(() => import("@/components/SegmentosAtuamosDark"));
@@ -22,8 +20,6 @@ const MosaicoEditorialSection = lazy(() => import("@/components/redesign/Mosaico
 const DepoimentosColunasSection = lazy(() => import("@/components/redesign/DepoimentosColunasSection"));
 const BlogAdvogadosSection = lazy(() => import("@/components/BlogAdvogadosSection"));
 const FAQSection = lazy(() => import("@/components/FAQSection"));
-const AlemDosCliquesSection = lazy(() => import("@/components/AlemDosCliquesSection"));
-const IndicadoresSection = lazy(() => import("@/components/IndicadoresSection"));
 const DiagnosticoEntrySection = lazy(() => import("@/components/DiagnosticoEntrySection"));
 const FinalCTASection = lazy(() => import("@/components/FinalCTASection"));
 
@@ -52,20 +48,13 @@ const Index = () => {
           />
 
           <Suspense fallback={<SectionFallback />}>
-            {/* 02 — Problemas */}
-            <div id="problema" className="scroll-mt-24"><ProblemasSection /></div>
             {/* 03 — Solução principal: tráfego pago */}
             <div id="solucoes" className="scroll-mt-24"><ServicosCardsSection /></div>
             <ManifestoSection />
-            <PilaresSection />
             <MosaicoEditorialSection />
-            {/* 04 — Além dos cliques */}
-            <AlemDosCliquesSection />
             {/* 05 — Cases */}
             <div id="cases" className="scroll-mt-24"><MarcasImpactadasSection /></div>
             <div className="py-2 sm:py-4 px-0"><SocialProofSection className="mx-3 sm:mx-[54px]" /></div>
-            {/* 06 — Indicadores */}
-            <div id="indicadores" className="scroll-mt-24"><IndicadoresSection /></div>
             {/* 07 — Metodologia */}
             <div id="metodologia" className="scroll-mt-24"><JourneyTimeline variant="institutional" /></div>
             {/* 08 — Serviços complementares */}
