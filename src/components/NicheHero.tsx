@@ -152,7 +152,7 @@ const NicheHero = ({
               >
                 <Button
                   size="lg"
-                  className="bg-gold-stripe text-white hover:brightness-110 group shadow-lg"
+                  className="bg-gold-stripe text-charcoal hover:brightness-110 group shadow-lg"
                 >
                   {ctaLabel}
                   <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />

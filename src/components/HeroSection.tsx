@@ -72,7 +72,7 @@ const HeroSection = () => {
                     "hero_cta_home"
                   )
                 }
-                className="rounded-full bg-gold-stripe text-white hover:brightness-110 px-6 py-6 text-sm sm:text-base font-semibold group shadow-lg"
+                className="rounded-full bg-gold-stripe text-charcoal hover:brightness-110 px-6 py-6 text-sm sm:text-base font-semibold group shadow-lg"
               >
                 Quero transformar meu negócio
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />

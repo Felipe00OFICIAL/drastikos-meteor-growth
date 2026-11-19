@@ -109,7 +109,7 @@ const AdvogadosBlogPost = () => {
               className="mt-6 inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm sm:text-base font-semibold text-black shadow-[0_8px_24px_-6px_rgba(200,155,60,0.6)] hover:-translate-y-0.5 hover:shadow-[0_12px_30px_-6px_rgba(200,155,60,0.8)] transition-all"
               style={{
                 background:
-                  "linear-gradient(135deg, #F3D98A 0%, #D4A63E 45%, #C89B3C 100%)",
+                  "hsl(var(--gold-solid))",
               }}
             >
               <MessageCircle size={18} />

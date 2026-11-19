@@ -128,7 +128,7 @@ const ResultadosSection = ({ niche = "advogados" }: Props) => {
                 className="text-[2.2rem] sm:text-[2.8rem] font-black leading-none mb-2"
                 style={{
                   background:
-                    "linear-gradient(135deg, #B8860B 0%, #D4A63E 50%, #C89B3C 100%)",
+                    "hsl(var(--gold-solid))",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",
@@ -170,7 +170,7 @@ const ResultadosSection = ({ niche = "advogados" }: Props) => {
                     style={{
                       width: visible ? `${p.pct}%` : "0%",
                       background:
-                        "linear-gradient(90deg, #C89B3C 0%, #F3D98A 100%)",
+                        "hsl(var(--gold-solid))",
                     }}
                   />
                 </div>
@@ -194,7 +194,7 @@ const ResultadosSection = ({ niche = "advogados" }: Props) => {
                 className="text-[2.4rem] sm:text-[2.8rem] font-black leading-none mb-2"
                 style={{
                   background:
-                    "linear-gradient(135deg, #B8860B 0%, #D4A63E 50%, #C89B3C 100%)",
+                    "hsl(var(--gold-solid))",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",

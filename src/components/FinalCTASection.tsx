@@ -52,7 +52,7 @@ const FinalCTASection = () => {
               )}
               style={{
                 background:
-                  "linear-gradient(135deg, #F3D98A 0%, #D4A63E 45%, #C89B3C 100%)",
+                  "hsl(var(--gold-solid))",
               }}
             >
               Solicitar diagnóstico de crescimento

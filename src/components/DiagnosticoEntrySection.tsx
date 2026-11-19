@@ -18,7 +18,7 @@ const DiagnosticoEntrySection = () => (
       <div className="mt-8 flex justify-center">
         <Button
           size="lg"
-          className="bg-gold-stripe text-primary-foreground hover:brightness-110 group shadow-lg"
+          className="bg-gold-stripe text-charcoal hover:brightness-110 group shadow-lg"
           onClick={() => {
             trackCTAClick("cta_diagnostico_crescimento");
             openLeadForm();

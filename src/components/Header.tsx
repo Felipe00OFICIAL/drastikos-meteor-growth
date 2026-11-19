@@ -185,7 +185,7 @@ const Header = () => {
                   ))}
                 </nav>
                 <div className="mt-auto">
-                  <Button className="w-full bg-gold-stripe text-white border-0 font-bold" onClick={() => { handleWhatsAppClick(); closeMenu(); }}>
+                  <Button className="w-full bg-gold-stripe text-charcoal border-0 font-bold" onClick={() => { handleWhatsAppClick(); closeMenu(); }}>
                     Solicitar diagnóstico
                   </Button>
                 </div>
