@@ -81,7 +81,7 @@ const NicheHero = ({
       )}
 
       <div className="container-premium py-10 lg:py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-start min-h-[60vh] lg:min-h-[56vh]">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center min-h-[60vh] lg:min-h-[42vh]">
           <div className="order-1 lg:order-2 w-full flex justify-center lg:justify-end">
             <video
               key={heroVideoWebmSrc}
@@ -93,7 +93,7 @@ const NicheHero = ({
               preload="auto"
               aria-hidden="true"
               tabIndex={-1}
-              className="block w-full h-auto max-h-[38vh] sm:max-h-[50vh] lg:max-h-[52vh] max-w-[280px] sm:max-w-[360px] lg:max-w-none object-cover rounded-lg [clip-path:inset(2px)]"
+              className="block w-full h-auto max-h-[38vh] sm:max-h-[50vh] lg:max-h-[38vh] max-w-[280px] sm:max-w-[360px] lg:max-w-none object-cover rounded-lg [clip-path:inset(2px)]"
             >
               <source src={heroVideoWebmSrc} type="video/webm" />
               <source src={heroVideoMp4Src} type="video/mp4" />
