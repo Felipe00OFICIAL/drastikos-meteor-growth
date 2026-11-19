@@ -9,7 +9,6 @@ import heroLawFirmLogos from "@/assets/hero-law-firm-medallions.png.asset.json";
 const MarcasImpactadasSection = lazy(() => import("@/components/MarcasImpactadasSection"));
 
 const ComplianceSection = lazy(() => import("@/components/ComplianceSection"));
-const FundadoresSection = lazy(() => import("@/components/FundadoresSection"));
 const ServicosCardsSection = lazy(() => import("@/components/redesign/ServicosCardsSection"));
 const ManifestoSection = lazy(() => import("@/components/redesign/ManifestoSection"));
 const MosaicoEditorialSection = lazy(() => import("@/components/redesign/MosaicoEditorialSection"));
@@ -64,8 +63,6 @@ const Index = () => {
             <ComplianceSection niche="advogados" />
             {/* 11 — Depoimentos */}
             <div id="resultados" className="scroll-mt-24"><DepoimentosColunasSection /></div>
-            {/* 12 — Liderança */}
-            <FundadoresSection />
             {/* 13 — FAQ */}
             <div id="faq" className="scroll-mt-24"><FAQSection niche="advogados" /></div>
             {/* 14 — Conteúdos */}
