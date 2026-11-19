@@ -33,6 +33,8 @@ interface NicheHeroProps {
   /** Faixa de imagem exibida acima do título (ex.: logos de escritórios). */
   aboveTitleImage?: string;
   aboveTitleImageAlt?: string;
+  /** Texto exibido ao lado da faixa de imagem (ex.: número gerenciado). */
+  aboveTitleSide?: ReactNode;
 }
 
 
@@ -52,6 +54,7 @@ const NicheHero = ({
   showStats = true,
   aboveTitleImage,
   aboveTitleImageAlt = "",
+  aboveTitleSide,
 }: NicheHeroProps) => {
 
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -107,15 +110,20 @@ const NicheHero = ({
 
           <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-4 lg:gap-7">
             {aboveTitleImage && (
-              <img
-                src={aboveTitleImage}
-                alt={aboveTitleImageAlt}
-                width={1799}
-                height={473}
-                loading="eager"
-                decoding="async"
-                className="block w-full max-w-[520px] lg:max-w-[620px] h-auto object-contain"
-              />
+              <div className="flex flex-col sm:flex-row items-center sm:items-center justify-center lg:justify-start gap-3 sm:gap-6 w-full max-w-xl lg:max-w-none">
+                <img
+                  src={aboveTitleImage}
+                  alt={aboveTitleImageAlt}
+                  width={1799}
+                  height={473}
+                  loading="eager"
+                  decoding="async"
+                  className="block w-full max-w-[260px] lg:max-w-[310px] h-auto object-contain shrink-0"
+                />
+                {aboveTitleSide && (
+                  <div className="min-w-0 text-center sm:text-left">{aboveTitleSide}</div>
+                )}
+              </div>
             )}
 
             <h1 className="font-heading text-h1 font-extrabold tracking-tighter text-black max-w-3xl text-center lg:text-left flex items-center flex-wrap justify-center lg:justify-start gap-x-2 gap-y-1">
