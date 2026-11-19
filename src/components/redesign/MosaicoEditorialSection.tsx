@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from "framer-motion";
-import atuacao from "@/assets/redesign/mosaico-atuacao.jpg.asset.json";
+import atuacao from "@/assets/redesign/mosaico-atuacao-paulista.jpg.asset.json";
 import honorarios from "@/assets/redesign/mosaico-honorarios.jpg.asset.json";
 import estrategia from "@/assets/redesign/mosaico-estrategia.jpg";
 import autoridade from "@/assets/redesign/mosaico-autoridade.jpg";
@@ -13,7 +13,7 @@ const panels: {
 }[] = [
   {
     img: atuacao.url,
-    alt: "Mosaico de pontos com degradê de azul, verde e amarelo",
+    alt: "Avenida Paulista ao anoitecer, vista elevada com trânsito e ciclovia vermelha entre arranha-céus",
     scrim: "bg-charcoal/45",
     lines: ["Atuação em todo o Brasil.", "+7 anos de mercado.", "90% de satisfação."],
   },

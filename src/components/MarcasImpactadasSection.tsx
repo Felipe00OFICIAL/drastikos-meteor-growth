@@ -310,22 +310,12 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
         <div className="max-w-container mx-auto">
           <div className="text-center max-w-container-narrow mx-auto mb-6 sm:mb-8">
 
-            <span
-              className="inline-block eyebrow-premium font-semibold text-[#111111]"
-            >
-              Nossa experiência
-            </span>
             <h2
               id="marcas-impactadas"
-              className="mt-2 text-h2 font-bold text-[#111111]"
+              className="text-h2 font-bold text-[#111111]"
             >
-              Não basta prometer.{" "}
-              <span className="font-editorial">É preciso demonstrar.</span>
+              Cases
             </h2>
-            <div className="w-24 h-px mx-auto mt-4" style={{ backgroundColor: GOLD }} />
-            <p className="mt-5 text-lead text-[#111111]/70 max-w-3xl mx-auto">
-              Conheça escritórios que confiaram seus projetos à Drastikos.
-            </p>
           </div>
 
           <div
