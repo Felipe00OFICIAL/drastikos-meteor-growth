@@ -7,7 +7,6 @@ import heroLawFirmLogos from "@/assets/hero-law-firm-logos.png.asset.json";
 
 // Below-the-fold sections are lazy-loaded to shrink the initial bundle.
 const MarcasImpactadasSection = lazy(() => import("@/components/MarcasImpactadasSection"));
-const SocialProofSection = lazy(() => import("@/components/SocialProofSection"));
 
 const ComplianceSection = lazy(() => import("@/components/ComplianceSection"));
 const FundadoresSection = lazy(() => import("@/components/FundadoresSection"));
@@ -62,7 +61,6 @@ const Index = () => {
             <MosaicoEditorialSection />
             {/* 05 — Cases */}
             <div id="cases" className="scroll-mt-24"><MarcasImpactadasSection /></div>
-            <div className="py-2 sm:py-4 px-0"><SocialProofSection className="mx-3 sm:mx-[54px]" /></div>
             <ComplianceSection niche="advogados" />
             {/* 11 — Depoimentos */}
             <div id="resultados" className="scroll-mt-24"><DepoimentosColunasSection /></div>

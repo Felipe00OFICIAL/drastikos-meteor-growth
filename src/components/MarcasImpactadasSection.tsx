@@ -1,4 +1,4 @@
-import { ArrowUpRight, Building2, Globe, TrendingUp, Users } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import bsof from "@/assets/cases/BSOF.png.asset.json";
 import calheiros from "@/assets/cases/Calheiros.png.asset.json";
 import durso from "@/assets/cases/Durso_Borges_original.png.asset.json";
@@ -296,41 +296,6 @@ const NICHE_CASES: Record<NicheKey, Case[]> = {
   estetica: esteticaCases,
 };
 
-/** Dados vindos da seção "Resultados Construídos" de cada nicho. */
-const NICHE_STATS: Record<NicheKey, { value: string; label: string }[]> = {
-  advogados: [
-    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
-    { value: "16", label: "Escritórios Atendidos" },
-    { value: "360", label: "Advogados Atuantes" },
-    { value: "1", label: "Escritório Internacional" },
-  ],
-  medicos: [
-    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
-    { value: "22", label: "Consultórios Atendidos" },
-    { value: "127", label: "Doutores Atuantes" },
-    { value: "3", label: "Clínica Médica" },
-  ],
-  dentistas: [
-    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
-    { value: "31", label: "Consultórios Atendidos" },
-    { value: "308", label: "Doutores Atuantes" },
-    { value: "10", label: "Clínica Médica" },
-  ],
-  nutricionistas: [
-    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
-    { value: "12", label: "Consultórios Atendidos" },
-    { value: "29", label: "Doutores Atuantes" },
-    { value: "1", label: "Clínica Médica" },
-  ],
-  estetica: [
-    { value: "R$ 7M", label: "Gerenciados em Tráfego Pago" },
-    { value: "22", label: "Consultórios Atendidos" },
-    { value: "64", label: "Doutores Atuantes" },
-    { value: "3", label: "Clínica Médica" },
-  ],
-};
-
-const STAT_ICONS = [TrendingUp, Building2, Users, Globe];
 
 interface Props {
   niche?: NicheKey;
@@ -338,7 +303,6 @@ interface Props {
 
 const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
   const list = NICHE_CASES[niche] ?? NICHE_CASES.advogados;
-  const stats = NICHE_STATS[niche] ?? NICHE_STATS.advogados;
 
   return (
     <section aria-labelledby="marcas-impactadas" className="w-full bg-white text-[#111111]">
@@ -504,35 +468,6 @@ const MarcasImpactadasSection = ({ niche = "advogados" }: Props) => {
                 </div>
               </article>
             ))}
-            </div>
-          </div>
-
-          {/* Faixa de resultados */}
-          <div className="mt-6 sm:mt-8 rounded-2xl bg-white border border-[#EAEAEA] shadow-[0_10px_30px_-24px_rgba(0,0,0,0.35)] overflow-hidden">
-            <div className="grid grid-cols-2 lg:grid-cols-4 divide-x divide-y lg:divide-y-0 divide-[#EEEEEE]">
-              {stats.map(({ value, label }, i) => {
-                const Icon = STAT_ICONS[i % STAT_ICONS.length];
-                return (
-
-                <div key={label} className="flex flex-col items-center justify-center text-center gap-3 px-6 py-8">
-                  <span
-                    className="inline-flex items-center justify-center w-12 h-12 rounded-full border"
-                    style={{ borderColor: "rgba(200,155,60,0.45)" }}
-                  >
-                    <Icon className="w-5 h-5" style={{ color: GOLD }} strokeWidth={1.6} />
-                  </span>
-                  <div>
-                    <div className="text-3xl sm:text-5xl font-extrabold text-[#111111] leading-none">
-                      {value}
-                    </div>
-                    <div className="mt-2 text-aux text-[#6B6B6B] leading-snug">
-                      {label}
-                    </div>
-                  </div>
-                </div>
-                );
-              })}
-
             </div>
           </div>
 
