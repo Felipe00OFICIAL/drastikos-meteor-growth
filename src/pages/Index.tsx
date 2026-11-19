@@ -15,7 +15,6 @@ const ManifestoSection = lazy(() => import("@/components/redesign/ManifestoSecti
 const MosaicoEditorialSection = lazy(() => import("@/components/redesign/MosaicoEditorialSection"));
 const DepoimentosColunasSection = lazy(() => import("@/components/redesign/DepoimentosColunasSection"));
 const BlogAdvogadosSection = lazy(() => import("@/components/BlogAdvogadosSection"));
-const FAQSection = lazy(() => import("@/components/FAQSection"));
 
 const SectionFallback = () => <div className="min-h-[200px]" aria-hidden="true" />;
 
@@ -64,10 +63,8 @@ const Index = () => {
             <ComplianceSection niche="advogados" />
             {/* 11 — Depoimentos */}
             <div id="resultados" className="scroll-mt-24"><DepoimentosColunasSection /></div>
-            {/* 12 — Perguntas em destaque */}
-            <FundadoresSection />
-            {/* 13 — FAQ */}
-            <div id="faq" className="scroll-mt-24"><FAQSection niche="advogados" /></div>
+            {/* 12 — FAQ */}
+            <div id="faq" className="scroll-mt-24"><FundadoresSection /></div>
             {/* 14 — Conteúdos */}
             <div id="conteudos" className="scroll-mt-24"><BlogAdvogadosSection /></div>
           </Suspense>
