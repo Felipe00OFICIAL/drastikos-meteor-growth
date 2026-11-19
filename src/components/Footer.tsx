@@ -1,5 +1,20 @@
 import { Link } from "react-router-dom";
 import { Instagram, Facebook, Linkedin, Mail, MapPin, Building2 } from "lucide-react";
+import { LOGOS, logoDevUrl, type Logo } from "@/lib/partnerLogos";
+
+const LogoItem = ({ logo }: { logo: Logo }) => (
+  <div className="flex h-16 w-28 shrink-0 items-center justify-center sm:h-24 sm:w-52">
+    <img
+      src={logoDevUrl(logo.domain, false)}
+      alt={`Logo ${logo.name}`}
+      loading="eager"
+      decoding="async"
+      width="256"
+      height="102"
+      className="h-9 w-full object-contain sm:h-16"
+    />
+  </div>
+);
 
 const Footer = () => {
   const handleLinkClick = () => {
@@ -79,6 +94,34 @@ const Footer = () => {
             <p>© 2024 Drastikos - CNPJ: 62.322.124/0001-40. Todos os direitos reservados.</p>
             <div className="flex flex-col sm:flex-row items-center sm:items-baseline gap-1 sm:gap-6 text-body">
               <Link to="/privacidade" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Política de Privacidade</Link>
+            </div>
+          </div>
+        </div>
+      </div>
+      {/* Faixa de marcas: última faixa do rodapé, sobre superfície clara para que todas as logos, nas cores originais, fiquem legíveis nos dois temas */}
+      <div className="bg-[#F3F4F2] pt-8 pb-28 sm:pt-12 sm:pb-24">
+        <div className="container-premium max-w-container">
+          <p className="text-center eyebrow-premium text-charcoal font-semibold mb-6 sm:mb-8">
+            Tecnologia a favor da performance
+          </p>
+          <div
+            className="relative overflow-hidden group"
+            style={{
+              maskImage:
+                "linear-gradient(to right, transparent 0, black 6%, black 94%, transparent 100%)",
+              WebkitMaskImage:
+                "linear-gradient(to right, transparent 0, black 6%, black 94%, transparent 100%)",
+            }}
+          >
+            <div className="flex w-max animate-marquee group-hover:[animation-play-state:paused]">
+              {[...LOGOS, ...LOGOS].map((logo, i) => (
+                <div
+                  key={`${logo.name}-${i}`}
+                  className="flex items-center justify-center px-3 sm:px-10"
+                >
+                  <LogoItem logo={logo} />
+                </div>
+              ))}
             </div>
           </div>
         </div>
