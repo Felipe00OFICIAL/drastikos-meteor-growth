@@ -29,12 +29,8 @@ const FundadoresSection = () => {
 
       <div className="relative container-premium max-w-container">
         <div className="text-center mb-10 sm:mb-14">
-          <p className="eyebrow-premium text-white mb-3">
-            FAQ
-          </p>
           <h2 className="text-h2 font-bold" style={{ color: "#FFFFFF" }}>
-            Ainda tem dúvidas?{" "}
-            <span className="font-editorial">Vamos direto ao ponto.</span>
+            Faq
           </h2>
           <div className="mt-6 mx-auto h-px w-24 bg-gradient-to-r from-transparent via-[#C6A86A] to-transparent" />
         </div>
