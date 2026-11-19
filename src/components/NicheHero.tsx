@@ -72,10 +72,10 @@ const NicheHero = ({
   }, []);
 
   return (
-    <section className="relative w-full bg-[#F9FAF8] overflow-hidden pt-16 lg:pt-20">
+    <section className="relative w-full bg-[#F9FAF8] overflow-hidden pt-24 lg:pt-20">
       {/* Mobile: badge fixo no canto superior esquerdo, sobre o vídeo */}
       {specialty && (
-        <div className="lg:hidden absolute top-[68px] left-3 z-20">
+        <div className="lg:hidden absolute top-[84px] left-3 z-20">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/90 border border-[#C6A86A]/40 shadow-md backdrop-blur-sm">
             <span className="text-xs uppercase tracking-[0.15em] text-white/80 font-medium">
               {eyebrowLabel}
@@ -88,8 +88,8 @@ const NicheHero = ({
         </div>
       )}
 
-      <div className="container-premium py-10 lg:py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center min-h-[60vh] lg:min-h-[42vh]">
+      <div className="mx-auto w-full max-w-[1500px] px-5 sm:px-8 xl:px-12 pt-8 pb-12 lg:pt-16 lg:pb-20">
+        <div className="grid grid-cols-1 lg:grid-cols-[52fr_48fr] gap-8 lg:gap-10 items-center">
           <div className="order-1 lg:order-2 w-full flex justify-center lg:justify-end">
             <video
               key={heroVideoWebmSrc}
@@ -101,16 +101,16 @@ const NicheHero = ({
               preload="auto"
               aria-hidden="true"
               tabIndex={-1}
-              className="block w-full h-auto max-h-[38vh] sm:max-h-[50vh] lg:max-h-[38vh] max-w-[280px] sm:max-w-[360px] lg:max-w-none object-cover rounded-lg [clip-path:inset(2px)]"
+              className="block w-full h-auto max-w-[320px] sm:max-w-[440px] lg:max-w-none lg:w-[95%] max-h-[70vh] object-contain mix-blend-multiply [clip-path:inset(2px)]"
             >
               <source src={heroVideoWebmSrc} type="video/webm" />
               <source src={heroVideoMp4Src} type="video/mp4" />
             </video>
           </div>
 
-          <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-4 lg:gap-7">
+          <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-5 lg:gap-6 min-w-0">
             {aboveTitleImage && (
-              <div className="flex flex-col sm:flex-row items-center sm:items-center justify-center lg:justify-start gap-3 sm:gap-6 w-full max-w-xl lg:max-w-none">
+              <div className="flex flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4 w-full">
                 <img
                   src={aboveTitleImage}
                   alt={aboveTitleImageAlt}
@@ -118,15 +118,16 @@ const NicheHero = ({
                   height={473}
                   loading="eager"
                   decoding="async"
-                  className="block w-full max-w-[260px] lg:max-w-[310px] h-auto object-contain shrink-0"
+                  className="block h-10 sm:h-[52px] w-auto object-contain shrink-0"
                 />
                 {aboveTitleSide && (
-                  <div className="min-w-0 text-center sm:text-left">{aboveTitleSide}</div>
+                  <div className="min-w-0 text-left">{aboveTitleSide}</div>
                 )}
               </div>
             )}
 
-            <h1 className="font-heading text-h1 font-extrabold tracking-tighter text-black max-w-3xl text-center lg:text-left flex items-center flex-wrap justify-center lg:justify-start gap-x-2 gap-y-1">
+            <h1 style={{ fontSize: "clamp(52px, 5.6vw, 112px)", lineHeight: 0.95, letterSpacing: "-0.01em" }}
+              className="font-heading font-extrabold text-black max-w-full text-center lg:text-left flex items-center flex-wrap justify-center lg:justify-start gap-x-2 gap-y-1">
               {title ?? (
                 <>
                   <span>Estratégia</span>
@@ -139,7 +140,7 @@ const NicheHero = ({
             </h1>
 
             {authorityText && (
-              <p className="text-lead font-medium text-black/70 max-w-2xl text-center lg:text-left -mt-2">
+              <p className="text-lg sm:text-xl lg:text-[clamp(22px,1.5vw,28px)] font-normal leading-snug text-black/70 max-w-[34ch] text-center lg:text-left">
                 {authorityText}
               </p>
             )}
@@ -148,7 +149,7 @@ const NicheHero = ({
 
             {/* Desktop: mantém o badge inline */}
             {specialty && (
-              <div className="hidden lg:inline-flex items-center gap-3 px-5 py-2.5 rounded-full bg-black border border-[#C6A86A]/40 shadow-md -mt-1">
+              <div className="hidden lg:inline-flex items-center gap-3 h-12 px-5 rounded-full bg-black border border-[#C6A86A]/40 shadow-md">
                 <span className="text-aux uppercase tracking-[0.2em] text-white/80 font-medium">
                   {eyebrowLabel}
                 </span>
@@ -177,7 +178,7 @@ const NicheHero = ({
               >
                 <Button
                   size="lg"
-                  className="bg-gold-stripe text-charcoal hover:brightness-110 group shadow-lg"
+                  className="h-14 lg:h-[60px] px-8 rounded-full text-base lg:text-[17px] font-bold bg-gold-stripe text-charcoal hover:brightness-110 group shadow-lg"
                 >
                   {ctaLabel}
                   <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />

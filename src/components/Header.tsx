@@ -82,7 +82,7 @@ const Header = () => {
 
   return (
     <header className="w-full fixed top-0 z-50 px-3 sm:px-6 pt-3">
-      <div className="mx-auto max-w-[1280px] items-center justify-between flex flex-row py-1.5 pl-5 pr-2 rounded-full border border-foreground/10 bg-background/95 supports-[backdrop-filter]:bg-background/60 backdrop-blur-xl backdrop-saturate-150 shadow-[0_10px_40px_-20px_hsl(var(--charcoal)/0.35)]">
+      <div className="mx-auto max-w-[1500px] h-16 lg:h-[72px] items-center justify-between flex flex-row gap-4 pl-5 lg:pl-7 pr-2 lg:pr-3 rounded-full border border-foreground/10 bg-background/95 supports-[backdrop-filter]:bg-background/60 backdrop-blur-xl backdrop-saturate-150 shadow-[0_10px_40px_-20px_hsl(var(--charcoal)/0.35)]">
         <Link to="/" className="flex items-center" onClick={handleLogoClick}>
           <img
             src={drastikosLogo.url}
@@ -92,15 +92,15 @@ const Header = () => {
             {...({ fetchpriority: "high" } as Record<string, string>)}
             width={190}
             height={89}
-            className="h-9 sm:h-10 lg:h-11 object-contain dark:invert"
+            className="h-10 sm:h-11 lg:h-14 w-auto object-contain dark:invert"
             style={{ aspectRatio: "1900/886" }}
           />
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-4 xl:gap-7">
+        <nav className="hidden lg:flex items-center gap-5 xl:gap-7">
           <Link
             to="/"
-            className="text-foreground/70 hover:text-gold text-body font-semibold"
+            className="text-foreground/70 hover:text-gold text-[15px] xl:text-base font-semibold whitespace-nowrap"
             onClick={handleInicioClick}
           >
             Início
@@ -109,7 +109,7 @@ const Header = () => {
             <a
               key={section.id}
               href={`#${section.id}`}
-              className="text-foreground/70 hover:text-gold text-body font-semibold"
+              className="text-foreground/70 hover:text-gold text-[15px] xl:text-base font-semibold whitespace-nowrap"
               onClick={(e) => handleSectionClick(e, section.id)}
             >
               {section.label}
@@ -118,19 +118,19 @@ const Header = () => {
           <button
             type="button"
             onClick={handleDiagnosticoClick}
-            className="text-foreground/70 hover:text-gold text-body font-semibold"
+            className="text-foreground/70 hover:text-gold text-[15px] xl:text-base font-semibold whitespace-nowrap"
           >
             Diagnóstico
           </button>
           <Link
             to="/sobre"
-            className="text-foreground/70 hover:text-gold text-body font-semibold"
+            className="text-foreground/70 hover:text-gold text-[15px] xl:text-base font-semibold whitespace-nowrap"
           >
             Sobre
           </Link>
           <Link
             to="/privacidade"
-            className="hidden xl:inline text-foreground/70 hover:text-gold text-body font-semibold"
+            className="hidden xl:inline text-foreground/70 hover:text-gold text-[15px] xl:text-base font-semibold whitespace-nowrap"
           >
             Privacidade
           </Link>
@@ -145,7 +145,7 @@ const Header = () => {
             {isDark ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
           </button>
 
-          <Button className="rounded-full bg-gold-stripe text-charcoal hover:brightness-110 border-0 font-bold px-7" onClick={handleWhatsAppClick}>
+          <Button className="rounded-full bg-gold-stripe text-charcoal hover:brightness-110 border-0 font-bold h-[46px] px-6 text-[15px]" onClick={handleWhatsAppClick}>
             Fale com a Drastikos
           </Button>
         </div>

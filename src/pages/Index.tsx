@@ -40,10 +40,10 @@ const Index = () => {
             aboveTitleImageAlt="Logos de escritórios de advocacia: Almeida & Rocha Advocacia, Marques Advogados, Fontes & Barros Advocacia e Pereira Advogados Associados"
             aboveTitleSide={
               <span className="flex flex-col leading-none">
-                <span className="font-heading text-3xl lg:text-[2.6rem] text-charcoal whitespace-nowrap">
+                <span className="font-heading text-[22px] sm:text-[25px] text-charcoal whitespace-nowrap">
                   + 7 Milhões
                 </span>
-                <span className="mt-1.5 text-xs lg:text-sm font-bold uppercase tracking-[0.14em] text-charcoal/60">
+                <span className="mt-1 text-[10px] sm:text-xs lg:text-[13px] font-bold uppercase tracking-[0.12em] text-charcoal/60">
                   Gerenciados em Tráfego Pago
                 </span>
               </span>
