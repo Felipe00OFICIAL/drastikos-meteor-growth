@@ -3,8 +3,7 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useState } from "react";
 import { Menu, Moon, Sun } from "lucide-react";
-import logoWhite from "@/assets/logo-white.png";
-import logoBlack from "@/assets/logo-black.jpg";
+import drastikosLogo from "@/assets/drastikos-logo.png.asset.json";
 import { openWhatsApp } from "@/lib/tracking";
 import { openLeadForm } from "@/lib/lead-form-modal";
 import { trackCTAClick } from "@/lib/tracking";
@@ -86,15 +85,15 @@ const Header = () => {
       <div className="mx-auto max-w-[1280px] items-center justify-between flex flex-row py-1.5 pl-5 pr-2 rounded-full border border-foreground/10 bg-background/95 supports-[backdrop-filter]:bg-background/60 backdrop-blur-xl backdrop-saturate-150 shadow-[0_10px_40px_-20px_hsl(var(--charcoal)/0.35)]">
         <Link to="/" className="flex items-center" onClick={handleLogoClick}>
           <img
-            src={isDark ? logoWhite : logoBlack}
+            src={drastikosLogo.url}
             alt="DRASTIKOS Logo"
             loading="eager"
             decoding="async"
             {...({ fetchpriority: "high" } as Record<string, string>)}
-            width={140}
-            height={56}
-            className="h-9 sm:h-10 lg:h-11 object-contain mix-blend-multiply dark:mix-blend-normal"
-            style={{ aspectRatio: "2.5/1" }}
+            width={190}
+            height={89}
+            className="h-9 sm:h-10 lg:h-11 object-contain dark:invert"
+            style={{ aspectRatio: "1900/886" }}
           />
         </Link>
 
