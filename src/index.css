@@ -734,3 +734,13 @@ textarea.dqf-field { min-height:155px; resize:vertical; }
 .rd-vcol:hover .rd-vtrack { animation-play-state: paused; }
 @keyframes rd-y { to { transform: translateY(calc(-50% - 0.625rem)); } }
 @media (prefers-reduced-motion: reduce) { .rd-marquee-track, .rd-vtrack { animation: none; } }
+
+/* Logos de clientes — marquee infinito */
+.logo-marquee { -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+.logo-marquee-track { animation: logo-x 40s linear infinite; }
+.logo-marquee:hover .logo-marquee-track { animation-play-state: paused; }
+.logo-marquee-item { filter: grayscale(100%); opacity: .6; transition: filter .3s ease, opacity .3s ease; }
+.logo-marquee-item:hover { filter: grayscale(0%); opacity: 1; }
+@keyframes logo-x { to { transform: translateX(calc(-50% - 1rem)); } }
+@media (min-width: 640px) { @keyframes logo-x { to { transform: translateX(calc(-50% - 1.5rem)); } } }
+@media (prefers-reduced-motion: reduce) { .logo-marquee-track { animation: none; } }
