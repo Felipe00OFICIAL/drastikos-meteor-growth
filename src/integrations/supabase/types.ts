@@ -43,6 +43,7 @@ export type Database = {
           utm_term: string | null
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           area_juridica: string
           cnpj?: string | null
