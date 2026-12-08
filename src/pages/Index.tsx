@@ -32,7 +32,7 @@ const Index = () => {
         <main>
           {/* 01 — Hero */}
           <NicheHero
-            specialty="AUTOMATIZE SEU ESCRITÓRIO"
+            specialty="Seu escritório mais INTELIGENTE"
             eyebrowLabel=""
             title={<span>EQUIPE COMPLETA.</span>}
             aboveTitleImage={heroLawFirmLogos.url}
