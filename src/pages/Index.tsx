@@ -11,6 +11,7 @@ const MarcasImpactadasSection = lazy(() => import("@/components/MarcasImpactadas
 const ComplianceSection = lazy(() => import("@/components/ComplianceSection"));
 const FundadoresSection = lazy(() => import("@/components/FundadoresSection"));
 const ServicosCardsSection = lazy(() => import("@/components/redesign/ServicosCardsSection"));
+const DrastikosStoryboard = lazy(() => import("@/components/DrastikosStoryboard"));
 const ManifestoSection = lazy(() => import("@/components/redesign/ManifestoSection"));
 const MosaicoEditorialSection = lazy(() => import("@/components/redesign/MosaicoEditorialSection"));
 const DepoimentosColunasSection = lazy(() => import("@/components/redesign/DepoimentosColunasSection"));
@@ -21,7 +22,7 @@ const SectionFallback = () => <div className="min-h-[200px]" aria-hidden="true" 
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background relative overflow-hidden">
+    <div className="min-h-screen bg-background relative overflow-x-clip">
       <SEO
         title="Tráfego Pago e Marketing Jurídico | Drastikos"
         description="Gestão estratégica de tráfego pago para advogados e escritórios de advocacia. Google Ads, inteligência de dados e marketing orientado ao crescimento."
@@ -57,6 +58,8 @@ const Index = () => {
           <Suspense fallback={<SectionFallback />}>
             {/* 03 — Solução principal: tráfego pago */}
             <div id="solucoes" className="scroll-mt-24"><ServicosCardsSection /></div>
+            {/* 04 — Storyboard de soluções */}
+            <DrastikosStoryboard ctaLink="#formulario" offsetTop={84} />
             <ManifestoSection />
             <MosaicoEditorialSection />
             {/* 05 — Cases */}
