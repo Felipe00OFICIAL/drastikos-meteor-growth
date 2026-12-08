@@ -43,7 +43,6 @@ const Header = () => {
 
   // Âncoras das seções da página inicial.
   const sectionLinks = [
-    { id: "solucoes", label: "Soluções" },
     { id: "cases", label: "Resultados" },
   ];
 

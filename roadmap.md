@@ -1,6 +1,7 @@
 # Etapa 5 — SEO avançado, GEO e autoridade digital
 
 ## Ajustes atuais — copy enxuta de alta conversão
+- [x] Seção "Soluções" e seus 4 cards (Tráfego Pago, Branding, Consultoria & Advisory, Automação) removidos da Home; item "Soluções" saiu do menu por ficar sem destino.
 - [x] Bloco de FAQ de baixo ("Ainda tem dúvidas? Vamos direto ao ponto.") removido da Home; sobra só o bloco de cards com respostas.
 - [x] Nova copy aplicada nas 20 seções da Home (hero, desafio, tráfego pago, além dos anúncios, cases, números, indicadores, metodologia, soluções, especialidades, diferenciais, tecnologias, compliance, depoimentos, equipe, FAQ com 17 perguntas, conteúdos, diagnóstico, chamada final e rodapé).
 - [x] Cards "Tema em produção" removidos da seção de conteúdos, conforme o documento.
