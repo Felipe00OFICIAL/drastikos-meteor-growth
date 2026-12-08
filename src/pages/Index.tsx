@@ -43,7 +43,7 @@ const Index = () => {
                   Escritórios que confiam em nós
                 </span>
                 <span className="mt-1 text-[10px] sm:text-xs lg:text-[13px] font-bold uppercase tracking-[0.12em] text-charcoal/60">
-                  Marketing digital e tráfego pago
+                  Automação em marketing digital
                 </span>
               </span>
             }
