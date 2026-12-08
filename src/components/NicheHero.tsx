@@ -77,10 +77,14 @@ const NicheHero = ({
       {specialty && (
         <div className="lg:hidden absolute top-[84px] left-3 z-20">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/90 border border-[#C6A86A]/40 shadow-md backdrop-blur-sm">
-            <span className="text-xs uppercase tracking-[0.15em] text-white/80 font-medium">
-              {eyebrowLabel}
-            </span>
-            <span className="w-px h-3 bg-[#C6A86A]/60" aria-hidden />
+            {eyebrowLabel && (
+              <>
+                <span className="text-xs uppercase tracking-[0.15em] text-white/80 font-medium">
+                  {eyebrowLabel}
+                </span>
+                <span className="w-px h-3 bg-[#C6A86A]/60" aria-hidden />
+              </>
+            )}
             <span className="text-sm font-bold text-white">
               {specialty}
             </span>
@@ -110,7 +114,7 @@ const NicheHero = ({
 
           <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-5 lg:gap-6 min-w-0">
             {aboveTitleImage && (
-              <div className="flex flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4 w-full">
+              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4 w-full">
                 <img
                   src={aboveTitleImage}
                   alt={aboveTitleImageAlt}
@@ -121,7 +125,7 @@ const NicheHero = ({
                   className="block h-10 sm:h-[52px] w-auto object-contain shrink-0"
                 />
                 {aboveTitleSide && (
-                  <div className="min-w-0 text-left">{aboveTitleSide}</div>
+                  <div className="min-w-0 text-center sm:text-left">{aboveTitleSide}</div>
                 )}
               </div>
             )}
@@ -150,10 +154,14 @@ const NicheHero = ({
             {/* Desktop: mantém o badge inline */}
             {specialty && (
               <div className="hidden lg:inline-flex items-center gap-3 h-12 px-5 rounded-full bg-black border border-[#C6A86A]/40 shadow-md">
-                <span className="text-aux uppercase tracking-[0.2em] text-white/80 font-medium">
-                  {eyebrowLabel}
-                </span>
-                <span className="w-px h-3.5 bg-[#C6A86A]/60" aria-hidden />
+                {eyebrowLabel && (
+                  <>
+                    <span className="text-aux uppercase tracking-[0.2em] text-white/80 font-medium">
+                      {eyebrowLabel}
+                    </span>
+                    <span className="w-px h-3.5 bg-[#C6A86A]/60" aria-hidden />
+                  </>
+                )}
                 <span className="text-base font-bold text-white">
                   {specialty}
                 </span>

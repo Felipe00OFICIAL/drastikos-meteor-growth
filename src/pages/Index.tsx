@@ -32,22 +32,19 @@ const Index = () => {
         <main>
           {/* 01 — Hero */}
           <NicheHero
-            specialty="Advogados"
-            eyebrowLabel="Tráfego pago para"
-            title={<span>Resultado. Garantido.</span>}
+            specialty="AUTOMATIZE SEU ESCRITÓRIO"
+            eyebrowLabel=""
+            title={<span>EQUIPE COMPLETA.</span>}
             aboveTitleImage={heroLawFirmLogos.url}
             aboveTitleImageAlt="Medalhões circulares com os logos de escritórios de advocacia clientes da Drastikos"
             aboveTitleSide={
-              <span className="flex flex-col leading-none">
-                <span className="font-heading text-[22px] sm:text-[25px] text-charcoal whitespace-nowrap">
-                  + 7 Milhões
-                </span>
-                <span className="mt-1 text-[10px] sm:text-xs lg:text-[13px] font-bold uppercase tracking-[0.12em] text-charcoal/60">
-                  Gerenciados em Tráfego Pago
+              <span className="flex flex-col leading-tight">
+                <span className="font-heading text-[19px] sm:text-[23px] text-charcoal">
+                  Escritórios que confiam em nós
                 </span>
               </span>
             }
-            authorityText="Soluções inteligentes para crescimento em escala"
+            authorityText="Um time que nunca dorme."
             ctaLabel="Fale com a Drastikos"
             ctaMessage="Olá! Quero solicitar um diagnóstico de crescimento para o meu escritório."
             ctaTrackingLabel="hero_cta_home"
