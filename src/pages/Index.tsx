@@ -38,9 +38,12 @@ const Index = () => {
             aboveTitleImage={heroLawFirmLogos.url}
             aboveTitleImageAlt="Medalhões circulares com os logos de escritórios de advocacia clientes da Drastikos"
             aboveTitleSide={
-              <span className="flex flex-col leading-tight">
-                <span className="font-heading text-[19px] sm:text-[23px] text-charcoal">
+              <span className="flex flex-col leading-none">
+                <span className="font-heading text-[22px] sm:text-[25px] text-charcoal sm:whitespace-nowrap">
                   Escritórios que confiam em nós
+                </span>
+                <span className="mt-1 text-[10px] sm:text-xs lg:text-[13px] font-bold uppercase tracking-[0.12em] text-charcoal/60">
+                  Marketing digital e tráfego pago
                 </span>
               </span>
             }

@@ -114,7 +114,7 @@ const NicheHero = ({
 
           <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-5 lg:gap-6 min-w-0">
             {aboveTitleImage && (
-              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4 w-full">
+              <div className="flex flex-col items-center justify-center lg:items-start lg:justify-start gap-3 sm:gap-4 w-full">
                 <img
                   src={aboveTitleImage}
                   alt={aboveTitleImageAlt}
