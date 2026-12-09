@@ -35,7 +35,7 @@ const Index = () => {
           <NicheHero
             specialty="Seu escritório no AUTOMÁTICO."
             eyebrowLabel=""
-            title={<span>MAIS CLIENTES.</span>}
+            title={<span>EQUIPE COMPLETA</span>}
             aboveTitleImage={heroLawFirmLogos.url}
             aboveTitleImageAlt="Medalhões circulares com os logos de escritórios de advocacia clientes da Drastikos"
             aboveTitleSide={
@@ -48,8 +48,7 @@ const Index = () => {
                 </span>
               </span>
             }
-            subtitle="Atendimento, retorno, agenda e anúncios rodando sozinhos. Você só entra para fechar o contrato."
-            authorityText="Menos trabalho. 24 horas por dia."
+            subtitle="Trabalhando 24h por você."
             helperText="42 escritórios ativos · +R$ 7M em honorários gerados · +7 anos"
             ctaLabel="Quero meu escritório no automático"
             ctaMessage="Olá! Quero solicitar um diagnóstico de crescimento para o meu escritório."
