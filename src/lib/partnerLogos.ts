@@ -17,7 +17,6 @@ export const LOGOS: Logo[] = [
   { name: "Bling", domain: "bling.com.br" },
   { name: "n8n", domain: "n8n.io" },
   { name: "Slack", domain: "slack.com" },
-  { name: "ClickSing", domain: "clicksing.com" },
   { name: "Exact Sales", domain: "exactsales.com.br" },
   { name: "RD Station", domain: "rdstation.com" },
 ];

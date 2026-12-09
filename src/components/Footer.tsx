@@ -34,7 +34,7 @@ const Footer = () => {
       <div className="bg-[#F3F4F2] pt-10 pb-10 sm:pt-14 sm:pb-12">
         <div className="container-premium max-w-container">
           <p className="text-center eyebrow-premium text-charcoal font-semibold mb-6 sm:mb-8">
-            Tecnologia a favor da performance
+            A mesma tecnologia das grandes empresas. No seu escritório.
           </p>
           <div
             className="relative overflow-hidden group"
@@ -66,8 +66,8 @@ const Footer = () => {
                 Drastikos
               </div>
             </Link>
-            <p className="text-body text-white/80 dark:text-black/80 mb-3">DRASTIKOS — Tráfego pago e gestão estratégica para escritórios de advocacia.</p>
-            <p className="text-body font-semibold text-white dark:text-black mb-6">Estratégia que impulsiona oportunidades.</p>
+            <p className="text-body text-white/80 dark:text-black/80 mb-3">DRASTIKOS — Automação, IA e tráfego para escritórios de advocacia.</p>
+            <p className="text-body font-semibold text-white dark:text-black mb-6">O tráfego traz o cliente. A automação fecha.</p>
             <div className="flex gap-3">
               {socialLinks.map((social) => (
                 <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer" className="w-11 h-11 rounded-lg bg-white/10 dark:bg-black/10 flex items-center justify-center border border-white/10 dark:border-black/10" aria-label={social.label}>
@@ -83,12 +83,12 @@ const Footer = () => {
               Serviços
             </h3>
             <ul className="space-y-3 text-body text-white/80 dark:text-black/80">
+              <li><Link to="/automacao-juridica" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Automação jurídica</Link></li>
               <li><Link to="/marketing-juridico" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Marketing jurídico</Link></li>
               <li><Link to="/google-ads-para-advogados" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Google Ads para advogados</Link></li>
               <li><Link to="/sites-para-advogados" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Sites para advogados</Link></li>
               <li><Link to="/seo-para-advogados" onClick={handleLinkClick} className="hover:text-[#E8A23C]">SEO para advogados</Link></li>
               <li><Link to="/branding-juridico" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Branding jurídico</Link></li>
-              <li><Link to="/automacao-juridica" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Automação jurídica</Link></li>
             </ul>
           </div>
 

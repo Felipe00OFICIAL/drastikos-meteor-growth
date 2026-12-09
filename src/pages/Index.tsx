@@ -23,8 +23,8 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-x-clip">
       <SEO
-        title="Tráfego Pago e Marketing Jurídico | Drastikos"
-        description="Gestão estratégica de tráfego pago para advogados e escritórios de advocacia. Google Ads, inteligência de dados e marketing orientado ao crescimento."
+        title="Drastikos | Automação e IA para Escritórios de Advocacia"
+        description="Automação com IA e tráfego pago para escritórios de advocacia. Atendimento 24h, CRM e anúncios no automático, dentro das regras da OAB."
         path="/"
       />
       <div className="relative z-10">
