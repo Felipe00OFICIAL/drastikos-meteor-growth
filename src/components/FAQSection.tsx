@@ -218,10 +218,10 @@ const overrides: Record<
 export const advogadosFaqs: FAQItem[] = [
   { id: "advogados-auto", q: "O que exatamente vocês automatizam?", a: "Atendimento no WhatsApp, triagem de casos, agendamento, CRM, retorno de contatos e anúncios. Tudo rodando 24 horas por dia." },
   { id: "advogados-tecnologia", q: "Preciso entender de tecnologia?", a: "Não. A gente implanta, testa e treina sua equipe. Você só aprova." },
-  { id: "advogados-pronto", q: "Em quanto tempo fica pronto?", a: "Em [X] dias seu escritório já está rodando no automático." },
+  { id: "advogados-pronto", q: "Em quanto tempo fica pronto?", a: "Somente sob consulta." },
   { id: "advogados-ia-erro", q: "A IA pode falar algo errado com meu cliente?", a: "Ela segue roteiros aprovados por você e passa para uma pessoa quando o caso pede." },
   { id: "advogados-secretaria", q: "Já tenho secretária. Ainda faz sentido?", a: "Sim. Ela para de responder a mesma pergunta 50 vezes por dia e foca no que dá dinheiro." },
-  { id: "advogados-custo", q: "Quanto custa?", a: "A partir de R$ [valor] por mês. Menos do que contratar mais um funcionário." },
+  { id: "advogados-custo", q: "Quanto custa?", a: "Somente sob consulta." },
   { id: "advogados-so-trafego", q: "Vocês só fazem tráfego pago?", a: "Não. O tráfego traz o cliente e a automação faz ele fechar. Você pode contratar os dois ou só um." },
   { id: "advogados-oab", q: "Vocês seguem as regras da OAB?", a: "Planejamos as estratégias considerando as normas aplicáveis à publicidade jurídica." },
   { id: "advogados-garantias", q: "Vocês garantem clientes ou faturamento?", a: "Não. Trabalhamos com metas, dados e otimização, sem prometer resultados específicos." },
