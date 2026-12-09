@@ -23,6 +23,12 @@ type CaseCard = {
  */
 const caseCards: CaseCard[] = [
   {
+    n: "04",
+    titulo: "Automação 24h",
+    foto: automacao.url,
+    alt: "Fluxo de automação com agentes de IA ligando um gatilho ao resultado final",
+  },
+  {
     n: "01",
     titulo: "Tráfego Pago",
     foto: trafegoPago.url,
@@ -39,12 +45,6 @@ const caseCards: CaseCard[] = [
     titulo: "Mídias",
     foto: midias.url,
     alt: "Grade de posts de redes sociais produzidos para a TozziniFilho Advogados",
-  },
-  {
-    n: "04",
-    titulo: "Automação 24h",
-    foto: automacao.url,
-    alt: "Fluxo de automação com agentes de IA ligando um gatilho ao resultado final",
   },
 ];
 

@@ -15,6 +15,7 @@ const ManifestoSection = lazy(() => import("@/components/redesign/ManifestoSecti
 const MosaicoEditorialSection = lazy(() => import("@/components/redesign/MosaicoEditorialSection"));
 const DepoimentosColunasSection = lazy(() => import("@/components/redesign/DepoimentosColunasSection"));
 const EscritoriosConfiamSection = lazy(() => import("@/components/redesign/EscritoriosConfiamSection"));
+const DorSection = lazy(() => import("@/components/DorSection"));
 const BlogAdvogadosSection = lazy(() => import("@/components/BlogAdvogadosSection"));
 
 const SectionFallback = () => <div className="min-h-[200px]" aria-hidden="true" />;
@@ -47,7 +48,9 @@ const Index = () => {
                 </span>
               </span>
             }
+            subtitle="Atendimento, retorno, agenda e anúncios rodando sozinhos. Você só entra para fechar o contrato."
             authorityText="Menos trabalho. 24 horas por dia."
+            helperText="42 escritórios ativos · +R$ 7M em honorários gerados · +7 anos"
             ctaLabel="Quero meu escritório no automático"
             ctaMessage="Olá! Quero solicitar um diagnóstico de crescimento para o meu escritório."
             ctaTrackingLabel="hero_cta_home"
@@ -55,6 +58,7 @@ const Index = () => {
           />
 
           <Suspense fallback={<SectionFallback />}>
+            <DorSection />
             {/* 04 — Storyboard de soluções */}
             <DrastikosStoryboard ctaLink="#formulario" offsetTop={84} />
             <ManifestoSection />

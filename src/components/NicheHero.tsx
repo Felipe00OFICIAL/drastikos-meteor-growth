@@ -20,6 +20,7 @@ interface NicheHeroProps {
   ctaLabel?: string;
   ctaMessage?: string;
   authorityText?: ReactNode;
+  subtitle?: ReactNode;
   ctaTrackingLabel?: string;
   eyebrowLabel?: string;
   title?: ReactNode;
@@ -44,6 +45,7 @@ const NicheHero = ({
   ctaLabel = "Quero transformar meu negócio",
   ctaMessage = "Olá! Quero transformar meu negócio com a Drastikos.",
   authorityText,
+  subtitle,
   ctaTrackingLabel,
   eyebrowLabel = "Marketing especialista para",
   title,
@@ -142,6 +144,12 @@ const NicheHero = ({
                 </>
               )}
             </h1>
+
+            {subtitle && (
+              <p className="text-lead text-black/70 max-w-[42ch] text-center lg:text-left">
+                {subtitle}
+              </p>
+            )}
 
             {authorityText && (
               <p className="text-lg sm:text-xl lg:text-[clamp(22px,1.5vw,28px)] font-normal leading-snug text-black/70 max-w-[34ch] text-center lg:text-left">

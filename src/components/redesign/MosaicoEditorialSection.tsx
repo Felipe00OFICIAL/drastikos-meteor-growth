@@ -39,6 +39,7 @@ const panels: {
 const MosaicoEditorialSection = () => {
   const reduce = useReducedMotion();
   return (
+    <>
     <section aria-label="Direção de arte Drastikos" className="grid grid-cols-1 md:grid-cols-2 bg-charcoal">
       {panels.map((p, i) => (
         <motion.figure
@@ -76,6 +77,10 @@ const MosaicoEditorialSection = () => {
         </motion.figure>
       ))}
     </section>
+    <p className="bg-charcoal px-4 py-3 text-center text-aux text-ice/60">
+      Fontes: pesquisa OAB SP, Jusbrasil, Trybe e ITS Rio (2026); Clio Legal Trends Report (2025).
+    </p>
+    </>
   );
 };
 

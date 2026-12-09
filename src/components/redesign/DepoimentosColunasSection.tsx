@@ -7,6 +7,7 @@ const Card = ({ t }: { t: Depoimento }) => (
     <div className="flex gap-1 mb-5" aria-label="Avaliação 5 de 5">
       {Array.from({ length: 5 }).map((_, i) => <Star key={i} className="h-5 w-5 fill-gold text-gold" aria-hidden="true" />)}
     </div>
+    {t.headline && <p className="mb-3 font-bold text-charcoal text-lg">{t.headline}</p>}
     <blockquote className="text-base sm:text-lg leading-relaxed text-charcoal">“{t.quote}”</blockquote>
     <figcaption className="mt-6">
       <span className="block font-bold text-charcoal text-lg">{t.name}</span>
@@ -35,8 +36,11 @@ const DepoimentosColunasSection = () => {
     <section aria-label="Depoimentos de clientes" className="bg-ice py-16 sm:py-24">
       {/* Lista acessível: cada depoimento uma única vez */}
       <ul className="sr-only">
-        {all.map((t) => <li key={t.name}>{t.name}, {t.area}: {t.quote}</li>)}
+        {all.map((t) => <li key={t.name}>{t.headline ? `${t.headline}. ` : ""}{t.name}, {t.area}: {t.quote}</li>)}
       </ul>
+      <div className="container-premium text-center mb-10 sm:mb-12">
+        <h2 className="text-h2 font-bold text-foreground">Não acredite em nós. Acredite neles.</h2>
+      </div>
       <div className="grid gap-5 px-3 sm:px-6 md:grid-cols-2 lg:grid-cols-3" aria-hidden="true">
         <Column items={cols[0]} duration={42} className="min-w-0" />
         <Column items={cols[1]} duration={50} className="hidden md:block" />
