@@ -4,12 +4,25 @@ import { Headset, Handshake, Target, MessageCircleHeart } from "lucide-react";
 import "./ServicesHoverSection.css";
 
 const services = [
-  { title: "Secretária Virtual", icon: Headset, benefits: ["Benefício 1", "Benefício 2", "Benefício 3", "Benefício 4"] },
-  { title: "Agente Comercial", icon: Handshake, benefits: ["Benefício 1", "Benefício 2", "Benefício 3", "Benefício 4"] },
-  { title: "Gestor Tráfego Pago", icon: Target, benefits: ["Benefício 1", "Benefício 2", "Benefício 3", "Benefício 4"] },
-  { title: "Social Media", icon: MessageCircleHeart, benefits: ["Benefício 1", "Benefício 2", "Benefício 3", "Benefício 4"] },
+  { title: "Secretária Virtual", icon: Headset, benefits: [
+    "Responde na hora. Às 22h, no domingo, no feriado.",
+    "Sem contratar, sem folha de pagamento, sem funcionário desmotivado. Um chatbot humanizado de verdade, com personalidade e personalizado para o seu escritório e a sua área de atuação. Responde TODAS as mensagens, 24 horas por dia.",
+  ] },
+  { title: "Agente Comercial", icon: Handshake, benefits: [
+    "Seu CRM próprio, que se preenche sozinho.",
+    "O Agente Comercial salva os dados de cada cliente e marca as próximas reuniões direto na sua agenda. Sem Excel, sem planilha. Nenhum contato se perde: tudo automático e organizado.",
+  ] },
+  { title: "Gestor de Tráfego Pago", icon: Target, benefits: [
+    "Cada real investido, analisado.",
+    "Um analista sênior rodando e analisando cada campanha e cada centavo investido. Você recebe relatórios e uma estratégia feita para o seu mercado: modelos já validados, métricas reais da sua área e decisões tomadas com base em números e na sua região.",
+  ] },
+  { title: "Social Media", icon: MessageCircleHeart, benefits: [
+    "Post todo dia, sem você postar nada.",
+    "Imagine não precisar postar todos os dias.",
+    "Agora imagine algo melhor: post novo TODO DIA, no automático. Sem se preocupar com design nem com legenda.",
+    "Tudo isso no automático.",
+  ] },
 ];
-const numerals = ["I", "II", "III", "IV"];
 
 export default function ServicesHoverSection() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -51,6 +64,10 @@ export default function ServicesHoverSection() {
       }}
       onMouseLeave={() => setCursorVisible(false)}
     >
+      <div className="px-6 py-10 md:px-12">
+        <h2 className="text-h2">Resolvemos 3 PROBLEMAS de uma só vez.</h2>
+        <p className="mt-4 text-base md:text-lg">A Drastikos te dá uma EQUIPE COMPLETA pelo preço de UM funcionário.</p>
+      </div>
       {services.map(({ title, icon: ServiceIcon, benefits }, index) => {
         const active = index === activeIndex;
         const gradientId = `services-silver-${index}`;
@@ -74,13 +91,13 @@ export default function ServicesHoverSection() {
               </span>
               <motion.h3 className="services-hover-title min-w-0 text-[28px] md:text-[40px]" animate={{ x: !reducedMotion && active ? 8 : 0 }} transition={{ duration: 0.4, ease: "easeOut" }}>{title}</motion.h3>
             </div>
-            <ul className="space-y-0 text-base font-medium leading-7 md:col-span-4">
+            <div className="space-y-4 text-base font-medium leading-7 md:col-span-4">
               {benefits.map((benefit, benefitIndex) => (
-                <motion.li key={benefit} initial={false} animate={{ opacity: active ? [0.35, 1] : 1, y: !reducedMotion && !active ? 8 : 0 }} transition={{ duration: 0.4, delay: active && !reducedMotion ? benefitIndex * 0.06 : 0 }}>
-                  {numerals[benefitIndex]}. {benefit}
-                </motion.li>
+                <motion.p key={benefit} initial={false} animate={{ opacity: active ? [0.35, 1] : 1, y: !reducedMotion && !active ? 8 : 0 }} transition={{ duration: 0.4, delay: active && !reducedMotion ? benefitIndex * 0.06 : 0 }}>
+                  {benefit}
+                </motion.p>
               ))}
-            </ul>
+            </div>
             <div className="h-24 md:col-span-4 md:h-[150px]" aria-hidden="true">
               <motion.div className="h-full w-24 md:w-[150px]" initial={false} animate={{ opacity: active ? 1 : 0, scale: reducedMotion ? 1 : active ? 1 : 0.6, rotate: reducedMotion ? 0 : active ? 0 : -20, filter: reducedMotion ? "none" : active ? "blur(0px)" : "blur(10px)" }} transition={{ duration: reducedMotion ? 0.15 : active ? 0.7 : 0.4, ease: [0.22, 1, 0.36, 1] }}>
                 <motion.div className="services-hover-sphere relative flex h-full w-full items-center justify-center rounded-full" animate={{ y: active && !reducedMotion ? [0, -8, 0, 8, 0] : 0 }} transition={{ duration: 4, repeat: active && !reducedMotion ? Infinity : 0, ease: "easeInOut" }}>
