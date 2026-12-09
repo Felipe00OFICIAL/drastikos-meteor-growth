@@ -7,7 +7,7 @@ const NICHE_MAP: Record<NicheKey, { title: string; icon: LucideIcon; text: strin
   advogados: {
     title: "Advogados",
     icon: Scale,
-    text: "Cresça com consistência, reputação e ética, sempre em conformidade com o Provimento nº 205/2021 da OAB, que regulamenta a publicidade e o marketing jurídico.",
+    text: "Mais clientes, com ética e autoridade. Tudo em conformidade com o Provimento nº 205/2021 da OAB, que regulamenta a publicidade e o marketing jurídico.",
   },
   dentistas: {
     title: "Dentistas",
@@ -67,13 +67,13 @@ const ComplianceSection = ({ niche }: ComplianceSectionProps) => {
             <ShieldCheck className="w-6 h-6 sm:w-7 sm:h-7 text-black" strokeWidth={2.4} />
           </span>
           <h2 className="text-h2 font-bold text-foreground">
-             Performance e ética precisam <span className="text-foreground">caminhar juntas.</span>
+             Crescer rápido, <span className="text-foreground">dentro das regras da OAB.</span>
           </h2>
         </div>
 
-        <p className="eyebrow-premium text-foreground/70 mb-3">Estratégia com responsabilidade</p>
+        <p className="eyebrow-premium text-foreground/70 mb-3">100% dentro do Provimento 205/2021</p>
         <p className="text-lead text-foreground/85 max-w-3xl mx-auto mb-6 sm:mb-14">
-          Marketing jurídico exige planejamento, critério e respeito às normas profissionais.
+          Toda automação, anúncio e post segue as regras de publicidade da OAB.
         </p>
 
         {/* Niche-specific block */}

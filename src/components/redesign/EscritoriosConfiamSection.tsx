@@ -23,7 +23,7 @@ const EscritoriosConfiamSection = () => (
   <section className="bg-background py-16 sm:py-20" aria-labelledby="escritorios-confiam-title">
     <div className="mx-auto max-w-[1440px] px-5 sm:px-8">
       <h2 id="escritorios-confiam-title" className="mx-auto max-w-4xl text-center font-heading text-2xl sm:text-3xl lg:text-4xl uppercase leading-tight text-foreground">
-        Escritórios que confiam na Agência Drastikos - Agência de Marketing Digital e Tráfego Pago.
+        Escritórios que crescem com a Drastikos.
       </h2>
     </div>
     <div className="logo-marquee mt-10 sm:mt-12 overflow-hidden">

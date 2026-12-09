@@ -30,7 +30,7 @@ const caseCards: CaseCard[] = [
   },
   {
     n: "02",
-    titulo: "Logo",
+    titulo: "Branding",
     foto: logo.url,
     alt: "Papelaria institucional da BSOF Advocacia com papel timbrado, envelopes, pasta, celular e cartões de visita",
   },
@@ -42,7 +42,7 @@ const caseCards: CaseCard[] = [
   },
   {
     n: "04",
-    titulo: "Automação",
+    titulo: "Automação 24h",
     foto: automacao.url,
     alt: "Fluxo de automação com agentes de IA ligando um gatilho ao resultado final",
   },
@@ -55,7 +55,7 @@ const MarcasImpactadasSection = (_props: Props) => {
         <div className="max-w-container mx-auto">
           <div className="text-center max-w-container-narrow mx-auto mb-6 sm:mb-8">
             <h2 id="marcas-impactadas" className="text-h2 font-bold text-[#111111]">
-              Cases
+              Resultados reais.
             </h2>
           </div>
 

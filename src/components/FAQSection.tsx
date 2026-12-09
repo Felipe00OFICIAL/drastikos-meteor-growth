@@ -216,23 +216,22 @@ const overrides: Record<
 };
 
 export const advogadosFaqs: FAQItem[] = [
-  { id: "advogados-exclusividade", q: "A Drastikos trabalha exclusivamente com advogados?", a: "Sim. Nossa atuação é dedicada a advogados e escritórios de advocacia." },
-  { id: "advogados-trafego", q: "O principal serviço é tráfego pago?", a: "Sim. Google Ads e gestão estratégica são nosso foco principal." },
-  { id: "advogados-crescimento", q: "Tráfego pago pode ajudar meu escritório a crescer?", a: "Pode ampliar a visibilidade e gerar oportunidades. Os resultados dependem da estratégia e da operação." },
-  { id: "advogados-garantias", q: "Vocês garantem clientes ou faturamento?", a: "Não. Trabalhamos com metas, dados e otimização, sem prometer resultados específicos." },
-  { id: "advogados-investimento", q: "Quanto preciso investir?", a: "Depende da sua área, região e objetivos. Avaliamos isso no diagnóstico." },
-  { id: "advogados-otimizacao", q: "Já anuncio no Google. Vocês podem assumir?", a: "Podemos analisar suas campanhas e propor melhorias." },
-  { id: "advogados-resultados", q: "Em quanto tempo posso avaliar resultados?", a: "Os indicadores começam a ser acompanhados após o início das campanhas. Resultados comerciais variam." },
-  { id: "advogados-site", q: "Preciso ter um site?", a: "Depende da estratégia. Um bom site pode fortalecer a confiança e facilitar contatos." },
+  { id: "advogados-auto", q: "O que exatamente vocês automatizam?", a: "Atendimento no WhatsApp, triagem de casos, agendamento, CRM, retorno de contatos e anúncios. Tudo rodando 24 horas por dia." },
+  { id: "advogados-tecnologia", q: "Preciso entender de tecnologia?", a: "Não. A gente implanta, testa e treina sua equipe. Você só aprova." },
+  { id: "advogados-pronto", q: "Em quanto tempo fica pronto?", a: "Em [X] dias seu escritório já está rodando no automático." },
+  { id: "advogados-ia-erro", q: "A IA pode falar algo errado com meu cliente?", a: "Ela segue roteiros aprovados por você e passa para uma pessoa quando o caso pede." },
+  { id: "advogados-secretaria", q: "Já tenho secretária. Ainda faz sentido?", a: "Sim. Ela para de responder a mesma pergunta 50 vezes por dia e foca no que dá dinheiro." },
+  { id: "advogados-custo", q: "Quanto custa?", a: "A partir de R$ [valor] por mês. Menos do que contratar mais um funcionário." },
+  { id: "advogados-so-trafego", q: "Vocês só fazem tráfego pago?", a: "Não. O tráfego traz o cliente e a automação faz ele fechar. Você pode contratar os dois ou só um." },
   { id: "advogados-oab", q: "Vocês seguem as regras da OAB?", a: "Planejamos as estratégias considerando as normas aplicáveis à publicidade jurídica." },
+  { id: "advogados-garantias", q: "Vocês garantem clientes ou faturamento?", a: "Não. Trabalhamos com metas, dados e otimização, sem prometer resultados específicos." },
+  { id: "advogados-resultados", q: "Em quanto tempo posso avaliar resultados?", a: "Os indicadores começam a ser acompanhados após o início das campanhas. Resultados comerciais variam." },
+  { id: "advogados-otimizacao", q: "Já anuncio no Google. Vocês podem assumir?", a: "Podemos analisar suas campanhas e propor melhorias." },
+  { id: "advogados-site", q: "Preciso ter um site?", a: "Depende da estratégia. Um bom site pode fortalecer a confiança e facilitar contatos." },
   { id: "advogados-acompanhamento", q: "Como acompanho as campanhas?", a: "Por meio dos indicadores e relatórios definidos na proposta." },
-  { id: "advogados-complementares", q: "Vocês também oferecem outros serviços?", a: "Sim. Sites, branding, SEO, automação, conteúdo e consultoria." },
-  { id: "advogados-proposta", q: "Como solicitar uma proposta?", a: "Comece pelo nosso diagnóstico de crescimento." },
   { id: "advogados-contrato", q: "Como funciona a contratação?", a: "Após o diagnóstico, apresentamos uma proposta adequada ao projeto." },
-  { id: "advogados-avulsos", q: "Posso contratar apenas um serviço?", a: "As possibilidades são avaliadas conforme a necessidade do escritório." },
   { id: "advogados-cnpj", q: "Preciso ter faturamento mínimo ou CNPJ?", a: "Avaliamos o perfil e a estrutura de cada projeto." },
   { id: "advogados-cancelamento", q: "Posso cancelar a contratação?", a: "As condições são definidas no contrato." },
-  { id: "advogados-prazo", q: "Quanto tempo leva a entrega?", a: "O prazo depende do serviço e é informado na proposta." },
 ];
 
 function buildFaqs(niche: FAQNiche): FAQItem[] {

@@ -42,7 +42,7 @@ const DepoimentosColunasSection = () => {
         <Column items={cols[1]} duration={50} className="hidden md:block" />
         <Column items={cols[2]} duration={46} className="hidden lg:block" />
       </div>
-      <div className="container-premium mt-12"><SectionCTA label="Quero um diagnóstico estratégico" message="Olá! Quero um diagnóstico estratégico para o meu escritório." trackLabel="depoimentos_cta" /></div>
+      <div className="container-premium mt-12"><SectionCTA label="Quero esses resultados no meu escritório" message="Olá! Quero um diagnóstico estratégico para o meu escritório." trackLabel="depoimentos_cta" /></div>
     </section>
   );
 };
