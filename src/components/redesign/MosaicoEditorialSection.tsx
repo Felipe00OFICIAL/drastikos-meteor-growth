@@ -15,24 +15,24 @@ const panels: {
     img: atuacao.url,
     alt: "Avenida Paulista ao anoitecer, vista elevada com trânsito e ciclovia vermelha entre arranha-céus",
     scrim: "bg-charcoal/45",
-    lines: ["Atuação em todo o Brasil.", "+7 anos de mercado.", "90% de satisfação."],
+    lines: ["3 em cada 4 advogados já usam IA.", "Com IA, quase 3x mais chance de crescer.", "Quem não automatiza, fica para trás."],
   },
   {
     img: honorarios.url,
     alt: "Mãos ajustando placa metálica em painel de escritórios, com relatório financeiro à frente",
     scrim: "bg-charcoal/45",
-    lines: ["42 Escritórios Atendidos Ativamente.", "+R$ 7M em Honorários Gerados.", "1 Escritório Internacional."],
+    lines: ["+R$ 7M em honorários gerados.", "42 escritórios ativos em todo o Brasil.", "+7 anos de mercado."],
   },
   {
     img: estrategia,
     alt: "Escadaria de pedra em preto e branco",
     gray: true,
-    lines: ["Diagnóstico.", "Estratégia.", "Execução.", "Evolução."],
+    lines: ["Diagnóstico.", "A gente implanta.", "Você aprova.", "Seu escritório roda."],
   },
   {
     img: autoridade,
     alt: "Escritório de advocacia sofisticado ao anoitecer",
-    lines: ["Acompanhamento Contínuo.", "Processos Válidados.", "Time Especializado."],
+    lines: ["Só 3 de cada 8 horas viram honorário.", "A automação tira o operacional da sua mesa.", "Você volta a advogar."],
   },
 ];
 

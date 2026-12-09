@@ -33,15 +33,15 @@ const ManifestoSection = () => {
         Drastikos
       </span>
       <p className="relative z-10 mx-auto max-w-5xl px-6 text-center font-sans font-bold text-charcoal text-[clamp(2rem,5vw,4.75rem)] leading-[1.08] tracking-tight">
-        Feito para quem quer resultados de{" "}
+        Feito para quem quer faturar{" "}
         <span className="relative inline-grid align-baseline">
           {/* reserva a largura máxima para evitar layout shift */}
           {STYLES.map((s) => (
-            <span key={s} aria-hidden="true" className={`invisible col-start-1 row-start-1 ${s}`}>verdade.</span>
+            <span key={s} aria-hidden="true" className={`invisible col-start-1 row-start-1 ${s}`}>mais.</span>
           ))}
           {STYLES.map((s, i) => (
             <span key={s + i} aria-hidden={i !== idx} className={`col-start-1 row-start-1 text-left ${s} ${i === idx ? "opacity-100" : "opacity-0"}`}>
-              verdade.
+              mais.
             </span>
           ))}
         </span>
