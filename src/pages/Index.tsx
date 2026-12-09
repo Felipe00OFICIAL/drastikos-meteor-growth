@@ -15,7 +15,7 @@ const ManifestoSection = lazy(() => import("@/components/redesign/ManifestoSecti
 const MosaicoEditorialSection = lazy(() => import("@/components/redesign/MosaicoEditorialSection"));
 const DepoimentosColunasSection = lazy(() => import("@/components/redesign/DepoimentosColunasSection"));
 const EscritoriosConfiamSection = lazy(() => import("@/components/redesign/EscritoriosConfiamSection"));
-const DorSection = lazy(() => import("@/components/DorSection"));
+const ServicesHoverSection = lazy(() => import("@/components/ServicesHoverSection"));
 const BlogAdvogadosSection = lazy(() => import("@/components/BlogAdvogadosSection"));
 
 const SectionFallback = () => <div className="min-h-[200px]" aria-hidden="true" />;
@@ -58,7 +58,7 @@ const Index = () => {
           />
 
           <Suspense fallback={<SectionFallback />}>
-            <DorSection />
+            <ServicesHoverSection />
             {/* 04 — Storyboard de soluções */}
             <DrastikosStoryboard ctaLink="#formulario" offsetTop={84} />
             <ManifestoSection />

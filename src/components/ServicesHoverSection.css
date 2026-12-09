@@ -1,0 +1,36 @@
+.services-hover-section {
+  background: var(--services-background);
+  color: var(--services-text);
+}
+.services-hover-row {
+  background: transparent;
+  color: var(--services-muted);
+  transition: background-color 500ms ease-out, color 500ms ease-out;
+}
+.services-hover-row[data-active="true"] {
+  background: var(--services-active);
+  color: var(--services-text);
+}
+.services-hover-row:focus-visible { outline: 2px solid var(--services-text); outline-offset: -2px; }
+.services-hover-title { font-family: inherit; font-weight: 500; letter-spacing: 0; line-height: 1.2; }
+.services-hover-dot { border: 1.5px solid currentColor; }
+.services-hover-dot-inner { background: currentColor; }
+.services-hover-sphere {
+  background: var(--services-metal-gradient);
+  box-shadow: var(--services-metal-shadow);
+}
+.services-hover-sphere::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--services-metal-reflection);
+  pointer-events: none;
+}
+.services-hover-cursor { background: var(--services-cursor); }
+@media (min-width: 768px) and (hover: hover) and (pointer: fine) {
+  .services-hover-section, .services-hover-row { cursor: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .services-hover-row { transition-duration: 150ms; }
+}
