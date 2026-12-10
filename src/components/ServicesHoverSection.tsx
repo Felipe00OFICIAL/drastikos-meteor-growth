@@ -64,7 +64,7 @@ export default function ServicesHoverSection() {
       }}
       onMouseLeave={() => setCursorVisible(false)}
     >
-      <div className="px-6 py-10 md:px-12">
+      <div className="services-hover-header">
         <h2 className="text-h2">Resolvemos 3 PROBLEMAS de uma só vez.</h2>
         <p className="mt-4 text-base md:text-lg">A Drastikos te dá uma EQUIPE COMPLETA pelo preço de UM funcionário.</p>
       </div>
@@ -83,29 +83,24 @@ export default function ServicesHoverSection() {
             onMouseEnter={() => setActiveIndex(index)}
             onFocus={() => setActiveIndex(index)}
             onClick={() => setActiveIndex(index)}
-            className="services-hover-row grid min-h-[200px] grid-cols-1 items-center gap-6 px-6 py-10 md:grid-cols-12 md:gap-4 md:px-12"
+            className="services-hover-row"
           >
-            <div className="flex min-w-0 items-center gap-5 md:col-span-4">
-              <span className="services-hover-dot flex h-4 w-4 shrink-0 items-center justify-center rounded-full" aria-hidden="true">
-                <motion.span className="services-hover-dot-inner h-2 w-2 rounded-full" animate={{ scale: reducedMotion ? 1 : active ? 1 : 0, opacity: active ? 1 : 0 }} transition={{ duration: 0.3 }} />
-              </span>
-              <motion.h3 className="services-hover-title min-w-0 text-[28px] md:text-[40px]" animate={{ x: !reducedMotion && active ? 8 : 0 }} transition={{ duration: 0.4, ease: "easeOut" }}>{title}</motion.h3>
-            </div>
-            <div className="space-y-4 text-base font-medium leading-7 md:col-span-4">
+            <motion.div className="flex min-w-0 items-center gap-2" animate={{ x: !reducedMotion && active ? 8 : 0 }} transition={{ duration: 0.4, ease: "easeOut" }}>
+              <motion.div className="h-7 w-7 shrink-0" initial={false} animate={{ scale: reducedMotion ? 1 : active ? 1 : 0.85, rotate: reducedMotion ? 0 : active ? 0 : -20 }} transition={{ duration: reducedMotion ? 0.15 : active ? 0.7 : 0.4, ease: [0.22, 1, 0.36, 1] }} aria-hidden="true">
+                <motion.div className="services-hover-sphere relative flex h-full w-full items-center justify-center rounded-full" animate={{ y: active && !reducedMotion ? [0, -2, 0, 2, 0] : 0 }} transition={{ duration: 4, repeat: active && !reducedMotion ? Infinity : 0, ease: "easeInOut" }}>
+                  <ServiceIcon size={18} strokeWidth={1.5} stroke={`url(#${gradientId})`} className="relative h-[18px] w-[18px]">
+                    <defs><linearGradient id={gradientId} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="var(--services-silver-light)" /><stop offset="50%" stopColor="var(--services-silver-mid)" /><stop offset="100%" stopColor="var(--services-silver-dark)" /></linearGradient></defs>
+                  </ServiceIcon>
+                </motion.div>
+              </motion.div>
+              <h3 className="services-hover-title min-w-0 text-[28px] md:text-[40px]">{title}</h3>
+            </motion.div>
+            <div className="services-hover-benefits space-y-4 text-base font-medium leading-7">
               {benefits.map((benefit, benefitIndex) => (
                 <motion.p key={benefit} initial={false} animate={{ opacity: active ? [0.35, 1] : 1, y: !reducedMotion && !active ? 8 : 0 }} transition={{ duration: 0.4, delay: active && !reducedMotion ? benefitIndex * 0.06 : 0 }}>
                   {benefit}
                 </motion.p>
               ))}
-            </div>
-            <div className="h-24 md:col-span-4 md:h-[150px]" aria-hidden="true">
-              <motion.div className="h-full w-24 md:w-[150px]" initial={false} animate={{ opacity: active ? 1 : 0, scale: reducedMotion ? 1 : active ? 1 : 0.6, rotate: reducedMotion ? 0 : active ? 0 : -20, filter: reducedMotion ? "none" : active ? "blur(0px)" : "blur(10px)" }} transition={{ duration: reducedMotion ? 0.15 : active ? 0.7 : 0.4, ease: [0.22, 1, 0.36, 1] }}>
-                <motion.div className="services-hover-sphere relative flex h-full w-full items-center justify-center rounded-full" animate={{ y: active && !reducedMotion ? [0, -8, 0, 8, 0] : 0 }} transition={{ duration: 4, repeat: active && !reducedMotion ? Infinity : 0, ease: "easeInOut" }}>
-                  <ServiceIcon size={64} strokeWidth={1.5} stroke={`url(#${gradientId})`} className="relative h-11 w-11 md:h-16 md:w-16">
-                    <defs><linearGradient id={gradientId} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="var(--services-silver-light)" /><stop offset="50%" stopColor="var(--services-silver-mid)" /><stop offset="100%" stopColor="var(--services-silver-dark)" /></linearGradient></defs>
-                  </ServiceIcon>
-                </motion.div>
-              </motion.div>
             </div>
           </div>
         );

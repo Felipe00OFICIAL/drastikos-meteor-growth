@@ -2,7 +2,17 @@
   background: var(--services-background);
   color: var(--services-text);
 }
+.services-hover-header {
+  padding: 40px 24px;
+  text-align: center;
+}
 .services-hover-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+  height: auto;
+  padding: 16px 24px;
   background: transparent;
   color: var(--services-muted);
   transition: background-color 500ms ease-out, color 500ms ease-out;
@@ -13,8 +23,7 @@
 }
 .services-hover-row:focus-visible { outline: 2px solid var(--services-text); outline-offset: -2px; }
 .services-hover-title { font-family: inherit; font-weight: 500; letter-spacing: 0; line-height: 1.2; }
-.services-hover-dot { border: 1.5px solid currentColor; }
-.services-hover-dot-inner { background: currentColor; }
+.services-hover-benefits { width: 100%; max-width: none; text-align: left; }
 .services-hover-sphere {
   background: var(--services-metal-gradient);
   box-shadow: var(--services-metal-shadow);
@@ -28,6 +37,14 @@
   pointer-events: none;
 }
 .services-hover-cursor { background: var(--services-cursor); }
+@media (min-width: 768px) {
+  .services-hover-header { padding-right: 36px; padding-left: 36px; }
+  .services-hover-row {
+    grid-template-columns: minmax(300px, 34%) minmax(0, 1fr);
+    column-gap: 32px;
+    padding: 16px 36px;
+  }
+}
 @media (min-width: 768px) and (hover: hover) and (pointer: fine) {
   .services-hover-section, .services-hover-row { cursor: none; }
 }
