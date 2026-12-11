@@ -74,7 +74,7 @@ const NicheHero = ({
   }, []);
 
   return (
-    <section className="relative w-full bg-[#FAFAFB] overflow-hidden pt-24 lg:pt-20">
+    <section className="relative w-full bg-white overflow-hidden pt-24 lg:pt-20">
       {/* Mobile: badge fixo no canto superior esquerdo, sobre o vídeo */}
       {specialty && (
         <div className="lg:hidden absolute top-[84px] left-3 z-20">
