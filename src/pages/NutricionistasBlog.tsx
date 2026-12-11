@@ -18,7 +18,7 @@ const NutricionistasBlog = () => {
       <section className="pt-28 sm:pt-36 pb-10 sm:pb-14">
         <div className="container mx-auto px-4 sm:px-6">
           <nav aria-label="Breadcrumb" className="text-xs sm:text-sm text-foreground/60 flex items-center gap-1.5 flex-wrap">
-            <Link to="/nutricionistas" className="hover:text-[#C89B3C]">Nutricionistas</Link>
+            <Link to="/nutricionistas" className="hover:text-[#C9CDD3]">Nutricionistas</Link>
             <ChevronRight size={14} />
             <span className="text-foreground">Blog</span>
           </nav>
@@ -39,7 +39,7 @@ const NutricionistasBlog = () => {
               <Link
                 key={post.slug}
                 to={`/nutricionistas/blog/${post.slug}`}
-                className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-white/[0.01] transition-all duration-500 hover:-translate-y-1 hover:border-[#C89B3C]/40 hover:shadow-[0_20px_50px_-20px_rgba(200,155,60,0.4)]"
+                className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-white/[0.01] transition-all duration-500 hover:-translate-y-1 hover:border-[#C9CDD3]/40 hover:shadow-[0_20px_50px_-20px_rgba(200,155,60,0.4)]"
               >
                 <div className="relative overflow-hidden aspect-[16/10]">
                   <img
@@ -53,13 +53,13 @@ const NutricionistasBlog = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
                 </div>
                 <div className="flex flex-col flex-1 p-6 sm:p-7">
-                  <h2 className="text-lg sm:text-xl font-bold text-foreground leading-snug group-hover:text-[#C89B3C] transition-colors">
+                  <h2 className="text-lg sm:text-xl font-bold text-foreground leading-snug group-hover:text-[#C9CDD3] transition-colors">
                     {post.title}
                   </h2>
                   <p className="mt-3 text-sm sm:text-[15px] text-foreground/70 leading-relaxed flex-1">
                     {post.summary}
                   </p>
-                  <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#C89B3C]">
+                  <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#C9CDD3]">
                     Ler mais
                     <ArrowRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />
                   </span>

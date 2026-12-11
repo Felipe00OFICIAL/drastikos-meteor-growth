@@ -20,7 +20,7 @@ import {
   Rocket,
 } from "lucide-react";
 
-const GOLD = "#C89B3C";
+const GOLD = "#C9CDD3";
 const INK = "#111111";
 const MUTED = "#6B6B6B";
 const LINE = "#EAEAEA";

@@ -7,7 +7,7 @@ const BlogEsteticaSection = () => {
     <section className="py-16 sm:py-24 bg-background">
       <div className="container mx-auto px-4 sm:px-6">
         <div className="text-center mb-10 sm:mb-14 max-w-3xl mx-auto">
-          <span className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-[#C89B3C]">
+          <span className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-[#C9CDD3]">
             Conteúdo Estratégico
           </span>
           <h2 className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold text-foreground">
@@ -23,7 +23,7 @@ const BlogEsteticaSection = () => {
             <Link
               key={post.slug}
               to={`/estetica/blog/${post.slug}`}
-              className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-white/[0.01] backdrop-blur-sm transition-all duration-500 hover:-translate-y-1 hover:border-[#C89B3C]/40 hover:shadow-[0_20px_50px_-20px_rgba(200,155,60,0.4)]"
+              className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-white/[0.01] backdrop-blur-sm transition-all duration-500 hover:-translate-y-1 hover:border-[#C9CDD3]/40 hover:shadow-[0_20px_50px_-20px_rgba(200,155,60,0.4)]"
             >
               <div className="relative overflow-hidden aspect-[16/10]">
                 <img
@@ -38,13 +38,13 @@ const BlogEsteticaSection = () => {
               </div>
 
               <div className="flex flex-col flex-1 p-6 sm:p-7">
-                <h3 className="text-lg sm:text-xl font-bold text-foreground leading-snug group-hover:text-[#C89B3C] transition-colors">
+                <h3 className="text-lg sm:text-xl font-bold text-foreground leading-snug group-hover:text-[#C9CDD3] transition-colors">
                   {post.title}
                 </h3>
                 <p className="mt-3 text-sm sm:text-[15px] text-foreground/70 leading-relaxed flex-1">
                   {post.summary}
                 </p>
-                <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#C89B3C]">
+                <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#C9CDD3]">
                   Ler mais
                   <ArrowRight
                     size={16}

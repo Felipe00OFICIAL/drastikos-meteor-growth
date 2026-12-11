@@ -51,9 +51,9 @@ const NutricionistasBlogPost = () => {
       <article className="pt-28 sm:pt-36 pb-16">
         <div className="container mx-auto px-4 sm:px-6 max-w-3xl">
           <nav aria-label="Breadcrumb" className="text-xs sm:text-sm text-foreground/60 flex items-center gap-1.5 flex-wrap">
-            <Link to="/nutricionistas" className="hover:text-[#C89B3C]">Nutricionistas</Link>
+            <Link to="/nutricionistas" className="hover:text-[#C9CDD3]">Nutricionistas</Link>
             <ChevronRight size={14} />
-            <Link to="/nutricionistas/blog" className="hover:text-[#C89B3C]">Blog</Link>
+            <Link to="/nutricionistas/blog" className="hover:text-[#C9CDD3]">Blog</Link>
             <ChevronRight size={14} />
             <span className="text-foreground line-clamp-1">{post.title}</span>
           </nav>
@@ -93,7 +93,7 @@ const NutricionistasBlogPost = () => {
             })}
           </div>
 
-          <div className="mt-12 sm:mt-16 rounded-2xl border border-[#C89B3C]/30 bg-gradient-to-br from-[#C89B3C]/10 to-transparent p-6 sm:p-10 text-center">
+          <div className="mt-12 sm:mt-16 rounded-2xl border border-[#C9CDD3]/30 bg-gradient-to-br from-[#C9CDD3]/10 to-transparent p-6 sm:p-10 text-center">
             <h2 className="text-xl sm:text-2xl font-bold text-foreground">
               Solicite agora o seu Guia Gratuito
             </h2>
@@ -117,7 +117,7 @@ const NutricionistasBlogPost = () => {
           <div className="mt-10">
             <Link
               to="/nutricionistas/blog"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-foreground/70 hover:text-[#C89B3C] transition-colors"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-foreground/70 hover:text-[#C9CDD3] transition-colors"
             >
               <ArrowLeft size={16} />
               Voltar para o Blog

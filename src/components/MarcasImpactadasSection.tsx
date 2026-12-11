@@ -62,7 +62,7 @@ const MarcasImpactadasSection = (_props: Props) => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
             {caseCards.map((c) => (
               <article key={c.n} className="flex flex-col">
-                <div className="relative w-full aspect-[4/5] overflow-hidden rounded-xl border border-[#C89B3C]/40 bg-[#FCFBF9]">
+                <div className="relative w-full aspect-[4/5] overflow-hidden rounded-xl border border-[#C9CDD3]/40 bg-[#FCFBF9]">
                   <img
                     src={c.foto}
                     alt={c.alt}

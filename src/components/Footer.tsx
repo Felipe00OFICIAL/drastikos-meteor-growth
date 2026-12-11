@@ -31,7 +31,7 @@ const Footer = () => {
   return (
     <footer className="bg-foreground text-white dark:bg-white dark:text-black">
       {/* Faixa de marcas: fica acima do rodapé, sobre superfície clara para que todas as logos, nas cores originais, fiquem legíveis nos dois temas */}
-      <div className="bg-[#F3F4F2] pt-10 pb-10 sm:pt-14 sm:pb-12">
+      <div className="bg-[#FAFAFB] pt-10 pb-10 sm:pt-14 sm:pb-12">
         <div className="container-premium max-w-container">
           <p className="text-center eyebrow-premium text-charcoal font-semibold mb-6 sm:mb-8">
             A mesma tecnologia das grandes empresas. No seu escritório.

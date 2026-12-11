@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 
-const GOLD = "#C89B3C";
+const GOLD = "#C9CDD3";
 
 export type FAQNiche =
   | "default"
