@@ -65,7 +65,7 @@ export default function ServicesHoverSection() {
       onMouseLeave={() => setCursorVisible(false)}
     >
       <div className="services-hover-header">
-        <h2 className="text-h2">Resolvemos 3 PROBLEMAS de uma só vez.</h2>
+        <h2 className="text-h2">Resolvemos 4 PROBLEMAS de uma só vez.</h2>
         <p className="mt-4 text-base md:text-lg">A Drastikos te dá uma EQUIPE COMPLETA pelo preço de UM funcionário.</p>
       </div>
       {services.map(({ title, icon: ServiceIcon, benefits }, index) => {
