@@ -40,14 +40,15 @@ const MosaicoEditorialSection = () => {
   const reduce = useReducedMotion();
   return (
     <>
-    <section aria-label="Direção de arte Drastikos" className="grid grid-cols-1 md:grid-cols-2 bg-charcoal">
+    <section aria-label="Direção de arte Drastikos" className="bg-background px-4 sm:px-8 pt-4">
+      <div className="mx-auto max-w-[1440px] grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4">
       {panels.map((p, i) => (
         <motion.figure
           key={p.alt}
           initial={reduce ? false : "hidden"}
           whileInView="shown"
           viewport={{ once: true, amount: 0.2 }}
-          className="group relative aspect-[16/10] overflow-hidden"
+          className="group relative aspect-[16/10] overflow-hidden rounded-[20px] bg-charcoal"
         >
           <motion.div
             className="absolute inset-0"
@@ -65,9 +66,9 @@ const MosaicoEditorialSection = () => {
             />
             {p.scrim ? <div aria-hidden className={`pointer-events-none absolute inset-0 ${p.scrim}`} /> : null}
             <figcaption className="absolute inset-0 flex items-center justify-center px-5 text-center">
-              <span className="flex flex-col items-center gap-[0.42em] font-condensed uppercase leading-[1.05] tracking-tight text-ice [text-shadow:0_0_14px_rgba(0,0,0,0.7),0_2px_22px_rgba(0,0,0,0.55)]">
+              <span className="flex flex-col items-center gap-[0.35em] font-heading font-medium leading-[1.1] tracking-[-0.03em] text-white [text-shadow:0_2px_18px_rgba(0,0,0,0.55)]">
                 {p.lines.map((line) => (
-                  <span key={line} className="text-[clamp(1.05rem,2.1vw,1.9rem)]">
+                  <span key={line} className="text-[clamp(1.15rem,2.1vw,2rem)]">
                     {line}
                   </span>
                 ))}
@@ -76,8 +77,9 @@ const MosaicoEditorialSection = () => {
           </motion.div>
         </motion.figure>
       ))}
+      </div>
     </section>
-    <p className="bg-charcoal px-4 py-3 text-center text-aux text-ice/60">
+    <p className="bg-background px-4 py-4 text-center font-mono text-[11px] uppercase tracking-[0.05em] text-muted-foreground">
       Fontes: pesquisa OAB SP, Jusbrasil, Trybe e ITS Rio (2026); Clio Legal Trends Report (2025).
     </p>
     </>

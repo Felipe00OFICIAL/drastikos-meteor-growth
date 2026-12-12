@@ -18,48 +18,57 @@ html {
 
 @layer base {
   :root {
-    /* Core Palette - Light Mode */
-    --background: 240 14% 98%;
-    --foreground: 240 7% 6%;
+    /* Core Palette - Light Mode (Redesign 03 — "Glass": branco, preto e pastéis) */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 4%;
 
     --card: 0 0% 100%;
-    --card-foreground: 240 7% 6%;
+    --card-foreground: 0 0% 4%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 240 7% 6%;
+    --popover-foreground: 0 0% 4%;
 
     /* Preto - Primary */
-    --primary: 223 9% 15%;
-    --primary-foreground: 240 14% 98%;
+    --primary: 0 0% 4%;
+    --primary-foreground: 0 0% 100%;
 
     /* Branco - Secondary */
-    --secondary: 0 0% 100%;
-    --secondary-foreground: 240 7% 6%;
+    --secondary: 0 0% 98%;
+    --secondary-foreground: 0 0% 4%;
 
     /* Muted */
-    --muted: 220 10% 94%;
-    --muted-foreground: 219 7% 38%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 220 9% 46%;
 
-    /* Dourado (Accent) */
-    --accent: 216 9% 81%;
-    --accent-foreground: 240 7% 6%;
+    /* Accent (cinza claro neutro) */
+    --accent: 0 0% 95%;
+    --accent-foreground: 0 0% 4%;
 
     /* Destructive */
-    --destructive: 216 9% 81%;
+    --destructive: 0 72% 51%;
     --destructive-foreground: 0 0% 100%;
 
     /* Borders & Inputs */
-    --border: 216 9% 86%;
-    --input: 216 9% 86%;
-    --ring: 219 7% 38%;
+    --border: 0 0% 93%;
+    --input: 0 0% 90%;
+    --ring: 0 0% 4%;
 
-    /* Redesign 02 */
-    --ice: 240 14% 98%;
-    --charcoal: 240 7% 6%;
-    --deep-green: 223 9% 15%;
-    --gold: 216 9% 81%;
-    --manifesto: 220 10% 95%;
+    /* Redesign 02 (mantidos como tokens, agora na paleta 03) */
+    --ice: 0 0% 98%;
+    --charcoal: 0 0% 4%;
+    --deep-green: 0 0% 9%;
+    --gold: 0 0% 4%;
+    --manifesto: 0 0% 98%;
     --paper: 0 0% 100%;
+
+    /* Redesign 03 — pastéis dos cards e gradiente do hero */
+    --pastel-green: #EEF5EA;
+    --pastel-lavender: #ECEBFA;
+    --pastel-pink: #F6EEF6;
+    --pastel-sky: #EAF3FB;
+    --hero-glow: radial-gradient(60% 70% at 85% 20%, #F1ECFF 0%, rgba(241,236,255,0) 70%),
+                 radial-gradient(45% 55% at 65% 75%, #E8FAF3 0%, rgba(232,250,243,0) 70%),
+                 radial-gradient(40% 50% at 100% 70%, #FCEFFA 0%, rgba(252,239,250,0) 70%);
     --services-background: #0E0E10;
     --services-active: #24262B;
     --services-text: #FAFAFB;
@@ -72,9 +81,9 @@ html {
     --services-metal-shadow: inset 0 2px 6px rgba(255,255,255,0.25), inset 0 -10px 30px rgba(0,0,0,0.8), 0 20px 40px rgba(0,0,0,0.6);
     --services-metal-reflection: radial-gradient(ellipse at 28% 20%, rgba(255,255,255,0.2), transparent 55%);
 
-    /* Gradients — paleta dourada (brasa/fogo) unificada */
+    /* Gradients */
     --gradient-hero: linear-gradient(165deg, hsl(0 0% 0%) 0%, hsl(0 0% 5%) 50%, hsl(0 0% 10%) 100%);
-    --gold-solid: 216 9% 81%;
+    --gold-solid: 0 0% 4%;
     --gradient-cta: hsl(var(--gold-solid));
     --gradient-ignition: hsl(var(--gold-solid));
     --gradient-space: linear-gradient(180deg, hsl(0 0% 0%) 0%, hsl(0 0% 6%) 100%);
@@ -89,7 +98,7 @@ html {
 
 
 
-    --radius: 0.75rem;
+    --radius: 0.5rem;
 
     /* Sidebar */
     --sidebar-background: 0 0% 98%;
@@ -103,17 +112,30 @@ html {
   }
 
   .dark {
-    --background: 140 7% 8%;
-    --foreground: 140 14% 96%;
+    --background: 0 0% 4%;
+    --foreground: 0 0% 98%;
 
-    --card: 140 6% 11%;
+    --card: 0 0% 8%;
     --card-foreground: 0 0% 98%;
 
     --popover: 0 0% 5%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 216 9% 81%;
-    --primary-foreground: 0 0% 100%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 4%;
+
+    --ice: 0 0% 7%;
+    --charcoal: 0 0% 98%;
+    --gold: 0 0% 98%;
+    --manifesto: 0 0% 7%;
+    --paper: 0 0% 10%;
+    --gold-solid: 0 0% 98%;
+    --pastel-green: #16201A;
+    --pastel-lavender: #1A1A2A;
+    --pastel-pink: #24182A;
+    --pastel-sky: #142030;
+    --hero-glow: radial-gradient(60% 70% at 85% 20%, rgba(124,99,255,.18) 0%, transparent 70%),
+                 radial-gradient(45% 55% at 65% 75%, rgba(52,211,153,.10) 0%, transparent 70%);
 
     --secondary: 0 0% 8%;
     --secondary-foreground: 0 0% 98%;
@@ -121,8 +143,8 @@ html {
     --muted: 0 0% 8%;
     --muted-foreground: 0 0% 72%;
 
-    --accent: 216 9% 81%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 0 0% 14%;
+    --accent-foreground: 0 0% 98%;
 
     --destructive: 0 62% 30%;
     --destructive-foreground: 0 0% 98%;
@@ -160,24 +182,24 @@ html {
 
   body {
     @apply bg-background text-foreground font-sans antialiased;
-    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-family: 'Figtree', system-ui, sans-serif;
   }
 
+  /* Redesign 03: títulos leves, sem caixa alta, com tracking apertado */
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-    font-weight: 800;
-    letter-spacing: -0.025em;
+    font-family: 'Figtree', system-ui, sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.03em;
     line-height: 1.08;
   }
 
   h1, h2 {
-    font-family: 'Anton', 'Plus Jakarta Sans', system-ui, sans-serif !important;
-    font-weight: 400 !important;
-    letter-spacing: 0.005em;
-    line-height: 1.02;
-    text-transform: uppercase;
+    font-weight: 500 !important;
+    letter-spacing: -0.035em;
+    line-height: 1.05;
+    text-transform: none;
   }
-  h3, h4, h5, h6 { font-weight: 700; letter-spacing: -0.015em; line-height: 1.15; }
+  h3, h4, h5, h6 { font-weight: 500; letter-spacing: -0.025em; line-height: 1.15; }
 
   p { line-height: 1.6; }
 
@@ -535,25 +557,38 @@ html {
     transform: none !important;
   }
 }
-/* === GOLD (dourado sólido, sem degradê) === */
+/* === "GOLD" → Redesign 03: botão preto sólido, texto branco === */
 .bg-gold-glow {
   background: hsl(var(--gold-solid));
 }
-.bg-gold-stripe {
-  background: hsl(var(--gold-solid));
-}
+.bg-gold-stripe,
 .bg-gold-stripe-light {
-  background: hsl(var(--gold-solid));
+  background: hsl(var(--primary)) !important;
+  color: hsl(var(--primary-foreground)) !important;
+  border-radius: 6px !important;
+  font-family: 'Geist Mono', ui-monospace, monospace !important;
+  font-weight: 500 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 13px !important;
+  box-shadow: none !important;
 }
-.text-gold-glow {
-  background: hsl(var(--gold-solid));
+.bg-gold-stripe:hover,
+.bg-gold-stripe-light:hover {
+  filter: none !important;
+  background: hsl(var(--primary) / 0.86) !important;
+}
+/* Palavras em destaque: degradê iridescente (mesmas cores do vidro da logo) */
+.text-gold-glow,
+.text-iridescent {
+  background: linear-gradient(95deg, #6E62E8 0%, #3AA9C4 45%, #B76BD6 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
   -webkit-text-fill-color: transparent;
 }
 .text-gold-stripe {
-  background: hsl(var(--gold-solid));
+  background: linear-gradient(95deg, #6E62E8 0%, #3AA9C4 45%, #B76BD6 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -590,33 +625,37 @@ html {
     border-radius: 1.25rem;
   }
 
-  /* Rótulo dourado de abertura das seções */
+  /* Rótulo de abertura das seções: mono, caixa alta, pequeno */
   .eyebrow-premium {
-    font-size: clamp(0.875rem, 0.8rem + 0.2vw, 1rem);
-    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: 'Geist Mono', ui-monospace, monospace;
+    font-size: 12.5px;
+    font-weight: 500;
     text-transform: uppercase;
-    letter-spacing: 0.28em;
+    letter-spacing: 0.06em;
     line-height: 1.4;
   }
 
-  /* CTA principal: 56–64px de altura no desktop */
+  /* CTA principal: preto, cantos discretos, texto mono */
   .btn-premium {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 0.65rem;
-    min-height: clamp(52px, 3rem + 0.8vw, 62px);
-    padding-inline: clamp(1.75rem, 1.3rem + 1.4vw, 2.75rem);
-    border-radius: 9999px;
-    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-    font-size: clamp(1rem, 0.92rem + 0.3vw, 1.125rem);
-    font-weight: 700;
+    gap: 0.6rem;
+    min-height: 48px;
+    padding-inline: 1.25rem;
+    border-radius: 6px;
+    font-family: 'Geist Mono', ui-monospace, monospace;
+    font-size: 13px;
+    font-weight: 500;
     text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: #000000;
-    background: hsl(var(--gold-solid));
-    box-shadow: 0 10px 28px -10px rgba(201, 205, 211, 0.75);
-    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+    letter-spacing: 0.04em;
+    color: hsl(var(--primary-foreground));
+    background: hsl(var(--primary));
+    box-shadow: none;
+    transition: background-color 0.25s ease, transform 0.25s ease;
     white-space: nowrap;
     max-width: 100%;
   }
@@ -630,44 +669,59 @@ html {
     }
   }
   .btn-premium:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 16px 34px -10px rgba(201, 205, 211, 0.9);
+    background: hsl(var(--primary) / 0.86);
   }
   .btn-premium:focus-visible {
-    outline: 2px solid rgba(201, 205, 211, 0.65);
+    outline: 2px solid hsl(var(--ring));
     outline-offset: 3px;
   }
 
-  /* CTA secundário: mesma altura, leitura clara */
+  /* CTA secundário: borda fina preta */
   .btn-outline-premium {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 0.65rem;
-    min-height: clamp(52px, 3rem + 0.8vw, 62px);
-    padding-inline: clamp(1.75rem, 1.3rem + 1.4vw, 2.75rem);
-    border-radius: 9999px;
-    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-    font-size: clamp(1rem, 0.92rem + 0.3vw, 1.125rem);
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    border: 1px solid hsl(var(--border));
+    gap: 0.6rem;
+    min-height: 48px;
+    padding-inline: 1.25rem;
+    border-radius: 6px;
+    font-family: 'Geist Mono', ui-monospace, monospace;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border: 1px solid hsl(var(--foreground));
     color: hsl(var(--foreground));
-    background: transparent;
-    transition: border-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+    background: hsl(var(--background));
+    transition: background-color 0.25s ease, color 0.25s ease;
     white-space: nowrap;
   }
   .btn-outline-premium:hover {
-    border-color: rgba(201, 205, 211, 0.6);
-    color: #C9CDD3;
+    background: hsl(var(--foreground));
+    color: hsl(var(--background));
   }
+
+  /* Seta ↗ que "decola" no hover dos botões */
+  .btn-arrow { transition: transform 0.25s ease; }
+  .group:hover .btn-arrow { transform: translate(2px, -2px); }
+
+  /* Redesign 03 — fundo suave do hero (lavanda, menta, rosa) */
+  .hero-glow { background: var(--hero-glow), hsl(var(--background)); }
+
+  /* Vidro iridescente: flutuação lenta */
+  .glass-float { animation: glass-float 7s ease-in-out infinite; will-change: transform; }
+  @keyframes glass-float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-14px) rotate(-1.5deg); }
+  }
+  @media (prefers-reduced-motion: reduce) { .glass-float { animation: none; } }
 }
 
 /* Formulário de diagnóstico (importado de Screenshot Perfect) */
 .dqf {
   --dqf-bg: 240 7% 6%; --dqf-fg: 0 0% 100%; --dqf-gold: 216 9% 81%; --dqf-gold-fg: 240 4% 9%;
   --dqf-panel: 223 9% 15%; --dqf-muted: 216 9% 81%; --dqf-border: 219 7% 30%; --dqf-error: 8 80% 70%;
-  background: hsl(var(--dqf-bg)); color: hsl(var(--dqf-fg)); font-family: 'Plus Jakarta Sans', sans-serif; border-top: 1px solid hsl(var(--dqf-border));
+  background: hsl(var(--dqf-bg)); color: hsl(var(--dqf-fg)); font-family: 'Figtree', sans-serif; border-top: 1px solid hsl(var(--dqf-border));
 }
 .dqf-experience { display:grid; grid-template-columns:38% 62%; max-width:1600px; margin:0 auto; }
 .dqf-editorial { position:relative; overflow:hidden; border-right:1px solid hsl(var(--dqf-border)); margin:40px 0; }

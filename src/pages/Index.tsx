@@ -35,21 +35,18 @@ const Index = () => {
           <NicheHero
             specialty="Seu escritório no AUTOMÁTICO."
             eyebrowLabel=""
-            title={<span>EQUIPE COMPLETA</span>}
+            title={<>Uma equipe completa, trabalhando 24h por você.</>}
             aboveTitleImage={heroLawFirmLogos.url}
             aboveTitleImageAlt="Medalhões circulares com os logos de escritórios de advocacia clientes da Drastikos"
             aboveTitleSide={
-              <span className="flex flex-col leading-none">
-                <span className="font-heading text-[22px] sm:text-[25px] text-charcoal sm:whitespace-nowrap">
-                  Escritórios que confiam em nós
-                </span>
-                <span className="mt-1 text-[10px] sm:text-xs lg:text-[13px] font-bold uppercase tracking-[0.12em] text-charcoal/60">
-                  Automação com IA para escritórios de advocacia
-                </span>
+              <span className="block text-[13px] leading-snug text-muted-foreground sm:max-w-[190px]">
+                Confiado por <strong className="font-semibold text-foreground">42 escritórios</strong> de advocacia em todo o Brasil
               </span>
             }
-            subtitle="Trabalhando 24h por você."
-            helperText="42 escritórios ativos · +R$ 7M em honorários gerados · +7 anos"
+            subtitle="Automação com IA e tráfego pago para escritórios de advocacia: atendimento 24h, CRM e anúncios no automático, dentro das regras da OAB."
+            helperText="+R$ 7M em honorários gerados · +7 anos de mercado"
+            secondaryLabel="Ver resultados"
+            secondaryAnchor="cases"
             ctaLabel="Quero meu escritório no automático"
             ctaMessage="Olá! Quero solicitar um diagnóstico de crescimento para o meu escritório."
             ctaTrackingLabel="hero_cta_home"

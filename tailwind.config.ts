@@ -23,9 +23,10 @@ export default {
 				'3xl': '1700px'
 			},
 			fontFamily: {
-				sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-				display: ['Anton', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-				heading: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+				sans: ['Figtree', 'system-ui', 'sans-serif'],
+				display: ['Figtree', 'system-ui', 'sans-serif'],
+				heading: ['Figtree', 'system-ui', 'sans-serif'],
+				mono: ['Geist Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
 				editorial: ['Instrument Serif', 'Georgia', 'serif'],
 				condensed: ['Anton', 'Impact', 'sans-serif'],
 			},
@@ -67,6 +68,12 @@ export default {
 				gold: 'hsl(var(--gold))',
 				manifesto: 'hsl(var(--manifesto))',
 				paper: 'hsl(var(--paper))',
+				pastel: {
+					green: 'var(--pastel-green)',
+					lavender: 'var(--pastel-lavender)',
+					pink: 'var(--pastel-pink)',
+					sky: 'var(--pastel-sky)',
+				},
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
 				ring: 'hsl(var(--ring))',

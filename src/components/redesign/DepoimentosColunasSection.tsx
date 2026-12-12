@@ -3,15 +3,15 @@ import { advogadosTestimonials, type Depoimento } from "@/data/advogados-testimo
 import SectionCTA from "@/components/SectionCTA";
 
 const Card = ({ t }: { t: Depoimento }) => (
-  <figure className="rounded-3xl bg-paper p-7 sm:p-9 shadow-[0_1px_0_hsl(var(--charcoal)/0.08)]">
+  <figure className="rounded-[16px] bg-paper border border-border p-7 sm:p-8">
     <div className="flex gap-1 mb-5" aria-label="Avaliação 5 de 5">
-      {Array.from({ length: 5 }).map((_, i) => <Star key={i} className="h-5 w-5 fill-gold text-gold" aria-hidden="true" />)}
+      {Array.from({ length: 5 }).map((_, i) => <Star key={i} className="h-4 w-4 fill-foreground text-foreground" aria-hidden="true" />)}
     </div>
-    {t.headline && <p className="mb-3 font-bold text-charcoal text-lg">{t.headline}</p>}
-    <blockquote className="text-base sm:text-lg leading-relaxed text-charcoal">“{t.quote}”</blockquote>
+    {t.headline && <p className="mb-3 font-medium tracking-[-0.02em] text-charcoal text-lg">{t.headline}</p>}
+    <blockquote className="text-[15px] sm:text-base leading-relaxed text-muted-foreground">“{t.quote}”</blockquote>
     <figcaption className="mt-6">
-      <span className="block font-bold text-charcoal text-lg">{t.name}</span>
-      <span className="text-base text-charcoal/60">{t.area}</span>
+      <span className="block font-medium text-charcoal text-base">{t.name}</span>
+      <span className="font-mono text-[11.5px] uppercase tracking-[0.05em] text-muted-foreground">{t.area}</span>
     </figcaption>
   </figure>
 );
@@ -33,7 +33,7 @@ const DepoimentosColunasSection = () => {
     [all[2], all[0], all[3]],
   ];
   return (
-    <section aria-label="Depoimentos de clientes" className="bg-ice py-16 sm:py-24">
+    <section aria-label="Depoimentos de clientes" className="bg-ice py-20 sm:py-28">
       {/* Lista acessível: cada depoimento uma única vez */}
       <ul className="sr-only">
         {all.map((t) => <li key={t.name}>{t.headline ? `${t.headline}. ` : ""}{t.name}, {t.area}: {t.quote}</li>)}

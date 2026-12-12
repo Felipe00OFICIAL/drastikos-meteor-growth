@@ -1,5 +1,5 @@
 import { openLeadForm } from "@/lib/lead-form-modal";
-import { ArrowRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { openWhatsApp, trackCTAClick } from "@/lib/tracking";
 import { cn } from "@/lib/utils";
 
@@ -17,7 +17,7 @@ interface SectionCTAProps {
 }
 
 /**
- * Minimalist gold pill CTA used at the end of every section.
+ * Minimalist black CTA (Redesign 03) used at the end of every section.
  * Opens WhatsApp with a contextual message, or scrolls to `anchor`.
  */
 const SectionCTA = ({
@@ -46,11 +46,7 @@ const SectionCTA = ({
           aria-label={label}
         >
           <span className="whitespace-nowrap">{label}</span>
-          <ArrowRight
-            size={18}
-            strokeWidth={2.5}
-            className="transition-transform duration-300 group-hover:translate-x-1"
-          />
+          <ArrowUpRight size={16} strokeWidth={2} className="btn-arrow" aria-hidden />
         </button>
       </div>
     );
@@ -68,11 +64,7 @@ const SectionCTA = ({
         aria-label={label}
       >
         <span className="whitespace-nowrap">{label}</span>
-        <ArrowRight
-          size={18}
-          strokeWidth={2.5}
-          className="transition-transform duration-300 group-hover:translate-x-1"
-        />
+        <ArrowUpRight size={16} strokeWidth={2} className="btn-arrow" aria-hidden />
       </button>
     </div>
   );

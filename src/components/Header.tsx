@@ -1,9 +1,9 @@
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { useState } from "react";
-import { Menu, Moon, Sun } from "lucide-react";
-import drastikosLogo from "@/assets/drastikos-logo.png.asset.json";
+import { useEffect, useState } from "react";
+import { ArrowUpRight, Menu, Moon, Sun } from "lucide-react";
+import BrandLogo from "@/components/BrandLogo";
 import { openWhatsApp } from "@/lib/tracking";
 import { openLeadForm } from "@/lib/lead-form-modal";
 import { trackCTAClick } from "@/lib/tracking";
@@ -16,6 +16,15 @@ const Header = () => {
   const location = useLocation();
   const navigate = useNavigate();
   const isHome = location.pathname === "/";
+  const [scrolled, setScrolled] = useState(false);
+
+  // Fundo branco + borda só depois que a página rola.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const handleLogoClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     if (isHome) {
@@ -79,80 +88,67 @@ const Header = () => {
     }, 120);
   };
 
+  const navItem =
+    "px-3 py-2 rounded-md font-mono text-[12.5px] uppercase tracking-[0.05em] text-foreground/80 hover:text-foreground hover:bg-foreground/[0.04] whitespace-nowrap transition-colors";
+  const mobileItem =
+    "font-mono text-[15px] uppercase tracking-[0.05em] text-foreground/80 hover:text-foreground py-4 px-4 rounded-md border-b border-border text-left";
+
   return (
-    <header className="w-full fixed top-0 z-50 px-3 sm:px-6 pt-3">
-      <div className="mx-auto max-w-[1500px] h-16 lg:h-[72px] items-center justify-between flex flex-row gap-4 pl-5 lg:pl-7 pr-2 lg:pr-3 rounded-full border border-foreground/10 bg-background/95 supports-[backdrop-filter]:bg-background/60 backdrop-blur-xl backdrop-saturate-150 shadow-[0_10px_40px_-20px_hsl(var(--charcoal)/0.35)]">
-        <Link to="/" className="flex items-center" onClick={handleLogoClick}>
-          <img
-            src={drastikosLogo.url}
-            alt="DRASTIKOS Logo"
-            loading="eager"
-            decoding="async"
-            {...({ fetchpriority: "high" } as Record<string, string>)}
-            width={190}
-            height={89}
-            className="h-10 sm:h-11 lg:h-14 w-auto object-contain dark:invert"
-            style={{ aspectRatio: "1900/886" }}
-          />
+    <header
+      className={`w-full fixed top-0 z-50 transition-[background-color,border-color] duration-300 border-b ${
+        scrolled
+          ? "bg-background/90 supports-[backdrop-filter]:bg-background/75 backdrop-blur-xl border-border"
+          : "bg-transparent border-transparent"
+      }`}
+    >
+      <div className="mx-auto max-w-[1440px] h-16 lg:h-[72px] px-5 sm:px-8 grid grid-cols-[1fr_auto] lg:grid-cols-[1fr_auto_1fr] items-center gap-4">
+        <Link to="/" className="flex items-center justify-self-start" onClick={handleLogoClick} aria-label="Drastikos — página inicial">
+          <BrandLogo />
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-5 xl:gap-7">
-          <Link
-            to="/"
-            className="text-foreground/70 hover:text-gold text-[15px] xl:text-base font-semibold whitespace-nowrap"
-            onClick={handleInicioClick}
-          >
+        {/* Pílula central: links + CTA */}
+        <nav className="hidden lg:flex items-center gap-1 rounded-xl bg-background border border-border p-1.5 shadow-[0_1px_2px_rgba(0,0,0,0.04),0_8px_24px_-12px_rgba(0,0,0,0.08)]">
+          <Link to="/" className={navItem} onClick={handleInicioClick}>
             Início
           </Link>
           {sectionLinks.map((section) => (
             <a
               key={section.id}
               href={`#${section.id}`}
-              className="text-foreground/70 hover:text-gold text-[15px] xl:text-base font-semibold whitespace-nowrap"
+              className={navItem}
               onClick={(e) => handleSectionClick(e, section.id)}
             >
               {section.label}
             </a>
           ))}
-          <button
-            type="button"
-            onClick={handleDiagnosticoClick}
-            className="text-foreground/70 hover:text-gold text-[15px] xl:text-base font-semibold whitespace-nowrap"
-          >
+          <button type="button" onClick={handleDiagnosticoClick} className={navItem}>
             Diagnóstico
           </button>
-          <Link
-            to="/sobre"
-            className="text-foreground/70 hover:text-gold text-[15px] xl:text-base font-semibold whitespace-nowrap"
-          >
+          <Link to="/sobre" className={navItem}>
             Sobre
           </Link>
-          <Link
-            to="/privacidade"
-            className="hidden xl:inline text-foreground/70 hover:text-gold text-[15px] xl:text-base font-semibold whitespace-nowrap"
-          >
+          <Link to="/privacidade" className={`hidden xl:inline ${navItem}`}>
             Privacidade
           </Link>
+          <Button size="sm" className="ml-1 h-9 px-4" onClick={handleWhatsAppClick}>
+            Fale conosco
+          </Button>
         </nav>
 
-        <div className="hidden lg:flex items-center gap-3">
+        <div className="hidden lg:flex items-center justify-self-end">
           <button
             onClick={toggle}
-            className="p-2 rounded-lg border border-border text-foreground/70 hover:text-foreground"
+            className="p-2 rounded-md text-foreground/60 hover:text-foreground hover:bg-foreground/[0.05] transition-colors"
             aria-label={isDark ? "Modo claro" : "Modo escuro"}
           >
-            {isDark ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
+            {isDark ? <Sun className="w-[18px] h-[18px]" /> : <Moon className="w-[18px] h-[18px]" />}
           </button>
-
-          <Button className="rounded-full bg-gold-stripe text-charcoal hover:brightness-110 border-0 font-bold h-[46px] px-6 text-[15px]" onClick={handleWhatsAppClick}>
-            Fale com a Drastikos
-          </Button>
         </div>
 
-        <div className="flex lg:hidden items-center gap-2">
+        <div className="flex lg:hidden items-center gap-1 justify-self-end">
           <button
             onClick={toggle}
-            className="p-2 rounded-lg border border-border text-foreground/70 hover:text-foreground"
+            className="p-2 rounded-md text-foreground/60 hover:text-foreground"
             aria-label={isDark ? "Modo claro" : "Modo escuro"}
           >
             {isDark ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
@@ -166,29 +162,26 @@ const Header = () => {
             </SheetTrigger>
             <SheetContent side="right" className="w-full sm:w-[400px] bg-background border-l border-border">
               <div className="flex flex-col h-full py-8">
-                <nav className="flex flex-col gap-2 mt-8">
+                <BrandLogo />
+                <nav className="flex flex-col mt-8">
                   {sectionLinks.map((section) => (
                     <a
                       key={section.id}
                       href={`#${section.id}`}
-                      className="text-foreground/80 hover:text-gold text-xl font-semibold py-4 px-4 rounded-lg"
+                      className={mobileItem}
                       onClick={(e) => handleSectionClick(e, section.id)}
                     >
                       {section.label}
                     </a>
                   ))}
-                  <button
-                    type="button"
-                    onClick={handleDiagnosticoClick}
-                    className="text-foreground/80 hover:text-gold text-xl font-semibold py-4 px-4 rounded-lg text-left"
-                  >
+                  <button type="button" onClick={handleDiagnosticoClick} className={mobileItem}>
                     Diagnóstico
                   </button>
                   {navLinks.map((link) => (
                     <Link
                       key={link.to}
                       to={link.to}
-                      className="text-foreground/80 hover:text-gold text-xl font-semibold py-4 px-4 rounded-lg"
+                      className={mobileItem}
                       onClick={(e) => {
                         if (link.label === "Início" && !isHome) {
                           e.preventDefault();
@@ -204,8 +197,9 @@ const Header = () => {
                   ))}
                 </nav>
                 <div className="mt-auto">
-                  <Button className="w-full bg-gold-stripe text-charcoal border-0 font-bold" onClick={() => { handleWhatsAppClick(); closeMenu(); }}>
+                  <Button className="w-full group" onClick={() => { handleWhatsAppClick(); closeMenu(); }}>
                     Solicitar diagnóstico
+                    <ArrowUpRight className="btn-arrow" />
                   </Button>
                 </div>
               </div>

@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import { Instagram, Facebook, Linkedin, Mail, MapPin, Building2 } from "lucide-react";
+import { Instagram, Facebook, Linkedin, Mail, MapPin, Building2, Plug } from "lucide-react";
+import BrandLogo from "@/components/BrandLogo";
 import { LOGOS, logoDevUrl, type Logo } from "@/lib/partnerLogos";
 
 const LogoItem = ({ logo }: { logo: Logo }) => (
@@ -11,7 +12,7 @@ const LogoItem = ({ logo }: { logo: Logo }) => (
       decoding="async"
       width="256"
       height="102"
-      className="h-9 w-full object-contain sm:h-16"
+      className="h-9 w-full object-contain sm:h-14 grayscale opacity-60 transition duration-300 hover:grayscale-0 hover:opacity-100"
     />
   </div>
 );
@@ -28,14 +29,23 @@ const Footer = () => {
     { href: "https://www.linkedin.com/company/drastikos/?viewAsMember=true", icon: Linkedin, label: "LinkedIn" },
   ];
 
+  const linkCls = "text-[14px] text-white/55 hover:text-white transition-colors";
+  const colTitle = "font-heading text-[15px] font-medium tracking-[-0.01em] text-white mb-5";
+
   return (
-    <footer className="bg-foreground text-white dark:bg-white dark:text-black">
-      {/* Faixa de marcas: fica acima do rodapé, sobre superfície clara para que todas as logos, nas cores originais, fiquem legíveis nos dois temas */}
-      <div className="bg-[#FAFAFB] pt-10 pb-10 sm:pt-14 sm:pb-12">
+    <footer className="bg-black text-white">
+      {/* Faixa de integrações: superfície clara para as logos ficarem legíveis */}
+      <div className="bg-[#FAFAFA] border-t border-[#EEEEEE] pt-12 pb-10 sm:pt-16 sm:pb-12">
         <div className="container-premium max-w-container">
-          <p className="text-center eyebrow-premium text-charcoal font-semibold mb-6 sm:mb-8">
-            A mesma tecnologia das grandes empresas. No seu escritório.
-          </p>
+          <div className="flex flex-col items-center gap-3 text-center mb-8 sm:mb-10">
+            <p className="eyebrow-premium text-[#0A0A0A]">
+              <Plug className="w-3.5 h-3.5" strokeWidth={2} aria-hidden />
+              Integrações
+            </p>
+            <p className="font-heading text-[clamp(1.5rem,1.1rem+1.4vw,2.25rem)] font-medium tracking-[-0.035em] text-[#0A0A0A] max-w-[22ch]">
+              A mesma tecnologia das grandes empresas. No seu escritório.
+            </p>
+          </div>
           <div
             className="relative overflow-hidden group"
             style={{
@@ -58,72 +68,72 @@ const Footer = () => {
           </div>
         </div>
       </div>
-      <div className="container-premium max-w-container py-8 sm:py-16">
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
-          <div className="sm:col-span-2 lg:col-span-1">
-            <Link to="/" onClick={handleLinkClick}>
-              <div className="text-h3 font-extrabold text-white dark:text-black inline-block mb-4 font-display">
-                Drastikos
-              </div>
+      <div className="container-premium max-w-container py-14 sm:py-20">
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-12 lg:gap-0">
+          <div className="lg:pr-14 lg:border-r lg:border-white/10">
+            <Link to="/" onClick={handleLinkClick} aria-label="Drastikos — página inicial" className="inline-block mb-5">
+              <BrandLogo tone="dark" />
             </Link>
-            <p className="text-body text-white/80 dark:text-black/80 mb-3">DRASTIKOS — Automação, IA e tráfego para escritórios de advocacia.</p>
-            <p className="text-body font-semibold text-white dark:text-black mb-6">O tráfego traz o cliente. A automação fecha.</p>
-            <div className="flex gap-3">
+            <p className="text-[14px] leading-relaxed text-white/60 max-w-[44ch] mb-2">
+              Automação, IA e tráfego pago para escritórios de advocacia.
+            </p>
+            <p className="text-[14px] font-medium text-white mb-7">O tráfego traz o cliente. A automação fecha.</p>
+            <div className="flex gap-2">
               {socialLinks.map((social) => (
-                <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer" className="w-11 h-11 rounded-lg bg-white/10 dark:bg-black/10 flex items-center justify-center border border-white/10 dark:border-black/10" aria-label={social.label}>
-                  <social.icon className="w-5 h-5" />
+                <a
+                  key={social.label}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-10 h-10 rounded-md flex items-center justify-center text-white/70 hover:text-white hover:bg-white/10 transition-colors"
+                  aria-label={social.label}
+                >
+                  <social.icon className="w-[18px] h-[18px]" />
                 </a>
               ))}
             </div>
           </div>
 
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 lg:pl-14">
+            <div>
+              <h3 className={colTitle}>Serviços</h3>
+              <ul className="space-y-3">
+                <li><Link to="/automacao-juridica" onClick={handleLinkClick} className={linkCls}>Automação jurídica</Link></li>
+                <li><Link to="/marketing-juridico" onClick={handleLinkClick} className={linkCls}>Marketing jurídico</Link></li>
+                <li><Link to="/google-ads-para-advogados" onClick={handleLinkClick} className={linkCls}>Google Ads para advogados</Link></li>
+                <li><Link to="/sites-para-advogados" onClick={handleLinkClick} className={linkCls}>Sites para advogados</Link></li>
+                <li><Link to="/seo-para-advogados" onClick={handleLinkClick} className={linkCls}>SEO para advogados</Link></li>
+                <li><Link to="/branding-juridico" onClick={handleLinkClick} className={linkCls}>Branding jurídico</Link></li>
+              </ul>
+            </div>
 
-          <div>
-            <h3 className="eyebrow-premium text-white dark:text-black mb-6 font-display">
-              Serviços
-            </h3>
-            <ul className="space-y-3 text-body text-white/80 dark:text-black/80">
-              <li><Link to="/automacao-juridica" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Automação jurídica</Link></li>
-              <li><Link to="/marketing-juridico" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Marketing jurídico</Link></li>
-              <li><Link to="/google-ads-para-advogados" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Google Ads para advogados</Link></li>
-              <li><Link to="/sites-para-advogados" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Sites para advogados</Link></li>
-              <li><Link to="/seo-para-advogados" onClick={handleLinkClick} className="hover:text-[#E8A23C]">SEO para advogados</Link></li>
-              <li><Link to="/branding-juridico" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Branding jurídico</Link></li>
-            </ul>
-          </div>
+            <div>
+              <h3 className={colTitle}>Contato</h3>
+              <ul className="space-y-3 text-[14px] text-white/55">
+                <li className="flex items-start gap-2.5"><Mail className="w-4 h-4 mt-0.5 shrink-0 text-white/40" /><span className="break-all">contato@drastikos.com.br</span></li>
+                <li className="flex items-start gap-2.5"><MapPin className="w-4 h-4 mt-0.5 shrink-0 text-white/40" /><span>Av. Brig. Luís Antônio, 2367 - São Paulo, SP</span></li>
+                <li className="flex items-start gap-2.5"><Building2 className="w-4 h-4 mt-0.5 shrink-0 text-white/40" /><span>CNPJ: 62.322.124/0001-40</span></li>
+              </ul>
+            </div>
 
-
-          <div>
-            <h3 className="eyebrow-premium text-white dark:text-black mb-6 font-display">
-              Contato
-            </h3>
-            <ul className="space-y-4">
-              <li className="flex items-center gap-3 text-body text-white/80 dark:text-black/80"><Mail className="w-5 h-5 text-[#E8A23C] flex-shrink-0" /><span className="break-all">contato@drastikos.com.br</span></li>
-              <li className="flex items-start gap-3 text-body text-white/80 dark:text-black/80"><MapPin className="w-5 h-5 text-[#E8A23C] flex-shrink-0 mt-0.5" /><span>Av. Brig. Luís Antônio, 2367 - São Paulo, SP</span></li>
-              <li className="flex items-center gap-3 text-body text-white/80 dark:text-black/80"><Building2 className="w-5 h-5 text-[#E8A23C] flex-shrink-0" /><span>CNPJ: 62.322.124/0001-40</span></li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 className="eyebrow-premium text-white dark:text-black mb-6 font-display">
-              Horário de Atendimento
-            </h3>
-            <div className="space-y-3 text-body text-white/80 dark:text-black/80">
-              <p>Segunda a Sexta</p>
-              <p className="text-h3 font-extrabold text-white dark:text-black">09:00 - 18:00</p>
+            <div>
+              <h3 className={colTitle}>Atendimento</h3>
+              <div className="space-y-2 text-[14px] text-white/55">
+                <p>Segunda a sexta</p>
+                <p className="font-mono text-[15px] text-white">09:00 — 18:00</p>
+              </div>
+              <h3 className={`${colTitle} mt-8`}>Legal</h3>
+              <Link to="/privacidade" onClick={handleLinkClick} className={linkCls}>Política de Privacidade</Link>
             </div>
           </div>
         </div>
       </div>
 
-      <div className="border-t border-white/10 dark:border-black/10">
+      <div className="border-t border-white/10">
         <div className="container-premium max-w-container pt-6 pb-24 sm:pb-6">
-          <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-aux text-white/75 dark:text-black/80 pr-28 sm:pr-28">
-            <p>© 2024 Drastikos - CNPJ: 62.322.124/0001-40. Todos os direitos reservados.</p>
-            <div className="flex flex-col sm:flex-row items-center sm:items-baseline gap-1 sm:gap-6 text-body">
-              <Link to="/privacidade" onClick={handleLinkClick} className="hover:text-[#E8A23C]">Política de Privacidade</Link>
-            </div>
-          </div>
+          <p className="font-mono text-[11.5px] uppercase tracking-[0.05em] text-white/45 sm:pr-28">
+            © {new Date().getFullYear()} Drastikos · CNPJ 62.322.124/0001-40 · Todos os direitos reservados
+          </p>
         </div>
       </div>
     </footer>

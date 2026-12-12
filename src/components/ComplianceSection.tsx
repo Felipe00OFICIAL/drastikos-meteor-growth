@@ -55,31 +55,31 @@ const ComplianceSection = ({ niche }: ComplianceSectionProps) => {
           loading="lazy"
           width={1600}
           height={1008}
-          className="w-full h-full object-cover opacity-50"
+          className="w-full h-full object-cover opacity-25 grayscale"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/70 via-background/40 to-background/80" />
+        <div className="absolute inset-0 bg-gradient-to-b from-background via-background/70 to-background" />
       </div>
 
       <div className="relative z-10 container-premium max-w-container-narrow text-center">
         {/* Compliance heading with gold shield icon */}
         <div className="inline-flex flex-wrap justify-center items-center gap-3 mb-4 sm:mb-5">
-          <span className="inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-[#C6A86A] to-[#8a7442] shadow-lg">
-            <ShieldCheck className="w-6 h-6 sm:w-7 sm:h-7 text-black" strokeWidth={2.4} />
+          <span className="inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-[12px] bg-foreground">
+            <ShieldCheck className="w-6 h-6 sm:w-7 sm:h-7 text-background" strokeWidth={2} />
           </span>
           <h2 className="text-h2 font-bold text-foreground">
              Crescer rápido, <span className="text-foreground">dentro das regras da OAB.</span>
           </h2>
         </div>
 
-        <p className="eyebrow-premium text-foreground/70 mb-3">100% dentro do Provimento 205/2021</p>
+        <p className="eyebrow-premium text-foreground/70 mb-3 justify-center">100% dentro do Provimento 205/2021</p>
         <p className="text-lead text-foreground/85 max-w-3xl mx-auto mb-6 sm:mb-14">
           Toda automação, anúncio e post segue as regras de publicidade da OAB.
         </p>
 
         {/* Niche-specific block */}
         <div className="inline-flex flex-wrap justify-center items-center gap-3 mb-3 sm:mb-4">
-          <span className="inline-flex items-center justify-center w-11 h-11 sm:w-12 sm:h-12 rounded-full border border-[#C6A86A]/60 bg-background/60 backdrop-blur">
-            <NicheIcon className="w-5 h-5 sm:w-6 sm:h-6 text-[#C6A86A]" strokeWidth={2.2} />
+          <span className="inline-flex items-center justify-center w-11 h-11 sm:w-12 sm:h-12 rounded-[10px] bg-pastel-lavender">
+            <NicheIcon className="w-5 h-5 sm:w-6 sm:h-6 text-foreground" strokeWidth={2} />
           </span>
           <h3 className="text-card-title font-bold text-foreground">
             {data.title}

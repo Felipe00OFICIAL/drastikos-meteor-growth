@@ -13,7 +13,7 @@ const BlogAdvogadosSection = () => {
           <h2 className="mt-3 text-h2 font-bold text-foreground">
             Seu próximo avanço pode começar por aqui.
           </h2>
-          <p className="mt-4 text-lead text-foreground/70">
+          <p className="mt-4 text-body text-muted-foreground">
             Estratégias e insights sobre tráfego pago, performance e crescimento na advocacia.
           </p>
         </div>
@@ -22,7 +22,7 @@ const BlogAdvogadosSection = () => {
           {advogadosPosts.map((post) => (
             <article
               key={post.slug}
-              className="group relative flex flex-col overflow-hidden rounded-2xl border border-gold/40 bg-gradient-to-br from-white/[0.04] to-white/[0.01] backdrop-blur-sm"
+              className="group relative flex flex-col overflow-hidden rounded-[16px] border border-border bg-card transition-shadow duration-300 hover:shadow-[0_12px_40px_-20px_rgba(0,0,0,0.25)]"
             >
               <div className="relative overflow-hidden aspect-[16/10]">
                 <img
@@ -31,16 +31,16 @@ const BlogAdvogadosSection = () => {
                   loading="lazy"
                   width={1024}
                   height={640}
-                  className="w-full h-full object-cover opacity-50 transition-all duration-700 group-hover:opacity-70 group-hover:scale-105"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
+                
               </div>
 
               <div className="flex min-w-0 flex-col flex-1 card-pad">
-                <h3 className="text-card-title font-bold text-foreground">
+                <h3 className="text-[22px] leading-tight font-medium tracking-[-0.03em] text-foreground">
                   {post.title}
                 </h3>
-                <p className="mt-3 text-body text-foreground/70 flex-1">
+                <p className="mt-3 text-[15px] leading-relaxed text-muted-foreground flex-1">
                   {post.summary}
                 </p>
               </div>

@@ -50,11 +50,12 @@ const caseCards: CaseCard[] = [
 
 const MarcasImpactadasSection = (_props: Props) => {
   return (
-    <section aria-labelledby="marcas-impactadas" className="w-full bg-white text-[#111111]">
+    <section aria-labelledby="marcas-impactadas" className="w-full bg-background text-foreground">
       <div className="w-full container-premium section-pad">
         <div className="max-w-container mx-auto">
           <div className="text-center max-w-container-narrow mx-auto mb-6 sm:mb-8">
-            <h2 id="marcas-impactadas" className="text-h2 font-bold text-[#111111]">
+            <p className="eyebrow-premium text-foreground justify-center mb-4">Cases</p>
+            <h2 id="marcas-impactadas" className="text-h2 text-foreground">
               Resultados reais.
             </h2>
           </div>
@@ -62,7 +63,7 @@ const MarcasImpactadasSection = (_props: Props) => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
             {caseCards.map((c) => (
               <article key={c.n} className="flex flex-col">
-                <div className="relative w-full aspect-[4/5] overflow-hidden rounded-xl border border-[#C9CDD3]/40 bg-[#FCFBF9]">
+                <div className="relative w-full aspect-[4/5] overflow-hidden rounded-[16px] border border-border bg-secondary">
                   <img
                     src={c.foto}
                     alt={c.alt}
@@ -72,7 +73,7 @@ const MarcasImpactadasSection = (_props: Props) => {
                   />
                 </div>
 
-                <h3 className="mt-3 text-card-title font-extrabold uppercase tracking-[0.08em] text-[#111111] leading-tight text-center">
+                <h3 className="mt-4 font-mono text-[13px] font-medium uppercase tracking-[0.05em] text-foreground leading-tight">
                   {c.titulo}
                 </h3>
               </article>

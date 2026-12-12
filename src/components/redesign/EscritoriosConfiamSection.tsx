@@ -22,7 +22,7 @@ const items = Object.keys(nomes).map((slug) => ({
 const EscritoriosConfiamSection = () => (
   <section className="bg-background py-16 sm:py-20" aria-labelledby="escritorios-confiam-title">
     <div className="mx-auto max-w-[1440px] px-5 sm:px-8">
-      <h2 id="escritorios-confiam-title" className="mx-auto max-w-4xl text-center font-heading text-2xl sm:text-3xl lg:text-4xl uppercase leading-tight text-foreground">
+      <h2 id="escritorios-confiam-title" className="mx-auto max-w-4xl text-center font-heading text-h3 leading-tight text-foreground">
         Escritórios que crescem com a Drastikos.
       </h2>
     </div>
