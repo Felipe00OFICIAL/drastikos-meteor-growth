@@ -33,6 +33,8 @@ interface NicheHeroProps {
   aboveTitleImageAlt?: string;
   /** Texto exibido ao lado da faixa de imagem (ex.: número gerenciado). */
   aboveTitleSide?: ReactNode;
+  /** Linha discreta abaixo do subtítulo (ex.: "Atendimento | Comercial | ..."). */
+  pipelineLine?: string;
 }
 
 
@@ -54,6 +56,7 @@ const NicheHero = ({
   aboveTitleImage,
   aboveTitleImageAlt = "",
   aboveTitleSide,
+  pipelineLine,
 }: NicheHeroProps) => {
 
   return (
@@ -96,6 +99,10 @@ const NicheHero = ({
             <p className="text-[17px] leading-relaxed text-muted-foreground max-w-[44ch]">
               {subtitle}
             </p>
+          )}
+
+          {pipelineLine && (
+            <p className="eyebrow-premium text-muted-foreground">{pipelineLine}</p>
           )}
 
           {authorityText && (

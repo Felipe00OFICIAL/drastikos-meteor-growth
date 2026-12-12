@@ -33,8 +33,9 @@ const Index = () => {
           <NicheHero
             specialty="Seu escritório no AUTOMÁTICO."
             eyebrowLabel=""
-            title={<>Uma equipe completa, trabalhando 24h por você.</>}
-            subtitle="Automação com IA e tráfego pago para escritórios de advocacia: atendimento 24h, CRM e anúncios no automático, dentro das regras da OAB."
+            title={<>Você Advoga.<br />A IA na operação.</>}
+            subtitle="4 agentes de IA trabalhando 24h para o seu escritório, pelo custo de um funcionário."
+            pipelineLine="Atendimento | Comercial | Tráfego Pago | Social Media"
             helperText="+R$ 7M em honorários gerados · +7 anos de mercado"
             secondaryLabel="Ver resultados"
             secondaryAnchor="resultados"
