@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Instagram, Facebook, Linkedin, Mail, MapPin, Building2, Plug } from "lucide-react";
-import BrandLogo from "@/components/BrandLogo";
+import logoRodape from "@/assets/drastikos-logo-rodape.png.asset.json";
 import { LOGOS, logoDevUrl, type Logo } from "@/lib/partnerLogos";
 
 const LogoItem = ({ logo }: { logo: Logo }) => (
@@ -81,7 +81,13 @@ const Footer = () => {
         <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-12 lg:gap-0">
           <div className="lg:pr-14 lg:border-r lg:border-white/10">
             <Link to="/" onClick={handleLinkClick} aria-label="Drastikos — página inicial" className="inline-block mb-5">
-              <BrandLogo tone="dark" />
+              <img
+                src={logoRodape.url}
+                alt="Drastikos"
+                width="1860"
+                height="435"
+                className="h-9 w-auto sm:h-11"
+              />
             </Link>
             <p className="text-[14px] leading-relaxed text-white/60 max-w-[44ch] mb-2">
               Automação, IA e tráfego pago para escritórios de advocacia.
