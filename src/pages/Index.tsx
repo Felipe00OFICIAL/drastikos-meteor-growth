@@ -3,10 +3,8 @@ import Header from "@/components/Header";
 import SEO from "@/components/SEO";
 import NicheHero from "@/components/NicheHero";
 import Footer from "@/components/Footer";
-import heroLawFirmLogos from "@/assets/hero-law-firm-medallions.png.asset.json";
 
 // Below-the-fold sections are lazy-loaded to shrink the initial bundle.
-const MarcasImpactadasSection = lazy(() => import("@/components/MarcasImpactadasSection"));
 
 const ComplianceSection = lazy(() => import("@/components/ComplianceSection"));
 const FundadoresSection = lazy(() => import("@/components/FundadoresSection"));
@@ -36,17 +34,10 @@ const Index = () => {
             specialty="Seu escritório no AUTOMÁTICO."
             eyebrowLabel=""
             title={<>Uma equipe completa, trabalhando 24h por você.</>}
-            aboveTitleImage={heroLawFirmLogos.url}
-            aboveTitleImageAlt="Medalhões circulares com os logos de escritórios de advocacia clientes da Drastikos"
-            aboveTitleSide={
-              <span className="block text-[13px] leading-snug text-muted-foreground sm:max-w-[190px]">
-                Confiado por <strong className="font-semibold text-foreground">42 escritórios</strong> de advocacia em todo o Brasil
-              </span>
-            }
             subtitle="Automação com IA e tráfego pago para escritórios de advocacia: atendimento 24h, CRM e anúncios no automático, dentro das regras da OAB."
             helperText="+R$ 7M em honorários gerados · +7 anos de mercado"
             secondaryLabel="Ver resultados"
-            secondaryAnchor="cases"
+            secondaryAnchor="resultados"
             ctaLabel="Quero meu escritório no automático"
             ctaMessage="Olá! Quero solicitar um diagnóstico de crescimento para o meu escritório."
             ctaTrackingLabel="hero_cta_home"
@@ -54,15 +45,13 @@ const Index = () => {
           />
 
           <Suspense fallback={<SectionFallback />}>
+            <EscritoriosConfiamSection />
             <ServicesHoverSection />
             {/* 04 — Storyboard de soluções */}
             <DrastikosStoryboard ctaLink="#formulario" offsetTop={84} />
             <ManifestoSection />
             <MosaicoEditorialSection />
-            {/* 05 — Cases */}
-            <div id="cases" className="scroll-mt-24"><MarcasImpactadasSection /></div>
             <ComplianceSection niche="advogados" />
-            <EscritoriosConfiamSection />
             {/* 11 — Depoimentos */}
             <div id="resultados" className="scroll-mt-24"><DepoimentosColunasSection /></div>
             {/* 12 — FAQ */}

@@ -1,6 +1,7 @@
 # Etapa 5 — SEO avançado, GEO e autoridade digital
 
 ## Ajustes atuais — copy enxuta de alta conversão
+- [x] Remover "Resultados reais" e substituir a faixa abaixo do hero pela seção "Escritórios que crescem com a Drastikos." com logos; conferido no computador e celular.
 - [x] Substituir a seção "O problema" por quatro linhas de serviços interativas, preservando as demais seções.
 - [x] Seção "Soluções" e seus 4 cards (Tráfego Pago, Branding, Consultoria & Advisory, Automação) removidos da Home; item "Soluções" saiu do menu por ficar sem destino.
 - [x] Bloco de FAQ de baixo ("Ainda tem dúvidas? Vamos direto ao ponto.") removido da Home; sobra só o bloco de cards com respostas.

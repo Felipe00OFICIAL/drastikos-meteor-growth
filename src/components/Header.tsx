@@ -52,7 +52,7 @@ const Header = () => {
 
   // Âncoras das seções da página inicial.
   const sectionLinks = [
-    { id: "cases", label: "Resultados" },
+    { id: "resultados", label: "Resultados" },
   ];
 
   // "Diagnóstico" abre o pop-up do formulário (a seção própria foi retirada da Home).
