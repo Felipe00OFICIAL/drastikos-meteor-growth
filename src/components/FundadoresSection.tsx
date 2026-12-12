@@ -48,7 +48,7 @@ const FundadoresSection = () => {
                   >
                     <span
                       className={`grid place-items-center w-7 h-7 shrink-0 rounded-[6px] transition-colors duration-300 ${
-                        isOpen ? "bg-foreground text-background" : "text-foreground/60 group-hover:text-foreground"
+                        isOpen ? "bg-[image:var(--gradient-iris)] text-white shadow-[var(--shadow-iris)]" : "text-foreground/60 group-hover:text-foreground"
                       }`}
                       aria-hidden
                     >

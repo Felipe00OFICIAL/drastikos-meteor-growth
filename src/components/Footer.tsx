@@ -33,16 +33,25 @@ const Footer = () => {
   const colTitle = "font-heading text-[15px] font-medium tracking-[-0.01em] text-white mb-5";
 
   return (
-    <footer className="bg-black text-white">
+    <footer className="relative overflow-hidden bg-[#110E26] text-white">
+      {/* Brilho iridescente da logo no fundo do rodapé */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 top-auto h-[70%]"
+        style={{
+          background:
+            "radial-gradient(45% 60% at 12% 100%, rgba(91,79,224,.32) 0%, transparent 70%), radial-gradient(40% 55% at 60% 110%, rgba(58,169,196,.22) 0%, transparent 70%), radial-gradient(35% 50% at 95% 90%, rgba(183,107,214,.24) 0%, transparent 70%)",
+        }}
+      />
       {/* Faixa de integrações: superfície clara para as logos ficarem legíveis */}
-      <div className="bg-[#FAFAFA] border-t border-[#EEEEEE] pt-12 pb-10 sm:pt-16 sm:pb-12">
+      <div className="relative bg-[image:var(--gradient-iris-soft)] border-t border-border pt-12 pb-10 sm:pt-16 sm:pb-12">
         <div className="container-premium max-w-container">
           <div className="flex flex-col items-center gap-3 text-center mb-8 sm:mb-10">
-            <p className="eyebrow-premium text-[#0A0A0A]">
+            <p className="eyebrow-premium">
               <Plug className="w-3.5 h-3.5" strokeWidth={2} aria-hidden />
               Integrações
             </p>
-            <p className="font-heading text-[clamp(1.5rem,1.1rem+1.4vw,2.25rem)] font-medium tracking-[-0.035em] text-[#0A0A0A] max-w-[22ch]">
+            <p className="font-heading text-[clamp(1.5rem,1.1rem+1.4vw,2.25rem)] font-medium tracking-[-0.035em] text-foreground max-w-[22ch]">
               A mesma tecnologia das grandes empresas. No seu escritório.
             </p>
           </div>
@@ -68,7 +77,7 @@ const Footer = () => {
           </div>
         </div>
       </div>
-      <div className="container-premium max-w-container py-14 sm:py-20">
+      <div className="relative container-premium max-w-container py-14 sm:py-20">
         <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-12 lg:gap-0">
           <div className="lg:pr-14 lg:border-r lg:border-white/10">
             <Link to="/" onClick={handleLinkClick} aria-label="Drastikos — página inicial" className="inline-block mb-5">
@@ -129,7 +138,7 @@ const Footer = () => {
         </div>
       </div>
 
-      <div className="border-t border-white/10">
+      <div className="relative border-t border-white/10">
         <div className="container-premium max-w-container pt-6 pb-24 sm:pb-6">
           <p className="font-mono text-[11.5px] uppercase tracking-[0.05em] text-white/45 sm:pr-28">
             © {new Date().getFullYear()} Drastikos · CNPJ 62.322.124/0001-40 · Todos os direitos reservados

@@ -18,57 +18,69 @@ html {
 
 @layer base {
   :root {
-    /* Core Palette - Light Mode (Redesign 03 — "Glass": branco, preto e pastéis) */
+    /* Core Palette - Light Mode (Redesign 04 — "Iris": cores do vidro iridescente da logo)
+       Violeta #5B4FE0 · Água #3AA9C4 · Orquídea #B76BD6 · Tinta #16132E */
     --background: 0 0% 100%;
-    --foreground: 0 0% 4%;
+    --foreground: 247 42% 13%;
 
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 4%;
+    --card-foreground: 247 42% 13%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 4%;
+    --popover-foreground: 247 42% 13%;
 
-    /* Preto - Primary */
-    --primary: 0 0% 4%;
+    /* Violeta da logo - Primary */
+    --primary: 245 71% 59%;
     --primary-foreground: 0 0% 100%;
 
-    /* Branco - Secondary */
-    --secondary: 0 0% 98%;
-    --secondary-foreground: 0 0% 4%;
+    /* Lavanda muito clara - Secondary */
+    --secondary: 248 80% 98%;
+    --secondary-foreground: 247 42% 13%;
 
     /* Muted */
-    --muted: 0 0% 96%;
-    --muted-foreground: 220 9% 46%;
+    --muted: 248 60% 97%;
+    --muted-foreground: 244 13% 45%;
 
-    /* Accent (cinza claro neutro) */
-    --accent: 0 0% 95%;
-    --accent-foreground: 0 0% 4%;
+    /* Accent (lavanda clara) */
+    --accent: 248 75% 95%;
+    --accent-foreground: 245 60% 40%;
 
     /* Destructive */
     --destructive: 0 72% 51%;
     --destructive-foreground: 0 0% 100%;
 
     /* Borders & Inputs */
-    --border: 0 0% 93%;
-    --input: 0 0% 90%;
-    --ring: 0 0% 4%;
+    --border: 248 45% 93%;
+    --input: 248 35% 88%;
+    --ring: 245 71% 59%;
 
-    /* Redesign 02 (mantidos como tokens, agora na paleta 03) */
-    --ice: 0 0% 98%;
-    --charcoal: 0 0% 4%;
-    --deep-green: 0 0% 9%;
-    --gold: 0 0% 4%;
-    --manifesto: 0 0% 98%;
+    /* Cores da logo (uso direto) */
+    --iris-violet: #5B4FE0;
+    --iris-aqua: #3AA9C4;
+    --iris-orchid: #B76BD6;
+    --iris-sky: #8FC9F0;
+    --iris-ink: #16132E;
+    --gradient-iris: linear-gradient(105deg, #5B4FE0 0%, #7A5BE4 45%, #3A86C8 100%);
+    --gradient-iris-text: linear-gradient(95deg, #5B4FE0 0%, #2F9BBA 45%, #B05FD0 100%);
+    --gradient-iris-soft: linear-gradient(120deg, #EEEBFD 0%, #E4F5FA 50%, #FBEAF7 100%);
+
+    /* Redesign 02 (mantidos como tokens, agora na paleta 04) */
+    --ice: 248 80% 98%;
+    --charcoal: 247 42% 13%;
+    --deep-green: 247 42% 18%;
+    --gold: 245 71% 59%;
+    --manifesto: 248 80% 98%;
     --paper: 0 0% 100%;
 
-    /* Redesign 03 — pastéis dos cards e gradiente do hero */
-    --pastel-green: #EEF5EA;
-    --pastel-lavender: #ECEBFA;
-    --pastel-pink: #F6EEF6;
-    --pastel-sky: #EAF3FB;
-    --hero-glow: radial-gradient(60% 70% at 85% 20%, #F1ECFF 0%, rgba(241,236,255,0) 70%),
-                 radial-gradient(45% 55% at 65% 75%, #E8FAF3 0%, rgba(232,250,243,0) 70%),
-                 radial-gradient(40% 50% at 100% 70%, #FCEFFA 0%, rgba(252,239,250,0) 70%);
+    /* Pastéis dos cards e gradiente do hero (tons do vidro da logo) */
+    --pastel-green: #E6F6F2;
+    --pastel-lavender: #EEEBFD;
+    --pastel-pink: #FBEDF8;
+    --pastel-sky: #E6F3FC;
+    --hero-glow: radial-gradient(60% 70% at 85% 20%, #E9E4FF 0%, rgba(233,228,255,0) 70%),
+                 radial-gradient(45% 55% at 62% 78%, #DDF5F6 0%, rgba(221,245,246,0) 70%),
+                 radial-gradient(40% 50% at 100% 70%, #FBE6F6 0%, rgba(251,230,246,0) 70%),
+                 radial-gradient(35% 45% at 5% 10%, #EEF3FF 0%, rgba(238,243,255,0) 70%);
     --services-background: #0E0E10;
     --services-active: #24262B;
     --services-text: #FAFAFB;
@@ -83,18 +95,19 @@ html {
 
     /* Gradients */
     --gradient-hero: linear-gradient(165deg, hsl(0 0% 0%) 0%, hsl(0 0% 5%) 50%, hsl(0 0% 10%) 100%);
-    --gold-solid: 0 0% 4%;
-    --gradient-cta: hsl(var(--gold-solid));
-    --gradient-ignition: hsl(var(--gold-solid));
-    --gradient-space: linear-gradient(180deg, hsl(0 0% 0%) 0%, hsl(0 0% 6%) 100%);
-    --gradient-light-trail: linear-gradient(180deg, hsl(216 9% 81% / 0.85) 0%, hsl(216 9% 81% / 0.3) 50%, transparent 100%);
+    --gold-solid: 245 71% 59%;
+    --gradient-cta: var(--gradient-iris);
+    --gradient-ignition: var(--gradient-iris-text);
+    --gradient-space: linear-gradient(180deg, #16132E 0%, #0F0C22 100%);
+    --gradient-light-trail: linear-gradient(180deg, hsl(248 80% 85% / 0.85) 0%, hsl(190 60% 80% / 0.3) 50%, transparent 100%);
 
-    /* Shadows */
-    --shadow-elegant: 0 4px 24px -4px hsl(0 0% 0% / 0.12);
-    --shadow-glow: 0 0 40px hsl(216 9% 81% / 0.35);
-    --shadow-card: 0 8px 32px -12px hsl(0 0% 0% / 0.15);
-    --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.08);
-    --shadow-ignition: 0 8px 40px hsl(216 9% 81% / 0.4);
+    /* Shadows (sombra levemente violeta) */
+    --shadow-elegant: 0 4px 24px -4px hsl(247 60% 30% / 0.12);
+    --shadow-glow: 0 0 40px hsl(245 71% 70% / 0.30);
+    --shadow-card: 0 8px 32px -12px hsl(247 60% 30% / 0.16);
+    --shadow-glass: 0 8px 32px hsl(247 60% 30% / 0.08);
+    --shadow-ignition: 0 8px 40px hsl(245 71% 65% / 0.35);
+    --shadow-iris: 0 10px 28px -10px rgba(91, 79, 224, 0.55);
 
 
 
@@ -112,46 +125,50 @@ html {
   }
 
   .dark {
-    --background: 0 0% 4%;
-    --foreground: 0 0% 98%;
+    --background: 248 40% 6%;
+    --foreground: 248 60% 97%;
 
-    --card: 0 0% 8%;
-    --card-foreground: 0 0% 98%;
+    --card: 248 35% 10%;
+    --card-foreground: 248 60% 97%;
 
-    --popover: 0 0% 5%;
-    --popover-foreground: 0 0% 98%;
+    --popover: 248 38% 8%;
+    --popover-foreground: 248 60% 97%;
 
-    --primary: 0 0% 98%;
-    --primary-foreground: 0 0% 4%;
+    --primary: 247 90% 74%;
+    --primary-foreground: 248 40% 8%;
 
-    --ice: 0 0% 7%;
-    --charcoal: 0 0% 98%;
-    --gold: 0 0% 98%;
-    --manifesto: 0 0% 7%;
-    --paper: 0 0% 10%;
-    --gold-solid: 0 0% 98%;
-    --pastel-green: #16201A;
-    --pastel-lavender: #1A1A2A;
-    --pastel-pink: #24182A;
-    --pastel-sky: #142030;
-    --hero-glow: radial-gradient(60% 70% at 85% 20%, rgba(124,99,255,.18) 0%, transparent 70%),
-                 radial-gradient(45% 55% at 65% 75%, rgba(52,211,153,.10) 0%, transparent 70%);
+    --ice: 248 35% 9%;
+    --charcoal: 248 60% 97%;
+    --gold: 247 90% 74%;
+    --manifesto: 248 35% 9%;
+    --paper: 248 35% 12%;
+    --gold-solid: 247 90% 74%;
+    --gradient-iris: linear-gradient(105deg, #8C80FF 0%, #A58BF2 45%, #6CC3E6 100%);
+    --gradient-iris-text: linear-gradient(95deg, #A99EFF 0%, #7FD3E8 45%, #E3A4F0 100%);
+    --gradient-iris-soft: linear-gradient(120deg, #1D1A38 0%, #132A33 50%, #2A1830 100%);
+    --pastel-green: #12262A;
+    --pastel-lavender: #1D1A38;
+    --pastel-pink: #2A1830;
+    --pastel-sky: #13233A;
+    --hero-glow: radial-gradient(60% 70% at 85% 20%, rgba(124,99,255,.22) 0%, transparent 70%),
+                 radial-gradient(45% 55% at 65% 75%, rgba(58,169,196,.14) 0%, transparent 70%),
+                 radial-gradient(40% 50% at 100% 70%, rgba(183,107,214,.14) 0%, transparent 70%);
 
-    --secondary: 0 0% 8%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 248 35% 10%;
+    --secondary-foreground: 248 60% 97%;
 
-    --muted: 0 0% 8%;
-    --muted-foreground: 0 0% 72%;
+    --muted: 248 35% 10%;
+    --muted-foreground: 248 20% 72%;
 
-    --accent: 0 0% 14%;
-    --accent-foreground: 0 0% 98%;
+    --accent: 248 35% 16%;
+    --accent-foreground: 248 60% 97%;
 
     --destructive: 0 62% 30%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 0 0% 14%;
-    --input: 0 0% 14%;
-    --ring: 216 9% 81%;
+    --border: 248 30% 17%;
+    --input: 248 30% 17%;
+    --ring: 247 90% 74%;
 
     --sidebar-background: 0 0% 2%;
     --sidebar-foreground: 0 0% 98%;
@@ -557,13 +574,15 @@ html {
     transform: none !important;
   }
 }
-/* === "GOLD" → Redesign 03: botão preto sólido, texto branco === */
+/* === "GOLD" → Redesign 04: botão no degradê iridescente da logo, texto branco === */
 .bg-gold-glow {
-  background: hsl(var(--gold-solid));
+  background: var(--gradient-iris);
 }
 .bg-gold-stripe,
 .bg-gold-stripe-light {
-  background: hsl(var(--primary)) !important;
+  background: var(--gradient-iris) !important;
+  background-size: 160% 100% !important;
+  background-position: 0% 50% !important;
   color: hsl(var(--primary-foreground)) !important;
   border-radius: 6px !important;
   font-family: 'Geist Mono', ui-monospace, monospace !important;
@@ -571,24 +590,25 @@ html {
   text-transform: uppercase;
   letter-spacing: 0.04em;
   font-size: 13px !important;
-  box-shadow: none !important;
+  box-shadow: var(--shadow-iris) !important;
+  transition: background-position 0.4s ease, box-shadow 0.3s ease !important;
 }
 .bg-gold-stripe:hover,
 .bg-gold-stripe-light:hover {
   filter: none !important;
-  background: hsl(var(--primary) / 0.86) !important;
+  background-position: 100% 50% !important;
 }
 /* Palavras em destaque: degradê iridescente (mesmas cores do vidro da logo) */
 .text-gold-glow,
 .text-iridescent {
-  background: linear-gradient(95deg, #6E62E8 0%, #3AA9C4 45%, #B76BD6 100%);
+  background: var(--gradient-iris-text);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
   -webkit-text-fill-color: transparent;
 }
 .text-gold-stripe {
-  background: linear-gradient(95deg, #6E62E8 0%, #3AA9C4 45%, #B76BD6 100%);
+  background: var(--gradient-iris-text);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -636,9 +656,10 @@ html {
     text-transform: uppercase;
     letter-spacing: 0.06em;
     line-height: 1.4;
+    color: hsl(var(--primary));
   }
 
-  /* CTA principal: preto, cantos discretos, texto mono */
+  /* CTA principal: degradê iridescente da logo, cantos discretos, texto mono */
   .btn-premium {
     display: inline-flex;
     align-items: center;
@@ -653,9 +674,11 @@ html {
     text-transform: uppercase;
     letter-spacing: 0.04em;
     color: hsl(var(--primary-foreground));
-    background: hsl(var(--primary));
-    box-shadow: none;
-    transition: background-color 0.25s ease, transform 0.25s ease;
+    background: var(--gradient-iris);
+    background-size: 160% 100%;
+    background-position: 0% 50%;
+    box-shadow: var(--shadow-iris);
+    transition: background-position 0.4s ease, box-shadow 0.3s ease, transform 0.25s ease;
     white-space: nowrap;
     max-width: 100%;
   }
@@ -669,14 +692,15 @@ html {
     }
   }
   .btn-premium:hover {
-    background: hsl(var(--primary) / 0.86);
+    background-position: 100% 50%;
+    box-shadow: 0 14px 32px -10px rgba(91, 79, 224, 0.65);
   }
   .btn-premium:focus-visible {
     outline: 2px solid hsl(var(--ring));
     outline-offset: 3px;
   }
 
-  /* CTA secundário: borda fina preta */
+  /* CTA secundário: borda fina na cor da tinta */
   .btn-outline-premium {
     display: inline-flex;
     align-items: center;

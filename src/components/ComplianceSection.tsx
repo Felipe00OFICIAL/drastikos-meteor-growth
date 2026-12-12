@@ -63,7 +63,7 @@ const ComplianceSection = ({ niche }: ComplianceSectionProps) => {
       <div className="relative z-10 container-premium max-w-container-narrow text-center">
         {/* Compliance heading with gold shield icon */}
         <div className="inline-flex flex-wrap justify-center items-center gap-3 mb-4 sm:mb-5">
-          <span className="inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-[12px] bg-foreground">
+          <span className="inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-[12px] bg-[image:var(--gradient-iris)] shadow-[var(--shadow-iris)]">
             <ShieldCheck className="w-6 h-6 sm:w-7 sm:h-7 text-background" strokeWidth={2} />
           </span>
           <h2 className="text-h2 font-bold text-foreground">
