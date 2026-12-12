@@ -4,6 +4,7 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Menu, Moon, Sun } from "lucide-react";
 import BrandLogo from "@/components/BrandLogo";
+import logoAsset from "@/assets/drastikos-logo.png.asset.json";
 import { openWhatsApp } from "@/lib/tracking";
 import { openLeadForm } from "@/lib/lead-form-modal";
 import { trackCTAClick } from "@/lib/tracking";
@@ -103,7 +104,11 @@ const Header = () => {
     >
       <div className="mx-auto max-w-[1440px] h-16 lg:h-[72px] px-5 sm:px-8 grid grid-cols-[1fr_auto] lg:grid-cols-[1fr_auto_1fr] items-center gap-4">
         <Link to="/" className="flex items-center justify-self-start" onClick={handleLogoClick} aria-label="Drastikos — página inicial">
-          <BrandLogo />
+          <img
+            src={logoAsset.url}
+            alt="Drastikos"
+            className="h-7 w-auto dark:invert"
+          />
         </Link>
 
         {/* Pílula central: links + CTA */}
